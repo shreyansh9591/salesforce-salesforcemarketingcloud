@@ -1,0 +1,8 @@
+Dataextension name: Reminder Sales Access Expiring Email Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| LastName             | Text(100)       | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| FirstName            | Text(100)       | false    | false    |                 |
+| ID                   | Text(50)        | false    | false    |                 |

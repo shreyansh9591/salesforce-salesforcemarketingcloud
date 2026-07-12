@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "840987e1-8a44-4f82-82f0-e340034158a6",
+  "name": "Acc with DupItem",
+  "key": "840987E1-8A44-4F82-82F0-E340034158A6",
+  "description": "",
+  "queryText": "Select A.ID_Acc as ID_Acc,\nB.Id as ID from [Acc ID] A\nJoin ent.DuplicateRecordItem_Salesforce B\nON A.ID_Acc = B.RecordId",
+  "targetName": "Acc with Dup item",
+  "targetKey": "8440D270-2ABF-45F6-877E-02B96C1905EB",
+  "targetId": "d1a3b651-ef83-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T14:15:08.83",
+  "modifiedDate": "2023-11-15T14:15:08.83",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

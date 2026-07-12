@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "3e1210b7-e4e5-412c-8af8-d3b212a07b57",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "cc7d35a5-430d-4435-aeb9-75af571a6582",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "82562711-7cd0-4f83-a1f9-b62e90521984",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "LastName",
+    "FieldType": "Text",
+    "ObjectID": "c748fdb7-a9f9-428d-8677-6871998607d2",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  }
+]

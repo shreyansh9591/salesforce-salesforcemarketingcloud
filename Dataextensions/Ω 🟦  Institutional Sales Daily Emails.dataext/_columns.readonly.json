@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "ContactID",
+    "FieldType": "Text",
+    "ObjectID": "ee994c19-60fa-4d9f-8ec5-c1979639492e",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "WhoID",
+    "FieldType": "Text",
+    "ObjectID": "090073a0-83da-4b7b-87d5-f1ef4d11a3f3",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Subject",
+    "FieldType": "Text",
+    "ObjectID": "bd26fe83-b6da-4e3f-add0-71466caf43c7",
+    "MaxLength": "200",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "ActivityDate",
+    "FieldType": "Date",
+    "ObjectID": "b46ffc7a-6e86-445c-a663-ee1308f68d15",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "OwnerID",
+    "FieldType": "Text",
+    "ObjectID": "fcc21b63-ee6b-4222-8d5d-6753f7631108",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Status",
+    "FieldType": "Text",
+    "ObjectID": "f544ad82-eb08-41da-8356-ee9793968ff5",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "c97fc5fb-87b3-4cf7-9121-7687b03e6be4",
+    "MaxLength": "120",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "TaskID",
+    "FieldType": "Text",
+    "ObjectID": "dc340a89-1cb6-4c70-8862-e9c3bc880a58",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

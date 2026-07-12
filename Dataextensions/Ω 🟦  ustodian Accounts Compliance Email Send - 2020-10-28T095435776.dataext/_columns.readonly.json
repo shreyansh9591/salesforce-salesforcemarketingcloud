@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Opportunity:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "b12df198-b41b-4a66-b058-b48525c9b49f",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Opportunity:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "658bb050-1c62-47f5-8659-660ad3bc43d4",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Opportunity:Id",
+    "FieldType": "Text",
+    "ObjectID": "f5074172-591e-480b-b3c9-d3691e8175e0",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  }
+]

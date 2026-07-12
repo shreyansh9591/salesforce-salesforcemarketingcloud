@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "bee46fc9-83ed-4a00-9196-78f218ff5e54",
+  "name": "ContactsNotInSubscriberList_Query",
+  "key": "e2aa64df-5e4d-4cb6-9186-58ef9a46277e",
+  "description": "",
+  "queryText": "SELECT SubscriberKey\r\nFROM Daily_AllSubs_Update\r\nWHERE SubscriberKey NOT IN (SELECT SubscriberKey FROM ent._subscribers)\r\n",
+  "targetName": "ContactsNotInSubscriberList",
+  "targetKey": "26A484BB-8812-4EBC-B1C9-EA605D1A66A2",
+  "targetId": "ff9da5d4-3876-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-12-07T08:13:24",
+  "modifiedDate": "2022-12-07T08:13:24",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "6427371f-7133-42dc-83d7-1670eb4b56c2",
+  "name": "Lead_unsubscribe_Events",
+  "key": "421691b6-3045-43d1-82ef-45c8a22c1ec3",
+  "description": "",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, Email,  Name \n\nFrom Master_Lead_DE\n\nWhere PC_Events = 'False'",
+  "targetName": "Lead_unsubscribe_Events",
+  "targetKey": "63FF7CD0-98D4-4154-B288-3706BBAF7EC8",
+  "targetId": "1056eed6-de77-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Contains Opt-ins from Leads synchronized DE - both leads non-converted and converted",
+  "createdDate": "2022-01-17T15:54:33.657",
+  "modifiedDate": "2022-01-17T17:50:09.25",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50572,
+  "isFrozen": false
+}

@@ -1,0 +1,12 @@
+Dataextension name: Sales Daily Emails WIN
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ContactID            | Text(50)        | true     | true     |                 |
+| Whoid                | Text(50)        | false    | false    |                 |
+| Subject              | Text(200)       | false    | false    |                 |
+| ActivityDate         | Date            | false    | false    |                 |
+| OwnerID              | Text(50)        | false    | false    |                 |
+| Status               | Text(50)        | false    | false    |                 |
+| Firstname            | Text(120)       | false    | false    |                 |
+| TaskID               | Text(50)        | false    | false    |                 |

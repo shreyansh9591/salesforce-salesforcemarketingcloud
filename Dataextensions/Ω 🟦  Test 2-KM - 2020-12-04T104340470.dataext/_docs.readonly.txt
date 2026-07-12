@@ -1,0 +1,8 @@
+Dataextension name: Test 2-KM - 2020-12-04T104340470
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |

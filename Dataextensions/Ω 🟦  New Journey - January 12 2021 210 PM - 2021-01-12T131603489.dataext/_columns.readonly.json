@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "Contact:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "7b4e05a8-2cc2-439c-bde1-38082681dcb9",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Contact:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "40b086af-1dfd-4c5b-940b-4ad324305e99",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Contact:Id",
+    "FieldType": "Text",
+    "ObjectID": "06b340dd-0c1f-47af-ab57-27d0b22c6a7f",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Contact:Owner:IndividualId",
+    "FieldType": "Text",
+    "ObjectID": "47f1afd4-2752-4bd4-873b-e49e83fd27d1",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Contact:Owner:Id",
+    "FieldType": "Text",
+    "ObjectID": "5969e428-3100-489b-b88b-ac20a0d05719",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

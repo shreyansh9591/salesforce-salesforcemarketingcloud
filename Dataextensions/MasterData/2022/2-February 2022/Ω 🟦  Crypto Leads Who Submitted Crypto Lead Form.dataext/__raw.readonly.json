@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3D77E66B-E373-451B-846F-2333E23BDF47"
+  ],
+  "Name": [
+    "Crypto Leads Who Submitted Crypto Lead Form"
+  ]
+}

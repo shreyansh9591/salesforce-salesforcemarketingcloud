@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "39A0C251-E6E3-4009-B4FE-EE5A9EF5EA71"
+  ],
+  "Name": [
+    "Options Level Greater Than or Equal to 2"
+  ]
+}

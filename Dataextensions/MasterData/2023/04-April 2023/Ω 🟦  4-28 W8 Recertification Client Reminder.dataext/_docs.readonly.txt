@@ -1,0 +1,5 @@
+Dataextension name: 4-28 W8 Recertification Client Reminder
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | Text(50)        | true     | true     |                 |

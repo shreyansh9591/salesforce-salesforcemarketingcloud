@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AA6F9B19-A40A-4427-955A-2E78FE51E37E"
+  ],
+  "Name": [
+    "AOP Started Not Completed AOP Incomplete - 2020-10-12T093526492"
+  ]
+}

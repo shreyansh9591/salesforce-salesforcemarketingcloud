@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2AA98C34-6586-41D3-A328-2B581A6EC748"
+  ],
+  "Name": [
+    "2-02 Optimize Profit Potential with Bull Call Spreads Registrant List"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "064D38F2-7462-42D3-873D-B360BFB08BDE"
+  ],
+  "Name": [
+    "Filter_NewMasterDE_MaxDate"
+  ]
+}

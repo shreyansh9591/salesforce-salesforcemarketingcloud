@@ -1,0 +1,19 @@
+Dataextension name: Tipranks Test Journey - 2025-10-07T135406195
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Run_Rate_Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__ApplicationDate__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Customer_email__c | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |

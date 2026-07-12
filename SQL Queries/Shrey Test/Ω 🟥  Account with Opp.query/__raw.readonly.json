@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "44febc2f-5ba8-4110-85a0-3658dbb840b8",
+  "name": "Account with Opp",
+  "key": "44FEBC2F-5BA8-4110-85A0-3658DBB840B8",
+  "description": "",
+  "queryText": "Select A.ID_Acc as ID_Acc,\nB.Id as ID,\nA.DynamicsId__c as DynamicsId__c_Acc,\nB.DynamicsId__c as DynamicsId__c\nfrom [Acc ID] A\nJoin ent.Opportunity_Salesforce_1 B\nON A.ID_Acc = B.AccountId",
+  "targetName": "Acc with Opp",
+  "targetKey": "994B9E82-7A28-432E-9293-AE2CAE2386F9",
+  "targetId": "0a94dd53-c583-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T13:47:35.377",
+  "modifiedDate": "2023-11-17T10:01:18.307",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

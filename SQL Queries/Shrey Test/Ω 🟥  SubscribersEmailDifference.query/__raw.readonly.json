@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "fd235a36-831a-473b-8d1f-c772dc9e438a",
+  "name": "SubscribersEmailDifference",
+  "key": "FD235A36-831A-473B-8D1F-C772DC9E438A",
+  "description": "",
+  "queryText": "SELECT \r\n  s.SubscriberKey as SubscriberKey, \r\n  c.PersonEmail as EmailAddress, \r\n  s.Status as Status \r\nFROM \r\n  ent._Subscribers s \r\n  INNER JOIN ent.Account_Salesforce_4 c ON s.SubscriberKey = c.PersoncontactID\r\nWHERE \r\n  s.EmailAddress != c.PersonEmail",
+  "targetName": "SubscribersEmailDifference",
+  "targetKey": "B23357E2-E5FE-4865-A1A5-FA08715AE52D",
+  "targetId": "a1f7e4f0-4d19-ef11-a5ee-48df37d1ddfa",
+  "targetDescription": "",
+  "createdDate": "2024-05-23T15:48:36.617",
+  "modifiedDate": "2024-05-23T15:48:36.617",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

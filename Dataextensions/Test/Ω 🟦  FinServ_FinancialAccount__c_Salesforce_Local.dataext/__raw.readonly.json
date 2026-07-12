@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "18A4DBCD-1F9F-43EE-840D-0B4F96B7AD36"
+  ],
+  "Name": [
+    "FinServ_FinancialAccount__c_Salesforce_Local"
+  ]
+}

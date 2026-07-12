@@ -1,0 +1,6 @@
+Dataextension name: Mixpanel DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(250)       | true     | true     |                 |
+| Test                 | Boolean         | false    | false    |                 |

@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "94a40763-435b-4f49-ad68-4cfeb9f1b98c",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C71ED7CF-531D-4DCA-AD90-1EFBC2854184"
+  ],
+  "Name": [
+    "Medium-Value Domestic Retail Clients 2"
+  ]
+}

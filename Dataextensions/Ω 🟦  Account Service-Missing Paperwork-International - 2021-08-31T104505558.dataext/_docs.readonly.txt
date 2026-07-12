@@ -1,0 +1,18 @@
+Dataextension name: Account Service-Missing Paperwork-International - 2021-08-31T104505558
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:CampaignId | Text(18)        | false    | false    |                 |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:ContactId | Text(18)        | false    | false    |                 |
+| CampaignMember:Country | Text(80)        | false    | false    |                 |
+| CampaignMember:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:FirstName | Text(40)        | false    | false    |                 |
+| CampaignMember:LastName | Text(80)        | false    | false    |                 |
+| CampaignMember:Name  | Text(255)       | false    | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Campaign:Name | Text(80)        | false    | false    |                 |
+| CampaignMember:Campaign:Id | Text(18)        | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

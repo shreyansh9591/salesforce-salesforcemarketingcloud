@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2CBE72EE-F158-4501-B701-25A87B307E15"
+  ],
+  "Name": [
+    "MKTG CSAT Survey 1 - 45 Days Post-Funding - 2023-09-18T130229671"
+  ]
+}

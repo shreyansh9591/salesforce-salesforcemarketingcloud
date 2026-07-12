@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FDE80FFA-DC88-4245-91BC-565C5BB13849"
+  ],
+  "Name": [
+    "12-20 Market Data Billing Notice Futures Client List"
+  ]
+}

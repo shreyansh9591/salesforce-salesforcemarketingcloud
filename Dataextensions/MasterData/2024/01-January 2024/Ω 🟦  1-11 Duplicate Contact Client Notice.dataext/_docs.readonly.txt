@@ -1,0 +1,5 @@
+Dataextension name: 1-11 Duplicate Contact Client Notice
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

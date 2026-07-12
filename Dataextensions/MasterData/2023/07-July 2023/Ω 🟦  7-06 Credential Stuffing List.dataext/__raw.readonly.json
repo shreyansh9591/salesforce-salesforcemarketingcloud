@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "87AE8A3C-9691-4AD0-93B2-7075E7A04FAB"
+  ],
+  "Name": [
+    "7-06 Credential Stuffing List"
+  ]
+}

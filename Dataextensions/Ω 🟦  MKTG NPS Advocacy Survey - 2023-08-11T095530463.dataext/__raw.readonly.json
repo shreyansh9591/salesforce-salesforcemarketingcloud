@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0C703A5B-EFC1-4FB3-9F24-1EEEE825D009"
+  ],
+  "Name": [
+    "MKTG NPS Advocacy Survey - 2023-08-11T095530463"
+  ]
+}

@@ -1,0 +1,9 @@
+Dataextension name: Test-shrey ac
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Subscriberkey        | Text(50)        | true     | false    |                 |
+| EmailAddress         | Text(256)       | true     | false    |                 |
+| Status               | Text(50)        | true     | false    |                 |
+| DateUnsubscribed     | Date            | false    | false    |                 |
+| AccountId            | Text(50)        | false    | false    |                 |

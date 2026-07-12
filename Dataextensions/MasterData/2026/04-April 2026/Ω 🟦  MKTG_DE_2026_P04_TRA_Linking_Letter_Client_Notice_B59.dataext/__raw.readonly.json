@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A84E910E-A524-404C-9B90-AE7D94EAB150"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P04_TRA_Linking_Letter_Client_Notice_B59"
+  ]
+}

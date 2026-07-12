@@ -1,0 +1,15 @@
+Dataextension name: Test-Phone Call - 2020-12-08T095230073
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Contact__r:Id   | Text(18)        | true     | false    |                 |
+| Task:Contact__r:Email | EmailAddress    | false    | false    |                 |
+| Task:Contact__r:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:What:Region__c:Is_MiFID__c | Boolean         | false    | false    | False           |
+| Task:What:Region__c:Id | Text(18)        | false    | false    |                 |
+| Task:What:Region__c:AllowCrypto__c | Boolean         | false    | false    | False           |
+| Task:Who:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Task:Who:Contact:Id  | Text(18)        | false    | false    |                 |
+| Task:Who:Contact:FirstName | Text(40)        | false    | false    |                 |
+| Task:Contact__r:FirstName | Text(40)        | false    | false    |                 |

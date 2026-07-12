@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "30BFB93B-AB8E-4FC2-AD5E-24B05279B260"
+  ],
+  "Name": [
+    "YCT Fall Summit Crypto eBook Leads"
+  ]
+}

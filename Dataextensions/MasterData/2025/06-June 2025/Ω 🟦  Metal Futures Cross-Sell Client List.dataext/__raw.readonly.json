@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "544FD5F5-6DAC-43F1-B6E3-C33F3398ED45"
+  ],
+  "Name": [
+    "Metal Futures Cross-Sell Client List"
+  ]
+}

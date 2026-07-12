@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7FAA6527-5EF7-4291-A1B4-621C1B488E84"
+  ],
+  "Name": [
+    "4-24 Webinar Client List - Active TS Platform Users"
+  ]
+}

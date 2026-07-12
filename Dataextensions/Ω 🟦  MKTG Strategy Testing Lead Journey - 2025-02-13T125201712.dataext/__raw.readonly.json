@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "15FA0488-43B9-46C1-AC62-DE92378F4B04"
+  ],
+  "Name": [
+    "MKTG Strategy Testing Lead Journey - 2025-02-13T125201712"
+  ]
+}

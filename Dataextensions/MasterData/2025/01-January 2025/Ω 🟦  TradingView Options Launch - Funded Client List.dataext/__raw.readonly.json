@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BF9D3CD6-15E7-4D91-A370-2B6D1E196029"
+  ],
+  "Name": [
+    "TradingView Options Launch - Funded Client List"
+  ]
+}

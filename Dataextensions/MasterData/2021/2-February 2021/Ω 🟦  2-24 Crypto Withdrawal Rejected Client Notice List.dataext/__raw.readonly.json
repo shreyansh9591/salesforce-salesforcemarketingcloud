@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "EFC3F594-0E90-4554-BBF3-C019FCEE0125"
+  ],
+  "Name": [
+    "2-24 Crypto Withdrawal Rejected Client Notice List"
+  ]
+}

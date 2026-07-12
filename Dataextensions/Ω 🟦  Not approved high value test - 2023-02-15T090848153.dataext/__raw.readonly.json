@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4A6D5A76-7AE6-4A09-82E0-8774FA7429F7"
+  ],
+  "Name": [
+    "Not approved high value test - 2023-02-15T090848153"
+  ]
+}

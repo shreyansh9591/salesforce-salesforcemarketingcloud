@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "EA1DE7CD-B792-46CD-9D66-2A691B843458"
+  ],
+  "Name": [
+    "Crypto Authorized Trader Client Notice DE"
+  ]
+}

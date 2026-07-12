@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6E6FE689-EE7C-49B2-A055-F2E5AE059D1F"
+  ],
+  "Name": [
+    "Trading Plan Prep Webinar Registrants"
+  ]
+}

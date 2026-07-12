@@ -1,0 +1,16 @@
+Dataextension name: Crypto_Account_Adds_Status
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| key                  | Text(50)        | true     | true     |                 |
+| account_number       | Text(50)        | false    | false    |                 |
+| as_of_date           | Date            | false    | false    |                 |
+| adds                 | Number          | false    | false    |                 |
+| initial_deposit      | Decimal(18,4)   | false    | false    |                 |
+| account_sfid         | Text(50)        | false    | false    |                 |
+| contact_id           | Text(36)        | false    | false    |                 |
+| contact_sfid         | Text(18)        | false    | false    |                 |
+| date                 | Date            | false    | false    |                 |
+| createdon            | Date            | false    | false    |                 |
+| account_status       | Text(128)       | false    | false    |                 |
+| status_date          | Date            | false    | false    |                 |

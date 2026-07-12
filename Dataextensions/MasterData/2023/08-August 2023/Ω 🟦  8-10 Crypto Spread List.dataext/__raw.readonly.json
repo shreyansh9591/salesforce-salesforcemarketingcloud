@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5E7DA2FB-BF5C-4331-B2FA-16F7396D5EAE"
+  ],
+  "Name": [
+    "8-10 Crypto Spread List"
+  ]
+}

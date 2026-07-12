@@ -1,0 +1,8 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 30px; " class="stylingblock-content-wrapper camarker-inner"><div style="color:#000000;">
+	<span style="font-family: Arial, Helvetica, sans-serif;">Hi %%=v(@GreetName)=%%,<br>
+	<br>
+	Just wanted to remind you that our online account application process makes finishing what you started both fast and easy.<br>
+	<br>
+	If you&rsquo;ve hit a roadblock in the process, I&rsquo;d be happy to help.<br>
+	&nbsp;<br>
+	Just give me&nbsp;a ring d</span>irectly at %%[if empty(@rmPhone) then set @rmPhone = '954.652.7677' else set @rmPhone = @rmPhone endif]%%%%=v(@rmPhone)=%% or respond to this email to get started.</div></td></tr></table>

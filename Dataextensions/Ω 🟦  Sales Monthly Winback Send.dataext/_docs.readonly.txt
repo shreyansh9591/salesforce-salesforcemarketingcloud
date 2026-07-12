@@ -1,0 +1,11 @@
+Dataextension name: Sales Monthly Winback Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FirstName            | Text(100)       | false    | false    |                 |
+| LastName             | Text(100)       | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| PersonContactID      | Text(50)        | false    | false    |                 |
+| Partner              | Text(100)       | false    | false    |                 |
+| Location             | Text(50)        | false    | false    |                 |
+| Date                 | Date            | false    | false    |                 |

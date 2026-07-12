@@ -1,0 +1,7 @@
+Dataextension name: Test-Task Phonecalls - 2020-12-15T110743461
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:What:Account:Id | Text(18)        | false    | false    |                 |
+| Task:What:Account:PersonContactId | Text(18)        | false    | false    |                 |

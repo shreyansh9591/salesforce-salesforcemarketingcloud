@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c34e0996-d9a9-4444-aa5b-654818f735c2",
+  "name": "BaseRegulatoryAccount_DE_Test",
+  "key": "fd2c8995-1e6e-4613-b2c0-f749315d0127",
+  "description": "",
+  "queryText": "SELECT \n        a.[Business_Line_TS_Securities__c],\n        a.[CreatedById],\n        a.[FinServ__PrimaryContact__c],\n        a.[FinServ__ReferredByContact__c],\n        a.[FinServ__ReferredByContact__pc],\n        a.[FinServ__ReferredByUser__c],\n        a.[FinServ__ReferredByUser__pc],\n        a.[FirstName],\n        a.[ID] as Account_ID,\n        a.[IsPersonAccount],\n        a.[LastModifiedById],\n        a.[LastName],\n        a.[MasterRecordId],\n        a.[OwnerId],\n        a.[ParentId],\n        a.[PersonContactId],\n        a.[PersonEmail] ,\n        a.[PersonHasOptedOutOfEmail],\n        a.[PersonIndividualId],\n        a.[RecordTypeId],\n        a.[Name],\n        a.[Type],\n        a.[Asset_Classes_for_Accounts__pc],\n        a.[Business_Line_TS_International__pc],\n        a.[Business_Line_TS_Securities__pc],\n        a.[Business_Line_YCT__pc],\n        a.[Contact_Created_on__pc],\n        a.[FinServ__ContactPreference__pc],\n        a.[CreatedBy__pc],\n        a.[CreatedDate],\n        a.[FinServ__CreatedFromLead__pc],\n        a.[Customer_ID__pc],\n        a.[Domestic_or_International__pc],\n        a.[DynamicsId__pc],\n        a.[FinServ__IndividualId__pc],\n        a.[FinServ__IndividualType__pc],\n        a.[Industry__pc],\n        a.[LastModifiedBy__pc],\n        a.[No_More_Business__pc],\n        a.[Region__pc],\n        a.[Relationship_Manager__c],\n        a.[Relationship_Manager__pc],\n        a.[Securities_and_International_Opt_Out__pc],\n        a.[TS_Customer_Segment__pc],\n        a.[TS_Customer_Type__pc],\n        a.[TS_Sec_Business_Line__pc],\n        a.[VIP_Level__pc],\n        a.[Region_Id__pc],\n        a.[TS_Customer_Type__c]\nFROM ENT.[Account_Salesforce_4] a\nINNER JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs\n    ON a.[ID] = fs.[FinServ__PrimaryOwner__c]\nWHERE  a.[No_More_Business__pc] = 'False'\nAND a.[IsPersonAccount] = 'True'\nAND a.[PersonContactId] IS NOT NULL\nAND  ( fs.[Account_Fund_Date__c] > '9/29/2020' OR \n        fs.[FinServ__Status__c] = 'Completed'  OR\n        fs.[Run_Rate_Status__c] IN ('Active', 'MaxDelete')  )\nAND  fs.[Asset_Class__c] = 'Equities'\nAND  a.[PersonEmail] <> ''",
+  "targetName": "Regulatory Mailing - Mid-year Financial Statements",
+  "targetKey": "581DE4FC-E53D-4724-80CB-83A02D5FC57F",
+  "targetId": "01522a1f-bb25-eb11-a2f4-48df370ef735",
+  "targetDescription": "Aprenda TradeStation - en español",
+  "createdDate": "2020-11-11T20:03:45.663",
+  "modifiedDate": "2020-11-18T15:45:51.93",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

@@ -1,0 +1,5 @@
+Dataextension name: Crypto Partner Notice Email List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

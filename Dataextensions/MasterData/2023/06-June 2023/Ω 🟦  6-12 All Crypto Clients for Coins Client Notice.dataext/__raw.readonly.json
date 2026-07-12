@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "37DD0639-A9E9-41EA-9D8E-23563414BD37"
+  ],
+  "Name": [
+    "6-12 All Crypto Clients for Coins Client Notice"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BE3FD722-F45F-427C-9328-7FEFDBB81F94"
+  ],
+  "Name": [
+    "MDS - FINRA API - Account ProStatus Notice Customers"
+  ]
+}

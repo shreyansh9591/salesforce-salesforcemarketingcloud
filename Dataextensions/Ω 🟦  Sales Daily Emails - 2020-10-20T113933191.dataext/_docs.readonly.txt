@@ -1,0 +1,10 @@
+Dataextension name: Sales Daily Emails - 2020-10-20T113933191
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:Description     | Text(4000)      | false    | false    |                 |
+| Task:ActivityDate    | Date            | false    | false    |                 |
+| Task:Status          | Text(40)        | false    | false    |                 |
+| Task:What:Account:Id | Text(18)        | false    | false    |                 |
+| Task:What:Account:PersonContactId | Text(18)        | false    | false    |                 |

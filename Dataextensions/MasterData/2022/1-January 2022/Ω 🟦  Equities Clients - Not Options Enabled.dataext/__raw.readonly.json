@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "89032A8A-8AF4-48B7-B4BF-4983575B6DDA"
+  ],
+  "Name": [
+    "Equities Clients - Not Options Enabled"
+  ]
+}

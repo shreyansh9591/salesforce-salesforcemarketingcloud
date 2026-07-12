@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F5882AE1-1886-4A43-B6C1-DE989ED1742B"
+  ],
+  "Name": [
+    "4-21 Fully-Paid Stock Lending Program Client Notice List"
+  ]
+}

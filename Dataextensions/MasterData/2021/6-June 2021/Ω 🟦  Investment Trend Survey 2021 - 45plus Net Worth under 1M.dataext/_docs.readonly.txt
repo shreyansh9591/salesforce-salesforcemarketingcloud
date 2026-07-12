@@ -1,0 +1,7 @@
+Dataextension name: Investment Trend Survey 2021 - 45plus Net Worth under 1M
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

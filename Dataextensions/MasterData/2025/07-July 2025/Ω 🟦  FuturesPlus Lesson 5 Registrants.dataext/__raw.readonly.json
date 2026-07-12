@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E8A682C8-4395-4FB0-B529-71B4A5CEF166"
+  ],
+  "Name": [
+    "FuturesPlus Lesson 5 Registrants"
+  ]
+}

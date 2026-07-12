@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6A5CB33D-C4E7-46D3-A859-86E7060008B4"
+  ],
+  "Name": [
+    "Test 2-KM - 2020-12-04T104340470"
+  ]
+}

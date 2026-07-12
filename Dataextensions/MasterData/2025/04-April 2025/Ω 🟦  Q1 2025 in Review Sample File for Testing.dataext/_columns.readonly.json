@@ -1,0 +1,112 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "497873f2-a863-4934-9af5-855c7146b74a",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "01c7d3e7-fe45-4e0d-8b12-5590802fd88f",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "top_pct_ranking",
+    "FieldType": "Number",
+    "ObjectID": "ea198d1f-af3f-4b59-9e13-76917e456c49",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "win_rate",
+    "FieldType": "Number",
+    "ObjectID": "175d2e89-6379-49bd-8b13-d9a625251ea1",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "longest_win_streak",
+    "FieldType": "Number",
+    "ObjectID": "d238e5ce-cce2-4f31-a46c-b4022f331252",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "top_3_symbols",
+    "FieldType": "Text",
+    "ObjectID": "1b8f465e-e215-481a-b3b0-ad43eb5cb26f",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  },
+  {
+    "Name": "total_pl",
+    "FieldType": "Decimal",
+    "ObjectID": "eae66e34-789d-4576-bdb1-aa193a831b27",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "highest_day_profit",
+    "FieldType": "Decimal",
+    "ObjectID": "c011d06f-75bd-46c1-86ff-efc74acd6795",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "avg_trade_size",
+    "FieldType": "Decimal",
+    "ObjectID": "3a95e231-6bd5-469e-b267-dda415562a63",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 21
+  },
+  {
+    "Name": "largest_single_trade",
+    "FieldType": "Decimal",
+    "ObjectID": "9dc3c395-297b-4382-9e2e-58b71c216952",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 22
+  }
+]

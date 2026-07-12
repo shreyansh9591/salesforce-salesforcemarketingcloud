@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "87053F3A-DAE3-4D25-9659-DFECA570BAAE"
+  ],
+  "Name": [
+    "5-7 Clients Who RSVPed to Concierge Event"
+  ]
+}

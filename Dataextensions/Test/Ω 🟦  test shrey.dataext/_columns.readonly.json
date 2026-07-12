@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "338abf0f-2a78-4541-a1e5-135773ffe37f",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "PersonEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "f5c5ced9-45df-4402-8591-58f53f84be57",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "PC_MarketInsights",
+    "FieldType": "Boolean",
+    "ObjectID": "f74105f3-24e1-4dda-a775-4b135decbc12",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "f5845097-f983-4032-824e-9d735e105ea2",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  }
+]

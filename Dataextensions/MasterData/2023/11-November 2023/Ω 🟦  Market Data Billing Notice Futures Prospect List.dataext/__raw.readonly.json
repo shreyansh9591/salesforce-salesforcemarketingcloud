@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D817C395-9E06-4A07-8503-DE4FADAE5A32"
+  ],
+  "Name": [
+    "Market Data Billing Notice Futures Prospect List"
+  ]
+}

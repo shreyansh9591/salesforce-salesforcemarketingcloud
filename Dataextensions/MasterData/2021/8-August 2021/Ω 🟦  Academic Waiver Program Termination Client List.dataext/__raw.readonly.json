@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E7BCEE95-1E35-40A6-923D-7E43FAC9C250"
+  ],
+  "Name": [
+    "Academic Waiver Program Termination Client List"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "46FCFCE4-C274-4E4D-A77C-ACCB77591BF0"
+  ],
+  "Name": [
+    "3-7 Active Crypto Client List"
+  ]
+}

@@ -1,0 +1,6 @@
+Dataextension name: 2-11 Crypto Withdrawal Notice Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6F81EB6D-AAA5-4996-A63F-BF9263A2FAC1"
+  ],
+  "Name": [
+    "TV No Options Contract Fees - Closed Account Client List"
+  ]
+}

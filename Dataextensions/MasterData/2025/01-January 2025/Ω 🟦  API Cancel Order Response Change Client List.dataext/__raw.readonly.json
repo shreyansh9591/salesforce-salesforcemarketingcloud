@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4099C0A8-5FC0-4EA3-99CC-223B1029D5A8"
+  ],
+  "Name": [
+    "API Cancel Order Response Change Client List"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "087bea99-8149-41b5-baa4-4dbd9cdb7bf2",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Email Address",
+    "FieldType": "EmailAddress",
+    "ObjectID": "3ad6f8fb-5b2e-4ab4-9e65-6d3525e14b26",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  }
+]

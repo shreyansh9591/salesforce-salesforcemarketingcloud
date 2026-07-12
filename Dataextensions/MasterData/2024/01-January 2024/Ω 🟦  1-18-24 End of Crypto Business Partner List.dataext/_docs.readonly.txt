@@ -1,0 +1,6 @@
+Dataextension name: 1-18-24 End of Crypto Business Partner List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| PartnerName          | Text(50)        | false    | false    |                 |

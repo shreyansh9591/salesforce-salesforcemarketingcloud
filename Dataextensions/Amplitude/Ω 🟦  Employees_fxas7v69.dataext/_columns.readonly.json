@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "Contact Key",
+    "FieldType": "Text",
+    "ObjectID": "0459c74c-beb9-4e30-8d61-252ef04ae45b",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Employees",
+    "FieldType": "Boolean",
+    "ObjectID": "512b48db-1910-44eb-bfa5-62ba2463cbbc",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 1
+  }
+]

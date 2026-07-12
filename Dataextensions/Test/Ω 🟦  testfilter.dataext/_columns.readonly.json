@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "id",
+    "FieldType": "Text",
+    "ObjectID": "93d89cee-d2af-4547-80af-4802b80603bf",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "email",
+    "FieldType": "Text",
+    "ObjectID": "72e85478-6926-4cec-aff0-4a5e8dfeac81",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  }
+]

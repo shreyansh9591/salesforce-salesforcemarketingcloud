@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "37711f13-a350-4bf2-b98d-b91336dc2e87",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:Subject",
+    "FieldType": "Text",
+    "ObjectID": "d8da5f44-a534-43e6-8615-cbed6745ddd5",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:Status",
+    "FieldType": "Text",
+    "ObjectID": "8d52abdb-1f0f-4b24-890b-0beb73104c15",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:Who:Contact:Id",
+    "FieldType": "Text",
+    "ObjectID": "c2fbe833-8d3e-40f3-bb05-d08bf21b670a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Task:Who:Contact:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "1e8e2c91-9487-4ad1-9060-57de27e43979",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Task:Who:Contact:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "d6c0f251-8c77-4999-a17b-c09c9ae90b1c",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 5
+  }
+]

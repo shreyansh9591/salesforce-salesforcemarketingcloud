@@ -1,0 +1,8 @@
+Dataextension name: Crypto Authorized Trader Client Notice DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email                | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

@@ -1,0 +1,12 @@
+Dataextension name: EMAIL - Customer Onboarding Events_SimulationSupportDE_16748
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(256)       | true     | true     |                 |
+| PersonEmail          | EmailAddress    | false    | false    |                 |
+| FirstName            | Text(256)       | false    | false    |                 |
+| FirstLoginDate       | Date            | false    | false    |                 |
+| FirstTradeDate       | Date            | false    | false    |                 |
+| FirstFundDate        | Date            | false    | false    |                 |
+| FirstAppLogin        | Text(256)       | false    | false    |                 |
+| LoggedIntoMobile     | Number          | false    | false    |                 |

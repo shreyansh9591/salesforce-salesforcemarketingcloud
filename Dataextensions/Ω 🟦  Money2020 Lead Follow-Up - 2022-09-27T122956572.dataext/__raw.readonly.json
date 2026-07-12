@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9D73D6E5-5FBA-4735-B95F-D66B31C87C60"
+  ],
+  "Name": [
+    "Money2020 Lead Follow-Up - 2022-09-27T122956572"
+  ]
+}

@@ -1,0 +1,5 @@
+Dataextension name: Linking Letter Notice B53
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

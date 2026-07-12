@@ -1,0 +1,112 @@
+[
+  {
+    "Name": "Lead:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "a9d41452-9dfa-4349-be1f-d8434bccc810",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Lead:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "85689ad9-c9c2-4de3-90e0-2c5746c58c99",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Lead:Id",
+    "FieldType": "Text",
+    "ObjectID": "6b65582b-58bb-42c1-aee8-189e14bce667",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Lead:Country",
+    "FieldType": "Text",
+    "ObjectID": "9baf01cb-66c7-475f-bc52-05e6675ee4f2",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Lead:IndividualId",
+    "FieldType": "Text",
+    "ObjectID": "3f73b7d6-88a5-40f9-bcac-a66c5a762d0d",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Lead:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "73130fdc-95cb-4def-988d-81ad859a1ef2",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Lead:LastName",
+    "FieldType": "Text",
+    "ObjectID": "65cfa5d7-d5af-4d81-87c0-52fdddf7c93b",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Lead:State",
+    "FieldType": "Text",
+    "ObjectID": "b4ddfbb1-d570-4121-b7d4-dbc21a6745d2",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Lead:Website",
+    "FieldType": "Text",
+    "ObjectID": "13cce213-f20e-4e69-bb38-88735399796b",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Lead:CreatedBy__c",
+    "FieldType": "Text",
+    "ObjectID": "f0169b36-8bbb-49f8-a82b-5ceec0e3083f",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  }
+]

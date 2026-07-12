@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e42fb76b-1ddb-4405-aba8-47730944bdb0",
+  "name": "Decision and Exit Criteria",
+  "key": "61f15863-737b-4a30-a48a-7790080a2e2f",
+  "description": "",
+  "queryText": "SELECT\n    c.id as ContactID,\n    c.Email as ContactEmail,\n    c.AccountId as ContactAccountID,\n    a.id as AccountID,\n    fs.Crypto_Account_Enabled__c as Crypto_Account_Enabled__c,\n    fs.Account_Fund_Date__c as Account_Fund_Date__c,\n    fs.FinServ__Household__c as FinServ__Household__c,\n    fs.FinServ__ApplicationDate__c,\n    fs.FinServ__OpenDate__c,\n    fs.FinServ__Status__c,\n    fs.FinServ__LastTransactionDate__c,\n    fs.FinServ__CurrentPostedBalance__c,\n    fs.Account_Type__c as FinServ__Account_Type__c,\n    fs.Asset_Class__c as FinServ__Asset_Class__c,\n    fs.Bill_Plan__c,\n    fs.Commission_Profile__c,\n    fs.First_Trade_Date__c,\n    fs.Linking_RepID_Type__c,\n    fs.Rebate_Commissions__c,\n    fs.Total_Quantity__c,\n    fs.Total_Trades__c,\n    fs.As_of_Date__c,\n    r.Country__c,\n    r.Is_MiFID__c,\n    r.CountryRestrictions__c,\n    r.AllowCrypto__c,\n    ap.CreatedDate,\n    ap.Account_Type__c,\n    ap.Annual_Income__c,\n    ap.Asset_Class__c,\n    ap.Country_Of_Residence__c,\n    ap.Liquid_Net_Worth__c,\n    ap.Lead_Source__c,\n    ap.Net_Worth__c,\n    ap.Promo_Code__c,\n    ap.OtherSource__c,\n    ap.Sales_Representative__c,\n    ap.Submitted_On__c,\n    ap.Years_Trading_Futures__c,\n    ap.Years_Trading_Options__c,\n    ap.Years_Trading_Stocks__c\nFROM\n    ENT.[Contact_Salesforce_4] c\n    JOIN ENT.[Account_Salesforce_4] a ON c.[AccountId] = a.[id]\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\n    LEFT JOIN ENT.[Application__c_Salesforce] ap ON ap.[Account__c] = a.[id]\n    LEFT JOIN ENT.[Region__c_Salesforce_1] r ON r.[id] = a.[Region_lookup__c]",
+  "targetName": "Decision and Exit Criteria",
+  "targetKey": "2065E5B8-CB9E-45A7-95F7-05F08B67F779",
+  "targetId": "f4c3e35e-1034-eb11-a2f4-48df370ef735",
+  "targetDescription": "",
+  "createdDate": "2020-11-12T11:11:33.8",
+  "modifiedDate": "2026-06-19T05:45:14.28",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 33595,
+  "isFrozen": false
+}

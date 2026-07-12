@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F68C9A6E-40A3-40AA-9003-93646318E4FC"
+  ],
+  "Name": [
+    "MKTG NPS Advocacy Survey - Missing Initial Sends"
+  ]
+}

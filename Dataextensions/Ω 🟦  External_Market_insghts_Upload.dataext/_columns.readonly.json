@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "fullname",
+    "FieldType": "Text",
+    "ObjectID": "30b33ee3-e086-4c9c-92df-f9c042a558d4",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "EMailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "0d4415fa-199c-4a73-894f-e6baccd43bc1",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "trad_icustomerid",
+    "FieldType": "Text",
+    "ObjectID": "00186a79-d36d-4998-a101-0dfff075e8b1",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Dynamics_Id",
+    "FieldType": "Text",
+    "ObjectID": "4637bb21-8231-4065-811f-f7d8df3ec7f9",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Account_ID",
+    "FieldType": "Text",
+    "ObjectID": "0d9baeda-e18a-45d7-8690-54f17a8ba397",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Campaign",
+    "FieldType": "Text",
+    "ObjectID": "86d5551a-8c37-41f5-89fd-fb7cdba736c0",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

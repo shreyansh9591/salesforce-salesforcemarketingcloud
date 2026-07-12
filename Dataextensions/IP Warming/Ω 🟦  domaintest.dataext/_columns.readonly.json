@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "43c5caee-9441-458f-9f35-94c64ba6361d",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "PersonEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "bfc7d6bd-390f-4baf-abd0-de11400f397d",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "PersonHasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "a5bd9bc2-5841-442e-8fb3-e1ebf966ef77",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "bc9efdbc-6b89-4382-8ba8-3c57326ad4a0",
+    "MaxLength": "80",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "IsPersonAccount",
+    "FieldType": "Boolean",
+    "ObjectID": "254629e4-f267-424e-9507-ee3c050e6e95",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "LastName",
+    "FieldType": "Text",
+    "ObjectID": "930ee081-ddd3-4372-8df3-55260e5f144b",
+    "MaxLength": "80",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "5bef1032-782d-4005-9c2e-66a57a595a01",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Securities_and_International_Opt_Out__c",
+    "FieldType": "Boolean",
+    "ObjectID": "375d9915-fb86-4701-8c46-ca372853e7e2",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "YCT_Opt_Out__c",
+    "FieldType": "Boolean",
+    "ObjectID": "40b6e4fc-ae36-4b39-aa90-56bcdbbb261e",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "DoNotCall",
+    "FieldType": "Boolean",
+    "ObjectID": "01550d47-0c74-484e-8e1a-c1fc00a0a834",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Business_Line_TS_Securities__c",
+    "FieldType": "Boolean",
+    "ObjectID": "fcf655b9-1a37-4eef-8d08-ef973a3b8e41",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Dynamics_ID__c",
+    "FieldType": "Text",
+    "ObjectID": "9584f473-e3f3-4508-addc-4b764d509001",
+    "MaxLength": "36",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  }
+]

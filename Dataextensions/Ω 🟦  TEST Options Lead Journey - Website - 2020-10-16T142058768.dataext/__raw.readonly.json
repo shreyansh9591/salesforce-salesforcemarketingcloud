@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3809AC13-C26E-4AF5-8B46-6E73A2558162"
+  ],
+  "Name": [
+    "TEST Options Lead Journey - Website - 2020-10-16T142058768"
+  ]
+}

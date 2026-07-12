@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "0943cac9-68d6-4e4f-9392-5817b736269f",
+  "name": "All Subscribers - Shrey Test",
+  "key": "0943CAC9-68D6-4E4F-9392-5817B736269F",
+  "description": "",
+  "queryText": "Select \nSubscriberID,\nDateUndeliverable,\nDateJoined,\nDateUnsubscribed,\nDomain,\nEmailAddress,\nBounceCount,\nSubscriberKey,\nSubscriberType,\nStatus,\nLocale,\nB.Id as AccountId,\nB.DynamicsID__C as DynamicsID__C\nfrom\nent._Subscribers A\nLeft Join Ent.[Account_Salesforce_4] B\nON A.SubscriberKey = B.PersoncontactId\nwhere Status = 'Unsubscribed'\n",
+  "targetName": "All Subscribers - Shrey Test",
+  "targetKey": "BE302F09-CB91-42F6-9103-1172887BF2D2",
+  "targetId": "4e582998-8843-ef11-a5ee-48df37d1ddfa",
+  "targetDescription": "",
+  "createdDate": "2024-07-16T09:35:24.387",
+  "modifiedDate": "2025-10-27T07:17:18.54",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

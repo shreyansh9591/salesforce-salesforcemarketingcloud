@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8A8BBB39-94D0-4405-A8D9-F6186A7FAC1F"
+  ],
+  "Name": [
+    "5-1 iOS Beta Program - FormStack List"
+  ]
+}

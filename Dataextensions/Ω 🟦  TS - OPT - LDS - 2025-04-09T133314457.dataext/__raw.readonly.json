@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1073A8C1-90C9-49FC-BAA2-43593E36D05A"
+  ],
+  "Name": [
+    "TS - OPT - LDS - 2025-04-09T133314457"
+  ]
+}

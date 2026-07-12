@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FB24E8B0-F26D-401D-A2CD-BAD5D1206C2D"
+  ],
+  "Name": [
+    "Opportunity Feed-Test - 2022-03-16T135551034"
+  ]
+}

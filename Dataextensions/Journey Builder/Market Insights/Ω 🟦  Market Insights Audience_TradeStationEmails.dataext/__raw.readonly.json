@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C199FF89-6CC4-4D6C-9E5F-4BE97FE0DCCC"
+  ],
+  "Name": [
+    "Market Insights Audience_TradeStationEmails"
+  ]
+}

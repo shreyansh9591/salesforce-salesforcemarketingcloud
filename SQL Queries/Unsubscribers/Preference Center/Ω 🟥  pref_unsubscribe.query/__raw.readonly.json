@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "6f664527-48e3-462a-8e68-6f857b9b69f3",
+  "name": "pref_unsubscribe",
+  "key": "bb734aab-2f6f-4095-8915-83af6da45b5e",
+  "description": "",
+  "queryText": "Select subscriber_key, pref_unsubscribe\n\nFrom pref_center_selections\n\nWhere pref_unsubscribe  = 'True'",
+  "targetName": "pref_unsubscribe",
+  "targetKey": "6F40F55F-0F79-4C78-9627-3439C451DFA3",
+  "targetId": "4fac7b51-f677-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2022-01-17T18:51:28.613",
+  "modifiedDate": "2022-01-17T21:44:17.023",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50580,
+  "isFrozen": false
+}

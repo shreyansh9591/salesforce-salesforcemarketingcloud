@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "475790FF-167B-409F-B206-8EC6B6DCEF2A"
+  ],
+  "Name": [
+    "CQG Automation  - 2024-03-20T133209218"
+  ]
+}

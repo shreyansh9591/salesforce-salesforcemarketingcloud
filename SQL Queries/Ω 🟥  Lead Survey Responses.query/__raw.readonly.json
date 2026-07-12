@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "d434bb9a-ad2f-4b9c-83ac-97f565ab9d5c",
+  "name": "Lead Survey Responses",
+  "key": "6292b8b6-f6bc-4ece-a39c-847d6fb70809",
+  "description": "",
+  "queryText": "Select i.Lead_and_Referral__c LeadID, \n    a.email  email,\n    a.name as [Customer Name], \n    s.name as surveyname,\n    q.question__c  SurveyQuestion,\n     isnull (Answer__c, q.answer_Text__c) as SurveyResponse,\n    q.Answer_Rating__c SurveyResponse_Number,\n    i.Status__c InviteStatus,\n    i.Invitation_Link__c InvitationLink,\n    i.id  SurveyInviteID,\n    q.Answer_Rating__c Rating,\n    q.createdDate as ResponseDate,\n    i.createdDate as InvitationDate\n    \nFROM ent.FormStack_Survey__c_Salesforce s\n    INNER JOIN ENT.[Formstack_Survey_Invite__c_Salesforce] i ON s.id = i.Formstack_Survey__c\n    INNER JOIN ent.[Lead_Salesforce_3] a ON a._ContactKey = i.Lead_and_Referral__c\n    LEFT OUTER JOIN ent.[Formstack_Survey_Response__c_Salesforce] r on i.id = r.Formstack_Survey_Invite__c\n    LEFT OUTER JOIN ent.[Formstack_Question_Response__c_Salesforce] q on r.id = q.Formstack_Survey_Response__c\n    LEFT OUTER JOIN ent.[Formstack_Question_Choice__c_Salesforce] c on q.id = c.Formstack_Question_Response__c\n\n\n",
+  "targetName": "SurveyResponse_Leads",
+  "targetKey": "6D82BEF6-6CED-4A07-9BE7-FFEC6A230D4C",
+  "targetId": "e2e48186-616e-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Master Survey Response table for Survey Automation",
+  "createdDate": "2022-01-05T15:25:05.03",
+  "modifiedDate": "2022-02-09T12:58:12.34",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

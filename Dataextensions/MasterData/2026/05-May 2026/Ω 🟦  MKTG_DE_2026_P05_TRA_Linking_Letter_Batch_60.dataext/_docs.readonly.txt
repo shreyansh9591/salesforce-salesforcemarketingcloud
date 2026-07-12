@@ -1,0 +1,6 @@
+Dataextension name: MKTG_DE_2026_P05_TRA_Linking_Letter_Batch_60
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| Date                 | Text(50)        | true     | false    |                 |

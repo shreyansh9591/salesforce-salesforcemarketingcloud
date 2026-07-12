@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FA1ADB8C-A93C-44D9-8F94-77B1400EE643"
+  ],
+  "Name": [
+    "Sales-Enable Crypto After Funding - 2022-03-02T201904728"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2BE93350-0C4C-4B61-81CF-EA24C17087C7"
+  ],
+  "Name": [
+    "BitGo Happy Hour Follow Up Email"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3BF2A3D8-A90B-4DC8-BEC1-581CE4A54C44"
+  ],
+  "Name": [
+    "Actively Trading Clients with Bal Segment A"
+  ]
+}

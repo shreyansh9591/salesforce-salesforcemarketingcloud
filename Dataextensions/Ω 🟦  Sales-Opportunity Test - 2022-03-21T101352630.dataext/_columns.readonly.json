@@ -1,0 +1,189 @@
+[
+  {
+    "Name": "Opportunity:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "144d26c0-c9c0-4753-b454-cb24d0855c3d",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Opportunity:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "ef50bb4b-cc35-4cf7-b1e0-bcdfcfb116b7",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Opportunity:Account:PersonEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "a8a0013f-ce5a-4cde-81be-3b5e74a28b36",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Opportunity:Account:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "002c9fd5-78a1-4c50-b2dc-ad727d58310e",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Opportunity:Account:LastName",
+    "FieldType": "Text",
+    "ObjectID": "6f18904e-e5f5-45d5-a27d-49ad0b5e3fdb",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Opportunity:Id",
+    "FieldType": "Text",
+    "ObjectID": "b44d19d0-9e9f-48a2-93ba-3514dc1be886",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Opportunity:AccountId",
+    "FieldType": "Text",
+    "ObjectID": "89903fd1-fc05-46d6-9755-50d306a6625b",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Opportunity:OwnerId",
+    "FieldType": "Text",
+    "ObjectID": "d7b8cd65-3cf3-42fc-8232-cf1b0f025f46",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Opportunity:Status_Name__c",
+    "FieldType": "Text",
+    "ObjectID": "0bbff2ef-2b36-49f6-8679-435e4480785c",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Opportunity:Status__c",
+    "FieldType": "Text",
+    "ObjectID": "3c41eb3c-582c-4baa-a476-6eb6766d6df4",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Opportunity:StageName",
+    "FieldType": "Text",
+    "ObjectID": "ad0b6517-9186-4a72-aa7e-22f0f0b3f446",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Opportunity:Name",
+    "FieldType": "Text",
+    "ObjectID": "ebd39b3f-0fba-4b5f-8d78-a00c8f6647e2",
+    "MaxLength": "120",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "Opportunity:Created_On__c",
+    "FieldType": "Date",
+    "ObjectID": "df5779de-7ba5-422a-8826-d5e588252e01",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "Opportunity:CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "495fce10-9802-4c2c-adf7-7c8c274bb37e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "Opportunity:Application__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "43746304-dab0-4696-af52-eb2a655b4447",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "Opportunity:Sales_Rep_Web__r:Name",
+    "FieldType": "Text",
+    "ObjectID": "b04733ab-b16e-41b1-aabf-f25e139fad16",
+    "MaxLength": "121",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "Opportunity:Sales_Rep_Web__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "0e48ed88-825c-455d-96bb-1cb146839a3d",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  }
+]

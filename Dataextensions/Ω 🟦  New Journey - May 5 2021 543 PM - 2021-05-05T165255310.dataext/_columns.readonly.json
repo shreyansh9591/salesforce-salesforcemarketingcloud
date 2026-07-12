@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "FinServ__FinancialAccount__c:Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "35131c6f-fb42-44e4-845c-b08dfcbe8e02",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "b6356a8e-e2d9-4078-8505-6ef95a81a430",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "c6cad9c1-4a95-4786-95f0-2a317b721210",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "9e44f216-6cc1-42c2-b63d-9825f9152a1c",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "e571d9ed-2268-42e2-b8ad-8cb684e5b274",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

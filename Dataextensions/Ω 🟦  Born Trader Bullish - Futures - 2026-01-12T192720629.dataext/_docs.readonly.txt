@@ -1,0 +1,11 @@
+Dataextension name: Born Trader Bullish - Futures - 2026-01-12T192720629
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Contact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Lead:Country | Text(80)        | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

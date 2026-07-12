@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "29BCB0B5-705D-4DEF-A118-B69913688A9B"
+  ],
+  "Name": [
+    "Consensus NFT Photo Booth Leads"
+  ]
+}

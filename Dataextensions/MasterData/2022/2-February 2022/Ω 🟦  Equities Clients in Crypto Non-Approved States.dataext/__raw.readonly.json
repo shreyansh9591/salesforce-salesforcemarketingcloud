@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8D0AD668-10DE-4801-99F4-2861D7620ADD"
+  ],
+  "Name": [
+    "Equities Clients in Crypto Non-Approved States"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3C83201F-50A1-47E7-BE31-A52A1B0B1C83"
+  ],
+  "Name": [
+    "FuturesPlus Lead Journey - Website - 2020-10-22T122206951"
+  ]
+}

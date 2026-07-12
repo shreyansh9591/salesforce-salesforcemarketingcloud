@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6CA1E497-1715-446A-A3DF-9B4D28BD270A"
+  ],
+  "Name": [
+    "July 2021 High-Risk Clients for Retention Series"
+  ]
+}

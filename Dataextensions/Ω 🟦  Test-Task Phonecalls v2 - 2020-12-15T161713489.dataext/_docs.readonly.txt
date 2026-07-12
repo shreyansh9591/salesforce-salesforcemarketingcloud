@@ -1,0 +1,8 @@
+Dataextension name: Test-Task Phonecalls v2 - 2020-12-15T161713489
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:Who:Contact:Id  | Text(18)        | true     | false    |                 |
+| Task:Who:Contact:Email | EmailAddress    | false    | false    |                 |
+| Task:Who:Contact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |

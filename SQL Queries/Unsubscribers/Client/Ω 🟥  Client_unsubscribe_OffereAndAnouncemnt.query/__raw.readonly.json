@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8ef7272d-c486-4027-b597-c10222dfcb75",
+  "name": "Client_unsubscribe_OffereAndAnouncemnt",
+  "key": "e361afa8-5f8d-44d5-ac7a-81237f211fbd",
+  "description": "OffersAndAnnouncements opt out from Master CLient DE",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, ParentId, PersonEmail, Name , Account_ID\n\nFrom Master_Client_DE\n\nWhere PC_OffersAndAnnouncements = 'False'",
+  "targetName": "Client_unsubscribe_OffereAndAnouncemnt",
+  "targetKey": "F83AE7CD-687F-4338-8A25-4006CB13764E",
+  "targetId": "0af60751-d777-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2022-01-17T15:22:41.393",
+  "modifiedDate": "2022-01-17T22:37:06.82",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50571,
+  "isFrozen": false
+}

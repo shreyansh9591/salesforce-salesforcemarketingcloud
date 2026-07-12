@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "86FAD72F-6B23-4D48-A17B-B32F507F3F29"
+  ],
+  "Name": [
+    "9-21 Track Market Trends Webinar Registrants List 2"
+  ]
+}

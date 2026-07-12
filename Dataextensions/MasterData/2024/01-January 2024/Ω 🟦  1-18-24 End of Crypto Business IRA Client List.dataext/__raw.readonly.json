@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B9DA9403-79A4-4562-B0D2-43C442638969"
+  ],
+  "Name": [
+    "1-18-24 End of Crypto Business IRA Client List"
+  ]
+}

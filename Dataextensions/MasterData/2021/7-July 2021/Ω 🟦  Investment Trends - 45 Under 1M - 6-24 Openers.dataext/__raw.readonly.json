@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "937C9EA6-9B05-432E-A6C2-2E1724AEE0B8"
+  ],
+  "Name": [
+    "Investment Trends - 45 Under 1M - 6-24 Openers"
+  ]
+}

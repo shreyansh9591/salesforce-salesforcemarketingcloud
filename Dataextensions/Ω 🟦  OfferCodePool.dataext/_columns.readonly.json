@@ -1,0 +1,178 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "f9a7d30e-20fd-42c1-b592-333eb758bb11",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "63ce2f61-ac36-42f8-96af-f870bf90f1ab",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "LastName",
+    "FieldType": "Text",
+    "ObjectID": "cbb27f03-32d8-4b3a-9c29-06e9161f479c",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "eab99bd2-a65c-453c-8c1b-b33b50feccf9",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "BillingCity",
+    "FieldType": "Text",
+    "ObjectID": "22a2461b-b257-4aa5-a937-0a886a9b6ce2",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "BillingCountry",
+    "FieldType": "Text",
+    "ObjectID": "ecf8c2bd-71be-43ed-b12f-2c7b037622d8",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Business_Line_TS_Securities__c",
+    "FieldType": "Text",
+    "ObjectID": "daa7c49b-adfa-4839-a426-d8277fa6310e",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FinServ__OpenDate__c",
+    "FieldType": "Date",
+    "ObjectID": "09d84cfe-71ac-49e3-9127-a2ad89be7768",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "bdee2cf8-09e2-401b-8a20-cb2a45c41426",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Account_Type__c",
+    "FieldType": "Text",
+    "ObjectID": "15b23d57-8737-4a63-883d-afb44dae6cd9",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Application_Approval_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "f1de7ae1-fd08-4b8c-b2ef-bdbb2f6978d0",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Asset_Class__c",
+    "FieldType": "Text",
+    "ObjectID": "865a5238-ff94-4963-99ae-4848be0dc62d",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "Run_Rate_Status__c",
+    "FieldType": "Text",
+    "ObjectID": "0b0ac135-afd5-45a1-97cd-57b00e969cb8",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "Is_MiFID__C",
+    "FieldType": "Boolean",
+    "ObjectID": "a490df7e-3fc2-4739-9b96-5e327f1d41d6",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "CountryRestrictions__c",
+    "FieldType": "Text",
+    "ObjectID": "f219a3aa-b04c-4e6c-8ecc-d00748c555f4",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "RegionRestriction__c",
+    "FieldType": "Text",
+    "ObjectID": "b90ec0a9-7967-417d-8d3f-0ffe00433d1e",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  }
+]

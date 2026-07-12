@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "90368825-890B-40B5-AFDC-415FCF6FF966"
+  ],
+  "Name": [
+    "9-8 Last Notice of Unclaimed Funds Client List"
+  ]
+}

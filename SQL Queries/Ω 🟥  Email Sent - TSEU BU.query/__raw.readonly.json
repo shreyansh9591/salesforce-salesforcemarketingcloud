@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "9935ff72-45bc-4ddd-8799-e308d6d8e4c6",
+  "name": "Email Sent - TSEU BU",
+  "key": "9935FF72-45BC-4DDD-8799-E308D6D8E4C6",
+  "description": "",
+  "queryText": "Select \nA.EventDate, \nA.TriggeredSendExternalKey, \nA.EmailAddress, \nA.EventType, \nA.ClientID, \nA.SendID, \nA.SubscriberID, \nA.SubscriberKey\n\nFROM [Email Sent -Test Shrey] A\nJoin Ent.[Account_Salesforce_4] B\nON  A.SubscriberKey = B.PersonContactId\nwhere A.ClientID = '514006600' /*TSS BU */\nAnd (B.Division__c = 'TSEU' OR B.Division__c = 'TSS/TSEU')\n",
+  "targetName": "Email Sent - TSEU BU",
+  "targetKey": "DBDB53E9-077C-4E80-A91C-B19C3B815D16",
+  "targetId": "08389e24-374e-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-05-12T13:25:23.203",
+  "modifiedDate": "2026-05-12T14:59:29.21",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

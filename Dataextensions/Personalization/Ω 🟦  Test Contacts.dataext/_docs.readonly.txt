@@ -1,0 +1,8 @@
+Dataextension name: Test Contacts
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| attribute:customerId | Number          | false    | false    |                 |
+| attribute:fdcnID     | Number          | true     | true     |                 |
+| attribute:TS_Usernm  | Text(50)        | false    | false    |                 |
+| attribute:accountState | Text(50)        | false    | false    |                 |

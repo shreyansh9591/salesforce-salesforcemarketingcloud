@@ -1,0 +1,17 @@
+Dataextension name: Sales Daily Emails - 2020-10-26T092230561
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Account:Id      | Text(18)        | false    | false    |                 |
+| Task:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Task:Account:BillingCountry | Text(80)        | false    | false    |                 |
+| Task:Account:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:Status          | Text(40)        | false    | false    |                 |
+| Task:ActivityDate    | Date            | false    | false    |                 |
+| Task:Description     | Text(4000)      | false    | false    |                 |
+| Task:What:Region__c:Is_MiFID__c | Boolean         | false    | false    | False           |
+| Task:What:Region__c:Id | Text(18)        | false    | false    |                 |
+| Task:Account:FirstName | Text(40)        | false    | false    |                 |
+| Task:Account:Relationship_Manager__pc | Text(18)        | false    | false    |                 |
+| Task:Account:Relationship_Manager__c | Text(18)        | false    | false    |                 |

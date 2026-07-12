@@ -1,0 +1,366 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: #0089CF!important;
+    background: -moz-linear-gradient(-45deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 35%, rgba(102, 45, 145, 1) 95%)!important;
+    background: -webkit-linear-gradient(-45deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 35%, rgba(102, 45, 145, 1) 95%)!important;
+    background: linear-gradient(135deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 35%, rgba(102, 45, 145, 1) 95%)!important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#662D91', endColorstr='#60C3AD', GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .table-cont-inner{width: 90%!important;}
+
+    .mainText-title{font-size: 45px!important; mso-line-height-rule: exactly; line-height: 55px!important;}
+
+    .mainText-subtitle{font-size: 25px!important; mso-line-height-rule: exactly; line-height: 30px!important;}
+
+    .descriptionText-text{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .descriptionText-text br{display: none!important;}
+
+    .textList-items{width: 100%!important; display: block!important; float: left!important;}
+
+    .textList-line{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .textList-items .table-cont-inner{width: 100%!important;}
+
+    .textList-hide-spacer{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-hide-spacer td{display: block!important; width: 100%!important; height: 50px!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .general-middle-spacer-3 {height: 40px!important;}
+
+    .button-table-cont {height: 55px!important;width: 270px!important;}
+
+    .button-cont {height: 55px!important; font-size: 18px!important;width: 270px!important;}
+
+    .button-generic {font-size: 18px!important; height: 55px!important; line-height: 55px!important;width: 270px!important;}
+
+    #outlookContainer{width: 100%;}
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img {width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .mainText-title{font-size: 40px!important; mso-line-height-rule: exactly; line-height: 45px!important;}
+
+    .mainText-subtitle{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .descriptionText-text{font-size: 21px!important; mso-line-height-rule: exactly; line-height: 26px!important;}
+
+    .textList-hide-spacer td{height: 45px!important;}
+  }
+
+  @media (max-width: 460px){
+    .mainText-title{font-size: 30px!important; mso-line-height-rule: exactly; line-height: 35px!important;}
+
+    .mainText-subtitle{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 25px!important;}
+
+    .howEnter-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 25px!important;}
+
+    .descriptionText-text{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 22px!important;}
+
+    .button-table-cont {height: 45px!important; width: 100%!important;}
+
+    .button-cont {height: 45px!important; font-size: 14px!important; width: 100%!important;}
+
+    .button-generic {font-size: 14px!important; height: 45px!important; line-height: 46px!important; width: 100%!important;}
+}
+</style>
+
+
+<!--[if mso]>
+  <style type="text/css">
+    body, table, td, a, p, div, span, center {font-family: Arial, Helvetica, sans-serif !important;}
+  </style>
+<![endif]-->
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+  
+
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+      <tr>
+        <td align="center">
+          <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+            <tr id="spacer">
+              <td>
+                <img id="spacer-image" alt="" src="images/crypto_offer_promo_email_03_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+
+          <!--[if gte mso 9]>
+          <table border="0" cellpadding="0" width="800" id="outlookContainer">
+            <tr>
+              <td align="center" valign="top">
+          <![endif]-->
+
+                <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff; border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+                  <tr class="gradientBlock">
+                    <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF;">
+                      <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                        <tr>
+                          <td class="general-top-spacer" width="100%" height="44" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 44px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="mainText">
+                          <td>
+                            <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                              <tr>
+                                <td class="mainText-title" style="color: #fff; font-size: 50px; mso-line-height-rule: exactly; line-height: 60px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 900; letter-spacing: -1px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Start trading on us
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="mainText-middle-spacer" width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                              </tr>
+
+                              <tr>
+                                <td class="mainText-subtitle" style="color: #fff; font-size: 30px; mso-line-height-rule: exactly; line-height: 35px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 400; letter-spacing: -0.3px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Get $10 for your new account
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-2" width="100%" height="31" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 31px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="mainBanner">
+                          <td>
+                              <img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/063870d9-d0b4-4405-8814-3d6e954ea5da.gif" alt="Start trading on us" width="100%" height="auto" border="none">
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-3" width="100%" height="60" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 60px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="descriptionText">
+                          <td>
+                            <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                              <tr>
+                                <td class="descriptionText-text" style="color: #fff; font-size: 24px; mso-line-height-rule: exactly; line-height: 29px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: 0px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      <span style="font-weight: 900;">TRADESTATION GIVES YOU $10 IN CRYPTO, <br>FOR FREE! NO CATCH!</span> MAKE AN INITIAL DEPOSIT AND YOU CAN EARN UP TO $2500
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-4" width="100%" height="45" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 45px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="textList">
+                          <td valign="top">
+                            <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                              <tr>
+                                <td class="textList-items" align="center" style="width: 220px;" width="220" valign="top">
+                                  <table class="table-cont-inner" align="center" border="0" cellpadding="0" cellspacing="0" width="80%" style="border-collapse: collapse; width: 80%; margin: 0 auto;">
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                        <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/7c9307ad-bfc5-4d0e-a482-fd2e201f2265.png" alt="No hidden fees" width="75" height="61" border="none" style="width: 75px; height: 61px; display: block; margin: 0 auto;">
+                                      </td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td width="100%" height="27" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 27px;">&nbsp;</td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-description" style="color: #fff; font-size: 16px; mso-line-height-rule: exactly; line-height: 20px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                        <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                          <p style="padding: 0!important; margin:0!important;">
+                                            No hidden fees
+                                          </p>
+                                        </div>
+                                      </td>
+                                    </tr>
+      
+                                    <!--[if !mso]><!-->
+                                    <tr class="textList-hide-spacer" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                                      <td style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">&nbsp;</td>
+                                    </tr>
+                                    <!--<![endif]-->
+                                  </table>
+                                </td>
+
+                                <td bgcolor="#fff" class="textList-line" width="2" height="100%" style="background-color:#fff; mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 2px; height: 100%;">&nbsp;</td>
+      
+                                <td class="textList-items" align="center" style="width: 271px;" width="271" valign="top">
+                                  <table class="table-cont-inner" align="center" border="0" cellpadding="0" cellspacing="0" width="80%" style="border-collapse: collapse; width: 80%; margin: 0 auto;">
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                        <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/8e556b4f-0c01-45f5-9195-5c4a604e0298.png" alt="Simple and transparent pricing plans" width="75" height="61" border="none" style="width: 75px; height: 61px; display: block; margin: 0 auto;">
+                                      </td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td width="100%" height="27" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 27px;">&nbsp;</td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-description" style="color: #fff; font-size: 16px; mso-line-height-rule: exactly; line-height: 20px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                        <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                          <p style="padding: 0!important; margin:0!important;">
+                                            Simple and transparent pricing plans
+                                          </p>
+                                        </div>
+                                      </td>
+                                    </tr>
+      
+                                    <!--[if !mso]><!-->
+                                    <tr class="textList-hide-spacer" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                                      <td style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">&nbsp;</td>
+                                    </tr>
+                                    <!--<![endif]-->
+                                  </table>
+                                </td>
+
+                                <td bgcolor="#fff" class="textList-line" width="2" height="100%" style="background-color:#fff; mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 2px; height: 100%;">&nbsp;</td>
+
+                                <td class="textList-items" align="center" style="width: 225px;" width="225" valign="top">
+                                  <table class="table-cont-inner" align="center" border="0" cellpadding="0" cellspacing="0" width="80%" style="border-collapse: collapse; width: 80%; margin: 0 auto;">
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                        <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/d3b3f325-defa-4ae4-aa73-16c3d1180deb.png" alt="24/7 customer support" width="75" height="61" border="none" style="width: 75px; height: 61px; display: block; margin: 0 auto;">
+                                      </td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td width="100%" height="27" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 27px;">&nbsp;</td>
+                                    </tr>
+      
+                                    <tr>
+                                      <td align="center" valign="top" class="textList-description" style="color: #fff; font-size: 16px; mso-line-height-rule: exactly; line-height: 20px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                        <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                          <p style="padding: 0!important; margin:0!important;">
+                                            24/7 customer support
+                                          </p>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-5" width="100%" height="47" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 47px;">&nbsp;</td>
+                        </tr>
+                        
+                        <tr class="buttonCont">
+                          <td>
+                            <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                              <tr>
+                                <td align="center">
+                                  <!--[if mso]>
+                                  <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.tradestation.com/promo/try-us/" style="height:60px; v-text-anchor:middle; width:280px;" arcsize="50%" stroke="f" fillcolor="#ffffff">
+                                      <w:anchorlock/>
+                                      <center style="color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; text-align:center; letter-spacing: 0.1px; font-weight: 700;">
+                                          Claim My $10
+                                      </center>
+                                  </v:roundrect>
+                                  <![endif]-->
+                                  <!--[if !mso]><!-->
+                                  <table class="button-table-cont" height="60" width="280" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 280px; height: 60px; margin: 0 auto;">
+                                    <tr>
+                                        <td class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; letter-spacing: 0.1px; font-weight: 700; width: 280px; height: 60px; border-radius: 30px; text-align: center;" height="60" width="280">
+                                          <a class="button-generic" href="https://www.tradestation.com/promo/try-us/" title="Claim My $10" target="_blank" style="text-decoration:none !important; color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; text-align:center; width: 280px; height: 60px; mso-line-height-rule: exactly; line-height: 60px; letter-spacing: 0.1px; display:block; font-weight: 700;">Claim My $10</a>
+                                        </td>
+                                      </tr>
+                                    
+                                  </table>
+                                  <!--<![endif]-->
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-bottom-spacer" width="100%" height="63" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 63px;">&nbsp;</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                </table>
+
+          <!--[if gte mso 9]>
+              </td>
+            </tr>
+          </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+
+  
+</td></tr></table>

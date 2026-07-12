@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8263A4C1-4A1B-4B65-8524-75CC4D5EAA55"
+  ],
+  "Name": [
+    "User Research Interview Invite Round 2 Email 2 Client List"
+  ]
+}

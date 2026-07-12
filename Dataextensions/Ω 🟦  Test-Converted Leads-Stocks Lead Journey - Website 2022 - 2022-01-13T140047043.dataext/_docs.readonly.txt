@@ -1,0 +1,16 @@
+Dataextension name: Test-Converted Leads-Stocks Lead Journey - Website 2022 - 2022-01-13T140047043
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:ConvertedContact:Id | Text(18)        | true     | false    |                 |
+| Lead:ConvertedContact:Email | EmailAddress    | false    | false    |                 |
+| Lead:ConvertedContact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:Country         | Text(80)        | false    | false    |                 |
+| Lead:CreatedDate     | Date            | false    | false    |                 |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:LastName        | Text(80)        | false    | false    |                 |
+| Lead:FirstName       | Text(40)        | false    | false    |                 |
+| Lead:Name            | Text(121)       | false    | false    |                 |
+| Lead:State           | Text(80)        | false    | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |

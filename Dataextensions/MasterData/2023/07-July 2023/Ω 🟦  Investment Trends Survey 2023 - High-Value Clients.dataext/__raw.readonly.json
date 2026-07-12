@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1D42AE3E-8F21-4F48-9FF1-B439A9D9591A"
+  ],
+  "Name": [
+    "Investment Trends Survey 2023 - High-Value Clients"
+  ]
+}

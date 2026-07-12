@@ -1,0 +1,5 @@
+Dataextension name: BitGo Happy Hour Follow Up Email
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

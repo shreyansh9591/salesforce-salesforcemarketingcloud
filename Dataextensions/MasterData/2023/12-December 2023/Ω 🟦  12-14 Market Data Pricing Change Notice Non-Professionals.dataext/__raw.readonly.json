@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "47F4F2DE-22F6-49BA-A440-2BE4F0B47349"
+  ],
+  "Name": [
+    "12-14 Market Data Pricing Change Notice Non-Professionals"
+  ]
+}

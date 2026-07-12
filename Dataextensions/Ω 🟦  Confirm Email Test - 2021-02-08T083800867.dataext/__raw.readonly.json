@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "126D15C8-1824-4400-BF47-6C8A5FF67EF6"
+  ],
+  "Name": [
+    "Confirm Email Test - 2021-02-08T083800867"
+  ]
+}

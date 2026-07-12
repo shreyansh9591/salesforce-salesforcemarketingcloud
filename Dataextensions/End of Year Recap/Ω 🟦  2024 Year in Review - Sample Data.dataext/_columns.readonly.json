@@ -1,0 +1,189 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "004c8a20-7aa6-43ba-9915-8edca5eacf43",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "top_pct_ranking",
+    "FieldType": "Number",
+    "ObjectID": "ce9aa72c-0660-4cb8-9a66-4446dc21bd06",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "total_pl",
+    "FieldType": "Number",
+    "ObjectID": "a4ee665c-ec92-4ec6-9925-7ee4e9d5840f",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "win_rate",
+    "FieldType": "Number",
+    "ObjectID": "002e828f-d6b5-4c3d-857a-6a3ecdacd77d",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "longest_win_streak",
+    "FieldType": "Number",
+    "ObjectID": "736e19eb-192e-4952-9fdd-6b20842200a7",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "longest_trade_streak",
+    "FieldType": "Number",
+    "ObjectID": "13876cfd-6b83-4eb3-a9a4-24d8907e14df",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "highest_day_profit",
+    "FieldType": "Number",
+    "ObjectID": "abc0059b-9f02-4f61-a2de-92bda1e8cf5c",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "avg_trade_size",
+    "FieldType": "Number",
+    "ObjectID": "4b4c7531-b95f-430e-9d53-7a76785d83ba",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "top_3_symbols",
+    "FieldType": "Text",
+    "ObjectID": "bb3c872b-8c8a-4aa5-b352-54c355b0698d",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "mobile_trades",
+    "FieldType": "Number",
+    "ObjectID": "9c331f2d-2bf1-4f8a-a157-4a230527fa44",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "largest_single_trade",
+    "FieldType": "Text",
+    "ObjectID": "3ee41105-db82-4465-8395-d38beccefed6",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "favorite_trade_time",
+    "FieldType": "Text",
+    "ObjectID": "7095599a-db8f-4305-a157-40166066c96a",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "fdb8fc2d-0007-4971-b5d8-596a43aeafcb",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "record_trade_day",
+    "FieldType": "Date",
+    "ObjectID": "c4c07a7e-c070-4e8c-865c-24e9ff019454",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "total_trades",
+    "FieldType": "Number",
+    "ObjectID": "18d97916-9f5b-43ca-aaa1-32175fb01a3f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "time_logged_in",
+    "FieldType": "Number",
+    "ObjectID": "ed768e16-d307-42df-9bd0-b40c59d38dda",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "days_in_market",
+    "FieldType": "Number",
+    "ObjectID": "b790f490-bb05-46ca-920f-96665b669beb",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  }
+]

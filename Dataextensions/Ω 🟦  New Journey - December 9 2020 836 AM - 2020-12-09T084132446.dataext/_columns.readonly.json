@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "1bf94822-ffd5-406a-8c95-687048c83912",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:What:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "d66c46dd-0299-4ca9-aa92-a5fccbd8642c",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:What:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "93faa6aa-e705-4d08-aee6-f7307b6125b6",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:What:Account:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "b69a4de9-fded-4555-8f9b-476c85a3e0a9",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Task:What:Account:Relationship_Manager__c",
+    "FieldType": "Text",
+    "ObjectID": "090372c7-0c99-4e77-8574-397496bb63d7",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Task:What:Account:Relationship_Manager__pc",
+    "FieldType": "Text",
+    "ObjectID": "ddb60190-06e8-48e2-ac30-5c79379d9c82",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

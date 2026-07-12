@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C6FE6F6D-3C99-458D-B5BD-2F6F3AF139D0"
+  ],
+  "Name": [
+    "CME Agreement Client Notice - Batch 1 Client List"
+  ]
+}

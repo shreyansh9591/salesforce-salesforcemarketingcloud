@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "43AE1C3C-D333-4CBC-A7CE-EE661E0F1545"
+  ],
+  "Name": [
+    "Futures CME Lead Journey - Website - 2020-10-22T121708876"
+  ]
+}

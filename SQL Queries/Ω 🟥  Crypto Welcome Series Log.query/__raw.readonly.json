@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "ed7fecfd-7d91-4483-927e-b28698787eba",
+  "name": "Crypto Welcome Series Log",
+  "key": "822970f0-0722-493d-a0c5-1742a46dc3df",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Crypto Welcome Entry]",
+  "targetName": "Crypto Welcome Log",
+  "targetKey": "3B533B5D-E286-4BB5-9435-0B28BA252484",
+  "targetId": "00e57264-3c20-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-06T08:33:43.05",
+  "modifiedDate": "2020-11-06T08:33:43.05",
+  "targetUpdateTypeId": 2,
+  "targetUpdateTypeName": "Append",
+  "categoryId": 16337,
+  "isFrozen": false
+}

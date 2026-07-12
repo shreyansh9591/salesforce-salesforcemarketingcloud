@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BB6496E1-A801-44AD-B6C2-EDEA1DEDA4E4"
+  ],
+  "Name": [
+    "Daily Sales Emails - 2020-10-21T114407068"
+  ]
+}

@@ -1,0 +1,16 @@
+Dataextension name: DE_ADH_2026_P05_PRO_Intraday_Margin_Rule_Changes_Teaser_Email
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonEmail          | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |
+| Customer_ID__pc      | Text(50)        | false    | false    |                 |
+| Balance              | Decimal(18,0)   | false    | false    |                 |
+| Asset_Class__c       | Text(50)        | false    | false    |                 |
+| FinServ__Status__c   | Text(50)        | false    | false    |                 |
+| Last_Equities_Trade_Date | Date            | false    | false    |                 |
+| Last_Equities_Options_Trade_Date | Date            | false    | false    |                 |
+| Domestic_or_International__pc | Text(50)        | false    | false    |                 |
+| PersonMailingCountry | Text(50)        | false    | false    |                 |
+| Application__c       | Text(50)        | false    | false    |                 |

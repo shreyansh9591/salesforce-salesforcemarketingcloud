@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "772A0112-7774-45D5-8767-5EDA9F735425"
+  ],
+  "Name": [
+    "Crypto Lead Journey - Website - 2020-10-22T133944734"
+  ]
+}

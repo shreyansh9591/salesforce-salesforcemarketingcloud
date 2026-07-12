@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "732a3488-0373-46d7-88df-7be8920ad909",
+  "name": "Test_contactid",
+  "key": "732A3488-0373-46D7-88DF-7BE8920AD909",
+  "description": "",
+  "queryText": "Select  B.Email,\nA.PersonContactId as PersonContactID\nFrom ent.[Account_Salesforce_4] A\njoin [iOS_Testers_Test] B on\nB.Email = A.PersonEmail\n",
+  "targetName": "iOS_Testers_Test",
+  "targetKey": "A4B482CE-428B-4552-AA35-FF81268513F7",
+  "targetId": "46f63e10-840c-ee11-ba48-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2023-06-16T14:44:11.907",
+  "modifiedDate": "2023-06-16T14:44:11.907",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 80168,
+  "isFrozen": false
+}

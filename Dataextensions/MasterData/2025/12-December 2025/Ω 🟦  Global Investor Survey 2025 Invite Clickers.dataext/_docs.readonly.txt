@@ -1,0 +1,6 @@
+Dataextension name: Global Investor Survey 2025 Invite Clickers
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

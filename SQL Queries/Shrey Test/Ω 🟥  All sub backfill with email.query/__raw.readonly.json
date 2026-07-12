@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "2346550b-d973-496a-8db5-611ca9afc4d6",
+  "name": "All sub backfill with email",
+  "key": "2346550B-D973-496A-8DB5-611CA9AFC4D6",
+  "description": "",
+  "queryText": "select SubscriberKey, b.Email as EmailAddress,\nb.Securities_and_International_Opt_Out__c as EmailOpt \n\nfrom   ent.[All subs test TSS] A\n\nJoin ENT.[Contact_Salesforce_4]  B\n\non A.SubscriberKey = B.ID\n",
+  "targetName": "All subs test TSS",
+  "targetKey": "95EE7097-BAA7-40B8-9A5F-DA68848156BD",
+  "targetId": "27beabc4-ca5a-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-05-28T14:42:38.953",
+  "modifiedDate": "2026-06-02T14:45:44.45",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 80168,
+  "isFrozen": false
+}

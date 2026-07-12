@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "7d937fe7-9ae0-4cdd-a4ec-454edba08adb",
+  "name": "test Missing Unsub Query",
+  "key": "7D937FE7-9AE0-4CDD-A4EC-454EDBA08ADB",
+  "description": "",
+  "queryText": "select A.PersonContactId as PersonContactId from [Sec Opt out in SF] A\nleft join [AllUnSubscribers with AccID] B\nON A.PersonContactId = B.Subscriberkey \nwhere B.Subscriberkey = null",
+  "targetName": "missing unsub test",
+  "targetKey": "865765AF-CBAF-4EB6-A587-0E9006A6634A",
+  "targetId": "37991260-22f3-ed11-ba41-d4f5ef3de38e",
+  "targetDescription": "",
+  "createdDate": "2023-05-15T07:15:55.013",
+  "modifiedDate": "2023-05-15T07:27:16.097",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

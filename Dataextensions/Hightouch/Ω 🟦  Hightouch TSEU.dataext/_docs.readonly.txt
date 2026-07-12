@@ -1,0 +1,12 @@
+Dataextension name: Hightouch TSEU
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(256)       | true     | true     |                 |
+| email                | EmailAddress    | false    | false    |                 |
+| first_name           | Text(256)       | false    | false    |                 |
+| first_login_trading_app_date | Date            | false    | false    |                 |
+| first_owned_account_trade_date | Date            | false    | false    |                 |
+| first_owned_account_funded_date | Date            | false    | false    |                 |
+| first_login_trading_app | Text(256)       | false    | false    |                 |
+| logged_into_mobile_occurences | Number          | false    | false    |                 |

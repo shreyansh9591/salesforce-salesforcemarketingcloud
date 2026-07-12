@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "168E0C1C-BBF6-435A-83E6-B6D664503725"
+  ],
+  "Name": [
+    "Crypto Interest Client List - Equities Clients NOT Crypto-Enabled"
+  ]
+}

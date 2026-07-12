@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "495C0325-A950-4E2A-A82A-F29F46B7FD7F"
+  ],
+  "Name": [
+    "9-11 TV International Pricing Notification List"
+  ]
+}

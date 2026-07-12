@@ -1,0 +1,20 @@
+Dataextension name: AOP Incomplete-Test Kevin - 2021-01-29T102802838
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Account__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:Relationship_Manager__pc | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:FirstName | Text(40)        | false    | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| Application__c:Application_Id__c | Text(50)        | false    | false    |                 |
+| Application__c:Name  | Text(80)        | false    | false    |                 |
+| Application__c:Promo_Code__c | Text(50)        | false    | false    |                 |
+| Application__c:Submitted_On__c | Date            | false    | false    |                 |
+| Application__c:Contact__c | Text(255)       | false    | false    |                 |
+| Application__c:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| Application__c:Application_Status__c | Text(255)       | false    | false    |                 |
+| Application__c:Lead_Source__c | Text(200)       | false    | false    |                 |
+| Application__c:OtherSource__c | Text(200)       | false    | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "109BE4CC-8A62-4501-B279-7D44CFA1EC30"
+  ],
+  "Name": [
+    "Equities Clients in TN - Crypto Available"
+  ]
+}

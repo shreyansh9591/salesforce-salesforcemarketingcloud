@@ -1,0 +1,7 @@
+Dataextension name: 8-07 Linking Letter Client Notice List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

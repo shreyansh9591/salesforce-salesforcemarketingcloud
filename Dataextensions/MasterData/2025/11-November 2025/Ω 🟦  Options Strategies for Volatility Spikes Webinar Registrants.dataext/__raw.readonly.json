@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "19208C28-0AF5-432A-ACFC-43DA4960D5DE"
+  ],
+  "Name": [
+    "Options Strategies for Volatility Spikes Webinar Registrants"
+  ]
+}

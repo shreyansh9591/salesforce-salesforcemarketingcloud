@@ -1,0 +1,6 @@
+Dataextension name: Invited-to-Pro-Beta-2_4a2jfcgq
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Contact Key          | Text(100)       | true     | true     |                 |
+| Invited-to-Pro-Beta-2 | Boolean         | false    | false    | true            |

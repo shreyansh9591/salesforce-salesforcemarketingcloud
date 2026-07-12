@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "812C8737-528B-4B6E-AC92-2A70EDE3EB71"
+  ],
+  "Name": [
+    "Active Futures or Options Traders - NOT Futures Options"
+  ]
+}

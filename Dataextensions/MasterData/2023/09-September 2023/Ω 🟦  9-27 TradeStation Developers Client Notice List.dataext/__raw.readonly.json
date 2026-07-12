@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A545DA6B-29AC-49C7-8325-AF89EAB999F1"
+  ],
+  "Name": [
+    "9-27 TradeStation Developers Client Notice List"
+  ]
+}

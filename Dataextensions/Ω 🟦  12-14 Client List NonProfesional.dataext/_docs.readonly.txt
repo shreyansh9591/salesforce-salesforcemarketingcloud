@@ -1,0 +1,5 @@
+Dataextension name: 12-14 Client List NonProfesional
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

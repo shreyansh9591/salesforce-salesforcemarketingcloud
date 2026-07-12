@@ -1,0 +1,10 @@
+Dataextension name: TV Test Send Training
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ID                   | Text(100)       | true     | true     |                 |
+| Name                 | Text(50)        | false    | false    |                 |
+| CodeAssigned         | Text(200)       | false    | false    |                 |
+| CodeURL              | Text(200)       | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| BaseURL              | Text(200)       | false    | false    |                 |

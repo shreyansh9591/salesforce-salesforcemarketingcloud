@@ -1,0 +1,6 @@
+Dataextension name: November Platform Users
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

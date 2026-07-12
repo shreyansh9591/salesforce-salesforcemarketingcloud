@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "64EFE605-B475-4F80-B51D-CC015C367631"
+  ],
+  "Name": [
+    "Cross Sell Test SV - 2022-05-04T095941700"
+  ]
+}

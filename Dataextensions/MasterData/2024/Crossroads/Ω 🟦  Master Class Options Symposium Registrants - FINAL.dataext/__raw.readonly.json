@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9E7E14D2-C21D-41F3-8DCD-4A932FA1ADB8"
+  ],
+  "Name": [
+    "Master Class Options Symposium Registrants - FINAL"
+  ]
+}

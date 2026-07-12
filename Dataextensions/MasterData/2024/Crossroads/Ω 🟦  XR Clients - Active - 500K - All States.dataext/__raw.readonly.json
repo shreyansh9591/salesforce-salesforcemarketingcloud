@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7AD2D527-2EAC-4A81-9E63-CEFAFAA4E628"
+  ],
+  "Name": [
+    "XR Clients - Active - 500K - All States"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7421AE4A-EB00-4072-85C7-ED49CAFE1D6B"
+  ],
+  "Name": [
+    "Sales Daily Emails CRSE CRSF"
+  ]
+}

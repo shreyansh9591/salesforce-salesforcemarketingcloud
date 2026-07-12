@@ -1,0 +1,230 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px 0px 30px; " class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: rgb(96,195,173);
+    background: -moz-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: -webkit-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#0089cf",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .logo-header{width: 220px!important;height: auto!important;}
+
+    .header-margin-top{height: 35px!important;}
+
+    .header-margin-bottom{height: 25px!important;}
+
+    #outlookContainer{width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .main-description{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .icon-block { width: 100%!important;}
+
+    .icon-block .icon-block-col { width: 100% !important; display: block !important; float: none !important; border: 0 !important; background-color: transparent !important;}
+
+    .img-mobile {margin: 0 auto 20px !important;}
+
+    .mobile-center {margin: 0 auto !important; text-align: center !important;}
+
+    .footer-top-spacer{height: 30px!important;}
+
+    .footer-bottom-spacer{height: 40px!important;}
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="images/template_C_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- EVENT BLOCK: BEGIN -->
+          </table><table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="100" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 100px;">&nbsp;</td>
+                </tr>
+
+                <tr class="mainTitle">
+                  <td class="main-title" style="color: #0089cf; font-size: 22px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Hi %%=v(@GreetName)=%%,
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-bottom-spacer" width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+              </table>
+          </td></tr><tr class="textList">
+            <td>
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                
+                              Have you always been interested in Crypto but not interested in jumping through all the hoops?  
+                                <br><br>
+                                Buying Crypto is now easier than ever with a TradeStation Crypto account and our  <a href="https://www.tradestation.com/pricing" target="_blank" style="text-decoration: none;"><span style="font-weight: 400; color: #0089cf;">new low-cost pricing</span></a> with no hidden fees or cost for transfers which allows you to keep more in your pocket. 
+                                <br><br>
+                                All you need to do is finish your account setup and ensure that Crypto is selected as an account type. If Crypto wasn’t selected during your account application, you can easily apply for a TradeStation Crypto account through the TradeStation Client Center. Once your TradeStation Crypto account is open, all you need to do is link your account to TradingView to purchase Crypto directly through the TradingView platform!
+                                <br><br>
+                                Follow the steps below to get started with investing in Crypto today.
+                               
+                                <ol>
+                                  <li>Finish setting up your account  <a href="https://getstarted2.tradestation.com/intro?offer=TSTVAFVE" target="_blank" style="text-decoration: none;"><span style="font-weight: 400; color: #0089cf;">here</span></a> and easily fund at the end of the application </li>
+                                   <li>If you didn’t select Crypto in your application, easily apply for a TradeStation Crypto account   <a href="https://clientcenter.tradestation.com/Support/" target="_blank" style="text-decoration: none;"><span style="font-weight: 400; color: #0089cf;">here</span></a></li>                                   <li> Log in to TradingView and follow the steps to link your account   <a href="https://www.tradestation.com/promo/crypto-tradingview" target="_blank" style="text-decoration: none;"><span style="font-weight: 400; color: #0089cf;">here</span></a></li>
+                                  
+                                </ol>
+                              </td>
+                            </tr>
+                            
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                
+                
+              </table>
+            </td>
+          </tr>
+          <!-- EVENT BLOCK: END -->
+<tr class="textList">
+            <td>
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                You can visit our <a href="https://www.tradestation.com/contact-us/" target="_blank" style="text-decoration: none;"><span style="font-weight: 400; color: #0089cf;">Contact Us</span></a> page for questions and assistance.
+                              <br><br>
+                              Best Regards,<br>TradeStation Client Services
+                              </td>
+                            </tr>
+                            
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table>

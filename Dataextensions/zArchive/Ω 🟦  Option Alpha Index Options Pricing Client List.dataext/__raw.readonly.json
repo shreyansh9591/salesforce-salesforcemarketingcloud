@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "34EE8085-59B4-41F9-B39D-3EF0A5720A36"
+  ],
+  "Name": [
+    "Option Alpha Index Options Pricing Client List"
+  ]
+}

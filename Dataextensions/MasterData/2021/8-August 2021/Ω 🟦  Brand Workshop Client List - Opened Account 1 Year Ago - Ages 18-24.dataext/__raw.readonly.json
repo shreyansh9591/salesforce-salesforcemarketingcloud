@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E81EF7C6-84FC-4284-85EB-805A6B8A1B3E"
+  ],
+  "Name": [
+    "Brand Workshop Client List - Opened Account 1 Year Ago - Ages 18-24"
+  ]
+}

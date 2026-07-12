@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F58C73E6-5ACE-4777-9EE0-A8517C6CFE70"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P03_TRA_Unclaimed_Funds_or_Property-IL_VT_FL_INTL"
+  ]
+}

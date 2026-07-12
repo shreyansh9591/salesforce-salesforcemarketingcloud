@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "78244132-C20E-4137-9C1C-CE183A261E5A"
+  ],
+  "Name": [
+    "Juneteenth Freedom Ball 2022 Leads"
+  ]
+}

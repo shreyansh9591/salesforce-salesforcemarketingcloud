@@ -1,0 +1,19 @@
+Dataextension name: Sales-Crypto-AOP Started Not Completed AOP Incomplete - 2021-11-01T132824808
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Account__r:FirstName | Text(40)        | false    | false    |                 |
+| Application__c:Account__r:LastName | Text(80)        | false    | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| Application__c:Created_On__c | Date            | false    | false    |                 |
+| Application__c:Customer_email__c | EmailAddress    | false    | false    |                 |
+| Application__c:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| Application__c:OtherSource__c | Text(200)       | false    | false    |                 |
+| Application__c:Promo_Code__c | Text(100)       | false    | false    |                 |
+| Application__c:Lead_Source__c | Text(200)       | false    | false    |                 |
+| Application__c:Contact__c | Text(255)       | false    | false    |                 |
+| Application__c:Application_Id__c | Text(50)        | false    | false    |                 |
+| Application__c:Account__c | Text(18)        | false    | false    |                 |

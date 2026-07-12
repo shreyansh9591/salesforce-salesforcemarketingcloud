@@ -1,0 +1,5 @@
+Dataextension name: 2-10 Current Master Class Subscribers
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

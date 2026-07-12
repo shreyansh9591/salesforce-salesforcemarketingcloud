@@ -1,0 +1,22 @@
+Dataextension name: James_EOY
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | false    | false    |                 |
+| PersonContactId      | Text(50)        | true     | true     |                 |
+| crm_contact_id       | Text(100)       | false    | false    |                 |
+| top_pct_ranking      | Number          | false    | false    |                 |
+| win_rate             | Number          | false    | false    |                 |
+| longest_win_streak   | Number          | false    | false    |                 |
+| longest_trading_streak | Number          | false    | false    |                 |
+| top_3_symbols        | Text(100)       | false    | false    |                 |
+| total_trades         | Number          | false    | false    |                 |
+| mobile_trades        | Number          | false    | false    |                 |
+| favorite_trading_time | Number          | false    | false    |                 |
+| record_trade_day     | Date            | false    | false    |                 |
+| days_in_market       | Number          | false    | false    |                 |
+| time_logged_in       | Number          | false    | false    |                 |
+| total_pl             | Decimal(18,2)   | false    | false    |                 |
+| highest_day_profit   | Decimal(18,2)   | false    | false    |                 |
+| avg_trade_size       | Decimal(18,2)   | false    | false    |                 |
+| largest_single_trade | Decimal(18,2)   | false    | false    |                 |

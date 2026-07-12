@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "4d3d494c-b924-4593-92f3-2bf93ae7ab93",
+  "name": "AllUnSubscribers with AccID",
+  "key": "4D3D494C-B924-4593-92F3-2BF93AE7AB93",
+  "description": "",
+  "queryText": "Select Subscriberkey as Subscriberkey ,\nUnsubDateUTC as UnsubDateUTC,\nBusinessUnitID as BusinessUnitID,\nUnsubReason as UnsubReason,\nSubscriberStatus as SubscriberStatus,\nB.id as AccountID\nfrom [AllUnSubscribers] A\n\nJOIN ent.Account_Salesforce_4 B\n\nON A.Subscriberkey = B.PersonContactId",
+  "targetName": "AllUnSubscribers with AccID",
+  "targetKey": "B2D26A48-D81B-4A8C-BED9-3C5EBBEF2F1E",
+  "targetId": "f94a3970-f6ef-ed11-ba41-d4f5ef3de38e",
+  "targetDescription": "Query activity AllUnSubscribers",
+  "createdDate": "2023-05-11T06:33:49.93",
+  "modifiedDate": "2023-10-11T13:59:26.187",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 98796,
+  "isFrozen": false
+}

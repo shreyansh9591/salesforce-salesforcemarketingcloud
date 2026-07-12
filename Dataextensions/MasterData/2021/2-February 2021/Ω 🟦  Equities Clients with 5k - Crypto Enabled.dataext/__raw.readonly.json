@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DEBC8004-A806-46B7-A283-A4FA6BC275ED"
+  ],
+  "Name": [
+    "Equities Clients with 5k - Crypto Enabled"
+  ]
+}

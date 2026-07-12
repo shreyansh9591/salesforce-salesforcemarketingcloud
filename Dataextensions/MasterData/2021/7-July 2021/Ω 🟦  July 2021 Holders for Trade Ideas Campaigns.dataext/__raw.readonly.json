@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FEF3B580-4AE5-4C4C-9557-0481763B9270"
+  ],
+  "Name": [
+    "July 2021 Holders for Trade Ideas Campaigns"
+  ]
+}

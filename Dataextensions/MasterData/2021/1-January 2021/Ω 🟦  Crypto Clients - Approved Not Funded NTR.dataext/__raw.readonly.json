@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "956E6B4A-8DB9-4B23-8557-422C7F5DE7F0"
+  ],
+  "Name": [
+    "Crypto Clients - Approved Not Funded NTR"
+  ]
+}

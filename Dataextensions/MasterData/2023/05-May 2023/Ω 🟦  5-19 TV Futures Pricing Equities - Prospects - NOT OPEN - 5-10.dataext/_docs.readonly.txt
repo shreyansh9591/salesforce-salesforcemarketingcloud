@@ -1,0 +1,6 @@
+Dataextension name: 5-19 TV Futures Pricing Equities - Prospects - NOT OPEN - 5-10
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email                | EmailAddress    | true     | false    |                 |

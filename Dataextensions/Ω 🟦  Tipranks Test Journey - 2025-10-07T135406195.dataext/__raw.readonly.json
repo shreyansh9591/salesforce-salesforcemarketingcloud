@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1E07E36D-5229-4403-85C4-86836F39F779"
+  ],
+  "Name": [
+    "Tipranks Test Journey - 2025-10-07T135406195"
+  ]
+}

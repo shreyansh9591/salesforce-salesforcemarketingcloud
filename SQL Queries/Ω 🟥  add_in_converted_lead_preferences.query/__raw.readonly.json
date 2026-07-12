@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "7c5cac83-07d0-453a-931a-ac97302d3996",
+  "name": "add_in_converted_lead_preferences",
+  "key": "dd306621-ef3b-4152-a644-bd0532f5ecd8",
+  "description": "",
+  "queryText": "SELECT\nnewpersoncontactid as subscriber_key, \npref_unsubscribe, \nIdeasAndEducation, \nOffersAndAnnouncements, \nNewsAndAffiliates, \nEvents,\nMarketInsights, \nNewsletter,\nOptionsNewsAndResources\n\nFROM Yesterday_Converted_Leads_Pref_Center_Selections",
+  "targetName": "pref_center_selections",
+  "targetKey": "FB69D417-4836-4167-92C4-66D50B4124A6",
+  "targetId": "8899ac0d-1fb0-ea11-a307-48df371f1771",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2021-08-09T11:01:05.847",
+  "modifiedDate": "2024-09-30T09:04:19.54",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

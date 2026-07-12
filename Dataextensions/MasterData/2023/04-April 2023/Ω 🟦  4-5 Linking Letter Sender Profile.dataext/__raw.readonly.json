@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6A7690C1-53F8-4255-A8CF-B7CCD89246C8"
+  ],
+  "Name": [
+    "4-5 Linking Letter Sender Profile"
+  ]
+}

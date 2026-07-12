@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c55a9d9d-0ea2-4f46-84aa-7ea6bf3fa22c",
+  "name": "pref_unsubscribe_MarketInsights",
+  "key": "b50329a5-3205-45c5-8ee5-35ce946322a4",
+  "description": "",
+  "queryText": "Select subscriber_key, pref_unsubscribe\n\nFrom pref_center_selections\n\nWhere MarketInsights = 'False'",
+  "targetName": "pref_unsubscribe_MarketInsights",
+  "targetKey": "F5C98830-962F-43FC-BCBA-451BA5AC4555",
+  "targetId": "e0ec980c-f677-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2022-01-17T18:47:41.833",
+  "modifiedDate": "2022-01-17T18:47:41.833",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50580,
+  "isFrozen": false
+}

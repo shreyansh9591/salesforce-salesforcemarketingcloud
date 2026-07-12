@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "Financial Account: Financial Account Name",
+    "FieldType": "Text",
+    "ObjectID": "161588e2-6120-4e3e-8f09-955867582521",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Primary Owner: Account Name",
+    "FieldType": "Text",
+    "ObjectID": "9866e13c-6420-47f2-b16d-f6c947ab06f9",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Primary Owner: Email",
+    "FieldType": "Text",
+    "ObjectID": "ebb51a88-2fdf-4669-bdea-136ed10cca58",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Primary Owner: Primary Contact",
+    "FieldType": "Text",
+    "ObjectID": "8a6585e8-1cce-4d33-ad47-7dc50f130c77",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Primary Owner: Customer ID",
+    "FieldType": "Text",
+    "ObjectID": "16677a34-d199-4c4e-aab8-96541edb6c97",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Account Fund Date",
+    "FieldType": "Date",
+    "ObjectID": "b3c7cd3c-36c4-433d-96de-28587d7235e2",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Primary Owner: Asset Classes for Accounts",
+    "FieldType": "Text",
+    "ObjectID": "a66602ba-da70-40b6-b162-1c43b979e1be",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Primary Owner: Is Person Account",
+    "FieldType": "Boolean",
+    "ObjectID": "8adbddbf-deda-4d07-a3cf-2afa28ffaf6f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

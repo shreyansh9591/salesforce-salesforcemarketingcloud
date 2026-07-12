@@ -1,0 +1,413 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: #1394c8;
+    background: -moz-linear-gradient(150deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 60%, rgba(30,87,169,1) 100%);
+    background: -webkit-linear-gradient(150deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 60%, rgba(30,87,169,1) 100%);
+    background: linear-gradient(150deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 60%, rgba(30,87,169,1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#1e57a9",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .table-cont-inner{width: 90%!important;}
+
+    .mainText-title{font-size: 45px!important; mso-line-height-rule: exactly; line-height: 51px!important;}
+
+    .mainText-title br{display: none!important;}
+
+    .featuresBlock-title{font-size: 27px!important; mso-line-height-rule: exactly; line-height: 32px!important;}
+
+    .featuresBlock-text{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 25px!important;}
+
+    .featuresBlock-text br{display: none!important;}
+
+    .extendedText img{width: 300px!important; height: auto!important; display: block!important;}
+
+    .button-table-cont{height: 45px!important; width: 220px!important;}
+
+    .button-cont{height: 45px!important; font-size: 14px!important; width: 220px!important;}
+
+    .button-generic{font-size: 14px!important; height: 45px!important; line-height: 46px!important; width: 220px!important;}
+
+    #outlookContainer{width: 100%;}
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .mainText-title{font-size: 40px!important; mso-line-height-rule: exactly; line-height: 45px!important;}
+
+    .featuresBlock-title{font-size: 24px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .featuresBlock-text{font-size: 18px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .extendedText img{width: 260px!important; height: auto!important; display: block!important;}
+
+    .general-bottom-spacer{height: 65px!important;}
+  }
+
+  @media (max-width: 460px){
+    .mainText-title{font-size: 30px!important; mso-line-height-rule: exactly; line-height: 35px!important;}
+
+    .featuresBlock-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .featuresBlock-text{font-size: 16px!important; mso-line-height-rule: exactly; line-height: 21px!important;}
+
+    .general-bottom-spacer{height: 50px!important;}
+
+    .whiteBlock-top-spacer{height: 40px!important;}
+
+    .whiteBlock-bottom-spacer{height: 40px!important;}
+
+    .featuresBlock-bottom-spacer{height: 27px!important;}
+
+    .featuresBlock-top-spacer{height: 27px!important;}
+
+    .extendedText img{width: 210px!important; height: auto!important; display: block!important;}
+
+    .general-middle-spacer-1{height: 6px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont{width: 100%!important;}
+
+    .button-generic{width: 100%!important;}
+}
+</style>
+
+
+<!--[if mso]>
+  <style type="text/css">
+    body, table, td, a, p, div, span, center {font-family: Arial, Helvetica, sans-serif !important;}
+  </style>
+<![endif]-->
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+  
+
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+      <tr>
+        <td align="center">
+          <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+            <tr id="spacer">
+              <td>
+                <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/a3b0fb24-7d02-456a-b2bf-f8d8df156b1f.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+
+          <!--[if gte mso 9]>
+          <table border="0" cellpadding="0" width="800" id="outlookContainer">
+            <tr>
+              <td align="center" valign="top">
+          <![endif]-->
+
+                <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff; border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+                  <tr class="gradientBlock">
+                    <td class="bgGradientColor" bgcolor="#1394c8" style="background-color: #1394c8;">
+                      <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                        <tr>
+                          <td class="general-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="extendedText">
+                          <td valign="top" align="center"><a href="https://www.tradestation.com/promo/futures/">
+                              <img style="width: 333px; height: 42px; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/12398e0c-0f8d-4572-9c25-fb4d494b6e1f.gif" alt="Extended" width="333" height="42" border="none">
+                          </a></td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-1" width="100%" height="12" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 12px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="mainText">
+                          <td>
+                            
+                              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="688" style="border-collapse: collapse; width: 688px; margin: 0 auto;"><tr>
+                                <td class="mainText-title" style="color: #fff; font-size: 50px; mso-line-height-rule: exactly; line-height: 60px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 900; letter-spacing: -0.6px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Diversify Your Portfolio 
+                                      <br>
+                                      and Get 50% Off
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table><a href="https://www.tradestation.com/promo/futures/">
+                          </a></td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-middle-spacer-2" width="100%" height="27" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 27px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="mainBanner">
+                          <td><a href="https://www.tradestation.com/promo/futures/">
+                              <img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/248effae-bb40-4290-9f86-4ee7cf93f6eb.png" alt="Diversify Your Portfolio and Get 50% Off" width="100%" height="auto" border="none">
+                          </a></td>
+                        </tr>
+
+                        <tr>
+                          <td class="general-bottom-spacer" width="100%" height="96" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 96px;">&nbsp;</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <tr class="whiteBlock">
+                    <td bgcolor="#fff" style="background-color: #fff;">
+                      <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="688" style="border-collapse: collapse; width: 688px; margin: 0 auto;">
+                        <tr>
+                          <td class="whiteBlock-top-spacer" width="100%" height="47" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 47px;">&nbsp;</td>
+                        </tr>
+
+                        <tr class="featuresBlock">
+                          <td>
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                              <tr>
+                                <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/ea95a795-920c-48a5-99f8-27f9bab76ef2.png" alt="Why consider futures?" width="70" height="63" border="none" style="width: 70px; height: 63px; display: block; margin: 0 auto;">
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="featuresBlock-title" style="color: #0089cf; font-size: 30px; mso-line-height-rule: exactly; line-height: 35px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 900; letter-spacing: 0px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Why consider futures?
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="9" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 9px;">&nbsp;</td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-text" style="color: #58595b; font-size: 22px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Futures provide opportunities for traders looking to 
+                                      <br>
+                                      diversify their portfolio and capitalize on the 
+                                      <br>
+                                      ever-changing world economy
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-bottom-spacer" width="100%" height="33" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 33px;">&nbsp;</td>
+                              </tr>
+
+                              <tr>
+                                <td bgcolor="#dedede" class="featuresBlock-line" width="100%" height="2" style="mso-line-height-rule: exactly; background-color: #dedede; line-height: 2px; font-size: 1px; width: 100%; height: 1px;">&nbsp;</td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr class="featuresBlock">
+                          <td>
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                              <tr>
+                                <td class="featuresBlock-top-spacer" width="100%" height="33" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 33px;">&nbsp;</td>
+                              </tr>
+                              
+                              <tr>
+                                <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/0a6dac9b-665d-455d-833d-256686c1433d.png" alt="We’re here to help" width="81" height="78" border="none" style="width: 81px; height: 78px; display: block; margin: 0 auto;">
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="6" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 6px;">&nbsp;</td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="featuresBlock-title" style="color: #0089cf; font-size: 30px; mso-line-height-rule: exactly; line-height: 35px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 900; letter-spacing: 0px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      We’re here to help
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="9" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 9px;">&nbsp;</td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-text" style="color: #58595b; font-size: 22px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      TradeStation offers educational resources and gives you 
+                                      <br>
+                                      access to experienced futures specialists to support 
+                                      <br>
+                                      your trading goals and style
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-bottom-spacer" width="100%" height="33" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 33px;">&nbsp;</td>
+                              </tr>
+
+                              <tr>
+                                <td bgcolor="#dedede" class="featuresBlock-line" width="100%" height="2" style="mso-line-height-rule: exactly; background-color: #dedede; line-height: 2px; font-size: 1px; width: 100%; height: 1px;">&nbsp;</td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+
+                        <tr class="featuresBlock">
+                          <td>
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                              <tr>
+                                <td class="featuresBlock-top-spacer" width="100%" height="33" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 33px;">&nbsp;</td>
+                              </tr>
+                              
+                              <tr>
+                                <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/049023bc-850c-47ca-9bbf-8037ff8074c2.png" alt="Did we mention 50% off?" width="75" height="77" border="none" style="width: 75px; height: 77px; display: block; margin: 0 auto;">
+                                </td>
+                              </tr>
+
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="22" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 22px;">&nbsp;</td>
+                              </tr>
+                              
+                              <tr>
+                                <td class="featuresBlock-title" style="color: #0089cf; font-size: 30px; mso-line-height-rule: exactly; line-height: 35px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 900; letter-spacing: 0px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      Did we mention 50% off?
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-middle-spacer" width="100%" height="9" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 9px;">&nbsp;</td>
+                              </tr>
+      
+                              <tr>
+                                <td class="featuresBlock-text" style="color: #58595b; font-size: 22px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: -0.1px;">
+                                  <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                    <p style="padding: 0!important; margin:0!important; text-align: center;">
+                                      For a limited time, take advantage of half off futures 
+                                      <br>
+                                      brokerage fees for as long your account remains active
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        
+                        <tr>
+                          <td class="whiteBlock-middle-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                        </tr>
+
+                        <tr>
+                          <td align="center">
+                            <!--[if mso]>
+                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.tradestation.com/promo/futures/" style="height:50px; v-text-anchor:middle; width:230px;" arcsize="50%" stroke="f" fillcolor="#089cf">
+                                <w:anchorlock/>
+                                <center style="color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 16px; text-align:center; letter-spacing: 0.1px; font-weight: 700;">
+                                    Learn More
+                                </center>
+                            </v:roundrect>
+                            <![endif]-->
+                            <!--[if !mso]><!-->
+                            <table class="button-table-cont" height="50" width="230" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 230px; height: 50px; margin: 0 auto;">
+                              <tr>
+                                  <td class="button-cont" bgcolor="#0089cf" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 17px; letter-spacing: 0.1px; font-weight: 700; width: 230px; height: 50px; border-radius: 30px; text-align: center;" height="50" width="230">
+                                    <a class="button-generic" href="https://www.tradestation.com/promo/futures/" title="Learn More" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 16px; text-align:center; width: 230px; height: 50px; mso-line-height-rule: exactly; line-height: 50px; letter-spacing: 0.1px; display:block; font-weight: 700;">Learn More</a>
+                                  </td>
+                                </tr>
+                              
+                            </table>
+                            <!--<![endif]-->
+                          </td>
+                        </tr>
+                        
+                        <tr>
+                          <td class="whiteBlock-bottom-spacer" width="100%" height="47" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 47px;">&nbsp;</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                </table>
+
+          <!--[if gte mso 9]>
+              </td>
+            </tr>
+          </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+
+  
+</td></tr></table>

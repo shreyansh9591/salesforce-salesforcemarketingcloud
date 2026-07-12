@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B6CE930C-5DAA-4E25-943D-774FE2802D37"
+  ],
+  "Name": [
+    "Introducing Unified Multi-Asset Trading in TradeStation HUB Webinar Registrants"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "01377864-A70F-44A9-BA20-0C868BDAE9F8"
+  ],
+  "Name": [
+    "Inactive Equities Clients for Activation Journey"
+  ]
+}

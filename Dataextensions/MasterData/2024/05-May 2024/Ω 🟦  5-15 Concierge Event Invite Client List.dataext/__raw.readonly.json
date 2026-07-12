@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "02C4FE54-BE31-472F-BFF7-19C91A8D69AE"
+  ],
+  "Name": [
+    "5-15 Concierge Event Invite Client List"
+  ]
+}

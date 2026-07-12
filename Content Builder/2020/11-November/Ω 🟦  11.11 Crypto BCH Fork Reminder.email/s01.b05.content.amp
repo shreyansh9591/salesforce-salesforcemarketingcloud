@@ -1,0 +1,12 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 30px 30px 10px; " class="stylingblock-content-wrapper camarker-inner"><div style="color:#000000;">
+	Hi&nbsp;%%=v(@GreetName)=%%,<br>
+	<br>
+	We wanted to remind you that Bitcoin Cash (BCH) is preparing for a possibly contentious fork on Sunday, November 15, which could cause a split in the network. In preparation, TradeStation Crypto will suspend its BCH services (trading, deposits, and withdrawals) beginning Thursday, November 12 at 5PM ET for security reasons. We will keep an eye on any developments after the fork to determine when BCH service can be restored.<br>
+	<br>
+	While the upcoming fork was initially part of a scheduled update to the BCH blockchain, the community is split on whether to implement an 8% developer tax on miner&rsquo;s block rewards. If they are unable to agree prior to the blockchain fork, then two independent Bitcoin Cash blockchains will emerge, each with its own version of the Bitcoin Cash coin.<br>
+	The outcome of the fork is currently uncertain. Similar to the November 2018 BCH hard fork, we expect a single chain to be dominant and retain the title of BCH. Unfortunately, only time will tell the exact outcome of the fork.<br>
+	<br>
+	After the fork completes, all BCH balances will be automatically upgraded to the new BCH chain. No action will be required from you, and once BCH service is restored you can begin to enjoy the latest version of BCH. Please keep in mind that TradeStation Crypto will only support the chain that holds the title of BCH. We do not anticipate supporting the less dominant asset that results from the fork, which means the less dominant asset would not be available to you.<br>
+	<br>
+	If you desire to retain an interest in both assets that result from the fork, it will require you to withdraw your BCH ahead of the 5PM cutoff on November 12 into a private BCH wallet that will support both assets. Please follow the instructions of your specific wallet as steps may vary between wallet providers.<br>
+	&nbsp;</div></td></tr></table>

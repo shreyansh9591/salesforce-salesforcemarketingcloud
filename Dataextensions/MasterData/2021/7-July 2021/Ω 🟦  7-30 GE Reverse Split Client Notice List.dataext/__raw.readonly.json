@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E00F922F-5065-45FE-B345-07CB8EA0B1CF"
+  ],
+  "Name": [
+    "7-30 GE Reverse Split Client Notice List"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2605936B-23A1-4E5A-B694-4D4F545F76AA"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_WEB_Soybean_Crush_Spread_Webinar_Follow-up"
+  ]
+}

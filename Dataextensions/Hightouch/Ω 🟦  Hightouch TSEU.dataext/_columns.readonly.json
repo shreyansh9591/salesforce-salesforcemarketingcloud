@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "912f599d-48b2-4916-b945-7bd87ad9dafe",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "7951fa54-fbe5-4116-823f-effc4dca4645",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "first_name",
+    "FieldType": "Text",
+    "ObjectID": "2e4f267c-4914-4f2d-943e-2b3a6111f8aa",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "first_login_trading_app_date",
+    "FieldType": "Date",
+    "ObjectID": "b9c018c6-21b5-4658-848d-c82bf0dfaf95",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "first_owned_account_trade_date",
+    "FieldType": "Date",
+    "ObjectID": "8884c33d-73ac-4809-8ad3-668713ce76bc",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "first_owned_account_funded_date",
+    "FieldType": "Date",
+    "ObjectID": "d66d27ba-f5f9-4edc-931a-90c863c439c9",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "first_login_trading_app",
+    "FieldType": "Text",
+    "ObjectID": "1decc1eb-8c99-4133-af25-495d75171243",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "logged_into_mobile_occurences",
+    "FieldType": "Number",
+    "ObjectID": "9d6c6004-e3a9-43bf-9829-8da90b18a35d",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

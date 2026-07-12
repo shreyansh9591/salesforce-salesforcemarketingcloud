@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5DBD4A25-855C-4427-A62C-2FAD453D4A32"
+  ],
+  "Name": [
+    "6-6 Linking Letter Client Notice List"
+  ]
+}

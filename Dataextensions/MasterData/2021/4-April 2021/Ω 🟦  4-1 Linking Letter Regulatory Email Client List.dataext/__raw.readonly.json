@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F153C603-AA48-48DD-A8E0-980195063CC1"
+  ],
+  "Name": [
+    "4-1 Linking Letter Regulatory Email Client List"
+  ]
+}

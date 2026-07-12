@@ -1,0 +1,5 @@
+Dataextension name: 7-20 W8 Client Recertification Message Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |

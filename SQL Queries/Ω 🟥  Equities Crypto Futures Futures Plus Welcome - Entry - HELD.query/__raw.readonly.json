@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "6be9a353-6ecf-4821-bfb8-027cdd0635b3",
+  "name": "Equities Crypto Futures Futures Plus Welcome - Entry - HELD",
+  "key": "31eff9a8-b2bf-4aa7-b9ba-a334e8df3b96",
+  "description": "",
+  "queryText": "Select*\nFROM [Equities Crypto Futures Futures Plus Welcome - Entry - HELD]",
+  "targetName": "Equities Crypto Futures Futures Plus Welcome - Log v2",
+  "targetKey": "CCFD3A58-BE56-406F-97E3-10C98EAD57C1",
+  "targetId": "ff0b73a7-cd25-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-16T07:41:16.553",
+  "modifiedDate": "2020-11-19T07:55:33.42",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

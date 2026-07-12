@@ -1,0 +1,8 @@
+Dataextension name: New Journey - January 12 2021 1109 AM - 2021-01-12T101337968
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:OwnerId  | Text(18)        | false    | false    |                 |

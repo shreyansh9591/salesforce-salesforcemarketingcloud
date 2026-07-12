@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "c8fd6bb0-44ee-4e98-b9ad-170aa33e4a0a",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "SF-Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "22f38bf8-f58f-4dff-b34c-00da0fc29743",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "SF-FirstName",
+    "FieldType": "Text",
+    "ObjectID": "2df2af44-b7f5-413d-8c51-38aaace4bb59",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "AccountID",
+    "FieldType": "Text",
+    "ObjectID": "125be494-316b-4228-a403-147f2babd1b8",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "App_Type",
+    "FieldType": "Text",
+    "ObjectID": "e16bbb99-8011-48e4-b6e9-aa9b2cf9ad02",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Country",
+    "FieldType": "Text",
+    "ObjectID": "e1d87f92-189e-4563-bf3b-ee368561acc2",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Location",
+    "FieldType": "Text",
+    "ObjectID": "c6dddb24-42ca-4036-97a6-65db521c0820",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

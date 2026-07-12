@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "44bcc576-1ddf-44f5-9a04-f02a0d38f231",
+  "name": "0707 Enhanced Charting and Seed List join",
+  "key": "44BCC576-1DDF-44F5-9A04-F02A0D38F231",
+  "description": "",
+  "queryText": "SELECT \r\n    PersonEmail AS EmailAddress,\r\n    PersonContactId,\r\n    FirstName,\r\n    LastName,\r\n    'Main' AS Audience\r\nFROM [0626 Master DE - Mobile charting enhancement]\r\n\r\nUNION ALL\r\n\r\nSELECT \r\n    EmailAddress,\r\n    SubscriberKey AS PersonContactId,\r\n    FirstName,\r\n    LastName,\r\n    'Seed' AS Audience\r\nFROM [Lifecycle Team Seed List]",
+  "targetName": "MKTG_DE_2026_P07_LNC_Enhanced_Charting_in_Mobile",
+  "targetKey": "79F855F5-F177-4A30-B3EE-0221AE2C7038",
+  "targetId": "437af532-137a-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-07-07T08:54:39",
+  "modifiedDate": "2026-07-07T08:54:39",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 225541,
+  "isFrozen": false
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "45CD1CF6-AAE4-4A52-92B7-A9872D8A7EBB"
+  ],
+  "Name": [
+    "Crypto Welcome DE - Entry"
+  ]
+}

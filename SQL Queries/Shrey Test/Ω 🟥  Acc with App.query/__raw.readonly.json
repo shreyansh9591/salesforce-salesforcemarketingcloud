@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "3b29f899-df28-45b0-bedd-9b7becde24c5",
+  "name": "Acc with App",
+  "key": "3B29F899-DF28-45B0-BEDD-9B7BECDE24C5",
+  "description": "",
+  "queryText": "Select A.ID_Acc as ID_Acc,\nB.Id as ID,\nA.DynamicsId__c as DynamicsId__c_Acc,\nB.DynamicsId__c as DynamicsId__c\nfrom [Acc ID] A\nJoin ent.Application__c_Salesforce B\nON A.ID_Acc = B.Account__c",
+  "targetName": "Acc with Application",
+  "targetKey": "0BAFDD0F-7D6E-4300-A77E-554000C1A6D3",
+  "targetId": "dee37186-ee83-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T13:51:22.677",
+  "modifiedDate": "2023-11-17T10:30:03.58",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0313668A-8499-4F5B-84F5-0540C48261FB"
+  ],
+  "Name": [
+    "Sales-Cash Back Offer Email - 2021-06-21T105920526"
+  ]
+}

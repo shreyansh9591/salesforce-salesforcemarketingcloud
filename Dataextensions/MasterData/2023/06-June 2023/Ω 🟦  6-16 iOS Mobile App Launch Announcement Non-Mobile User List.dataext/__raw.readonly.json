@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5E37968D-FC18-4AA7-936E-A70546497809"
+  ],
+  "Name": [
+    "6-16 iOS Mobile App Launch Announcement Non-Mobile User List"
+  ]
+}

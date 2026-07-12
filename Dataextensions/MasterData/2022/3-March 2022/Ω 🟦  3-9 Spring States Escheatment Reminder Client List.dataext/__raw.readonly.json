@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E55DF141-1DBE-4283-8C36-EAD91607F2C0"
+  ],
+  "Name": [
+    "3-9 Spring States Escheatment Reminder Client List"
+  ]
+}

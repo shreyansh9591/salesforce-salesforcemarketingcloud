@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9566B98F-F02C-4718-9532-37CCD20BA7DE"
+  ],
+  "Name": [
+    "Sales-Approved Application Campaign Automation - 2021-11-30T091726392"
+  ]
+}

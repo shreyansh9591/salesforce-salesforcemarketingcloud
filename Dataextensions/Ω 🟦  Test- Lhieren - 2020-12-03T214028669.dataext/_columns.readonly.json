@@ -1,0 +1,123 @@
+[
+  {
+    "Name": "FinServ__FinancialAccount__c:Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "1874df77-134c-4925-a156-bf09790d9b5a",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c",
+    "FieldType": "Text",
+    "ObjectID": "6a5ab09a-3f6f-4dea-8c1d-210291631573",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "bc355d42-a3ad-49c1-acc4-2f3fb2294d1d",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Status__c",
+    "FieldType": "Text",
+    "ObjectID": "4fb508db-d92f-4c44-8485-47a774c6bab4",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Crypto_Account_Enabled__c",
+    "FieldType": "Boolean",
+    "ObjectID": "7655490c-e9ab-4705-8f10-3d87b5a620ba",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "fcfaa644-b39c-4c93-8298-37092049a496",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "1f5bf928-83ae-4cbd-94e4-59cf123d11d0",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Phone",
+    "FieldType": "Phone",
+    "ObjectID": "33ec020f-a2f6-4692-9eef-f6cb1d317cd3",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Region__pc",
+    "FieldType": "Text",
+    "ObjectID": "00b9f24d-75b3-4d4a-8e89-c41c4d4c836a",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Region_Id__pc",
+    "FieldType": "Text",
+    "ObjectID": "22e711ed-1cc3-4955-956e-07e82728525e",
+    "MaxLength": "36",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Region_lookup__c",
+    "FieldType": "Text",
+    "ObjectID": "b26cafc6-63e0-4062-b473-48dd62a3e861",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  }
+]

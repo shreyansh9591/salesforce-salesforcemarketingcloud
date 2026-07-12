@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B00D3F37-F1AF-4229-9FAA-B7FD713E564B"
+  ],
+  "Name": [
+    "MKTG New Client Onboarding Journey V3 - 2025-11-12T145532761"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "28C32019-94A3-4877-957D-06740D91364A"
+  ],
+  "Name": [
+    "International Funding or Paper Applications - 2020-10-19T135113234"
+  ]
+}

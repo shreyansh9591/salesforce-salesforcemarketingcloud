@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D75951A7-D916-4EFD-AAC2-A31C57224A02"
+  ],
+  "Name": [
+    "10-1 V7 - Domestic Pricing Heres Whats Changing - Remaining Domestic Clients"
+  ]
+}

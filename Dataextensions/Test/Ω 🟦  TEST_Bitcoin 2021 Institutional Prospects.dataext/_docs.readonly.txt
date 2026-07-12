@@ -1,0 +1,10 @@
+Dataextension name: TEST_Bitcoin 2021 Institutional Prospects
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| FromName             | Text(50)        | true     | false    |                 |
+| FromEmail            | EmailAddress    | true     | false    |                 |
+| ReplyName            | Text(50)        | true     | false    |                 |
+| ReplyEmail           | EmailAddress    | true     | false    |                 |

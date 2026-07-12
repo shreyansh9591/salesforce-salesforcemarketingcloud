@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5A1E8156-48A3-4DF4-9EAE-9CCCC5DC1F71"
+  ],
+  "Name": [
+    "External_Market_insghts_Upload_Entities"
+  ]
+}

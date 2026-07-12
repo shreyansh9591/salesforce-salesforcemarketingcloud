@@ -1,0 +1,6 @@
+Dataextension name: Regulatory Mailing - Year-End Financial Statements Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

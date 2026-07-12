@@ -1,0 +1,8 @@
+Dataextension name: Brand Survey Client List - Holders
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

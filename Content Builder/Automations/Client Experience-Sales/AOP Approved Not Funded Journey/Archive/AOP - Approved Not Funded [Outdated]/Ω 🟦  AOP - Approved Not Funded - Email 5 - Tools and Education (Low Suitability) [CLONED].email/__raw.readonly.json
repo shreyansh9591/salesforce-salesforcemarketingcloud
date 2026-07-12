@@ -1,0 +1,1868 @@
+{
+  "id": 217648,
+  "customerKey": "13873f57-a8e6-4db2-87ad-3f87a01ba444",
+  "objectID": "d9474232-0400-448c-9e23-78199f085e97",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "AOP - Approved Not Funded - Email 5 - Tools and Education (Low Suitability) [CLONED]",
+  "owner": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "createdDate": "2024-12-13T20:13:27.387-06:00",
+  "createdBy": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "modifiedDate": "2026-03-31T09:21:00.773-06:00",
+  "modifiedBy": {
+    "id": 713509346,
+    "email": "rloria@tradestation.com",
+    "name": "Rebeca Loria",
+    "userId": "713509346"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/217648/thumbnail"
+  },
+  "category": {
+    "id": 215657,
+    "name": "AOP - Approved Not Funded [Outdated]",
+    "parentId": 146572
+  },
+  "views": {
+    "text": {
+      "content": "[View online](%%view_email_url%%)\n\n[TradeStation Logo](https://www.tradestation.com/)\n\nFund your account today to begin enjoying access to our advanced, award-winning trading platform and our extensive offering of educational resources such as our:\n\n[Learn Portal](https://www.tradestation.com/learn/)\n\n[Live Webinars](https://www.tradestation.com/learn/events-list/)\n\n[Trading Simulator](https://www.tradestation.com/learn/events-list/)\n\n[Market Insights](https://www.tradestation.com/insights/)\n\n[Learn Portal](https://www.tradestation.com/learn/)\n\nGet answers to top customer questions, access on-demand demos, and more.\n\n[Live Webinars](https://www.tradestation.com/learn/events-list/)\n\nWatch our expert instructors demonstrate how to navigate TradeStation’s sophisticated software and apply various trading techniques.\n\n[Trading Simulator](https://www.tradestation.com/learn/events-list/)\n\nTest new markets, trading tools, and investment strategies using simulated virtual currency.\n\n[Market Insights](https://www.tradestation.com/insights/)\n\nVisit our blog for the latest market news and trading opportunities.\n\n[Fund my account](https://my.tradestation.com/dashboard)\n\nNeed some assistance?\n\n[Call us](tel:9546527677)\n[Email us](mailto:mailto:newaccountservices@tradestation.com?subject=IRA)\n\n[Facebook](https://www.facebook.com/tradeStation)\n[Twitter](https://x.com/tradestation)\n[Instagram](https://www.instagram.com/tradestation)\n[YouTube](https://www.youtube.com/tradestation)\n[Linkedin](https://linkedin.com/company/tradestation)\n\nIMPORTANT INFORMATION\n\n© TradeStation. All rights reserved.\n\nWe respect your right to privacy – [click here](https://www.tradestation.com/important-information/privacy-notice/) to view our Privacy Notice.\n\nThis email was sent by: %%Member_Busname%%\n%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n\n[Click here](%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%) to unsubscribe.\n\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "content": "Unlock advanced trading tools and education",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "content": "Make an initial deposit to enjoy access.",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title>Unlock advanced trading tools and education</title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block;margin:13px 0; }           :root { color-scheme: light dark; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings xmlns:o=\"urn:schemas-microsoft-com:office:office\">                    <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                   <w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\">               <w:DontUseAdvancedTypographyReadingMail/>             </w:WordDocument>                  </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]--><!--[if !mso]><!--><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css);  @import url(https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i);</style><!--<![endif]--><style type=\"text/css\">@media only screen and (min-width:820px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; } .mj-column-per-25 { width:25% !important; max-width: 25%; } .mj-column-per-30 { width:30% !important; max-width: 30%; } .mj-column-per-70 { width:70% !important; max-width: 70%; } .mj-column-per-50 { width:50% !important; max-width: 50%; }       }</style><style type=\"text/css\">.links-0089FF a { color: #0089FF; text-decoration: none; } #body #main [x-apple-data-detectors-type] {            color: inherit !important;            -webkit-text-decoration-color: inherit !important;            text-decoration: inherit !important;           font-weight: inherit !important;          } u ~ div .img-container img + div { display: none } .links-0089FF-underline a { color: #0089FF; text-decoration: underline; }                                         @media only screen and (min-width:820px) {                         .padding-10px-50px-10px-50px { padding: 10px 50px 10px 50px !important} .padding-50px-0px-40px-0px { padding: 50px 0px 40px 0px !important} .max-width-320px { max-width: 320px !important} .font-size-16px { font-size: 16px !important} .line-height-1-50 { line-height: 1.50 !important} .padding-50px-50px-50px-50px { padding: 50px 50px 50px 50px !important} .padding-50px-50px-0px-50px { padding: 50px 50px 0px 50px !important} .padding-50px-0px-0px-0px { padding: 50px 0px 0px 0px !important} .padding-25px-25px-50px-150px { padding: 25px 25px 50px 150px !important} .padding-25px-150px-50px-25px { padding: 25px 150px 50px 25px !important} .padding-50px { padding: 50px !important} .padding-20px-50px-10px-50px { padding: 20px 50px 10px 50px !important} .padding-10px-50px-50px-50px { padding: 10px 50px 50px 50px !important}             }                               @media screen and (prefers-color-scheme: dark) {                         .dark-mode-background-color-000000:not([class^=\"x_\"]) { background-color: #000000 !important} .dark-mode-background-color-363D58:not([class^=\"x_\"]) { background-color: #363D58 !important} .dark-mode-color-FFFFFF:not([class^=\"x_\"]) { color: #FFFFFF !important}             }</style><style type=\"text/css\">p{margin: 0 0;}ul{display: block;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}@media only screen and (min-width: 820px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-16px { font-size: 16px !important; } .font-size-16px { font-size: 16px !important}                 </style>             <![endif]--><!--[if gte mso 16]>                 <style>                     .mso-text-white a { mso-style-textfill-type: gradient; mso-style-textfill-fill-gradientfill-stoplist: \"0 \\#FFFFFF 0 100000\\,100000 \\#FFFFFF 0 100000\"; color: #000000 !important; }                  </style>             <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }</style></head><body style=\"word-spacing:normal;background-color:#F9FAFC;\" class=\"body dark-mode-background-color-000000\" id=\"body\"><!--[if !mso]><!--><div style=\"display: none;\">&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &nbsp;</div><!--<![endif]--><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div class=\"dark-mode-background-color-000000\" style=\"background-color:#F9FAFC;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"288024\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\"><tr><td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:137px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"header\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:137px;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url(https://www.tradestation.com/);background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"609392\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"989514\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: block; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:550px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"268447\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--<![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;mso-padding-alt:0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"260852\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 10px 10px 10px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:780px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:58px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"298496\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"771397\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"188773\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"676727\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--<![endif]--> <!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 10px 0px 10px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:780px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"241974\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"471614\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"485729\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:195px;\" ><![endif]--><div class=\"mj-column-per-25 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:25%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"888181\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--<![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 50px 10px 50px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:10px 0px 10px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:177px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"554728\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:55px 0px 70px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"557015\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 10px 50px 10px 50px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"457551\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:10px 0px 10px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:177px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"944155\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 10px 50px 10px 50px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:10px 0px 10px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:177px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"987779\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:55px 0px 70px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"133356\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 10px 50px 0px 50px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"485293\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"background-color:#EDEFF2;border-radius:0px;vertical-align:middle;padding:10px 0px 10px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:177px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"107628\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:20px 25px 0px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 0px 50px;\" class=\"block-grid padding-50px-50px-0px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"475399\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:25px 10px 25px 10px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 50px 50px;\" class=\"block-grid padding-50px-50px-50px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;border-radius:8px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"288365\"></div></td></tr><tr><td><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"font-size:0px;text-align:center;vertical-align:top;padding:0px;word-break:break-word;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:350px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"458619\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:350px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"364674\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:25px;text-align:center;vertical-align:top;mso-padding-alt:50px;\" class=\"block-grid padding-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"social-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.facebook.com/tradeStation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Facebook\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/OlFEN0cdgSCCpHzgHDhUxkXoVK44CCMOfX1RkpWK.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://x.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Twitter\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/wlYXXUXqBTd2PVhKXTcy9433AGfD3h0Yqwyqe4Tx.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.instagram.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Instagram\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/dTZ5unyitcA3zbMcMt73TXt1AhkHXYGeBTwEnyOM.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.youtube.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"YouTube\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jFSOzDonXE8JZBRWSzLE452PsJ3gz9ujqWxmCtYn.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://linkedin.com/company/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Linkedin\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/yznJgRnTGJjaMJrFg6KaSJOm4FptECXJH7HyYgFp.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:15px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:20px 50px 10px 50px;\" class=\"block-grid padding-20px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"563091\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"704493\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"954587\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\" class=\"dark-mode-background-color-363D58\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\" class=\"dark-mode-background-color-363D58\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"768748\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "106498": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/ra1WpWEpl5Wc8En5nKv3uUyZkzYueROhUw74TQGw.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "107628": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/insights/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WVvkFuDidTOvy7jZhJDziQuHVa8i89gk44PNExjK.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "133356": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Trading Simulator</a></span></p><p style=\"margin: 0 0;\">Test new markets, trading tools, and investment strategies using simulated virtual currency.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "175964": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/insights/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Market Insights</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "182323": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/insights/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WVvkFuDidTOvy7jZhJDziQuHVa8i89gk44PNExjK.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "188773": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jbueJBuzEgLJSkbWwAhHkM0RSWh6X8RjjpzAXu72.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "233459": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:55px 0px 45px 10px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\">Live Webinars:</span></p><p style=\"margin: 0 0;\">Watch our expert instructors demonstrate how to navigate TradeStation’s sophisticated software and apply various trading techniques.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "241974": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Learn Portal</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "253330": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Q0KrGImls0XM9yGS739CNVob0mTEUrh8lvT08uvL.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "260852": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-50px-50px-50px-50px text-container\" style=\"font-size:0px;padding:20px 10px 20px 10px;word-break:break-word;mso-padding-alt:50px 50px 50px 50px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">Fund your account today to begin enjoying access to our advanced, award-winning trading platform and our extensive offering of educational resources such as our:</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "268447": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/6ysph5fV2TJrDcaDhDgUdmSITTaZr8Cz89KJONJT.gif\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "288024": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "288365": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-50px-0px-0px-0px text-container\" style=\"font-size:0px;padding:25px 0px 0px 0px;word-break:break-word;mso-padding-alt:50px 0px 0px 0px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px\"><p style=\"margin: 0 0;\"><strong>Need some assistance?</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "294073": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-150px-50px-25px button-container\" style=\"font-size:0px;padding:0px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 150px 50px 25px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"mailto:mailto:newaccountservices@tradestation.com?subject=IRA\" fillcolor=\"#FFFFFF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:129.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"mailto:mailto:newaccountservices@tradestation.com?subject=IRA\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 50px 12px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box; -webkit-text-fill-color: #0089FF;\" target=\"_blank\" width=\"173\" class=\"font-size-16px\">Email us </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "298496": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"58\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/I8ttGS1Yq3ik5hL3S2N62vusw2lEjtPQ9eAMNmrT.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "303034": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"58\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/I8ttGS1Yq3ik5hL3S2N62vusw2lEjtPQ9eAMNmrT.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "355927": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "364674": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-150px-50px-25px button-container\" style=\"font-size:0px;padding:0px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 150px 50px 25px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"mailto:mailto:newaccountservices@tradestation.com?subject=IRA\" fillcolor=\"#FFFFFF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:129.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"mailto:mailto:newaccountservices@tradestation.com?subject=IRA\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 50px 12px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box; -webkit-text-fill-color: #0089FF;\" target=\"_blank\" width=\"173\" class=\"font-size-16px\">Email us </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "403717": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-50px-0px-0px-0px text-container\" style=\"font-size:0px;padding:25px 0px 0px 0px;word-break:break-word;mso-padding-alt:50px 0px 0px 0px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px\"><p style=\"margin: 0 0;\"><strong>Need some assistance?</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "438839": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Live Webinars</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "442729": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/6ysph5fV2TJrDcaDhDgUdmSITTaZr8Cz89KJONJT.gif\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "457551": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:55px 0px 45px 10px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Live Webinars</a></span></p><p style=\"margin: 0 0;\">Watch our expert instructors demonstrate how to navigate TradeStation’s sophisticated software and apply various trading techniques.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "458619": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-25px-50px-150px button-container\" style=\"font-size:0px;padding:25px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 25px 50px 150px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"tel:9546527677\" fillcolor=\"#FFFFFF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:117.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"tel:9546527677\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 50px 12px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"157\" class=\"font-size-16px\">Call us </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "471614": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Live Webinars</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "475399": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:147.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"197\" class=\"font-size-16px\">Fund my account </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "485293": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:55px 0px 70px 10px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/insights/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Market Insights</a></span></p><p style=\"margin: 0 0;\">Visit our blog for the latest market news and trading opportunities.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "485729": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Trading Simulator</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "488497": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/DwCjzktZpBRuQAGHjr1m61aF6wfvl7yZVZCAuKpl.gif\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "498691": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Learn Portal</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "506761": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">This email was sent by: %%Member_Busname%%<br>&nbsp;%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "550839": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\">Trading Simulator:</span>&nbsp;</p><p style=\"margin: 0 0;\">Test new markets, trading tools, and investment strategies using simulated virtual currency.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "554728": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/py419GL7p1QDavogI7lHLK9BEzDmh1rmdX5Obg1O.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "557015": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Learn Portal</a></span>&nbsp;</p><p style=\"margin: 0 0;\">Get answers to top customer questions, access on-demand demos, and more.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "563091": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "565137": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-50px-50px-50px-50px text-container\" style=\"font-size:0px;padding:20px 10px 20px 10px;word-break:break-word;mso-padding-alt:50px 50px 50px 50px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">Fund your account today to begin enjoying access to our advanced, award-winning trading platform and our extensive offering of educational resources such as our:</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "581188": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/CkSx2R1OW46plrE93QGDt7sW0NBff0XCBLYbgyHV.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "609392": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/K2LJW8Xs5XTtINAykpxsjNS0U4YnPf3C7CdP4XjM.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "615085": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:147.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"197\" class=\"font-size-16px\">Fund my account </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "628029": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\">Learn Portal:</span>&nbsp;</p><p style=\"margin: 0 0;\">Get answers to top customer questions, access on-demand demos, and more.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "676727": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/RPI5yJ86BQLxuV7T0mQuGS5vh4Rt4dm50dxO332f.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "685272": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/K2LJW8Xs5XTtINAykpxsjNS0U4YnPf3C7CdP4XjM.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "704493": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0 0;\">&nbsp;</p><p style=\"margin: 0 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "709044": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "768748": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "771397": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Q0KrGImls0XM9yGS739CNVob0mTEUrh8lvT08uvL.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "778996": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:55px 0px 70px 10px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:16px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\">Market Insights:</span></p><p style=\"margin: 0 0;\">Visit our blog for the latest market news and trading opportunities.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "821469": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Trading Simulator</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "845388": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/RPI5yJ86BQLxuV7T0mQuGS5vh4Rt4dm50dxO332f.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "882506": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/py419GL7p1QDavogI7lHLK9BEzDmh1rmdX5Obg1O.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "888181": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 10px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\"><span style=\"font-weight: bold;\"><a href=\"https://www.tradestation.com/insights/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Market Insights</a></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "916266": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "922685": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-25px-50px-150px button-container\" style=\"font-size:0px;padding:25px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 25px 50px 150px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"tel:9546527677\" fillcolor=\"#FFFFFF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:117.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"tel:9546527677\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 50px 12px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"157\" class=\"font-size-16px\">Call us </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "944155": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/CkSx2R1OW46plrE93QGDt7sW0NBff0XCBLYbgyHV.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "954587": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">This email was sent by: %%Member_Busname%%<br>&nbsp;%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "969713": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0 0;\">&nbsp;</p><p style=\"margin: 0 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "987779": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/learn/events-list/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt height=\"auto\" width=\"177\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/ra1WpWEpl5Wc8En5nKv3uUyZkzYueROhUw74TQGw.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "989514": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/DwCjzktZpBRuQAGHjr1m61aF6wfvl7yZVZCAuKpl.gif\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "999441": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jbueJBuzEgLJSkbWwAhHkM0RSWh6X8RjjpzAXu72.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "channels": {
+    "email": true,
+    "web": false
+  },
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "legacy": {
+        "legacyId": 64283,
+        "legacyKey": "13873f57-a8e6-4db2-87ad-3f87a01ba444",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 64283,
+    "legacyKey": "13873f57-a8e6-4db2-87ad-3f87a01ba444",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

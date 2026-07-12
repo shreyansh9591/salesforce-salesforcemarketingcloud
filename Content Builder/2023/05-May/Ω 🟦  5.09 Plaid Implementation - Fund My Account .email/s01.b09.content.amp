@@ -1,0 +1,326 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<title>TradeStation</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+<style type="text/css">
+* {
+ box-sizing: border-box !important;
+}
+a {
+ text-decoration: none;
+}
+a:visited {
+ color: inherit!important;
+}
+span.text-color-inherit a {
+ color: inherit!important;
+}
+img {
+ display: block;
+}
+div {
+ padding: 0!important;
+ margin: 0!important;
+}
+div p {
+ padding: 0!important;
+ margin: 0!important;
+}
+*[class=hideAll] {
+ display: none!important;
+ max-height: 0px!important;
+ max-width: 0px!important;
+ width: 0px!important;
+ height: 0px!important;
+ font-size: 0px!important;
+ overflow-y: hidden!important;
+ overflow-x: hidden!important;
+ visibility: hidden!important;
+ mso-hide: all;
+}
+.hideAll {
+ display: none!important;
+ max-height: 0px!important;
+ max-width: 0px!important;
+ width: 0px!important;
+ height: 0px!important;
+ font-size: 0px!important;
+ overflow-y: hidden!important;
+ overflow-x: hidden!important;
+ visibility: hidden!important;
+ mso-hide: all;
+}
+@media (max-width: 799px) {
+.wrapper {
+ width: 100%!important;
+ max-width: 100%!important;
+ min-width: 100%!important;
+}
+img#spacer-image {
+ display: none!important;
+ overflow-x: hidden!important;
+ overflow-y: hidden!important;
+ width: 0px!important;
+ height: 0px!important;
+ min-width: 0px!important;
+ max-width: 0px!important;
+ min-height: 0px!important;
+ max-height: 0px!important;
+ visibility: hidden!important;
+ font-size: 0px!important;
+}
+.table-cont {
+ width: 88%!important;
+}
+.logo-header {
+ width: 220px!important;
+ height: auto!important;
+}
+.header-margin-top {
+ height: 35px!important;
+}
+.header-margin-bottom {
+ height: 25px!important;
+}
+.mainSection-bottom-spacer {
+ height: 90px!important;
+}
+#outlookContainer {
+ width: 100%;
+}
+}
+@media (max-width: 640px) {
+.hide_on_mobile2 {
+ display: none!important;
+ overflow-x: hidden!important;
+ overflow-y: hidden!important;
+ width: 0px!important;
+ height: 0px!important;
+ min-width: 0px!important;
+ max-width: 0px!important;
+ min-height: 0px!important;
+ max-height: 0px!important;
+ visibility: hidden!important;
+ font-size: 0px!important;
+}
+.show_on_mobile2 {
+ display: block!important;
+ width: 100%!important;
+ height: auto!important;
+ min-width: 100%!important;
+ max-width: none!important;
+ max-height: none!important;
+ overflow: auto!important;
+ visibility: visible!important;
+ float: none!important;
+}
+.show_on_mobile2 img {
+ width: 100%!important;
+ height: auto!important;
+ display: block!important;
+}
+.hide_on_mobile2 img {
+ width: 0!important;
+ height: 0!important;
+ display: none!important;
+}
+.main-title {
+ font-size: 22px!important;
+ mso-line-height-rule: exactly;
+ line-height: 29px!important;
+}
+.mainSection-top-spacer {
+ height: 40px!important;
+}
+.mainSection-bottom-spacer {
+ height: 60px!important;
+}
+.button-table-cont {
+ width: 100%!important;
+}
+.button-cont {
+ width: 100%!important;
+ font-size: 17px!important;
+}
+.button-generic {
+ display: block!important;
+ width: 100%!important;
+ font-size: 17px!important;
+ letter-spacing: 0!important;
+}
+.footer-top-spacer {
+ height: 30px!important;
+}
+.footer-bottom-spacer {
+ height: 40px!important;
+}
+}
+@media (max-width: 460px) {
+.main-title {
+ font-size: 20px!important;
+ mso-line-height-rule: exactly;
+ line-height: 27px!important;
+}
+.mainSection-top-spacer {
+ height: 35px!important;
+}
+.mainSection-bottom-spacer {
+ height: 55px!important;
+}
+}
+</style>
+<!--Repara Bug en Outlook 2013--><!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG />
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%;" width="100%">
+ <tr>
+  <td align="center">
+  <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapper" style="border-collapse: collapse; width: 800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+   <tr id="spacer">
+    <td>
+    <img id="spacer-image" alt="" border="none" height="1" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/04334837-0b7a-43f1-907f-8ae35261f5fc.png" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" width="800"></td>
+   </tr>
+  </table>
+  </td>
+ </tr>
+ <tr>
+  <td align="center"><!--[if gte mso 9]>
+  <table id="outlookContainer" border="0" cellpadding="0" width="800">
+   <tr>
+    <td align="center" valign="top"><![endif]-->
+    <table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="wrapper" style="background-color: #ffffff; border-collapse: collapse; width: 800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+     <!-- MAIN BANNER: BEGIN -->
+     <tr class="mainBanner">
+      <td bgcolor="#FFFFFF" style="background-color: #FFFFFF">
+      <table align="center" bgcolor="#FFFFFF" border="0" cellpadding="0" cellspacing="0" style="background-color: #FFFFFF; border-collapse: collapse; width: 100%; margin: 0 auto;" width="100%">
+       <tr>
+        <td class="hide_on_mobile2">
+        <div style="margin: 0 auto;">
+         <!--[if mso]>
+         <img alt="Easier Funding Means More Time for Trading" border="none" height="auto" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/3/f29102eb-39cf-492c-988f-393a55da6172.jpg" style="width: 100%; height: auto!important; display: block;" width="100%" />
+         <![endif]-->
+         <div style="margin: 0 auto; mso-hide: all;">
+          <img alt="Easier Funding Means More Time for Trading" border="none" height="auto" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/3/64d438c9-aa65-4526-b40c-ce27067a80fd.gif" style="width: 100%; height: auto!important; display: block;" width="100%">
+         </div>
+        </div>
+        </td>
+        <!--[if !mso]>
+        <!-->
+        <td class="show_on_mobile2" style="display: none; overflow-x: hidden; overflow-y: hidden; width: 0; height: 0; min-width: 0; max-width: 0; min-height: 0; max-height: 0; visibility: hidden;">
+        <img border="none" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/3/640267bb-873b-4d9f-b400-435e738789e6.gif" style="width: 100%; height: auto!important; display: none;" width="100%"></td>
+        <!--<![endif]-->
+       </tr>
+      </table>
+      </td>
+     </tr>
+     <!-- MAIN BANNER: END -->
+     <!-- MAIN TITLE: BEGIN -->
+     <tr class="mainSection">
+      <td bgcolor="#FFFFFF" style="background-color: #FFFFFF;">
+      <table align="center" border="0" cellpadding="0" cellspacing="0" class="table-cont" style="border-collapse: collapse; width: 720px; margin: 0 auto;" width="720">
+       <tr>
+        <td class="header-margin-bottom" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;" width="100%">&nbsp;</td>
+       </tr>
+       <tr class="mainTitle">
+        <td class="main-title" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px; height: 60px;">
+        <div style="padding: 0!important; margin: 0!important; text-align: left;">
+         <p style="padding: 0!important; margin: 0!important; text-align: left;">
+         We're excited to share that we've made significant 
+         improvements to our funding process for ACH 
+         transfers. <span style="font-weight: 900;">TradeStation 
+         is now able to facilitate transfers from a larger 
+         and more expansive number of banks</span>, including 
+         smaller regional banks.</p>
+        </div>
+        </td>
+       </tr>
+       <tr>
+        <td class="header-margin-bottom" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;" width="100%">&nbsp;</td>
+       </tr>
+       <tr>
+        <td class="main-title" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px; height: 60px;">
+        <div style="padding: 0!important; margin: 0!important; text-align: left;">
+         <p style="padding: 0!important; margin: 0!important; text-align: left;">
+         Plus, our authentication process now connects 
+         directly with most banks, providing a quicker 
+         and more familiar experience for our clients.</p>
+        </div>
+        </td>
+       </tr>
+       <tr>
+        <td class="header-margin-bottom" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;" width="100%">&nbsp;</td>
+       </tr>
+       <tr>
+        <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;">
+        <div style="padding: 0!important; margin: 0!important; text-align: left;">
+         <p style="padding: 0!important; margin: 0!important; text-align: left;">
+         And to leave you on a high note, we want to 
+         let you know we’ve
+         <a alias="slashed our intraday margin rates" conversion="false" data-linkto="https://" href="https://www.tradestation.com/promo/margin/"><span style="color: #0089cf;font-weight: 700; text-decoration: underline;" title="slashed our intraday margin rates">
+           slashed our intraday margin rates</span></a>, giving
+         you more power to leverage your portfolio to 
+         trade three popular U.S. equities index futures.
+         <span style="font-weight: 700;">New futures 
+         accounts can also enjoy 50% off futures brokerage 
+         fees forever by using the promo code FUTRAFZT!*</span></p>
+        </div>
+        </td>
+       </tr>
+       <tr>
+        <td class="header-margin-bottom" height="60" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 60px;" width="100%">&nbsp;</td>
+       </tr>
+      </table>
+      </td>
+     </tr>
+     <!-- MAIN TITLE: END -->
+     <!-- CTA BEGIN -->
+     <tr class="cta">
+      <td align="center">
+      <div style="margin: 0 auto;">
+       <!--[if mso]>
+       <table align="center" border="0" cellpadding="0" cellspacing="0" class="button-table-cont" style="border-collapse: collapse;">
+        <tr>
+         <td bgcolor="#0089cf" class="button-cont" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;" valign="middle">
+         <a class="button-generic" href="https://clientcenter.tradestation.com/support/Transfer_Funds_Cashiering.aspx" style="text-decoration: none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display: block; font-weight: 700;" target="_blank">
+         Log In</a></td>
+        </tr>
+       </table>
+       <![endif]--><!--[if !mso]>
+       <!-->
+       <div style="margin: 0 auto; mso-hide: all;">
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="button-table-cont" style="border-collapse: collapse;">
+         <tr>
+          <td bgcolor="#0089cf" class="button-cont" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;" valign="middle">
+          <a class="button-generic" href="https://clientcenter.tradestation.com/support/Transfer_Funds_Cashiering.aspx" style="text-decoration: none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display: block; font-weight: 700;" target="_blank">
+          Log In</a></td>
+         </tr>
+        </table>
+       </div>
+      </div>
+      <!--<![endif]--></td>
+     </tr>
+     <!-- CTA END -->
+     <tr>
+      <td class="mainSection-bottom-spacer" height="90" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;</td>
+     </tr>
+    </table>
+    </td>
+   </tr>
+   <!-- CONTENT BLOCK: END -->
+  </table>
+  <!--[if gte mso 9]></td>
+ </tr>
+</table>
+<![endif]-->
+
+
+
+
+
+<table>
+</table>
+<!--[endif]----><!--[endif]----></td></tr></table>

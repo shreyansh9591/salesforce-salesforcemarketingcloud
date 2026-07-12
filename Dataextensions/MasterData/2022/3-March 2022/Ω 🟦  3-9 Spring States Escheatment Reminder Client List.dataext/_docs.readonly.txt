@@ -1,0 +1,6 @@
+Dataextension name: 3-9 Spring States Escheatment Reminder Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

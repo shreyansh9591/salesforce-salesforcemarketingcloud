@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "660b96bc-7834-49fa-8d8a-acd6f9a350ac",
+  "name": "Market Insight - Entry Audience",
+  "key": "969c5444-3b25-4e34-8ab1-c48536b46f11",
+  "description": "",
+  "queryText": "SELECT Distinct PersonContactId,\nPersonEmail,\nPC_MarketInsights,\nFirstName,\nTS_Customer_Segment__pc,\nPersonMailingCountry,\nRun_Rate_Status__c\n\n\nFROM \n[Master_Client_DE] \nWHERE\nTS_Customer_Segment__pc = 'Brokerage'\nAND\nTS_Customer_Type__pc = 'Retail'\nAND\n(Run_Rate_Status__c = 'Active' OR Run_Rate_Status__c = 'MaxDelete')\nAND\nPersonMailingCountry = 'US'\nAND\n(PersonEmail NOT LIKE '%@tradestation.com%' OR PersonEmail NOT LIKE '%@youcantrade.com%')\nAND\nPC_MarketInsights = 'True'\n\n",
+  "targetName": "Market Insights - Entry AudienceStep1",
+  "targetKey": "816BD924-E1A2-42E4-B719-53BAA0F4517F",
+  "targetId": "2c7ff2ce-f29f-ec11-ba31-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2021-01-19T14:32:33.38",
+  "modifiedDate": "2022-06-12T14:02:08.11",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 28308,
+  "isFrozen": false
+}

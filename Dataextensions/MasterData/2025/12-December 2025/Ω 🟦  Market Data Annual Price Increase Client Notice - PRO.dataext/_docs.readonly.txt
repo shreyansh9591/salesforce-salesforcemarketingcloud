@@ -1,0 +1,5 @@
+Dataextension name: Market Data Annual Price Increase Client Notice - PRO
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

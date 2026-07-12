@@ -1,0 +1,46 @@
+Dataextension name: Decision and Exit Criteria - Brokerage Account
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| AccountID            | Text(100)       | false    | false    |                 |
+| ContactEmail         | EmailAddress    | false    | false    |                 |
+| Account_Fund_Date__c | Date            | false    | false    |                 |
+| ContactAccountID     | Text(100)       | false    | false    |                 |
+| Crypto_Account_Enabled__c | Boolean         | false    | false    |                 |
+| Country__c           | Text(255)       | false    | false    |                 |
+| Is_MiFID__c          | Boolean         | false    | false    |                 |
+| CountryRestrictions__c | Text(255)       | false    | false    |                 |
+| AllowCrypto__c       | Boolean         | false    | false    |                 |
+| FinServ__ApplicationDate__c | Date            | false    | false    |                 |
+| FinServ__OpenDate__c | Date            | false    | false    |                 |
+| FinServ__Status__c   | Text(255)       | false    | false    |                 |
+| FinServ__LastTransactionDate__c | Date            | false    | false    |                 |
+| FinServ__CurrentPostedBalance__c | Decimal(36,2)   | false    | false    |                 |
+| Account_Type__c      | Text(255)       | false    | false    |                 |
+| Asset_Class__c       | Text(255)       | false    | false    |                 |
+| Bill_Plan__c         | Text(255)       | false    | false    |                 |
+| Commission_Profile__c | Text(250)       | false    | false    |                 |
+| First_Trade_Date__c  | Date            | false    | false    |                 |
+| Linking_RepID_Type__c | Text(255)       | false    | false    |                 |
+| Rebate_Commissions__c | Decimal(36,2)   | false    | false    |                 |
+| Total_Quantity__c    | Decimal(34,4)   | false    | false    |                 |
+| Total_Trades__c      | Decimal(34,4)   | false    | false    |                 |
+| As_of_Date__c        | Date            | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Annual_Income__c     | Text(255)       | false    | false    |                 |
+| Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| Liquid_Net_Worth__c  | Text(255)       | false    | false    |                 |
+| Lead_Source__c       | Text(200)       | false    | false    |                 |
+| Net_Worth__c         | Text(255)       | false    | false    |                 |
+| Promo_Code__c        | Text(50)        | false    | false    |                 |
+| OtherSource__c       | Text(200)       | false    | false    |                 |
+| Sales_Representative__c | Text(255)       | false    | false    |                 |
+| Submitted_On__c      | Date            | false    | false    |                 |
+| Years_Trading_Futures__c | Text(255)       | false    | false    |                 |
+| Years_Trading_Options__c | Text(255)       | false    | false    |                 |
+| Years_Trading_Stocks__c | Text(255)       | false    | false    |                 |
+| FinServ__Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__Account_Type__c | Text(255)       | false    | false    |                 |
+| Id                   | Text(50)        | true     | true     |                 |
+| ContactID            | Text(100)       | false    | false    |                 |
+| Account_Number       | Text(50)        | false    | false    |                 |

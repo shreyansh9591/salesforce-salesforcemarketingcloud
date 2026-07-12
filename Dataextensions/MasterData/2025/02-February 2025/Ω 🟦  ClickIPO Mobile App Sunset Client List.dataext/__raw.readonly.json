@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "54EF91F8-5BBA-495B-B702-9AA535B35B24"
+  ],
+  "Name": [
+    "ClickIPO Mobile App Sunset Client List"
+  ]
+}

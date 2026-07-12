@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "3b5cff31-eb9c-4910-8f44-79eaaa978038",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:Status",
+    "FieldType": "Text",
+    "ObjectID": "ee95902e-b961-4e90-83eb-ed555d570679",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:Description",
+    "FieldType": "Text",
+    "ObjectID": "364a0fc6-443d-4c79-a464-53d5f1fb7a3a",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:ActivityDate",
+    "FieldType": "Date",
+    "ObjectID": "b05bdc3e-21cc-469c-8416-3d308bd7629c",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Task:What:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "3c133013-6ef1-424a-9fdf-bd725a0b0aa3",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Task:What:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "c9d8454f-1ce8-4ddd-8a12-afe2de2ee970",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

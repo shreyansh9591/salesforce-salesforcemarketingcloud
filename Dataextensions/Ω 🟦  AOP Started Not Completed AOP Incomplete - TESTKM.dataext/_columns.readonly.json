@@ -1,0 +1,123 @@
+[
+  {
+    "Name": "Application__c:Account__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "64293a36-fc20-4976-94da-cab09db49022",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Application__c:Account__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "3cd86c1a-5143-4384-9016-cdda3ff5fee9",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Application__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "62cfed05-c553-4b84-b149-cb4f8044672a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Application__c:Submitted_On__c",
+    "FieldType": "Date",
+    "ObjectID": "e6b32f21-2a3e-4ae5-b227-45bcf1c5bca5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Application__c:Promo_Code__c",
+    "FieldType": "Text",
+    "ObjectID": "23e8d8ba-b83c-4709-832d-152dfe9ecbfb",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Application__c:OtherSource__c",
+    "FieldType": "Text",
+    "ObjectID": "22cdbebe-a4d8-4165-ae2d-38ce2af99a58",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Application__c:Lead_Source__c",
+    "FieldType": "Text",
+    "ObjectID": "119d96d1-4ba9-422b-8cfc-d2521a57cb96",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Application__c:Asset_Class__c",
+    "FieldType": "Text",
+    "ObjectID": "8233e3b5-ca56-4e25-a8ef-d5ac02c9b4cd",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Application__c:Account__r:Relationship_Manager__pc",
+    "FieldType": "Text",
+    "ObjectID": "da0e2de3-ec20-4afd-a1a4-bc63b3776498",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Application__c:Account__r:Relationship_Manager__c",
+    "FieldType": "Text",
+    "ObjectID": "b1b68fc1-32cc-44e5-8f2f-0d7e0b9f15ce",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Application__c:Account__r:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "6ecd7e24-f141-48c9-b757-3bca0b7caabf",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  }
+]

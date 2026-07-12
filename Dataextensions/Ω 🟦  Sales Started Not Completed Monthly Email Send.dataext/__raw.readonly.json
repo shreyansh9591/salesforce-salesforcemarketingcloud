@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DC8EEDC5-2137-450D-84B5-235EBDD82D70"
+  ],
+  "Name": [
+    "Sales Started Not Completed Monthly Email Send"
+  ]
+}

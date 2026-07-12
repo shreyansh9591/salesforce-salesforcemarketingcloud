@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a2df2e49-44da-432c-a9ed-027b49dd223c",
+  "name": "Decision and Exit Criteria - Brokerage Account",
+  "key": "A2DF2E49-44DA-432C-A9ED-027B49DD223C",
+  "description": "Decision and Exit Criteria based on Brokerage account",
+  "queryText": "SELECT\n    c.id as ContactID,\n    c.Email as ContactEmail,\n    c.AccountId as ContactAccountID,\n    a.id as AccountID,\n    fs.Crypto_Account_Enabled__c as Crypto_Account_Enabled__c,\n    fs.Account_Fund_Date__c as Account_Fund_Date__c,\n    fs.FinServ__Household__c as FinServ__Household__c,\n    fs.FinServ__ApplicationDate__c,\n    fs.FinServ__OpenDate__c,\n    fs.FinServ__Status__c,\n    fs.FinServ__LastTransactionDate__c,\n    fs.FinServ__CurrentPostedBalance__c,\n    fs.Account_Type__c as FinServ__Account_Type__c,\n    fs.Asset_Class__c as FinServ__Asset_Class__c,\n    fs.Bill_Plan__c,\n    fs.Commission_Profile__c,\n    fs.Linking_RepID_Type__c,\n    fs.Rebate_Commissions__c,\n    fs.Total_Quantity__c,\n    fs.Total_Trades__c,\n    fs.As_of_Date__c,\n    r.Country__c,\n    r.Is_MiFID__c,\n    r.CountryRestrictions__c,\n    r.AllowCrypto__c,\n    ap.CreatedDate,\n    ap.Account_Type__c,\n    ap.Annual_Income__c,\n    ap.Asset_Class__c,\n    ap.Country_Of_Residence__c,\n    ap.Liquid_Net_Worth__c,\n    ap.Lead_Source__c,\n    ap.Net_Worth__c,\n    ap.Promo_Code__c,\n    ap.OtherSource__c,\n    ap.Sales_Representative__c,\n    ap.Submitted_On__c,\n    ap.Years_Trading_Futures__c,\n    ap.Years_Trading_Options__c,\n    ap.Years_Trading_Stocks__c,\n    fs.id,\n    fs.Name as Account_Number,\n    fa.first_trade_date as First_Trade_Date__c\nFROM \n    \n    \n    ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs\n    JOIN ENT.[Account_Salesforce_4] a ON a.[id] = fs.[FinServ__PrimaryOwner__c]\n    JOIN ENT.[Contact_Salesforce_4] c ON c.[AccountId] = a.[id]\n    LEFT JOIN ENT.[Application__c_Salesforce] ap ON ap.[Account__c] = a.[id]\n    LEFT JOIN ENT.[Region__c_Salesforce_1] r ON r.[id] = a.[Region_lookup__c]\n    LEFT JOIN ENT.[MarketingCloud_FinancialAccounts_Data] fa ON fa.account_number = fs.Name\n    \n    \n    \n    ",
+  "targetName": "Decision and Exit Criteria - Brokerage Account",
+  "targetKey": "D8F8FEAB-A1CB-49A0-A257-8669FBBFB9A2",
+  "targetId": "95a2a51b-48b3-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "Decision and Exit Criteria Data Extension Based on Brokerage Account",
+  "createdDate": "2025-10-28T05:55:07.807",
+  "modifiedDate": "2026-06-03T05:09:22.85",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 33595,
+  "isFrozen": false
+}

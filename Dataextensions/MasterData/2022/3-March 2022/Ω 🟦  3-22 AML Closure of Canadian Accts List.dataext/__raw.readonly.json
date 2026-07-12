@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D04980A9-B62F-4011-9A80-84F443D96E9C"
+  ],
+  "Name": [
+    "3-22 AML Closure of Canadian Accts List"
+  ]
+}

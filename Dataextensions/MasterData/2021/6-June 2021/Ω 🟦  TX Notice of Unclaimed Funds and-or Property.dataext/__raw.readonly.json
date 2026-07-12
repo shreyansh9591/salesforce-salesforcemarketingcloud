@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7E9DED47-1518-433E-85C2-CD7621B38AEC"
+  ],
+  "Name": [
+    "TX Notice of Unclaimed Funds and-or Property"
+  ]
+}

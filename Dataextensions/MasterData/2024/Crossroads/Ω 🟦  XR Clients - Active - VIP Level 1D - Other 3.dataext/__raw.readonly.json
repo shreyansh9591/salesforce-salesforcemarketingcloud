@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1379B76A-48DD-4B1B-ABD7-ADDDD8B9890D"
+  ],
+  "Name": [
+    "XR Clients - Active - VIP Level 1D - Other 3"
+  ]
+}

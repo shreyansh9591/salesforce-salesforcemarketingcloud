@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "682365F8-19AF-49F4-8B18-B9B5727BEFCE"
+  ],
+  "Name": [
+    "9-21 Final Notice to UK Customers of end of crypto service"
+  ]
+}

@@ -1,0 +1,17 @@
+Dataextension name: Task Test - 2021-02-11T153531503
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Contact__r:Id   | Text(18)        | true     | false    |                 |
+| Task:Contact__r:Email | EmailAddress    | false    | false    |                 |
+| Task:Contact__r:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Task:Contact__r:FirstName | Text(40)        | false    | false    |                 |
+| Task:Contact__r:Region_Id__c | Text(36)        | false    | false    |                 |
+| Task:Contact__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Task:Contact__r:AccountId | Text(18)        | false    | false    |                 |
+| Task:Contact__r:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| Task:Contact__r:MailingCountry | Text(80)        | false    | false    |                 |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:Status          | Text(40)        | false    | false    |                 |
+| Task:ActivityDate    | Date            | false    | false    |                 |
+| Task:Subject         | Text(255)       | false    | false    |                 |

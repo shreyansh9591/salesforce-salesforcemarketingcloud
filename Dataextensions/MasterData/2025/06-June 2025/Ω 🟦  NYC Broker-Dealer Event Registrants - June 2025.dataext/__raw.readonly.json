@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "267B3BD1-5F93-433D-8E66-4075388ED107"
+  ],
+  "Name": [
+    "NYC Broker-Dealer Event Registrants - June 2025"
+  ]
+}

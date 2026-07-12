@@ -1,0 +1,5 @@
+Dataextension name: 1-29 Escheatment Client List - CT
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |

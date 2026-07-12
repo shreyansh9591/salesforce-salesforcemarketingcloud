@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "0c0e0626-6139-4e63-a892-7f6be9cadd9b",
+  "name": "Acc with Related Records",
+  "key": "0C0E0626-6139-4E63-A892-7F6BE9CADD9B",
+  "description": "",
+  "queryText": "Select  A.DynamicsId__c as DynamicsId__c,\nA.Id as ID_Acc,\nA.StateCode__c as StateCode__c\n\nfrom ent.[Account_Salesforce_4] A\nJoin [Acc ID] B\nON A.DynamicsId__pc = B.DynamicsId__c\n",
+  "targetName": "Acc ID2",
+  "targetKey": "6B6667F8-8EA0-4978-BE11-90CCC419250D",
+  "targetId": "36fdfbd8-7289-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T08:15:52.187",
+  "modifiedDate": "2023-11-22T14:09:22.84",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

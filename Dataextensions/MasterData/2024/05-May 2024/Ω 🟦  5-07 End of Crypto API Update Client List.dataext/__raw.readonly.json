@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "776D5A6A-308B-4FDC-BA47-A3D88A3A1DAE"
+  ],
+  "Name": [
+    "5-07 End of Crypto API Update Client List"
+  ]
+}

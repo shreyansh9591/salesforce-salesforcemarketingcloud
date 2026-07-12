@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B5373909-4162-4484-9E92-1E195E58AEDB"
+  ],
+  "Name": [
+    "TSEU TESTING Sales Approved Not Funded V1 Copy - 2026-04-15T105615178"
+  ]
+}

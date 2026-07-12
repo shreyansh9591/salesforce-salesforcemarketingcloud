@@ -1,0 +1,22 @@
+Dataextension name: Futures Options Webinar Registrants
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| zoom_app__Webinar_Topic__c | Text(200)       | false    | false    |                 |
+| zoom_app__is_Attendeed__c | Boolean         | false    | false    |                 |
+| zoom_app__Start_Time__c | Date            | false    | false    |                 |
+| zoom_app__End_Time__c | Date            | false    | false    |                 |
+| zoom_app__Agenda__c  | Text(4000)      | false    | false    |                 |
+| zoom_app__Status__c  | Text(255)       | false    | false    |                 |
+| zoom_app__Webinar_Id__c | Text(50)        | false    | false    |                 |
+| Id                   | Text(50)        | false    | false    |                 |
+| zoom_app__Contact__c | Text(50)        | false    | false    |                 |
+| zoom_app__Lead__c    | Text(50)        | false    | false    |                 |
+| zoom_app__First_Name__c | Text(100)       | false    | false    |                 |
+| zoom_app__Last_Name__c | Text(100)       | false    | false    |                 |
+| zoom_app__Email__c   | EmailAddress    | false    | false    |                 |
+| zoom_app__State__c   | Text(50)        | false    | false    |                 |
+| zoom_app__Country__c | Text(50)        | false    | false    |                 |
+| FinServ__Id          | Text(50)        | false    | false    |                 |
+| zoom_app__Zoom_Webinar_Attendee__c | Text(50)        | false    | false    |                 |
+| Registrant ID        | Text(50)        | false    | false    |                 |

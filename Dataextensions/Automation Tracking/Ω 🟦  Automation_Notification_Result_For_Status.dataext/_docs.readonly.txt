@@ -1,0 +1,7 @@
+Dataextension name: Automation_Notification_Result_For_Status
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Key                  | Text(255)       | true     | true     |                 |
+| Name                 | Text(255)       | false    | false    |                 |
+| Status               | Text(50)        | false    | false    |                 |

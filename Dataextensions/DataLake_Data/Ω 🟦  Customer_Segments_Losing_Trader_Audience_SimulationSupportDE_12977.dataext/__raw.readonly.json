@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "Customer_Segments_Losing_Trader_Audience_SimulationSupportDE_12977"
+  ],
+  "Name": [
+    "Customer_Segments_Losing_Trader_Audience_SimulationSupportDE_12977"
+  ]
+}

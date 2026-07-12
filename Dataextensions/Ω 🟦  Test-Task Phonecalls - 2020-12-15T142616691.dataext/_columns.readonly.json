@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "95c4acab-a1f9-44c5-adbc-e3ef0e71a5f7",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:What:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "30fb8343-7e01-4143-8f29-fa6a63185684",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:What:Account:FinServ__Age__pc",
+    "FieldType": "Decimal",
+    "ObjectID": "207311af-9ba8-468e-afb3-a18a7972bfd8",
+    "MaxLength": "18",
+    "Scale": "1",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:What:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "6b1a5a84-57c1-42a4-b6ae-b1f2997898df",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  }
+]

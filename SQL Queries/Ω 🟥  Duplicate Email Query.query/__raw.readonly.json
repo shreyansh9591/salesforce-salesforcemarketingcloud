@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "b0987dc6-a12c-434f-bd01-d6509b8d64f6",
+  "name": "Duplicate Email Query",
+  "key": "0a934f91-813b-47c8-a571-6fc0c4efe4eb",
+  "description": "",
+  "queryText": "select EmailAddress from _Subscribers\r\ngroup by EmailAddress\r\nhaving count(EmailAddress) > 1",
+  "targetName": "Duplicate Emails",
+  "targetKey": "310CC575-89A1-403F-9832-B954ECACE0C1",
+  "targetId": "bf944a15-7f01-ed11-ba37-d4f5ef3de46d",
+  "targetDescription": "",
+  "createdDate": "2022-07-11T19:13:49.28",
+  "modifiedDate": "2022-07-12T05:40:38.563",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

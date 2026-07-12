@@ -1,0 +1,214 @@
+{
+  "id": 7253,
+  "customerKey": "319bfc3c-5a9b-47a9-b88f-7bdec7dea047",
+  "objectID": "c2f2ef54-fe23-45c1-a6c2-a832b341ebed",
+  "contentType": "application/vnd.etmc.email.Message; kind=paste",
+  "assetType": {
+    "id": 208,
+    "name": "htmlemail",
+    "displayName": "HTML Email"
+  },
+  "name": "Lev_SR_Test",
+  "description": "",
+  "owner": {
+    "id": 713264285,
+    "email": "sreeser@levdigital.com",
+    "name": "API User Prod",
+    "userId": "713264285"
+  },
+  "createdDate": "2020-07-21T10:30:55.387-06:00",
+  "createdBy": {
+    "id": 713264285,
+    "email": "sreeser@levdigital.com",
+    "name": "API User Prod",
+    "userId": "713264285"
+  },
+  "modifiedDate": "2020-07-21T10:31:14.8-06:00",
+  "modifiedBy": {
+    "id": 713264285,
+    "email": "sreeser@levdigital.com",
+    "name": "API User Prod",
+    "userId": "713264285"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/7253/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "views": {
+    "subjectline": {
+      "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+      "content": "Contact from SF TradeStation",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<table cellpadding=\"2\" cellspacing=\"0\" width=\"600\" ID=\"Table5\" Border=0><tr><td><font face=\"verdana\" size=\"1\" color=\"#444444\">This email was sent by: <b>%%Member_Busname%%</b><br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%<br><br></font></td></tr></table><a href=\"%%profile_center_url%%\" alias=\"Update Profile\">Update Profile</a><custom name=\"opencounter\" type=\"tracking\"/>",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "text": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": "html"
+          }
+        }
+      },
+      "generateFrom": "html",
+      "modelVersion": 2
+    },
+    "viewAsAWebPage": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subscriptioncenter": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardHTML": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardText": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "subjectline",
+    "preheader",
+    "html",
+    "text",
+    "viewAsAWebPage",
+    "subscriptioncenter",
+    "forwardHTML",
+    "forwardText"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "__AdditionalEmailAttribute1",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 1522,
+        "legacyKey": "319bfc3c-5a9b-47a9-b88f-7bdec7dea047",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 1522,
+    "legacyKey": "319bfc3c-5a9b-47a9-b88f-7bdec7dea047",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

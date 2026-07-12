@@ -1,0 +1,847 @@
+{
+  "id": 8042,
+  "customerKey": "ae030f73-475d-41ee-a36d-40c49c5f99a0",
+  "objectID": "b9792030-b14d-4d83-b5b9-04ac27c96970",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "COLIN TEST FORM",
+  "owner": {
+    "id": 713224536,
+    "email": "cwalsh@tradestation.com",
+    "name": "Colin Walsh",
+    "userId": "713224536"
+  },
+  "createdDate": "2020-07-28T12:25:26.927-06:00",
+  "createdBy": {
+    "id": 713224536,
+    "email": "cwalsh@tradestation.com",
+    "name": "Colin Walsh",
+    "userId": "713224536"
+  },
+  "modifiedDate": "2020-08-04T11:36:44.043-06:00",
+  "modifiedBy": {
+    "id": 713224536,
+    "email": "cwalsh@tradestation.com",
+    "name": "Colin Walsh",
+    "userId": "713224536"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/8042/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "meta": {
+    "globalStyles": {
+      "isLocked": false,
+      "body": {
+        "max-width": "1280px",
+        "color": "#000000",
+        "font-family": "Arial",
+        "font-size": "12px",
+        "margin": "0px auto"
+      },
+      "styling": {
+        "buttonstyling": {
+          "border": {
+            "allowUnlinking": true
+          }
+        }
+      },
+      "template": {
+        "background-color": "#FFFFFF",
+        "border": "none",
+        "box-sizing": "border-box",
+        "padding": "0px",
+        "width": "100%"
+      },
+      "buttons": {},
+      "h1": {},
+      "h2": {},
+      "h3": {},
+      "links": {}
+    },
+    "central": {
+      "scModel": null
+    }
+  },
+  "views": {
+    "html": {
+      "thumbnail": {},
+      "content": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\" />\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n\t<style class=\"main_style\">\n.layout-canvas-g { background-color: #FFFFFF; border: none; box-sizing: border-box; padding: 0px; width: 100%; }\n.layout-canvas-g > .header, .layout-canvas-g > .section, .layout-canvas-g > .footer { position: relative; overflow: hidden; width: 100%; overflow-wrap: break-word; }\n.layout-canvas-g > .section { margin: 10px 0px; }\n.layout-canvas-g > .section > .columns { box-sizing: border-box; overflow-wrap: break-word; }\nbody { color: #000000; font-family: Arial; font-size: 12px; margin: 0px auto; max-width: 1280px; }\n@media only screen and (max-width: 480px) {\n  .mobile-hidden { display: none !important; }\n  .responsive-td { width: 100% !important; display: block !important; padding: 0px !important; }\n}\n.layout-canvas-g > .section > .columns { width: 100%; }\n</style>\n\n</head>\n<body>\n<div class=\"layout layout-canvas-g\">\n\t<div class=\"section\">\n\t\t<div class=\"columns col1\">\n\t\t\t<div data-type=\"slot\" data-key=\"col1\"></div>\n\t\t</div>\n\t</div>\n</div>\n</body>\n</html>\n",
+      "meta": {},
+      "slots": {
+        "col1": {
+          "content": "<div data-type=\"block\" data-key=\"wt41cxd22nh\"></div><div data-type=\"block\" data-key=\"ladtjkj6o3q\"></div>",
+          "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+          "blocks": {
+            "wt41cxd22nh": {
+              "assetType": {
+                "id": 215,
+                "name": "smartcaptureblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" class=\"stylingblock-content-wrapper\" style=\"min-width: 100%; \"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">\n<form id=\"smartcapture-block-bicb5b1j18w\" class=\"smartcapture-content-wrapper fuelux\" novalidate=\"novalidate\">\n\t\n<style id=\"smartcapture-styles-bicb5b1j18w\">\n\t#smartcapture-block-bicb5b1j18w {\n\t\tbackground-color:transparent;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;text-align:left;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .smartcapture-controls {\n\t\tpadding-bottom: 10px;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .smartcapture-controls .sc-formfield-label,\n\t#smartcapture-block-bicb5b1j18w .smartcapture-controls .sc-formfield-label label,\n\t#smartcapture-block-bicb5b1j18w .smartcapture-controls .sc-formfield-input label {\n\t\tcolor:#000000;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:inherit;margin-bottom:3px;vertical-align:middle;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w input[type=\"radio\"],\n\t#smartcapture-block-bicb5b1j18w input[type=\"checkbox\"] {\n\t\tmargin: 0 0.4em 3px 0;\n\t\tvertical-align: middle;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w input[type=\"text\"],\n\t#smartcapture-block-bicb5b1j18w input[type=\"email\"],\n\t#smartcapture-block-bicb5b1j18w input[type=\"number\"] {\n\t\twidth:200px;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .sc-button {\n\t\tbackground-color:#009DDC;border-color:#009DDC;border-radius:3px;border-style:solid;-webkit-border-radius:3px;-moz-border-radius:3px;color:#FFFFFF;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:normal;padding:10px;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .smartcapture-submit-button-wrapper {\n\t\tpadding-bottom:10px;text-align:center;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .date-dropdown-select-boxes input {\n\t\tdisplay: none;\n\t}\n\n\t#smartcapture-block-bicb5b1j18w .date-dropdown-select-boxes .select {\n\t\tmax-height: 28em;\n\t\tmax-width: 6em;\n\t\toverflow: auto;\n\t}\n</style>\n\n\t<div data-type=\"slot\" data-key=\"d4ctubd0ynl\"></div>\n\t<div class=\"smartcapture-submit-button-wrapper\">\n\t\t<button type=\"submit\" class=\"sc-button\">Submit</button>\n\t</div>\n\t\n\t<input type=\"hidden\" name=\"CreatedBy\" value=\"<ctrl:eval>Platform.Function.AuthenticatedEmployeeID()</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"ModifiedBy\" value=\"<ctrl:eval>Platform.Function.AuthenticatedEmployeeID()</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"PageID\" value=\"<ctrl:eval>Platform.Variable.GetValue('@pageID')||0</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"TabID\" value=\"<ctrl:eval>Platform.Variable.GetValue('@tabID')||0</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"ContentID\" value=\"<ctrl:eval>Platform.Variable.GetValue('@contentID')||0</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"Source\" value=\"<ctrl:eval>Platform.Variable.GetValue('@sourceID')||0</ctrl:eval>\">\n\t<input type=\"hidden\" name=\"IsMobile\" value=\"\">\n\t\n\t\n<script id=\"smartcapture-script-bicb5b1j18w\">\n\tvar scFormLoaded = function () {\n\t\twindow.ScForm.init({\"gearID\":\"bicb5b1j18w\",\"smartCaptureFormID\":13,\"sourceKey\":\"2B8EBB1D-5983-45A1-AF74-848C9CA9266E\",\"source\":\"default\",\"triggeredSend\":\"\",\"confirmationMessage\":\"Thank you for your submission.\",\"buttonText\":\"Submit\",\"formStyling\":{\"background-color\":\"transparent\",\"margin-top\":\"0px\",\"margin-right\":\"0px\",\"margin-bottom\":\"0px\",\"margin-left\":\"0px\",\"padding-top\":\"0px\",\"padding-right\":\"0px\",\"padding-bottom\":\"0px\",\"padding-left\":\"0px\",\"text-align\":\"left\"},\"fieldStyling\":{\"width\":\"200px\"},\"buttonStyling\":{\"background-color\":\"#009DDC\",\"border-color\":\"#009DDC\",\"border-radius\":\"3px\",\"border-style\":\"solid\",\"-webkit-border-radius\":\"3px\",\"-moz-border-radius\":\"3px\",\"color\":\"#FFFFFF\",\"font-family\":\"Arial, Helvetica, sans-serif\",\"font-size\":\"16px\",\"line-height\":\"normal\",\"padding\":\"10px\"}});\n\t};\n\twindow.appDomain = window.appDomain || '<ctrl:eval>Platform.Variable.GetValue(\"@appDomain\")||\"\"</ctrl:eval>';\n\twindow.contentDetail = window.contentDetail || <ctrl:eval>Platform.Variable.GetValue('@contentDetail')||{}</ctrl:eval>;\n\tif (!window.ScForm || !window.ScForm.init) {\n\t\tvar head = document.getElementsByTagName('head')[0];\n\t\tvar id = 'smartcapture-formjs-script';\n\t\tvar script = document.getElementById(id);\n\t\tvar domain = window.appDomain;\n\t\tvar el;\n\t\tif (!script) {\n\t\t\tif (domain) {\n\t\t\t\tdomain = '//' + domain;\n\t\t\t}\n\t\t\tel = document.createElement('script');\n\t\t\tel.async = true;\n\t\t\tel.id = id;\n\t\t\tel.src = domain + '/CloudPages/lib/smartcapture-formjs.js';\n\t\t\tel.onload = scFormLoaded;\n\t\t\thead.appendChild(el);\n\t\t} else {\n\t\t\tif (script.addEventListener) {\n\t\t\t\tscript.addEventListener('load', scFormLoaded);\n\t\t\t} else if (script.attachEvent) {\n\t\t\t\tscript.attachEvent('onload', scFormLoaded);\n\t\t\t}\n\t\t}\n\t} else {\n\t\tscFormLoaded();\n\t}\n</script>\n\n</form>\n</td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"background-color: #f3f2f2; border-radius: 8px; margin: 20px auto; height: 58px; width: 58px;\"><img src=\"data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNS4zNSAyNi4xNCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiM3MDZlNmF9LmNscy0ye2ZpbGw6bm9uZTtzdHJva2U6IzcwNmU2YTtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MS41cHh9PC9zdHlsZT48L2RlZnM+PGNpcmNsZSBjbGFzcz0iY2xzLTEiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iMy4wOCIvPjxjaXJjbGUgY2xhc3M9ImNscy0yIiBjeD0iNi4wNyIgY3k9IjIwLjA3IiByPSI1LjMyIi8+PGNpcmNsZSBjbGFzcz0iY2xzLTIiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iNS4zMiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTE1Ljk5IDYuMzZ2MTQuNjFsMy41My0xLjMgMS43NCA0LjcyIDEuMjEtLjQ0IDEuMjEtLjQ1LTEuNzMtNC43MiAzLjQtMS4yNS05LjM2LTExLjE3eiIvPjwvc3ZnPg==\" style=\"display: block;  height: 24px; padding: 17px; width: 24px;\"></div></td></tr></table>",
+              "meta": {
+                "options": {
+                  "attributesSlotKey": "d4ctubd0ynl",
+                  "smartCaptureGearID": "bicb5b1j18w",
+                  "buttonText": "Submit",
+                  "buttonStyling": {
+                    "background-color": "#009DDC",
+                    "border-color": "#009DDC",
+                    "border-radius": "3px",
+                    "border-style": "solid",
+                    "-webkit-border-radius": "3px",
+                    "-moz-border-radius": "3px",
+                    "color": "#FFFFFF",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16px",
+                    "line-height": "normal",
+                    "padding": "10px"
+                  },
+                  "buttonWrapperStyling": {
+                    "padding-bottom": "10px",
+                    "text-align": "center"
+                  },
+                  "confirmationMessage": "Thank you for your submission.",
+                  "fieldFontStyling": {
+                    "color": "#000000",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16px",
+                    "line-height": "inherit",
+                    "margin-bottom": "3px",
+                    "vertical-align": "middle"
+                  },
+                  "fieldStyling": {
+                    "width": "200px"
+                  },
+                  "formStyling": {
+                    "background-color": "transparent",
+                    "margin-top": "0px",
+                    "margin-right": "0px",
+                    "margin-bottom": "0px",
+                    "margin-left": "0px",
+                    "padding-top": "0px",
+                    "padding-right": "0px",
+                    "padding-bottom": "0px",
+                    "padding-left": "0px",
+                    "text-align": "left"
+                  },
+                  "name": "COLIN TEST LEAD FORM",
+                  "useInJourney": true,
+                  "customObjectFields": [
+                    {
+                      "name": "FirstName",
+                      "id": "89cafa4f-926e-4971-95ac-088d7590e77d",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 100,
+                      "description": "",
+                      "ordinal": 4,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "89cafa4f-926e-4971-95ac-088d7590e77d",
+                      "label": "FirstName",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "4sfzluffgfj"
+                    },
+                    {
+                      "name": "LastName",
+                      "id": "76a63165-598c-4673-bffa-38816e9145a8",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 100,
+                      "description": "",
+                      "ordinal": 3,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "76a63165-598c-4673-bffa-38816e9145a8",
+                      "label": "LastName",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "smg19cuv2on"
+                    },
+                    {
+                      "name": "EmailAddress",
+                      "id": "860b71e9-4c7e-4bcc-9302-30d0040de384",
+                      "type": "EmailAddress",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 254,
+                      "description": "",
+                      "ordinal": 1,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "860b71e9-4c7e-4bcc-9302-30d0040de384",
+                      "label": "EmailAddress",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "e60znf9utgr"
+                    },
+                    {
+                      "name": "Phone",
+                      "id": "b0b00040-e0ef-47a2-affe-3c5e3a6eb39b",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 15,
+                      "description": "",
+                      "ordinal": 10,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "b0b00040-e0ef-47a2-affe-3c5e3a6eb39b",
+                      "label": "Phone",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "ieo5on4dh6"
+                    },
+                    {
+                      "name": "Country",
+                      "id": "94c168b4-e895-4b7a-aa40-a58149177001",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 200,
+                      "description": "",
+                      "ordinal": 15,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "94c168b4-e895-4b7a-aa40-a58149177001",
+                      "label": "Country",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "ip4mxtcwji"
+                    },
+                    {
+                      "name": "State",
+                      "id": "e9a71a0c-3ee7-4068-8a37-86e389c99984",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 200,
+                      "description": "",
+                      "ordinal": 7,
+                      "isNullable": true,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "e9a71a0c-3ee7-4068-8a37-86e389c99984",
+                      "label": "State",
+                      "isRequired": false,
+                      "isFormRequired": false,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "w1o46e70u3"
+                    }
+                  ],
+                  "dataTarget": "default",
+                  "listid": "ecdaa888-20b0-ea11-a307-48df371f1771",
+                  "listName": "CloudPages_DataExtension",
+                  "listKey": "2B8EBB1D-5983-45A1-AF74-848C9CA9266E",
+                  "noAddingFields": false,
+                  "smartCaptureFormID": 13,
+                  "isInJourney": false
+                },
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "slots": {
+                "d4ctubd0ynl": {
+                  "content": "<div data-type=\"block\" data-key=\"4sfzluffgfj\"></div><div data-type=\"block\" data-key=\"smg19cuv2on\"></div><div data-type=\"block\" data-key=\"e60znf9utgr\"></div><div data-type=\"block\" data-key=\"ieo5on4dh6\"></div><div data-type=\"block\" data-key=\"ip4mxtcwji\"></div><div data-type=\"block\" data-key=\"w1o46e70u3\"></div>",
+                  "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+                  "blocks": {
+                    "4sfzluffgfj": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"FirstName\">First Name *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"FirstName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"FirstName\">FirstName</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"FirstName\" data-field-type=\"Text\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "FirstName",
+                          "id": "89cafa4f-926e-4971-95ac-088d7590e77d",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 100,
+                          "description": "",
+                          "ordinal": 4,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "89cafa4f-926e-4971-95ac-088d7590e77d",
+                          "label": "First Name",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": true,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "smg19cuv2on": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"LastName\">Last Name *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"LastName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"LastName\">LastName</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"LastName\" data-field-type=\"Text\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "LastName",
+                          "id": "76a63165-598c-4673-bffa-38816e9145a8",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 100,
+                          "description": "",
+                          "ordinal": 3,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "76a63165-598c-4673-bffa-38816e9145a8",
+                          "label": "Last Name",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": true,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "e60znf9utgr": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"EmailAddress\">Email Address *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"email\" name=\"EmailAddress\" data-field-type=\"EmailAddress\" data-validation=\"email\" required=\"required\" data-validation-message=\"Please enter an email address.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"EmailAddress\">EmailAddress</label></div>\n<div class=\"sc-formfield-input\"><input type=\"email\" name=\"EmailAddress\" data-field-type=\"EmailAddress\" data-validation=\"email\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "EmailAddress",
+                          "id": "860b71e9-4c7e-4bcc-9302-30d0040de384",
+                          "type": "EmailAddress",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 254,
+                          "description": "",
+                          "ordinal": 1,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "860b71e9-4c7e-4bcc-9302-30d0040de384",
+                          "label": "Email Address",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please enter an email address.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "CONFIRM_BASIC"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": true,
+                          "validateAs": {
+                            "name": "Email",
+                            "inputType": "email",
+                            "pattern": "^[a-zA-Z0-9.!#$%&’*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\\.[a-zA-Z0-9-]+)*$",
+                            "message": "Please enter an email address."
+                          }
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "ieo5on4dh6": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Phone\">Phone *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Phone\" data-field-type=\"Text\" data-validation=\"number\" required=\"required\" data-validation-message=\"Please enter a number.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Phone\">Phone</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Phone\" data-field-type=\"Text\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "Phone",
+                          "id": "b0b00040-e0ef-47a2-affe-3c5e3a6eb39b",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 15,
+                          "description": "",
+                          "ordinal": 10,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "b0b00040-e0ef-47a2-affe-3c5e3a6eb39b",
+                          "label": "Phone",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please enter a number.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": true,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": {
+                            "name": "Number",
+                            "inputType": "number",
+                            "pattern": "^[-+]?[0-9]*\\.?[0-9]+$",
+                            "message": "Please enter a number.",
+                            "minVal": null,
+                            "maxVal": null
+                          }
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "ip4mxtcwji": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Country\">Country *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Country\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Country\">Country</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Country\" data-field-type=\"Text\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "Country",
+                          "id": "94c168b4-e895-4b7a-aa40-a58149177001",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 200,
+                          "description": "",
+                          "ordinal": 15,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "94c168b4-e895-4b7a-aa40-a58149177001",
+                          "label": "Country",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": true,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "w1o46e70u3": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"State\">State</label></div>\n<div class=\"sc-formfield-input\">\n\t<select name=\"State\" data-field-type=\"Text\">\n\t\t<option value=\"\" selected=\"selected\"></option>\n\n\t\t<option value=\"Florida\">Florida</option>\n\n\t\t<option value=\"Alabama\">Alabama</option>\n\n\t\t<option value=\"\"></option>\n\n\t\t<option value=\"\"></option>\n\n\t\t<option value=\"\"></option>\n\n\t\t<option value=\"\"></option>\n\n\t</select>\n</div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"State\">State</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"State\" data-field-type=\"Text\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "State",
+                          "id": "e9a71a0c-3ee7-4068-8a37-86e389c99984",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 200,
+                          "description": "",
+                          "ordinal": 7,
+                          "isNullable": true,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "e9a71a0c-3ee7-4068-8a37-86e389c99984",
+                          "label": "State",
+                          "isRequired": false,
+                          "isFormRequired": false,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "DROPDOWN",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": false,
+                          "options": [
+                            {
+                              "optionValue": "Florida"
+                            },
+                            {
+                              "optionValue": "Alabama"
+                            },
+                            {
+                              "optionValue": ""
+                            },
+                            {
+                              "optionValue": ""
+                            },
+                            {
+                              "optionValue": ""
+                            },
+                            {
+                              "optionValue": ""
+                            }
+                          ],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    }
+                  },
+                  "modelVersion": 2
+                }
+              },
+              "modelVersion": 2
+            },
+            "ladtjkj6o3q": {
+              "assetType": {
+                "id": 215,
+                "name": "smartcaptureblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" class=\"stylingblock-content-wrapper\" style=\"min-width: 100%; \"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">\n<form id=\"smartcapture-block-eiocly0n0db\" class=\"smartcapture-content-wrapper fuelux\" novalidate=\"novalidate\">\n\t\n<style id=\"smartcapture-styles-eiocly0n0db\">\n\t#smartcapture-block-eiocly0n0db {\n\t\tbackground-color:transparent;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;text-align:left;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .smartcapture-controls {\n\t\tpadding-bottom: 10px;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .smartcapture-controls .sc-formfield-label,\n\t#smartcapture-block-eiocly0n0db .smartcapture-controls .sc-formfield-label label,\n\t#smartcapture-block-eiocly0n0db .smartcapture-controls .sc-formfield-input label {\n\t\tcolor:#000000;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:inherit;margin-bottom:3px;vertical-align:middle;\n\t}\n\n\t#smartcapture-block-eiocly0n0db input[type=\"radio\"],\n\t#smartcapture-block-eiocly0n0db input[type=\"checkbox\"] {\n\t\tmargin: 0 0.4em 3px 0;\n\t\tvertical-align: middle;\n\t}\n\n\t#smartcapture-block-eiocly0n0db input[type=\"text\"],\n\t#smartcapture-block-eiocly0n0db input[type=\"email\"],\n\t#smartcapture-block-eiocly0n0db input[type=\"number\"] {\n\t\twidth:200px;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .sc-button {\n\t\tbackground-color:#009DDC;border-color:#009DDC;border-radius:3px;border-style:solid;-webkit-border-radius:3px;-moz-border-radius:3px;color:#FFFFFF;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:normal;padding:10px;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .smartcapture-submit-button-wrapper {\n\t\tpadding-bottom:10px;text-align:center;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .date-dropdown-select-boxes input {\n\t\tdisplay: none;\n\t}\n\n\t#smartcapture-block-eiocly0n0db .date-dropdown-select-boxes .select {\n\t\tmax-height: 28em;\n\t\tmax-width: 6em;\n\t\toverflow: auto;\n\t}\n</style>\n\n\t<div data-type=\"slot\" data-key=\"mmv5l5gr23\"></div>\n\t<div class=\"smartcapture-submit-button-wrapper\">\n\t\t<button type=\"submit\" class=\"sc-button\">Submit</button>\n\t</div>\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n<script id=\"smartcapture-script-eiocly0n0db\">\n\tvar scFormLoaded = function () {\n\t\twindow.ScForm.init({\"gearID\":\"eiocly0n0db\",\"smartCaptureFormID\":0,\"sourceKey\":0,\"source\":\"list\",\"triggeredSend\":\"\",\"confirmationMessage\":\"Thank you for your submission.\",\"buttonText\":\"Submit\",\"formStyling\":{\"background-color\":\"transparent\",\"margin-top\":\"0px\",\"margin-right\":\"0px\",\"margin-bottom\":\"0px\",\"margin-left\":\"0px\",\"padding-top\":\"0px\",\"padding-right\":\"0px\",\"padding-bottom\":\"0px\",\"padding-left\":\"0px\",\"text-align\":\"left\"},\"fieldStyling\":{\"width\":\"200px\"},\"buttonStyling\":{\"background-color\":\"#009DDC\",\"border-color\":\"#009DDC\",\"border-radius\":\"3px\",\"border-style\":\"solid\",\"-webkit-border-radius\":\"3px\",\"-moz-border-radius\":\"3px\",\"color\":\"#FFFFFF\",\"font-family\":\"Arial, Helvetica, sans-serif\",\"font-size\":\"16px\",\"line-height\":\"normal\",\"padding\":\"10px\"}});\n\t};\n\twindow.appDomain = window.appDomain || '<ctrl:eval>Platform.Variable.GetValue(\"@appDomain\")||\"\"</ctrl:eval>';\n\twindow.contentDetail = window.contentDetail || <ctrl:eval>Platform.Variable.GetValue('@contentDetail')||{}</ctrl:eval>;\n\tif (!window.ScForm || !window.ScForm.init) {\n\t\tvar head = document.getElementsByTagName('head')[0];\n\t\tvar id = 'smartcapture-formjs-script';\n\t\tvar script = document.getElementById(id);\n\t\tvar domain = window.appDomain;\n\t\tvar el;\n\t\tif (!script) {\n\t\t\tif (domain) {\n\t\t\t\tdomain = '//' + domain;\n\t\t\t}\n\t\t\tel = document.createElement('script');\n\t\t\tel.async = true;\n\t\t\tel.id = id;\n\t\t\tel.src = domain + '/CloudPages/lib/smartcapture-formjs.js';\n\t\t\tel.onload = scFormLoaded;\n\t\t\thead.appendChild(el);\n\t\t} else {\n\t\t\tif (script.addEventListener) {\n\t\t\t\tscript.addEventListener('load', scFormLoaded);\n\t\t\t} else if (script.attachEvent) {\n\t\t\t\tscript.attachEvent('onload', scFormLoaded);\n\t\t\t}\n\t\t}\n\t} else {\n\t\tscFormLoaded();\n\t}\n</script>\n\n</form>\n</td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"background-color: #f3f2f2; border-radius: 8px; margin: 20px auto; height: 58px; width: 58px;\"><img src=\"data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNS4zNSAyNi4xNCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiM3MDZlNmF9LmNscy0ye2ZpbGw6bm9uZTtzdHJva2U6IzcwNmU2YTtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MS41cHh9PC9zdHlsZT48L2RlZnM+PGNpcmNsZSBjbGFzcz0iY2xzLTEiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iMy4wOCIvPjxjaXJjbGUgY2xhc3M9ImNscy0yIiBjeD0iNi4wNyIgY3k9IjIwLjA3IiByPSI1LjMyIi8+PGNpcmNsZSBjbGFzcz0iY2xzLTIiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iNS4zMiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTE1Ljk5IDYuMzZ2MTQuNjFsMy41My0xLjMgMS43NCA0LjcyIDEuMjEtLjQ0IDEuMjEtLjQ1LTEuNzMtNC43MiAzLjQtMS4yNS05LjM2LTExLjE3eiIvPjwvc3ZnPg==\" style=\"display: block;  height: 24px; padding: 17px; width: 24px;\"></div></td></tr></table>",
+              "meta": {
+                "options": {
+                  "attributesSlotKey": "mmv5l5gr23",
+                  "smartCaptureGearID": "eiocly0n0db",
+                  "buttonText": "Submit",
+                  "buttonStyling": {
+                    "background-color": "#009DDC",
+                    "border-color": "#009DDC",
+                    "border-radius": "3px",
+                    "border-style": "solid",
+                    "-webkit-border-radius": "3px",
+                    "-moz-border-radius": "3px",
+                    "color": "#FFFFFF",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16px",
+                    "line-height": "normal",
+                    "padding": "10px"
+                  },
+                  "buttonWrapperStyling": {
+                    "padding-bottom": "10px",
+                    "text-align": "center"
+                  },
+                  "confirmationMessage": "Thank you for your submission.",
+                  "fieldFontStyling": {
+                    "color": "#000000",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16px",
+                    "line-height": "inherit",
+                    "margin-bottom": "3px",
+                    "vertical-align": "middle"
+                  },
+                  "fieldStyling": {
+                    "width": "200px"
+                  },
+                  "formStyling": {
+                    "background-color": "transparent",
+                    "margin-top": "0px",
+                    "margin-right": "0px",
+                    "margin-bottom": "0px",
+                    "margin-left": "0px",
+                    "padding-top": "0px",
+                    "padding-right": "0px",
+                    "padding-bottom": "0px",
+                    "padding-left": "0px",
+                    "text-align": "left"
+                  },
+                  "name": "",
+                  "useInJourney": false,
+                  "customObjectFields": [],
+                  "dataTarget": "list"
+                },
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "slots": {
+                "mmv5l5gr23": {
+                  "content": "",
+                  "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+                  "modelVersion": 2
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "html"
+  ],
+  "modelVersion": 2
+}

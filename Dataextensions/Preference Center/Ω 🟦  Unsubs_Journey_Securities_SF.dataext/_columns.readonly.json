@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "subscriber_key",
+    "FieldType": "Text",
+    "ObjectID": "9d36381f-e97d-46ce-98b9-7a2b646ed0e8",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "pref_unsubscribe",
+    "FieldType": "Boolean",
+    "ObjectID": "a4b5c76e-f247-4969-a34d-63cd3c9a86d6",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 1
+  },
+  {
+    "Name": "IdeasAndEducation",
+    "FieldType": "Boolean",
+    "ObjectID": "af9aa3f2-c538-4a5d-9372-695fbbdb9fd3",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 2
+  },
+  {
+    "Name": "OffersAndAnnouncements",
+    "FieldType": "Boolean",
+    "ObjectID": "c3124ce1-e815-4680-9153-996c5094f347",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 3
+  },
+  {
+    "Name": "NewsAndAffiliates",
+    "FieldType": "Boolean",
+    "ObjectID": "3bb426a7-10ec-4c65-ad65-e70bd05ff159",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Events",
+    "FieldType": "Boolean",
+    "ObjectID": "9d2eb8dd-2aa0-40bd-a739-ede1c8c666c7",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 5
+  },
+  {
+    "Name": "marketinsights",
+    "FieldType": "Boolean",
+    "ObjectID": "16a0ff66-0a16-4deb-aba0-94e181928e8b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 6
+  },
+  {
+    "Name": "newsletter",
+    "FieldType": "Boolean",
+    "ObjectID": "3cf1ad16-f9d8-42b7-ad79-273ae76995b9",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 7
+  }
+]

@@ -1,0 +1,5 @@
+Dataextension name: 6-02 Linking Letter Client Notice
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

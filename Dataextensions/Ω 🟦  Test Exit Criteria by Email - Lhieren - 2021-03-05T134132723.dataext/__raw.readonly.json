@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A8CC4D24-18B4-46CE-BEFA-008EEB573E60"
+  ],
+  "Name": [
+    "Test Exit Criteria by Email - Lhieren - 2021-03-05T134132723"
+  ]
+}

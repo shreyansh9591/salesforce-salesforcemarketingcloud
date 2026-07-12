@@ -1,0 +1,162 @@
+{
+  "id": 163130,
+  "customerKey": "ac86970e-744e-4b98-a4f8-cf92c6d68990",
+  "objectID": "3b3c50cb-27fb-4f20-a373-af9ae5dd7743",
+  "contentType": "application/vnd.etmc.email.Message; kind=textOnly",
+  "assetType": {
+    "id": 209,
+    "name": "textonlyemail",
+    "displayName": "Text Only Email"
+  },
+  "name": "Test5",
+  "description": "Test",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2024-02-12T19:54:09.357-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2024-02-12T19:54:45.33-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/163130/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "views": {
+    "subjectline": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "text": {
+      "content": "Test",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subscriptioncenter": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardText": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "subjectline",
+    "text",
+    "subscriptioncenter",
+    "forwardText"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 50960,
+        "legacyKey": "ac86970e-744e-4b98-a4f8-cf92c6d68990",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 50960,
+    "legacyKey": "ac86970e-744e-4b98-a4f8-cf92c6d68990",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

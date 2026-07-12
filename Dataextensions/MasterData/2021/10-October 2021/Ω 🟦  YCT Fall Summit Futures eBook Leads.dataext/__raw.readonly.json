@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "61959707-0669-4F08-B40A-E40B8D27D1F6"
+  ],
+  "Name": [
+    "YCT Fall Summit Futures eBook Leads"
+  ]
+}

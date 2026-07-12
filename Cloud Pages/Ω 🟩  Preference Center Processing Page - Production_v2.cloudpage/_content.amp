@@ -1,0 +1,229 @@
+%%[ /*Processing Page */
+/* configurable settings */
+set @debug = false
+set @mainPrefPageId = "771"
+set @enableMobile = false
+/* mobile only settings */
+set @clientId = ""
+set @clientSecret = ""
+set @shortCode = ""
+set @joinKeyword = "JOIN"
+set @stopKeyword = "STOP"
+/* end mobile settings */
+
+/* end settings */
+
+
+set @error = false
+
+/* gather the input details */
+if not empty(queryParameter("isExternal")) and queryParameter("isExternal") == true then
+  set @isExternal = true
+  set @subKey = queryParameter("subscriber")
+  set @email = queryParameter("email")
+else
+  set @isExternal = false
+  set @subKey = _subscriberkey
+  set @jobid = jobid
+  set @listid = listid
+  set @batchid = _JobSubscriberBatchID
+  set @email = emailaddr
+endif
+
+if empty(@subkey) then
+  Redirect(CloudPagesURL(@mainPrefPageId,"error","Invalid subscriber information."))
+endif
+
+/* get the list of pref center options */
+set @options = LookupOrderedRows("Pref_Center_Options", 0, "order ASC", "active","true")
+
+/* determine if they were already unsubscribed */
+set @was_unsubscribed = false
+
+set @rr = CreateObject("RetrieveRequest")
+SetObjectProperty(@rr,"ObjectType","Subscriber")
+AddObjectArrayItem(@rr,"Properties","EmailAddress")
+AddObjectArrayItem(@rr,"Properties","Status")
+set @sfp = CreateObject("SimpleFilterPart")
+SetObjectProperty(@sfp,"Property","SubscriberKey")
+SetObjectProperty(@sfp,"SimpleOperator","equals")
+AddObjectArrayItem(@sfp,"Value",@subkey)
+SetObjectProperty(@rr,"Filter",@sfp)
+set @sub = InvokeRetrieve(@rr)
+
+if rowcount(@sub) > 0 then
+  set @subrow = row(@sub, 1)
+  if lowercase(field(@subrow, "Status")) == "unsubscribed" then
+    set @was_unsubscribed = true
+  endif
+endif
+
+for @option_idx = 1 to rowcount(@options) do
+  set @cur_option = row(@options, @option_idx)
+  set @cur_value = requestparameter(field(@cur_option, "field_name"))
+  if not empty(@cur_value) then
+    set @cur_value = true
+  else
+    set @cur_value = false
+  endif
+
+  set @response = UpsertDATA("Pref_Center_Selections",1, "subscriber_key", @subKey,field(@cur_option, "field_name"),@cur_value)
+
+  if (@response != 1) then
+    set @error = true
+  endif
+
+  if field(@cur_option, "is_option_unsubscribe") then
+    if @cur_value == true and @was_unsubscribed == false then
+
+      set @lue = CreateObject("ExecuteRequest")
+      SetObjectProperty(@lue,"Name","LogUnsubEvent")
+
+      set @lue_prop = CreateObject("APIProperty")
+      SetObjectProperty(@lue_prop, "Name", "SubscriberKey")
+      SetObjectProperty(@lue_prop, "Value", @subKey)
+      AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+
+      if @isExternal == false then
+        set @lue_prop = CreateObject("APIProperty")
+        SetObjectProperty(@lue_prop, "Name", "JobID")
+        SetObjectProperty(@lue_prop, "Value", @jobid)
+        AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+
+        set @lue_prop = CreateObject("APIProperty")
+        SetObjectProperty(@lue_prop, "Name", "ListID")
+        SetObjectProperty(@lue_prop, "Value", @listid)
+        AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+
+        set @lue_prop = CreateObject("APIProperty")
+        SetObjectProperty(@lue_prop, "Name", "BatchID")
+        SetObjectProperty(@lue_prop, "Value", @batchid)
+        AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+      endif
+
+      set @lue_prop = CreateObject("APIProperty")
+      SetObjectProperty(@lue_prop, "Name", "EmailAddress")
+      SetObjectProperty(@lue_prop, "Value", @email)
+      AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+
+      SET @lue_prop = CreateObject("APIProperty")
+      SetObjectProperty(@lue_prop, "Name", "Reason")
+      SetObjectProperty(@lue_prop, "Value", "Profile Center Unsubscribe")
+      AddObjectArrayItem(@lue, "Parameters", @lue_prop)
+
+      set @lue_statusCode = InvokeExecute(@lue, @overallStatus, @requestId)
+
+      if @overallStatus != "OK" then
+        SET @error = true
+      endif
+
+    elseif @cur_value == false and @was_unsubscribed == true then
+    /* subscriber was previously unsubscribed but now need to make active */
+
+      set @lue = CreateObject("Subscriber")
+      SetObjectProperty(@lue,"EmailAddress",@email)
+      SetObjectProperty(@lue,"SubscriberKey",@subKey)
+      SetObjectProperty(@lue,"Status","Active")
+
+      set @lue_statusCode = InvokeUpdate(@lue, @Message, @ErrorCode)
+    
+      if @lue_statusCode != "OK" then
+        set @error = true
+      endif
+    endif
+  endif
+
+next @option_idx
+
+if @enableMobile == true then
+  if requestParameter("pref_mobile") == "on" then
+    set @phoneNumber = requestParameter("phone_number")
+    set @phoneNumber = replacelist(@phoneNumber, "", "-", " ", "(", ")", "+")
+    if substring(@phonenumber,1,1) != "1" then
+      set @phoneNumber = concat("1", @phoneNumber)
+    endif
+    VAR @response, @queueResponse
+    SET @authValues = concat('{"clientId":"', @clientId, '","clientSecret":"',@clientSecret,'"}')
+    SET @authUrl = 'https://auth.exacttargetapis.com/v1/requestToken'
+    SET @returnCode = HTTPPOST(@authUrl,"application/json",@authValues,@response)
+  
+    IF @returnCode ==  200 THEN
+      SET @regex = '^{"accessToken":"(.*)",.*$'
+      SET @accessToken = REGEXMATCH(@response,@regex,1)
+      SET @queueMoData = CONCAT('{"subscribers":[{"subscriberkey":"', @subKey,'", "mobilenumber":"',@phoneNumber, '"}],"shortCode":"',@shortCode,'","messageText":"',@joinKeyword,'"}')
+      SET @queueMoUrl = CONCAT("https://www.exacttargetapis.com/sms/v1/queueMO/?access_token=",@accessToken)
+      SET @returnCode2 = HTTPPOST(@queueMoUrl,"application/json",@queueMoData,@queueResponse)
+      IF @returnCode2 !=  200 THEN
+        set @error = true
+      endif
+    endif
+
+    UpsertDATA("Pref_Center_Selections",1, "subscriber_key", @subKey, "pref_mobile", 1, "phone_number", @phoneNumber)
+
+  elseif requestParameter("pref_mobile_unsub") == "on" then
+    VAR @response, @queueResponse
+    SET @authValues = concat('{"clientId":"', @clientId, '","clientSecret":"',@clientSecret,'"}')
+    SET @authUrl = 'https://auth.exacttargetapis.com/v1/requestToken'
+    SET @returnCode = HTTPPOST(@authUrl,"application/json",@authValues,@response)
+  
+    IF @returnCode ==  200 THEN
+      SET @regex = '^{"accessToken":"(.*)",.*$'
+      SET @accessToken = REGEXMATCH(@response,@regex,1)
+      SET @queueMoData = CONCAT('{"subscribers":[{"subscriberkey":"', @subKey,'"}], "shortCode":"',@shortCode,'","messageText":"',@stopKeyword,'"}')
+   /*SET @queueMoData = CONCAT('{"subscribers":[{"subscriberkey":"', @subKey,'", "mobilenumber":"','13174099239', '"}],"shortCode":"',@shortCode,'","messageText":"',@stopKeyword,'"}') */
+      SET @queueMoUrl = CONCAT("https://www.exacttargetapis.com/sms/v1/queueMO/?access_token=",@accessToken)
+      /*SET @returnCode2 = HTTPPOST(@queueMoUrl,"application/json",@queueMoData,@queueResponse)
+      IF @returnCode2 !=  200 THEN
+        set @error = true
+      endif*/
+    endif
+    UpsertDATA("Pref_Center_Selections",1, "subscriber_key", @subKey, "pref_mobile", 0)
+  endif
+endif
+
+if @debug == false then
+  if @error == true then
+    if @isExternal == true then
+      Redirect(CloudPagesURL(@mainPrefPageId,"error","There was an error processing your request.",'subscriber',@subKey))
+    else
+      Redirect(CloudPagesURL(@mainPrefPageId,"error","There was an error processing your request."))
+    endif
+  else
+    if @isExternal == true then
+      Redirect(CloudPagesURL(@mainPrefPageId,"msg","Your preferences have been updated.",'subscriber',@subKey))
+    else
+      Redirect(CloudPagesURL(@mainPrefPageId,"msg","Your preferences have been updated."))
+    endif
+  endif
+endif
+
+
+/* updating SF Contact Object if someone unsubscribes */
+set @unsubstatus = Lookup('pref_center_selections','pref_unsubscribe','subscriber_key',@subkey)
+if @unsubstatus == true then
+    set @updateSFrecord = UpdateSingleSalesforceObject('Contact',@subkey,'Securities_and_International_Opt_Out__c',1)    
+ENDIF
+
+if @debug == true then
+]%%
+
+pref_mobile: %%=requestParameter("pref_mobile")=%%<br>
+pref_mobile_unsub: %%=requestParameter("pref_mobile_unsub")=%%<br>
+Auth Status: %%=v(@returnCode)=%%<br>
+Auth Response: %%=v(@response)=%%<br>
+QueueMO URL: %%=v(@queueMoURL)=%%<br>
+QueueMO Data: %%=v(@queueMoData)=%%<br>
+QueueMO Response: %%=v(@queueResponse)=%%<br>
+QueueMO Status: %%=v(@returnCode2)=%%<br>
+
+
+%%[ endif ]%%
+
+<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+"/_t?eventType=CLOUDPAGESVISIT";o.width=0;o.height=0;o.style.display="none";s.appendChild(o);})(document,window.location,"body","img");</script>
+	<script src="https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js"></script>
+	<script>
+		if (_etmc && typeof _etmc.push === 'function') {
+			_etmc.push(['setOrgId', '514006600']);
+			_etmc.push(['trackPageView']);
+		}
+	</script>

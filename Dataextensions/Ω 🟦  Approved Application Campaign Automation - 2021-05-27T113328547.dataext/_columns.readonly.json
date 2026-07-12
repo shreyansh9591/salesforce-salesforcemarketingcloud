@@ -1,0 +1,145 @@
+[
+  {
+    "Name": "FinServ__FinancialAccount__c:Application__r:OtherSource__c",
+    "FieldType": "Text",
+    "ObjectID": "0751d4af-f5de-4105-b55b-c7ff4b8f1e0e",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Application__r:Promo_Code__c",
+    "FieldType": "Text",
+    "ObjectID": "8eb881f0-74d7-4a9e-b4a7-e652399eba9f",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Application__r:Lead_Source__c",
+    "FieldType": "Text",
+    "ObjectID": "36040832-df5c-4b29-afe2-b8923fb061b9",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Application__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "1d70d7a7-b9d8-4e56-b57c-3fd525f9ac83",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "c57412ae-6c0a-4c43-b961-03cdaa12c370",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "0eb2c82b-ae22-4b55-8bf3-a527664a797e",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Sales_Rep__c",
+    "FieldType": "Text",
+    "ObjectID": "56f59c7e-b89e-40b8-be33-d146451d346a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "dd98e0b7-f579-4d77-857f-de64dde2a935",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "9236333b-4037-4255-881b-42c21c676bea",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "99cfa311-fa7f-48ab-b9ac-43623222e881",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Household__r:PersonMailingCountry",
+    "FieldType": "Text",
+    "ObjectID": "657b2581-c6f8-43a1-8573-cbacdfc6c331",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Household__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "5a16fbfd-b40d-489c-8de7-e571c01b4e8c",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Household__r:BillingCountry",
+    "FieldType": "Text",
+    "ObjectID": "9e072baf-045b-45ef-bebb-8e124c2d5602",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  }
+]

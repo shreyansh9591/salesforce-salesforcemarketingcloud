@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "58D07456-B6C6-41D9-84B7-7CB8CB71D124"
+  ],
+  "Name": [
+    "11-30 Options Clients - Traded 6 Months Ago"
+  ]
+}

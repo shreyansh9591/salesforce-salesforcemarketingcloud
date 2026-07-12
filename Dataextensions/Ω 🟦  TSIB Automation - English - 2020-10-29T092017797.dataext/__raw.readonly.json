@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BED3F21F-8E3E-40E2-8643-0928F0BD2070"
+  ],
+  "Name": [
+    "TSIB Automation - English - 2020-10-29T092017797"
+  ]
+}

@@ -1,0 +1,5 @@
+Dataextension name: MKTG_DE_2026_P03_TRA_W8_Recertification_Reminder
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

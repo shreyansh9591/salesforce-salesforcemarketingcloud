@@ -1,0 +1,5 @@
+Dataextension name: W8 Recertification Client Reminder - Q1 List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

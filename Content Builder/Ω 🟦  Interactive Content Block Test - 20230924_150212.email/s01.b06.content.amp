@@ -1,0 +1,41 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><div> 
+<!--
+		%%[
+			VAR @CPID, @deExtKey, @encodedDeExtKey, @CPURL, @hiddenFields, @qsStart, @qsValueStart, @qsValue, @unmappedFields, @cpOutOfDate, @afbCPURL
+			SET @hiddenFields = URLEncode("",1,1)
+			SET @unmappedFields = FALSE
+			SET @CPID = "null"
+			SET @deExtKey = "undefined"
+			SET @cpOutOfDate = false
+			IF (@CPID == 'undefined') AND (@deExtKey == 'undefined') THEN
+				RaiseError("Please select a CloudPage and Data Extension and assign all fields to data attributes on the Interactive Email Form Block.")
+			ELSEIF (@CPID == "undefined") THEN
+				RaiseError("Please select a CloudPage on the Interactive Email Form Block.")
+			ELSEIF (@deExtKey == "undefined") THEN
+				RaiseError("Please select a Data Extension and assign all fields to data attributes on the Interactive Email Form Block.")
+			ELSEIF (@cpOutOfDate) THEN
+				RaiseError("The Interactive Email Form block CloudPages Destination is out of date. Please update the form block on the selected Interactive Email CloudPage.")
+			ENDIF
+			SET @encodedDeExtKey = URLEncode(@deExtKey,1,1)
+			SET @CPURL = CloudPagesURL(@CPID,'ic_deN',@encodedDeExtKey, 'ic_hf', @hiddenFields)
+			SET @qsStart = IndexOf(@CPURL,'?')
+			SET @qsValueStart = Add(@qsStart, 4)
+			SET @qsValue = Substring(@CPURL, @qsValueStart)
+
+			VAR @linkToClickCode, @link2C, @regexPattern, @trackedClickLink
+			SET @linkToClickCode = '<a href="httpgetwrap|https://submit.mc-content.com" alias="formSubmit" target="_blank">Interactive Email Form Submit</a>'
+			SET @link2C = TreatAsContent(@linkToClickCode)
+			SET @regexPattern = 'href="(.+?)"'
+			SET @sanitizedString = RegExMatch(@link2C, @regexPattern, 1)
+			SET @trackedClickLink = Replace(@sanitizedString, 'httpgetwrap|', '')
+			]%%
+		-->
+ <!-- %%[ if _MessageContext != "SEND" then ]%% --> <style>#interactive:checked+#rebel#rebel .ie-form{display:block!important}#interactive:checked+#rebel#rebel .ie-formFallback{display:none}</style> <!-- %%[ ENDIF ]%% --> <!--[if mso]><!--> <div class="ie-form" style="display:none" rebel=""> <form class="sc-block-cc8re4b-ic-form" action="%%=v(@CPURL)=%%" method="get" novalidate=""> <div class="sc-cc8re4b-ic-form-box-sizing sc-box-sizing"> <input type="hidden" name="qs" value="%%=v(@qsValue)=%%"> <input type="hidden" name="ic_tLink" value="%%=v(@trackedClickLink)=%%"> <button type="submit" class="ie-frm-btn ie-frm-btn-cc8re4b-ic-submit"> Submit </button> <input type="hidden" name="ic_c" value="7VltU9s4EP4rqplMwjUJhEKvlyu0XAhT5ihlCO2XhukolhxrcCwjyZAcl_9-K9nxW0iAHNMXxjADsrRa7a6efXad3FpqElCrbdncV3SsrLolqVLMH0qrfWsJRmBtpxXQw02fwOJwhJnXC4OAC2W1lQhpfu4jHzCPzla4HOt5QSVoc7An6bQOJ40C7lNfwdzX2-T8UCo-arhq5MExA04m-nzz2Lbevmg0-n5f9VWl8jUa9NWX_TP0vnN6dFBH7wntjtXfdAJD6tucUHKQznROP58dw3-XEUL9Q0Y9IuHxSvYUFsqMvmAvpIVHGIX-CAcBJckeO_gUqk_OAVZ6GTsDo3tmUa97nj8F7SJY7hqLan2rb9Vb9dZ6Tjx_BGw43D_udXMi2kdY6Ft-6HmgJbs2c9yshz6hDvMpKQhlrAY5cw-z9aNDVIsP2EXVREF1He2fHMBSqr-wfP6hezJT0ldnmEnaFYILcPPUo1hSJKlHbYUw6ng8JKd4SBH2CQIrMAKl1JeM-2YKS8mGMPQ85ERhUBwRLYeVEmwQKioRyCqXoiOAqcC2YtcUdTXw0CEXI_SXx-3LZt9KgtuFKOacy4VnRftXtSEbxdXt-N6Ry8BmqZ3ni5UPtPI0gBIdUAnkgpV2gIFpoULc0RbTJor9DQP9aEx2Uh2xE1EwKLnjwOSUnDMnB0eHuWQo8EMuRVMemctTk-ggnPoCzxG66lVmfyP0pFqfJx-95DrVAvvkVcdEBMqPABnjT04tpqzqu2pRMiUqEN8npJbS2PadsiDWCwcSwOAPawkVZhXpbVlK9Zh_ec47HrMvO-BMPZrZ6sBA0CEdnwK0qPDhUcEFXFJiRI9BJnd-QQ3YUX2LkSuos9sHXlfBkKobgYN_9Vi2NzZkOBgx1RzZDVOLfNWEStG3ANwMS9ijwdAzMjAJhsN-mP028DCcbO0tQGC04-0G3qvOmbfVAavOBcVqX3aiM2tFu_NBzQZAexS7U2u-fLfet_InSOwzxf6hpGeCD-JndNgdf8TKdmuLYlpAXTHCRkngYRuwWtAPWMtGFSBXTdFzUalEw0ZjLxrokoqgmiLmoG8foUADpDtRD4BeaJbqQeroQLvUR7AdJTthr1QTj-6ldLDG0uC3bZdqm1-uCTqgXvQXNRlt6Au8JUyC_ZO2yeoXbKSbBuyr6SrKDoH3BhCgRKkPfUWi6e1G1szEX8MIeY-s6bSeNCJacaYDiVD5Weg2pFLZvY5zaH23UgEpQQkTQEjRupm4CmGG6K2mn2pbv8G07WHdAn21mN1IRC7qVsAl01wIYtgBr7UlOWFjzcWipon5QagaEbNkbPbxSK9eSZi71nme2B7nvbE-6_RyRcBhSqNvTl0RnnN6tfkNqEKKZ9VeY8HgzmE9ii4sxbGKstUqBCGWupheZFQ_vmGEa59rtyD_zz53c9XtrhoMJTcUuiZhhSY8RC4Glok0meJr4ndn8b1hymVLC_BgrgCnNSvJ23MXWM4cDSFFodSEMqcvEt169brZam5ttF5v_76z_WZrZ6vV2ixmP2HXyKQHsFc2e_7UhAu3E2MBVnUnD_Qa78sx-KNZ-64TVyPz2JwN8GMPEAcZYnRLl1JlXlxCeDCpEgMpSaZYUgs53DfCDh4xbxIlsM09LqLhDWVDV0XjeI8eEmpzgeOshWfwdBgPJdBxBPAoS2AqBJLWI4A0UD79EOtcKEN1IegF2IYbXix2wwW5R0hLMaLcxUpGEHbmG6biwWIxsdziAYfsHi3zyFFLbAwwIbEXP9AKXUWGgkNnHmFmBgINrAHEGpg5NTALkeURTlCTdWC17amDq-2fBWCV3dNZEM4wYaGMQ3G8JKR1LXD2kCt7kNCyo6am3mSy3MPQI2TTPGabaN9Dc37APfJM8969x5afnBdaO6loML7Tks2ixLwxc0qK9hR0lCTxrEiCUGkLFphs_r9UUdJEPkE3nyI_Nx-fn4sp437GuI-77qWLsqF4tlyRvKQ-nibWHPPzQLbQr0O_FmPgUPEnYo2nKeutne_LG62naDVaD-411l5t_kEIKWnkF6CRutV2-XV0Q2UrcU80f-JbLEv50hzUOHe4HV1cifMS588V5-ZT5hElDJv4XIVUaIS_N1OI-94EwTslpdE387URHjeM9vb2zmYwXtdfDt31obRUWDQ0-gF4P-xN9NWbuR6l_NCq_DC7bBp_QNMYf-VdltOynD7ztrF8PSpxXr4elTgvcf48Xo_gd_of"> </div> </form> </div> <!--<![endif]--> <!--
+		%%[
+			IF @unmappedFields == TRUE THEN
+			RaiseError("Please ensure that you have mapped all inputs to data attributes within the Interactive Email Form block.")
+			ENDIF
+		]%%
+		Thank you for using Interactive Email
+		236.1.2/1647548252110
+		--> <div style="display:none" aria-hidden="true"> <a href="https://submit.mc-content.com" alias="formSubmit" style="display:none" target="_blank">Interactive Email Form Submit</a> </div> </div></td></tr></table>

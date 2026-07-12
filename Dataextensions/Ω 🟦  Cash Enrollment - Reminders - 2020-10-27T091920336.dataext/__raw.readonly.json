@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B0B87101-A2B1-4F91-9D05-AA0315BC9E2D"
+  ],
+  "Name": [
+    "Cash Enrollment - Reminders - 2020-10-27T091920336"
+  ]
+}

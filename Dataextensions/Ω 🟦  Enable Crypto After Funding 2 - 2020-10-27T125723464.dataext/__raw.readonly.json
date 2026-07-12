@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E42E84E9-EB0C-4C8B-B050-3C269EAB1AAA"
+  ],
+  "Name": [
+    "Enable Crypto After Funding 2 - 2020-10-27T125723464"
+  ]
+}

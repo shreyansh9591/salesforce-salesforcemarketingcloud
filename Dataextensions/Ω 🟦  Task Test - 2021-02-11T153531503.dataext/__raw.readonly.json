@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9503D19B-DD10-46FD-A997-ADD0C8C0AE78"
+  ],
+  "Name": [
+    "Task Test - 2021-02-11T153531503"
+  ]
+}

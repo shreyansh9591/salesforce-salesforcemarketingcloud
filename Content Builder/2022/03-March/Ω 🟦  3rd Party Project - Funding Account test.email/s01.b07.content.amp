@@ -1,0 +1,972 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+
+  * {box-sizing: border-box !important;}
+  a {text-decoration: none;}
+  a:visited {color: inherit!important;}
+  span.text-color-inherit a {color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  @media (max-width: 799px) {
+
+    .wrapper {width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    .hide_on_mobile2 {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .hide_on_mobile2 img {width: 0!important; height: 0!important; display: none!important;}
+
+    .show_on_mobile2 {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img {width: 100%!important; height: auto!important; display: block!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88%!important;}
+
+    .table-cont-internal {width: 100%!important;}
+
+    .two-columns-col {width: 100%!important; display: block!important; float: left!important;}
+
+    #outlookContainer {width: 100%;}
+
+    .img-mobile {margin: 0 auto 20px !important; max-width: 100% !important;}
+
+  }
+
+  @media (max-width: 640px){
+
+    .main-banner-title {font-size: 26px!important; mso-line-height-rule: exactly; line-height: 32px!important;}
+
+    .main-title {font-size: 24px!important; mso-line-height-rule: exactly; line-height: 31px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+    .mainSection-bottom-spacer {height: 60px!important;}
+
+    .button-table-cont {width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .br-mobile {display: none !important;}
+
+    .two-columns-spacer {height: 35px!important;}
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-banner-title {font-size: 26px!important; mso-line-height-rule: exactly; line-height: 30px!important;}
+
+    .main-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 26px!important;}
+
+    .mainSection-top-spacer {height: 30px!important;}
+
+    .table-numbers {font-size: 21px!important; mso-line-height-rule: exactly; line-height: 26px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://assets-tradestation.451.com/Get_200/Get-200_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF; background-image: url('https://assets-tradestation.451.com/Get_200/Get-200_main_banner_bg.jpg'); background-size: cover; background-position: center center;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-banner-title" style="color: #ffffff; font-size: 48px; mso-line-height-rule: exactly; line-height: 53px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Get $200 on Us
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="6" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 6px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-title" style="color: #ffffff; font-size: 30px; mso-line-height-rule: exactly; line-height: 35px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Just for funding your <br class="br-mobile">account
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-bottom-spacer" width="100%" height="140" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 140px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+          <!-- TEXT BLOCK: BEGIN -->
+          <tr>
+            <td>
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" class="main-title" style="color: #0088cf; font-size: 30px; mso-line-height-rule: exactly; line-height: 36px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Hey there,
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                       
+                        Did you know ETH turned $200 into $1.9 MILLION between 2015-2021? Well, it’s true! The sky really is the limit when it comes to investing in assets. But there are risks as well. Like when PAYS stock decreased over 90% between 2019-2021. Knowing how to navigate the markets may help you identify and take advantage of opportunities.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+
+                <!-- CTA BLUE: BEGIN -->
+                <tr class="cta">
+                  <td align="center">
+                    <table class="button-table-cont" role="button" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                      <tr>
+                        <td valign="middle" class="button-cont" bgcolor="#0089CF" style="background-color: #0089CF; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;">
+                          <a class="button-generic" href="https://getstarted2.tradestation.com/intro" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Redeem Offer</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- CTA BLUE: END -->
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- TEXT BLOCK: END -->
+
+          <!-- ICONS LEFT SECTION: BEGIN -->
+          <tr>
+            <td bgcolor="#f6f6f6" style="background-color: #f6f6f6;">
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                      <tr>
+                        <td>
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+
+                              <td class="two-columns-col" style="width: 15%;" width="15%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td align="center" valign="top">
+                                        <img class="img-mobile" src="https://assets-tradestation.451.com/Get_200/Get-200_icon_01.png" alt="" width="50" role="presentation" height="50" border="none" style="width: 50px; height: auto!important; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+
+                              <td class="two-columns-col" style="width: 85%;" width="85%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="text-center" align="left" valign="top" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                      <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                        <p class="mobile-center" style="padding: 0!important; margin:0!important;">
+                                          <span style="font-weight: 700;">We are TradeStation:</span> <span style="font-weight: 700; color: #0088cf;">the All-in-1 broker where you can trade many assets.</span> If you’re looking to trade something, we most likely have what
+                                          you’re looking for.
+                                        </p>
+                                      </div>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td width="100%" height="2" bgcolor="#dddddd" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 2px; background-color: #dddddd;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                      </tr>
+
+                      <tr>
+                        <td>
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+
+                              <td class="two-columns-col" style="width: 15%;" width="15%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td align="center" valign="top">
+                                        <img class="img-mobile" src="https://assets-tradestation.451.com/Get_200/Get-200_icon_02.png" alt="" role="presentation" width="50" height="50" border="none" style="width: 50px; height: auto!important; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+
+                              <td class="two-columns-col" style="width: 85%;" width="85%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="text-center" align="left" valign="top" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                      <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                        <p class="mobile-center" style="padding: 0!important; margin:0!important;">
+                                          Whether you are new to trading or a seasoned professional, through a full suite of powerful trading technology, online brokerage services, and trading education, <span style="font-weight: 700; color: #0088cf;">we are committed to providing tools and resources to help you navigate the markets.</span>
+                                        </p>
+                                      </div>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td width="100%" height="2" bgcolor="#dddddd" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 2px; background-color: #dddddd;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                      </tr>
+
+                      <tr>
+                        <td>
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+
+                              <td class="two-columns-col" style="width: 15%;" width="15%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td align="center" valign="top">
+                                        <img class="img-mobile" src="https://assets-tradestation.451.com/Get_200/Get-200_icon_03.png" alt="" width="50" height="43" border="none" style="width: 50px; height: auto!important; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+
+                              <td class="two-columns-col" style="width: 85%;" width="85%" valign="top">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="text-center" align="left" valign="top" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                      <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                        <p class="mobile-center" style="padding: 0!important; margin:0!important;">
+                                          If you’re ready to take the next step towards investing in your future, get started with us now! By the way, <span style="font-weight: 700; color: #0088cf;">you earn rewards just for funding your account.</span>
+                                        </p>
+                                      </div>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="two-columns-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                      </tr>
+
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- ICONS LEFT SECTION: END -->
+
+          <!-- TWO COLS BLOCK: BEGIN -->
+          <tr>
+            <td>
+              <table align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td valign="top">
+                    <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="700" style="border-collapse: collapse; width: 700px; margin: 0 auto;">
+                      <tr>
+
+                        <td class="two-columns-col" align="center" style="width: 47%;" width="47%" valign="top">
+                          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#7fc4e7" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #7fc4e7;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                INITIAL DEPOSIT
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Deposit
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td align="center" style="width: 25%;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 90%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $5,000
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Deposit
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td align="center" style="width: 25%;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 90%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $10,000
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Deposit
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td class="height-mobile-auto" height="55" align="center" style="width: 25%; height: 55px;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $100,000
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Deposit
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td class="height-mobile-auto" height="55" align="center" style="width: 25%; height: 55px;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $1,000,000
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="hide_on_mobile2" align="center" style="width: 6%;" width="6%" valign="top">
+                          <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="1" heigth="100%" style="border-collapse: collapse; width: 1px; margin: 0 auto; height: 100%;">
+                            <tr>
+                              <td width="49%" height="350" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 350px;">&nbsp;</td>
+                              <td width="1" height="350" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 1px; height: 350px;">&nbsp;</td>
+                              <td width="49%" height="350" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 350px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="two-columns-col" align="center" style="width: 47%;" width="47%" valign="top">
+                          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#7fc4e7" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #7fc4e7;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                CASH REWARD
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Get
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td align="center" style="width: 25%;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 90%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $200
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Get
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td align="center" style="width: 25%;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 90%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $500
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Get
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td class="height-mobile-auto" height="55" align="center" style="width: 25%; height: 55px;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $1,000
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="table-cont-pricing" valign="middle" bgcolor="#eef6fb" style="border-radius: 40px; text-align: center; padding: 10px 30px; background-color: #eef6fb;">
+                                <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="95%" style="border-collapse: collapse; width: 95%; margin: 0 auto;">
+
+                                  <tr>
+                                    <td align="left" style="width: 75%;" width="75%" valign="middle">
+                                      <table align="left" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td class="secondary-title" align="left" valign="middle" style="color: #21409a; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                                Get
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+
+                                    <td class="height-mobile-auto" height="55" align="center" style="width: 25%; height: 55px;" width="25%" valign="middle">
+                                      <table align="right" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                          <td class="table-numbers" align="right" valign="middle" style="color: #0088cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                            <div style="padding: 0!important; margin:0!important; text-align: right;">
+                                              <p style="padding: 0!important; margin:0!important; text-align: right;">
+                                                $2,500
+                                              </p>
+                                            </div>
+                                          </td>
+                                        </tr>
+
+                                        <tr>
+                                          <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                                        </tr>
+
+                                      </table>
+                                    </td>
+                                  </tr>
+
+                                </table>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- TWO COLS BLOCK: END -->
+
+          <!-- CTA BLOCK: BEGIN -->
+          <tr>
+            <td>
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="hide_on_mobile2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                </tr>
+
+                <!-- CTA BLUE: BEGIN -->
+                <tr class="cta">
+                  <td align="center">
+                    <table class="button-table-cont" role="button" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                      <tr>
+                        <td valign="middle" class="button-cont" bgcolor="#0089CF" style="background-color: #0089CF; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;">
+                          <a class="button-generic" href="https://getstarted2.tradestation.com/intro" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Redeem Offer</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- CTA BLUE: END -->
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- CTA BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table>

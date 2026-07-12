@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FAB6AEA4-9E93-4AAC-BDF4-7FD29A2AF9C8"
+  ],
+  "Name": [
+    "Linking Letter Client Reminder - Batch 53 List"
+  ]
+}

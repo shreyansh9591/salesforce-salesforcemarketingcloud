@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "d2a020aa-aa9d-4853-a25c-6f48f8bfc143",
+  "name": "Updating_PreferenceCenter_Options",
+  "key": "fa6d2363-b599-4116-9ab2-8572918635f9",
+  "description": "",
+  "queryText": "SELECT s.subscriber_key,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'true'\n    Else 'false'\n    END AS pref_unsubscribe,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS IdeasAndEducation,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS OffersAndAnnouncements,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS NewsAndAffiliates,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS Events,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS MarketInsights,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS Newsletter,\nCASE WHEN a.Securities_and_International_Opt_Out__c = 'true' THEN 'false'\n    END AS OptionsNewsandResources\nFROM ent.Contact_Salesforce_4 a\nLEFT JOIN pref_center_selections s on s.subscriber_key = a.ID\nWHERE s.subscriber_key IS NOT NULL ",
+  "targetName": "pref_center_selections",
+  "targetKey": "FB69D417-4836-4167-92C4-66D50B4124A6",
+  "targetId": "8899ac0d-1fb0-ea11-a307-48df371f1771",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2020-08-10T11:38:43.173",
+  "modifiedDate": "2024-09-27T11:33:35.093",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 22162,
+  "isFrozen": false
+}

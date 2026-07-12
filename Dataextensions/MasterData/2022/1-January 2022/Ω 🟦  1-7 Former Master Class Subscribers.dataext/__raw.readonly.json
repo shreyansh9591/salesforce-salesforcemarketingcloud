@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AE71437B-0608-44BC-A3B9-1C6AC8A47C86"
+  ],
+  "Name": [
+    "1-7 Former Master Class Subscribers"
+  ]
+}

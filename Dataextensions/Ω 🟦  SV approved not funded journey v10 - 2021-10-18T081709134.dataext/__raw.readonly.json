@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1660772E-723E-439A-82D7-4B26A2637B82"
+  ],
+  "Name": [
+    "SV approved not funded journey v10 - 2021-10-18T081709134"
+  ]
+}

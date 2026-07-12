@@ -1,0 +1,22 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 10px 30px; " class="stylingblock-content-wrapper camarker-inner"><table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" class="table-100-percent table-structure" style="width: 100%;border-collapse: collapse;margin: 0 auto;border: solid 1px #58585b;padding: 0;">
+                    <tr>
+                      <th width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #ffffff;text-align: left;background-color: #00bfb7;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Account Balance**</strong></th>
+                      <th width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #ffffff;text-align: left;background-color: #00bfb7;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Maker***</strong></th>
+                      <th width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #ffffff;text-align: left;background-color: #00bfb7;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Taker***</strong></th>
+                    </tr>
+                    <tr>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;">Up to $100K</td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now only 0.50%</strong></td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now only 0.50%</strong></td>
+                    </tr>
+                    <tr>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;">Over $100K</td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now Free</strong></td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now only 0.25%</strong></td>
+                    </tr>
+                    <tr>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;">Over $1Million</td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now Free</strong></td>
+                      <td width="33%" valign="middle" align="left" class="text" style="font-family: Arial, Helvetica, sans-serif;font-size: 18px;line-height: 20px;color: #444444;text-align: left;border: solid 1px #58585b;margin: 0;padding: 8px 10px;"><strong>Now only 0.125%</strong></td>
+                    </tr>
+                  </table></td></tr></table>

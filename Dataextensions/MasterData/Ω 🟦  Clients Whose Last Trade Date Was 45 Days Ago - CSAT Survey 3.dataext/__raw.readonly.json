@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FA3BF051-8FCB-4BCB-B06B-6F28DFA2E3C5"
+  ],
+  "Name": [
+    "Clients Whose Last Trade Date Was 45 Days Ago - CSAT Survey 3"
+  ]
+}

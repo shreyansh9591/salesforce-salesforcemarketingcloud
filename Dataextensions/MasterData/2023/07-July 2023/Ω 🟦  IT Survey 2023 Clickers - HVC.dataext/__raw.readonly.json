@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3C28AD7C-6A7B-4AA0-BF92-C07408CA696C"
+  ],
+  "Name": [
+    "IT Survey 2023 Clickers - HVC"
+  ]
+}

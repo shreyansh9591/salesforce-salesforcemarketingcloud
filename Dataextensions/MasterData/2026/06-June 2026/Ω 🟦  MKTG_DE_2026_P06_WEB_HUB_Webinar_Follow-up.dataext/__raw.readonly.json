@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "71AF150E-03A1-4137-9878-E58EF14597F2"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_WEB_HUB_Webinar_Follow-up"
+  ]
+}

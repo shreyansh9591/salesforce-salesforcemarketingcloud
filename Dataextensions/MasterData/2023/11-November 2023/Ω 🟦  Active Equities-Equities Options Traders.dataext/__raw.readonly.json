@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "66BEAB36-160E-48F7-B9ED-F78CFE766A7B"
+  ],
+  "Name": [
+    "Active Equities-Equities Options Traders"
+  ]
+}

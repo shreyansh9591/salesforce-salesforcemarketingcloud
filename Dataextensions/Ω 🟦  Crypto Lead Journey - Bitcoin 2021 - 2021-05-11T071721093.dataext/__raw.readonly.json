@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E77FA050-5C34-466C-B8C8-C2D8F50F1FD7"
+  ],
+  "Name": [
+    "Crypto Lead Journey - Bitcoin 2021 - 2021-05-11T071721093"
+  ]
+}

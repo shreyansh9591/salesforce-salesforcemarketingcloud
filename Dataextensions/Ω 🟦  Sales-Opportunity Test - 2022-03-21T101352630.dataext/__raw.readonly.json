@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5E038BD9-392B-4719-8BAA-5AC7DFBFC07D"
+  ],
+  "Name": [
+    "Sales-Opportunity Test - 2022-03-21T101352630"
+  ]
+}

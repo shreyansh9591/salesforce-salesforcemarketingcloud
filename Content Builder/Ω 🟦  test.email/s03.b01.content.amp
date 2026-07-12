@@ -1,0 +1,380 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>TradeStation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&amp;display=swap" rel="stylesheet">
+<style type="text/css">
+* {
+    box-sizing: border-box !important;
+}
+a {
+    text-decoration: none;
+}
+a:visited {
+    color: inherit!important;
+}
+span.text-color-inherit a {
+    color: inherit!important;
+}
+img {
+    display: block;
+}
+div {
+    padding: 0!important;
+    margin: 0!important;
+}
+div p {
+    padding: 0!important;
+    margin: 0!important;
+}
+*[class="hideAll"] {
+    display: none!important;
+    max-height: 0px!important;
+    max-width: 0px!important;
+    width: 0px!important;
+    height: 0px!important;
+    font-size: 0px!important;
+    overflow-y: hidden!important;
+    overflow-x: hidden!important;
+    visibility: hidden!important;
+    mso-hide: all
+}
+.hideAll {
+    display: none!important;
+    max-height: 0px!important;
+    max-width: 0px!important;
+    width: 0px!important;
+    height: 0px!important;
+    font-size: 0px!important;
+    overflow-y: hidden!important;
+    overflow-x: hidden!important;
+    visibility: hidden!important;
+    mso-hide: all
+}
+.bgGradientColor {
+    background: rgb(0,31,145)!important;
+    background: -moz-linear-gradient(20deg, rgba(0,31,145,1) 0%, rgba(0,137,255,1) 100%)!important;
+    background: -webkit-linear-gradient(20deg, rgba(0,31,145,1) 0%, rgba(0,137,255,1) 100%)!important;
+    background: linear-gradient(20deg, rgba(0,31,145,1) 0%, rgba(0,137,255,1) 100%)!important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#001f91",endColorstr="#0089ff",GradientType=1);
+}
+
+@media (max-width: 799px) {
+.wrapper {
+    width: 100%!important;
+    max-width: 100%!important;
+    min-width: 100%!important;
+}
+img#spacer-image {
+    display: none!important;
+    overflow-x: hidden!important;
+    overflow-y: hidden!important;
+    width: 0px!important;
+    height: 0px!important;
+    min-width: 0px!important;
+    max-width: 0px!important;
+    min-height: 0px!important;
+    max-height: 0px!important;
+    visibility: hidden!important;
+    font-size: 0px!important;
+}
+.table-cont {
+    width: 88%!important;
+}
+#outlookContainer {
+    width: 100%;
+}
+}
+
+@media (max-width: 640px) {
+.hide_on_mobile2 {
+    display: none!important;
+    overflow-x: hidden!important;
+    overflow-y: hidden!important;
+    width: 0px!important;
+    height: 0px!important;
+    min-width: 0px!important;
+    max-width: 0px!important;
+    min-height: 0px!important;
+    max-height: 0px!important;
+    visibility: hidden!important;
+    font-size: 0px!important;
+}
+.show_on_mobile2 {
+    display: block!important;
+    width: 100%!important;
+    height: auto!important;
+    min-width: 100%!important;
+    max-width: none!important;
+    max-height: none!important;
+    overflow: auto!important;
+    visibility: visible!important;
+    float: none!important;
+}
+.show_on_mobile2 img {
+    width: 100%!important;
+    height: auto!important;
+    display: block!important;
+}
+.hide_on_mobile2 img {
+    width: 0!important;
+    height: 0!important;
+    display: none!important;
+}
+.main-title {
+    font-size: 32px!important;
+    mso-line-height-rule: exactly;
+    line-height: 33px!important;
+}
+.secondary-title {
+    font-size: 20px!important;
+    mso-line-height-rule: exactly;
+    line-height: 26px!important;
+}
+.textList-items {
+    width: 100%!important;
+    display: block!important;
+    float: left!important;
+}
+.textList-items-spacer {
+    height: 15px!important;
+}
+.mainSection-top-spacer {
+    height: 40px!important;
+}
+.button-table-cont {
+    width: 100%!important;
+}
+.button-cont {
+    width: 100%!important;
+    font-size: 17px!important;
+}
+.button-generic {
+    display: block!important;
+    width: 100%!important;
+    font-size: 17px!important;
+    letter-spacing: 0!important;
+}
+.img-mobile {
+    margin: 0 auto !important;
+    max-width: 100% !important;
+}
+.img-phone-mobile {
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    width: 75% !important;
+}
+.br-mobile {
+    display: none !important;
+}
+.dot {
+    margin-right: 5px !important;
+}
+.dot-spacer {
+    height: 10px !important;
+}
+.mobile-center {
+    text-align: center !important;
+}
+}
+
+@media (max-width: 460px) {
+.logo-header {
+    width: 300px!important;
+    height: auto!important;
+}
+.main-title {
+    font-size: 28px!important;
+    mso-line-height-rule: exactly;
+    line-height: 29px!important;
+}
+.secondary-title {
+    font-size: 18px!important;
+    mso-line-height-rule: exactly;
+    line-height: 24px!important;
+}
+.mainSection-top-spacer {
+    height: 40px!important;
+}
+}
+</style>
+
+<!--Repara Bug en Outlook 2013--> 
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+  <tr>
+    <td align="center"><table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+        <tr id="spacer">
+          <td><img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/cf41f0ca-e2ea-4654-8a4d-faff5a450fa4.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none"></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td align="center"><!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+      
+      <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+        
+        <!-- VIEW ONLINE: BEGIN -->
+        <tr class="viewOnline">
+          <td bgcolor="#F6F6F6" style="background-color: #F6F6F6;"><table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" bgcolor="#F6F6F6" style="background-color: #F6F6F6; border-collapse: collapse; width: 720px; margin: 0 auto;">
+              <tr>
+                <td class="header-margin" width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+              </tr>
+              <tr>
+                <td style="color: #545860; font-size: 11px; mso-line-height: taro-baap; line-height: 16px; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, 'sans-serif'; text-align: center; font-weight: 400;"><div style="padding: 0!important; margin:0!important; text-align: center;">
+                    <p style="padding: 0!important; margin:0!important; text-align: center;"> <a href="%%view_email_url%%" target="_blank" style="color:#0089FF; font-weight: 700; text-decoration: none;">Click here</a> if you are having problems viewing this email.</p>
+                  </div></td>
+              </tr>
+              <tr>
+                <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+              </tr>
+            </table></td>
+        </tr>
+        <!-- VIEW ONLINE: END --> 
+        
+        <!-- LOGO: BEGIN -->
+        <tr class="logoSection">
+          <td><table class="table-cont" align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="85%" style="background-color: #ffffff; border-collapse: collapse; width: 85%; margin: 0 auto;">
+              <tr>
+                <td class="header-margin-top" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="middle" align="center"><table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; margin: 0 auto 0 0;">
+                    <tr>
+                      <td align="center"><img class="logo-header" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/fc9721ec-1afb-4f70-8634-05974e3e8b76.png" alt="TradeStation logo" width="325" height="48" border="none"></td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <tr>
+                <td class="header-margin-bottom" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+              </tr>
+            </table></td>
+        </tr>
+        <!-- LOGO: END --> 
+        
+        <!-- MAIN BANNER: BEGIN -->
+        <tr class="mainBanner">
+          <td bgcolor="#ffffff" style="background-color: #ffffff"><table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #ffffff; border-collapse: collapse; width: 100%; margin: 0 auto;">
+              <tr>
+                <td class="hide_on_mobile2"><img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/3c3dd425-35aa-4eb1-ae2f-2466e8338063.gif" alt="Your Support is Our Success" width="100%" height="auto" border="none"></td>
+                <!--[if !mso]><!-->
+                <td class="show_on_mobile2" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;"><img style="width: 100%; height: auto!important; display: none;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/02e3f3cf-f65f-4360-8b4e-440d2a307636.gif" alt="Your Support is Our Success" width="100%" height="auto" border="none"></td>
+                <!--<![endif]--> 
+              </tr>
+              <tr>
+                <td width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+              </tr>
+            </table></td>
+        </tr>
+        <!-- MAIN BANNER: END --> 
+        
+        <!-- MAIN TEXT BLOCK: BEGIN -->
+        <tr class="mainSection">
+          <td bgcolor="#FFFFFF" style="background-color: #FFFFFF;"><table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+              <tr>
+                <td style="color: #545860; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, 'sans-serif'; text-align: center; font-weight: 400; letter-spacing: 0.1px;"><div style="padding: 0!important; margin:0!important; text-align: center;">
+                   %%=v(@GreetName)=%%,<br>
+                      <br>
+                      <br>
+                      We appreciate your business and value your input. As part of our commitment to providing the ultimate trading experience, we would like to invite you to participate in a short survey. Your opinion matters to us, and your responses will help us understand how well we are meeting your expectations and identify areas for improvement. We kindly ask for a few moments of your time to answer some questions about your recent experience with us.<br>
+          <br>Thank you in advance.<p></p>
+    
+     
+                  </div></td>
+              </tr>
+              <tr>
+                <td width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+              </tr>
+             <!-- CTA SMALL BLUE: BEGIN -->
+              <tr class="cta">
+                <td align="center"><table class="button-table-cont" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                    <tr>
+                      <td valign="middle" class="button-cont" bgcolor="#0089FF" style="background-color: #0089FF; color: #FFFFFF; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; letter-spacing: 0.2px; font-weight: 600; text-align: center; border-radius: 8px; border: 2px solid #0089cf; display: block; padding: 10px 20px;"><a class="button-generic-small" href="https://tradestation.formstack.com/forms/csat_survey_1?PersonEmail=%%=v(@PersonEmail)=%%&PersonContactID=%%=v(@PersonContactID)=%%&InvitationID=%%=v(@InvitationID)=%%" target="_blank" style="text-decoration:none !important; color: #FFFFFF; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.2px; display:block; font-weight: 600;">Take Survey</a></td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <!-- CTA SMALL BLUE: END --> 
+             
+              <!-- CTA SMALL BLUE: END --> 
+              
+              <!-- MAIN TEXT BLOCK: END-->
+              
+              <!-- SOCIAL MEDIA BLOCK: BEGIN -->
+              <tr class="social">
+                <td><table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="85%" style="border-collapse: collapse; width: 85%; margin: 0 auto;">
+                    <tr>
+                      <td class="footer-top-spacer" height="50" width="100%" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 50px; width: 100%;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                      <td><table width="260" align="center" style="border-collapse: collapse; width: 260px; margin: 0 auto;">
+                          <tr>
+                            <td width="55"><a href="https://www.facebook.com/TradeStation/" target="_blank"> <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/392f8e5e-be8d-4def-aad6-61507b1761b0.png" alt="Facebook" width="40" height="40" border="none" style="width: 40px; height: auto!important; display: block;"> </a></td>
+                            <td width="55"><a href="https://www.instagram.com/tradestation/" target="_blank"> <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/fa2687df-825b-44d8-b67b-cec8e7c22beb.png" alt="Instagram" width="40" height="40" border="none" style="width: 40px; height: auto!important; display: block;"> </a></td>
+                            <td width="55"><a href="https://twitter.com/tradestation" target="_blank"> <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/f8b3cf1e-6ceb-450f-81ab-139fdc0ed2f9.png" alt="Twitter" width="40" height="40" border="none" style="width: 40px; height: auto!important; display: block;"> </a></td>
+                            <td width="55"><a href="https://www.linkedin.com/company/tradestation" target="_blank"> <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/70c51117-79af-4526-9464-a0d253978098.png" alt="LinkedIn" width="40" height="40" border="none" style="width: 40px; height: auto!important; display: block;"> </a></td>
+                            <td width="40"><a href="https://www.youtube.com/tradestation" target="_blank"> <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/49ce91ba-6e34-4947-8d68-afd0459aaff7.png" alt="Youtube" width="40" height="40" border="none" style="width: 40px; height: auto!important; display: block;"> </a></td>
+                          </tr>
+                        </table></td>
+                    </tr>
+                    <tr>
+                      <td class="footer-bottom-spacer" height="60" width="100%" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 60px; width: 100%;">&nbsp;</td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <!-- SOCIAL MEDIA BLOCK: END --> 
+              
+              <!-- LEGAL BLOCK: BEGIN -->
+              <tr class="legal">
+                <td><table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                    <tr>
+                      <td style="color: #545860; font-size: 11px; mso-line-height-rule: exactly; line-height: 15px; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, 'sans-serif'; text-align: left; font-weight: 400;"><div style="padding: 0!important; margin:0!important; text-align: left;">
+                          <p style="padding: 0!important; margin:0!important; text-align: left;"> <strong style="color: #0089FF;">IMPORTANT INFORMATION</strong><br>
+                            <br>
+                            TradeStation Securities, Inc., TradeStation Crypto, Inc., and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., all operating, and providing products and services, under the TradeStation brand and trademark. TradeStation Crypto, Inc. offers to self-directed investors and traders cryptocurrency brokerage services. It is neither licensed with the SEC or the CFTC nor is it a member of NFA. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit <a href="https://www.tradestation.com/DisclosureTSCompanies" style="color: #0089FF; text-decoration: none;" target="_blank"><strong>www.TradeStation.com/DisclosureTSCompanies</strong></a> for further important information explaining what this means.<br>
+                            <br>
+                            &copy; TradeStation. All rights reserved. <br>
+                            <br>
+                            We respect your right to privacy – <a style="color: #0089FF; text-decoration: none;" href="https://uploads.tradestation.com/uploads/privacy.pdf" target="_blank"><strong>click here</strong></a> to view our Privacy Notice. <br>
+                            <br>
+                            This email was sent by: <strong>%%Member_Busname%%</strong> <br>
+                            %%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%% <br>
+                            <br>
+                            <a style="color: #0089FF; text-decoration:none;" href="%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%" target="_blank"><strong>Click here</strong></a> to&nbsp;unsubscribe. </p>
+                        </div></td>
+                    </tr>
+                    <tr>
+                      <td class="footer-bottom-spacer" height="40" width="100%" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 40px; width: 100%;">&nbsp;</td>
+                    </tr>
+                  </table></td>
+              </tr>
+              <!-- LEGAL BLOCK: END -->
+              
+            </table></td>
+        </tr>
+      </table>
+      
+      <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]--></td>
+  </tr>
+</table>
+
+</td></tr></table>

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8da0b8f2-a1c7-4879-83ca-399ee85c4102",
+  "name": "YIR Emails_Test",
+  "key": "8DA0B8F2-A1C7-4879-83CA-399EE85C4102",
+  "description": "",
+  "queryText": "select Y.email,\tY.[Contact Id],Y.[Contact Id_1],\nA.PersoncontactID\nfrom [YIR with Emails] Y\nJoin ent.[Account_Salesforce_4] A on \nY.[Contact Id_1] = A.DynamicsId__c",
+  "targetName": "YIR with Emails",
+  "targetKey": "B1F201CF-B35E-4529-84AB-ED09A94BDBA4",
+  "targetId": "4dc01d52-c1d2-ef11-a5d5-d4f5ef66b067",
+  "targetDescription": "",
+  "createdDate": "2025-01-14T16:06:51.74",
+  "modifiedDate": "2025-01-15T10:03:29.087",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 80168,
+  "isFrozen": false
+}

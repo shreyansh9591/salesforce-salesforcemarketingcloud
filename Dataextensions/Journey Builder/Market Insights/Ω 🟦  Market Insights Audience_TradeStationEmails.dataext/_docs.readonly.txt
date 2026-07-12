@@ -1,0 +1,8 @@
+Dataextension name: Market Insights Audience_TradeStationEmails
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(50)        | true     | true     |                 |
+| PersonEmail          | EmailAddress    | false    | false    |                 |
+| PC_MarketInsights    | Boolean         | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |

@@ -1,0 +1,9 @@
+_CustomObjectKey,field_name,field_label,default_value,is_option_unsubscribe,order,active
+1,pref_unsubscribe,<strong>Unsubscribe from all marketing emails</strong>,False,True,99,True
+9,IdeasAndEducation,<strong>Trading ideas and education</strong>,True,False,1,True
+10,OffersAndAnnouncements,<strong>Exclusive offers and product announcements</strong>,True,False,2,True
+11,NewsAndAffiliates,<strong>Trading news and affiliates</strong>,True,False,3,True
+12,Events,<strong>Special events</strong>,True,False,4,True
+13,MarketInsights,<strong>Market insights</strong>,True,False,5,True
+14,Newsletter,<strong>Trader’s Edge newsletter</strong> (sent monthly),True,False,6,False
+16,OptionsNewsAndResources,<strong>Options news and resources</strong>,False,False,7,False

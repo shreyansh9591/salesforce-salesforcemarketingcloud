@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "99ECF005-9FE7-43B5-8A86-AB42A396A266"
+  ],
+  "Name": [
+    "57 UM Baseball Crypto IRA Lead Journey - 2022-05-10T095538453"
+  ]
+}

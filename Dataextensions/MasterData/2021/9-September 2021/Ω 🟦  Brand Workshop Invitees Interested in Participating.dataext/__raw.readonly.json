@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DD584643-A588-4E35-96A1-3D0D1231F7D9"
+  ],
+  "Name": [
+    "Brand Workshop Invitees Interested in Participating"
+  ]
+}

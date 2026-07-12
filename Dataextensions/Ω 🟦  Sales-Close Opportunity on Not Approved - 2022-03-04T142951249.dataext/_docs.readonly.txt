@@ -1,0 +1,25 @@
+Dataextension name: Sales-Close Opportunity on Not Approved - 2022-03-04T142951249
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__ApplicationDate__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:CreatedDate | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Application__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Created_On__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Description | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Type | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:OwnerId | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Sales_Rep_Web__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Sales_Rep_from_Web__c | Text(100)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Status_Name__c | Text(255)       | false    | false    |                 |

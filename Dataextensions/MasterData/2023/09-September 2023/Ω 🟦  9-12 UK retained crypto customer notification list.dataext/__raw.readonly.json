@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A7E29008-82D2-4D27-9CA9-B4B1238D6BD6"
+  ],
+  "Name": [
+    "9-12 UK retained crypto customer notification list"
+  ]
+}

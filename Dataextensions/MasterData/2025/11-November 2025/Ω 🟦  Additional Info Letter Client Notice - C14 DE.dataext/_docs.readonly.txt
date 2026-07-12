@@ -1,0 +1,6 @@
+Dataextension name: Additional Info Letter Client Notice - C14 DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| CID                  | Text(50)        | true     | false    |                 |

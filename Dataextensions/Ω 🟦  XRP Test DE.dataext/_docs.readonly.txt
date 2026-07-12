@@ -1,0 +1,5 @@
+Dataextension name: XRP Test DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | Text(50)        | true     | true     |                 |

@@ -1,0 +1,19 @@
+Dataextension name: Account funded - 2020-10-07T070637832
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Account_Closed_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Crypto_Account_Enabled__c | Boolean         | false    | false    | False           |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountType__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:BillingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:TS_Customer_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:TS_Customer_Type__pc | Text(255)       | false    | false    |                 |

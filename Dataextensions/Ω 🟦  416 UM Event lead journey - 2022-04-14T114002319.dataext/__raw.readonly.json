@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7A7A01DB-8603-4AAF-8776-90363EF89E17"
+  ],
+  "Name": [
+    "416 UM Event lead journey - 2022-04-14T114002319"
+  ]
+}

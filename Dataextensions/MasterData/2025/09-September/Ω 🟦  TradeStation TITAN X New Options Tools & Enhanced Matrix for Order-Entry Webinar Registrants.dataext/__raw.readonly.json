@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5D7F07EE-F1BF-4EFE-8E51-A7A299B63EE4"
+  ],
+  "Name": [
+    "TradeStation TITAN X New Options Tools & Enhanced Matrix for Order-Entry Webinar Registrants"
+  ]
+}

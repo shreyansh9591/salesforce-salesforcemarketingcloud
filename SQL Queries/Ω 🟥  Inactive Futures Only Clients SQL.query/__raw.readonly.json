@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "781e2e59-9214-48b3-9932-58c814f29ae6",
+  "name": "Inactive Futures Only Clients SQL",
+  "key": "781E2E59-9214-48B3-9932-58C814F29AE6",
+  "description": "",
+  "queryText": "SELECT \nFirstName,\n    LastName,\n    MasterRecordId,\n    OwnerId,\n    ParentId,\n    PersonEmail,\n    PersonIndividualId,\n    RecordTypeId,\n    Name,\n    Type,\n    Customer_ID__pc,\n    Domestic_or_International__pc,\n    FinServ__IndividualId__pc,\n    FinServ__IndividualType__pc,\n    Industry__pc,\n    LastModifiedBy__pc,\n    No_More_Business__pc,\n    Region__pc,\n    Relationship_Manager__c,\n    Relationship_Manager__pc,\n    Securities_and_International_Opt_Out__pc,\n    TS_Customer_Segment__pc,\n    TS_Customer_Type__pc,\n    TS_Sec_Business_Line__pc,\n    VIP_Level__pc,\n    YCT_Courses__pc,\n    YCT_Customer_Segment__pc,\n    YCT_Opt_Out__pc,\n    Account_Closed_Date__c,\n    Account_Fund_Date__c,\n    Account_Type__c,\n    Application__c,\n    Application_Approval_Date__c,\n    Asset_Class__c,\n    Asset_Class_Type__c,\n    Brokerage_Account__c,\n    Created_By__c,\n    CreatedBy__c,\n    Crypto_Account_Enabled__c,\n    EQ__c,\n    FinServ__AssetRebalance__c,\n    FinServ__Household__c,\n    FinServ__JointOwner__c,\n    FinServ__PrimaryOwner__c,\n    Last_Modified_By__c,\n    Linking_Rep_ID__c,\n    FinServ__Name,\n    Opportunity__c,\n    Option_Trades__c,\n    Options_Enabled__c,\n    Options_Level__c,\n    Owner_Email__c,\n    FinServ__OwnerId,\n    FinServ__CreatedByID,\n    FinServ__CreatedDate,\n    FinServ__RecordTypeId,\n    FinServ__LastModifiedById,\n    PersonContactId,\n    Region_Id__pc,\n    Account_ID,\n    FinServ__Status__c,\n    Run_Rate_Status__c,\n    PersonHasOptedOutOfEmail,\n    PersonMailingCountry,\n    Is_MiFID__C,\n    AllowCrypto__C,\n    CountryRestrictions__c,\n    RegionRestriction__c,\n    Balance,\n    PC_IdeasAndEducation,\n    PC_OffersAndAnnouncements,\n    PC_NewsAndAffiliates,\n    PC_Events,\n    PC_MarketInsights,\n    PC_Newsletter,\n    Fully_Paid_Lending__c,\n    PersonMailingState,\n    FinServ__CloseDate__c,\n    FinServ__Id,\n    Last_Futures_Trade_Date,\n    Last_Equities_Trade_Date,\n    Last_Equities_Options_Trade_Date,\n    Last_Futures_Options_Trade_Date,\n    Last_Trade_Date,\n    Options_Approved__c,\n    Options_Enabled_Client,\n    PC_OptionsNewsAndResources\n\nFROM Master_Client_DE\n\nWHERE \n    TS_Customer_Segment__pc = 'Brokerage'\n    AND TS_Customer_Type__pc = 'Retail'\n    AND PersonMailingCountry = 'US'\n    AND Balance >= 2000\n    AND PersonEmail NOT LIKE '%@tradestation.com%'\n    AND PC_IdeasAndEducation = 'True'\n    AND Asset_Class__c = 'Futures'\n    AND Options_Enabled_Client = 'False'\n    AND Account_Fund_Date__c < DATEADD(day, -30, GETDATE())\n    AND (\n        Last_Futures_Trade_Date IS NULL\n        OR Last_Futures_Trade_Date < DATEADD(day, -365, GETDATE())\n    )",
+  "targetName": "Inactive Futures Only Clients",
+  "targetKey": "A6793B75-C9E4-49B5-B1AC-28ED83A2666B",
+  "targetId": "883b398c-50c5-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2025-11-19T08:06:53.02",
+  "modifiedDate": "2025-11-24T12:56:34.62",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

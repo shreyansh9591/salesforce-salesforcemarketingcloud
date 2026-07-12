@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e5d7bc5e-0909-4375-b070-449b25a02ec3",
+  "name": "Approved FinancialAccount AGGs",
+  "key": "E5D7BC5E-0909-4375-B070-449B25A02EC3",
+  "description": "",
+  "queryText": "SELECT a.[FinServ__PrimaryOwner__c] as accountid,\napproved_accounttypes = STUFF(\n  (\n    SELECT DISTINCT ',' + b.Account_Type__c\n    FROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] b\n    WHERE a.[FinServ__PrimaryOwner__c] = b.[FinServ__PrimaryOwner__c]\n       AND ( FinServ__Status__c = 'Approved' \n    OR FinServ__Status__c like 'Entered%')\n    FOR XML PATH('')\n  ), 1, 1, '')\nFROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] a\nWHERE FinServ__Status__c = 'Approved' \n    OR FinServ__Status__c like 'Entered%'\nGROUP BY [FinServ__PrimaryOwner__c] ",
+  "targetName": "FinancialAccount_AGG",
+  "targetKey": "8C0569A3-D16E-48F9-ADA1-7480EA10DA06",
+  "targetId": "c4f787f9-03db-ed11-ba3f-d4f5ef3de469",
+  "targetDescription": "Financial Account aggregates for personalization",
+  "createdDate": "2023-04-14T15:51:06.19",
+  "modifiedDate": "2023-08-10T20:24:56.503",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

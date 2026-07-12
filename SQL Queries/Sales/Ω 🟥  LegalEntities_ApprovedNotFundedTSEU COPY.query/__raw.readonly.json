@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "6cece978-4406-4191-9347-051324c3f663",
+  "name": "LegalEntities_ApprovedNotFundedTSEU COPY",
+  "key": "95158fc4-87ea-4dd6-bbbe-ae5f13a1c530",
+  "description": "",
+  "queryText": "SELECT  c.ID as [PersonContactId],\n        c.[FirstName],\n        c.[LastName],\n        c.Email as [PersonEmail],\n        \n        a.[BillingCity],\n        a.[BillingCountry],\n        a.[BillingPostalCode],\n        a.[BillingState],\n        a.[BillingStreet],\n        a.[Business_Line_TS_Securities__c],\n        \n       \n        a.[Name],\n        a.[Business_Line_TS_International__pc],\n        a.[Business_Line_TS_Securities__pc],\n        a.[Customer_ID__pc],\n        a.[Domestic_or_International__pc],\n        a.[No_More_Business__pc],\n        a.[Region__pc],\n        a.[Relationship_Manager__c],\n        a.[Securities_and_International_Opt_Out__pc],\n        \n        fs.[FinServ__OpenDate__c] ,\n        fs.[Account_Closed_Date__c],\n        fs.[Account_Fund_Date__c],\n        fs.[Account_Type__c],\n        fs.[Application_Approval_Date__c],\n        fs.[Asset_Class__c],\n        fs.[Business_Line_TS_Europe__c],\n        fs.[Division__c],\n        fs.[Brokerage_Account__c],\n        fs.[Crypto_Account_Enabled__c],\n        fs.[Linking_Rep_ID__c],\n        fs.[Name] AS FinServ__Name,\n        fs.[Id] AS Account_ID,\n        fs.[Option_Trades__c],\n        fs.[Options_Enabled__c],\n        fs.[Options_Level__c],\n        fs.[Run_Rate_Status__c],\n        fs.[RunRate_Status_Date__c],\n        fs.[Sales_Rep__c],\n        fs.Fully_Paid_Lending__c,\n        \n        \n        r.[Is_MiFID__C],\n        r.[AllowCrypto__C],\n        r.[CountryRestrictions__c],\n        r.[RegionRestriction__c]\n        \nFROM ENT.[Account_Salesforce_4] a\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs ON a.[ID] = fs.[FinServ__PrimaryOwner__c]\n    LEFT JOIN ENT.[Region__c_Salesforce_1] r ON ( r.[ID] = a.[Region_Id__pc])\n    JOIN ENT.[Contact_Salesforce_4] c ON a.[FinServ__PrimaryContact__c] = c.ID\nWHERE [Securities_and_International_Opt_Out__pc] = 'False'\nAND a.[PersonHasOptedOutOfEmail] = 'False'\nAND a.[No_More_Business__pc] = 'False'\nAND r.[CountryRestrictions__c] IS NULL\nAND a.[IsPersonAccount] = 'False'\nAND a.[PersonContactId] IS  NULL\nand DATEDIFF( d,fs.[FinServ__OpenDate__c] ,getdate()) <= 2\nand fs.[Account_Fund_Date__c] IS NULL\n\n",
+  "targetName": "LegalEntity_ApprovedNotFunded_TodayTSEUCOPY",
+  "targetKey": "373583FD-04E5-4B6F-9528-A87B18B76111",
+  "targetId": "b24acd80-944d-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "Includes LegalEntities with Approved Financial Accounts",
+  "createdDate": "2022-01-12T14:19:21.257",
+  "modifiedDate": "2026-05-11T18:02:25.387",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50083,
+  "isFrozen": false
+}

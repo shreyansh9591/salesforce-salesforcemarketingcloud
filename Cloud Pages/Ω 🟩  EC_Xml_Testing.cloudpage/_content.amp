@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+ <meta charset="utf-8">
+ <title></title>
+ <meta name="description" content="">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  
+  <script runat="server">
+  
+    Platform.Load("Core","1.1")
+    try{
+  
+  </script>
+  
+%%[
+    set @xml = HTTPGet("https://www.tradestation.com/insights/feed/")
+    set @xml = Replace(@xml, 'content:encoded', 'image')
+    
+	/*FIRST ROWSET IS CONTENT:ENCODED RENAMED AS IMAGE*/
+    set @rowSetA = BuildRowSetFromXML(@xml, "//item/image", 1)    
+    set @rowCountA = RowCount(@rowSetA)
+    
+    IF @rowCountA > 0 THEN
+    FOR @i = 1 to @rowCountA do
+      /*GET THE IMAGE FROM ROWSET A*/
+      set @img = Field(Row(@rowSetA,@i),"Value")
+
+      /*MAKE NEW NODE AND ROWSET*/
+      set @imgNode = Concat('<root>', @img, '</root>')
+      set @rowSetB = BuildRowSetFromXML(@imgNode, "//img", 1)
+
+      set @rowCountB = RowCount(@rowSetB)
+      
+      IF (@rowCountB > 0) THEN
+      	FOR @b = 1 to @rowCountB DO
+          set @attrSuffix = '_att'
+          set @row = Row(@rowsetB, @b)
+          set @custAttr = Field(@row, 'Value')
+          set @imgURL = Field(@row, Concat('src',@attrsuffix))
+          Next @b
+      ENDIF
+	next @i
+ENDIF
+    
+
+]%%
+  <script runat="server">
+    
+    }
+    catch(err){
+      
+      Write(Stringify(err))
+      
+    }
+    
+  </script>
+
+
+<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+"/_t?eventType=CLOUDPAGESVISIT";o.width=0;o.height=0;o.style.display="none";s.appendChild(o);})(document,window.location,"body","img");</script>
+
+	<script src="https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js"></script>
+	<script>
+		if (_etmc && typeof _etmc.push === 'function') {
+			_etmc.push(['setOrgId', '514006600']);
+			_etmc.push(['trackPageView']);
+		}
+	</script>
+
+</body>
+</html>

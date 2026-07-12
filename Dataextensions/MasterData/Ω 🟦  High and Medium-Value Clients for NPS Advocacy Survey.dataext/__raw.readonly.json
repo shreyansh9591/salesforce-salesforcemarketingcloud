@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1E93D3FA-D7B9-465E-96A2-0F694D550880"
+  ],
+  "Name": [
+    "High and Medium-Value Clients for NPS Advocacy Survey"
+  ]
+}

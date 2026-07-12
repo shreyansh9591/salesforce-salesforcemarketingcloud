@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DB02B07B-8B73-4DE0-94EC-EE870D1EAA0D"
+  ],
+  "Name": [
+    "MKTG_ADH_2026_P07_WEB_Summer_2026_Promotion_Webinar_Follow-up_2"
+  ]
+}

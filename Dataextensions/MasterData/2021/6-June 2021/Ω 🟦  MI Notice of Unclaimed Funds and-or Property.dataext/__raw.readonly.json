@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "63A7F7BB-0A5E-4156-AFFB-C525A209A0D0"
+  ],
+  "Name": [
+    "MI Notice of Unclaimed Funds and-or Property"
+  ]
+}

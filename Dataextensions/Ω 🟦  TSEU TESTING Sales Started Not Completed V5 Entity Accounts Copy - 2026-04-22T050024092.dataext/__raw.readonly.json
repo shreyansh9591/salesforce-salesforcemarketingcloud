@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0B492AE0-9560-43C5-B204-DE37D5F11D2D"
+  ],
+  "Name": [
+    "TSEU TESTING Sales Started Not Completed V5 Entity Accounts Copy - 2026-04-22T050024092"
+  ]
+}

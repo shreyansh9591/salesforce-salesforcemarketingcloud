@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a1e3f935-4c42-4fe7-8189-678f74de993c",
+  "name": "Institutional Sales Daily Emails",
+  "key": "A1E3F935-4C42-4FE7-8189-678F74DE993C",
+  "description": "",
+  "queryText": "SELECT t.ID as TaskID,\ncase when t.whoid IS null then c.id else t.whoid END AS ContactID,\ncase when t.whoid IS null then c.id else t.whoid END AS whoid,\nSubject,\nActivityDate,\nt.OwnerID,\nStatus,\ncase when t.whoid IS null then c.Firstname else cw.Firstname END AS FirstName\nFROM ENT.[Task_Salesforce_1] t\n    LEFT JOIN ENT.[Account_Salesforce_4] c2 ON c2.[ID] = t.[whatid]\n    LEFT JOIN ENT.[Contact_Salesforce_4] c ON c.[ID] = c2.FinServ__PrimaryContact__c\n    LEFT JOIN ENT.[Contact_Salesforce_4] cw ON cw.[ID] = t.whoid\nWHERE  Status='Open'\nand (Subject like 'HED%'\nOR Subject like 'FAM%'\nOR Subject like 'HED2%'\nOR Subject like 'FAM2%'\nOR Subject like 'HED3%'\nOR Subject like 'FAM3%'\nOR Subject like 'HED4%'\nOR Subject like 'FAM4%')\nAND ActivityDate BETWEEN DATEADD(day,-7, convert(date, getdate())) AND convert(date, getdate())\nAND ( t.whoid is not null OR c.id is not null)",
+  "targetName": "Institutional Sales Daily Emails",
+  "targetKey": "06C99AD4-A546-405F-9E7A-9498BC7AA65D",
+  "targetId": "d44ce9e1-8cb8-ef11-a5d5-d4f5ef66b067",
+  "targetDescription": "",
+  "createdDate": "2024-12-12T07:35:17.9",
+  "modifiedDate": "2024-12-12T07:35:17.9",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

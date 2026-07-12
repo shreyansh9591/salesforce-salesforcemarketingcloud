@@ -1,0 +1,51 @@
+{
+  "id": 30053,
+  "customerKey": "f073cb7d-5c26-4193-b4af-1f50ce1c28e8",
+  "objectID": "949ca279-773d-4989-a9c7-44650efda0c4",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "Opportunity_OwnerID_Sender_Profile_Block"
+  },
+  "name": "Opportunity_OwnerID_Sender_Profile_Block",
+  "owner": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "createdDate": "2021-03-04T09:03:03.593-06:00",
+  "createdBy": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "modifiedDate": "2021-03-04T09:03:42.86-06:00",
+  "modifiedBy": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/30053/thumbnail"
+  },
+  "category": {
+    "id": 28349,
+    "name": "Personalized Signatures",
+    "parentId": 19153
+  },
+  "content": "%%[\n\n\n/*PROVIDE THE NAME OF THE FIELD FROM WHICH TO RETURN THE RELATIONSHIP MANAGER OR SALES REP ID*/\nset @rmID = attributeValue('Opportunity:OwnerId')\n\n/*DO LOOKUPS*/\nset @rs = LookupRows('ENT.User_Salesforce_Local', 'id', @rmID)\n\nif @var == 'FromName' then\n if RowCount(@rs) > 0 AND Field(Row(@rs,1),'Department') == 'Sales' then\n   set @result = Field(Row(@rs,1), 'Name')\n else\n   set @result = 'Tradestation Support'\n endif\nendif \n\n/*SEND INFO TO SENDER PROFILE*/\nif @var == 'FromEmail' then\n if RowCount(@rs) > 0 AND Field(Row(@rs,1),'Department') == 'Sales' then\n   set @Alias = Substring(Field(Row(@rs,1), 'email'),1, Subtract(IndexOf(Field(Row(@rs,1), 'email'),\"@\"),1))\n   set @result = Concat(@Alias, '@e.tradestation.com')\n else\n   set @result = 'donotreply@e.tradestation.com'\n endif\nendif\n\n\nif @var == 'ReplyEmail' then\nif RowCount(@rs) > 0 AND Field(Row(@rs,1),'Department') == 'Sales' then\n   set @result = Field(Row(@rs,1), 'email')\n else\n   set @result = 'sales@tradestation.com'\n endif\nendif\n\nif @var == 'ReplyName' then\n if RowCount(@rs) > 0 AND Field(Row(@rs,1),'Department') == 'Sales' then\n   set @result = Field(Row(@rs,1), 'Name')\n else\n   set @result = 'Tradestation Support'\n endif\nendif\n\n\n\n]%%\n",
+  "availableViews": [],
+  "modelVersion": 2
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F450300D-1603-4223-8BB5-D007C94B1119"
+  ],
+  "Name": [
+    "IRA Lead Journey - 2023-02-22T135835159"
+  ]
+}

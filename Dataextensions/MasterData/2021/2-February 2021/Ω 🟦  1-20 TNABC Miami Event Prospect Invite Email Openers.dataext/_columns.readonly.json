@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "Subscriber Key",
+    "FieldType": "Text",
+    "ObjectID": "f167fb14-1e6e-49f9-903a-f1629cdd9d69",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Email Address",
+    "FieldType": "EmailAddress",
+    "ObjectID": "3844e05b-e350-4cac-99c3-62557fc80347",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "ba5df7c7-3329-442e-a876-2ad7cf44e2aa",
+  "name": "HELD Status Update",
+  "key": "d0996ef4-6ea4-4eed-82e6-b0e93d32480d",
+  "description": "",
+  "queryText": "SELECT SubscriberKey, EmailAddress, Status\n,CASE\n    WHEN Status = 'HELD'\n    THEN 'Active'\n    END as 'Active'\nFROM HELD_Status",
+  "targetName": "HELD_Update",
+  "targetKey": "B245ED24-EA42-4243-B86E-5A8C8C118B3D",
+  "targetId": "a94d6d7a-9b0c-eb11-a2ec-1402ec8528c1",
+  "targetDescription": "",
+  "createdDate": "2020-10-12T08:59:36.95",
+  "modifiedDate": "2020-10-12T10:18:50.15",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

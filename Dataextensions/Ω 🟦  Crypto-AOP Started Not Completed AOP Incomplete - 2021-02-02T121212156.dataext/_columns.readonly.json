@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Application__c:Account__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "9d303534-3ff0-42d6-8b66-8e536b5dd29a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Application__c:Account__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "e0eb942f-1f61-43e9-8c4e-753dcc6478ef",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Application__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "0ae271e1-2eae-4343-ad13-1d9f838ff01a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  }
+]

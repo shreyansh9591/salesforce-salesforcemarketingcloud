@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "fe116c4d-2bdc-4c82-8bbd-9be5245ca074",
+  "name": "5-2 Linking Letter Sender Profile",
+  "key": "FE116C4D-2BDC-4C82-8BBD-9BE5245CA074",
+  "description": "",
+  "queryText": "SELECT SendClassification, FromName, FromEmail\nFROM _Job\nWHERE JobID = 515009",
+  "targetName": "5-2 Linking Letter Sender Profile",
+  "targetKey": "CF904A2A-804B-4334-80D5-5E5530904920",
+  "targetId": "726fe117-dce9-ed11-ba41-d4f5ef3de38e",
+  "targetDescription": "",
+  "createdDate": "2023-05-03T12:00:32.31",
+  "modifiedDate": "2023-05-03T12:00:32.31",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

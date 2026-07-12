@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "009D6957-572A-4880-B479-4ABE7252C6A0"
+  ],
+  "Name": [
+    "5-29 NYC Concierge Event Details Client List - Updated Emails"
+  ]
+}

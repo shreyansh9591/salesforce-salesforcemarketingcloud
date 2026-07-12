@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "58D77E7D-1CFF-48BF-97E6-869C79C03883"
+  ],
+  "Name": [
+    "Contacts_with_Email_NoOptOut"
+  ]
+}

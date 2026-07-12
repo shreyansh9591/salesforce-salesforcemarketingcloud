@@ -1,0 +1,6 @@
+Dataextension name: Records_overlapping
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonEmail          | Text(255)       | false    | false    |                 |
+| t                    | Number          | false    | false    |                 |

@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "CampaignMember:Id",
+    "FieldType": "Text",
+    "ObjectID": "2e050f1c-855b-4365-b911-b5fde2910f33",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CampaignMember:Common:Id",
+    "FieldType": "Text",
+    "ObjectID": "7f87ae10-0676-4672-bf5f-af67c7c4b241",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "CampaignMember:Common:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "c09e6696-4e55-4a7e-ba27-ca7c7c2df18c",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CampaignMember:Common:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "5e7249b1-a229-437b-916d-db4cccfe9367",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 3
+  },
+  {
+    "Name": "CampaignMember:Contact:FinServ__CountryOfResidence__c",
+    "FieldType": "Text",
+    "ObjectID": "b237c0b0-6f25-42c9-bbfe-9f6e9e7b90b2",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CampaignMember:Lead:Country",
+    "FieldType": "Text",
+    "ObjectID": "9fde1213-f318-43dd-ba55-f668f2dfdf2a",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CampaignMember:Lead:FinServ__ExpressedInterest__c",
+    "FieldType": "Text",
+    "ObjectID": "54fd2c43-45e6-443c-9c73-90cf67b7f0b1",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "MemberRecordType",
+    "FieldType": "Text",
+    "ObjectID": "b9e3a71c-e539-4542-a8bd-3fe64620da07",
+    "MaxLength": "20",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

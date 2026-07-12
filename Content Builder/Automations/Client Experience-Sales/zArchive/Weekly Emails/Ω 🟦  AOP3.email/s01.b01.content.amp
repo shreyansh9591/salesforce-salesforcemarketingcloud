@@ -1,0 +1,7 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 30px; " class="stylingblock-content-wrapper camarker-inner"><div style="color:#000000;">
+	<span style="font-family: Arial, Helvetica, sans-serif;">Hi %%=v(@GreetName)=%%,</span></div><br>
+<span style="font-size:16px; line-height:22px;"><span style="font-family:Arial,Helvetica,sans-serif;">I&rsquo;m contacting you to see if you&rsquo;re still interested in getting started with TradeStation. If you&rsquo;d rather I close your file, please <a alias="click here" conversion="true" data-linkto="mailto:" href="mailto:newaccountservices@tradestation.com?subject=Please%20Close%20File" style="color:#808080;text-decoration:none;" title="click here"><span style="color:#0089cf;">click here</span></a>.<br>
+<br>
+If you&rsquo;re still interested, let me know when you&rsquo;re available for a quick five-minute chat to discuss whether TradeStation is a good fit for you.<br>
+<br>
+Regards,</span></span></td></tr></table>

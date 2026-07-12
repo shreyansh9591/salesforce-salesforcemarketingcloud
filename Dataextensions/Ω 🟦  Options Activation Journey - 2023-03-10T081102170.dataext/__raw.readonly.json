@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E3A96101-9250-42B6-ACBD-48E14561A7C6"
+  ],
+  "Name": [
+    "Options Activation Journey - 2023-03-10T081102170"
+  ]
+}

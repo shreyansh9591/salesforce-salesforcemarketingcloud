@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D8F8FEAB-A1CB-49A0-A257-8669FBBFB9A2"
+  ],
+  "Name": [
+    "Decision and Exit Criteria - Brokerage Account"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 66633,
+  "customerKey": "fc7fd5ef-851a-4941-ac8e-753c794963a4",
+  "objectID": "2d2f88ba-b81e-4fe4-8bfa-206fc18da32f",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "EC_Xml_Testing",
+  "description": "",
+  "owner": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "createdDate": "2022-02-23T16:22:36.277-06:00",
+  "createdBy": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "modifiedDate": "2022-02-23T16:22:36.277-06:00",
+  "modifiedBy": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/66633/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "content": "<!doctype html>\n<html>\n<head>\n <meta charset=\"utf-8\">\n <title></title>\n <meta name=\"description\" content=\"\">\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n</head>\n<body>\n  \n  <script runat=\"server\">\n  \n    Platform.Load(\"Core\",\"1.1\")\n    try{\n  \n  </script>\n  \n%%[\n    set @xml = HTTPGet(\"https://www.tradestation.com/insights/feed/\")\n    set @xml = Replace(@xml, 'content:encoded', 'image')\n    \n\t/*FIRST ROWSET IS CONTENT:ENCODED RENAMED AS IMAGE*/\n    set @rowSetA = BuildRowSetFromXML(@xml, \"//item/image\", 1)    \n    set @rowCountA = RowCount(@rowSetA)\n    \n    IF @rowCountA > 0 THEN\n    FOR @i = 1 to @rowCountA do\n      /*GET THE IMAGE FROM ROWSET A*/\n      set @img = Field(Row(@rowSetA,@i),\"Value\")\n\n      /*MAKE NEW NODE AND ROWSET*/\n      set @imgNode = Concat('<root>', @img, '</root>')\n      set @rowSetB = BuildRowSetFromXML(@imgNode, \"//img\", 1)\n\n      set @rowCountB = RowCount(@rowSetB)\n      \n      IF (@rowCountB > 0) THEN\n      \tFOR @b = 1 to @rowCountB DO\n          set @attrSuffix = '_att'\n          set @row = Row(@rowsetB, @b)\n          set @custAttr = Field(@row, 'Value')\n          set @imgURL = Field(@row, Concat('src',@attrsuffix))\n          Next @b\n      ENDIF\n\tnext @i\nENDIF\n    \n\n]%%\n  <script runat=\"server\">\n    \n    }\n    catch(err){\n      \n      Write(Stringify(err))\n      \n    }\n    \n  </script>\n\n\n<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+\"/_t?eventType=CLOUDPAGESVISIT\";o.width=0;o.height=0;o.style.display=\"none\";s.appendChild(o);})(document,window.location,\"body\",\"img\");</script>\n\n\t<script src=\"https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js\"></script>\n\t<script>\n\t\tif (_etmc && typeof _etmc.push === 'function') {\n\t\t\t_etmc.push(['setOrgId', '514006600']);\n\t\t\t_etmc.push(['trackPageView']);\n\t\t}\n\t</script>\n\n</body>\n</html>\n",
+  "availableViews": [],
+  "modelVersion": 2
+}

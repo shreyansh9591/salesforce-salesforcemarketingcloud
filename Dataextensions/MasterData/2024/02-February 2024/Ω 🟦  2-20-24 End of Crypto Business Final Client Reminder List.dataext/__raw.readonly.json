@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2B1A6537-9F64-44F3-98BB-C73149389FB8"
+  ],
+  "Name": [
+    "2-20-24 End of Crypto Business Final Client Reminder List"
+  ]
+}

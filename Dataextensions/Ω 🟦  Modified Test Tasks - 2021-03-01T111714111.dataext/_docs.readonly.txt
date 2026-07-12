@@ -1,0 +1,17 @@
+Dataextension name: Modified Test Tasks - 2021-03-01T111714111
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:Subject         | Text(255)       | false    | false    |                 |
+| Task:Status          | Text(40)        | false    | false    |                 |
+| Task:Who:Contact:Id  | Text(18)        | true     | false    |                 |
+| Task:Who:Contact:Email | EmailAddress    | false    | false    |                 |
+| Task:Who:Contact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Task:Who:Contact:FirstName | Text(40)        | false    | false    |                 |
+| Task:Who:Contact:Name | Text(121)       | false    | false    |                 |
+| Task:Who:Contact:LastName | Text(80)        | false    | false    |                 |
+| Task:Who:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Task:Owner:User:Name | Text(121)       | false    | false    |                 |
+| Task:Owner:User:Id   | Text(18)        | false    | false    |                 |
+| Task:ActivityDate    | Date            | false    | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "61F854E0-46C6-4030-B61E-F21B535AF8A4"
+  ],
+  "Name": [
+    "Snider Test - 2023-08-02T115908691"
+  ]
+}

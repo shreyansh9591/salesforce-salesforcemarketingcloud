@@ -1,0 +1,16 @@
+Dataextension name: Enable Crypto After Funding 2 - 2020-10-27T125723464
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Crypto_Account_Enabled__c | Boolean         | false    | false    | False           |
+| FinServ__FinancialAccount__c:FinServ__Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Description | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Type | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |

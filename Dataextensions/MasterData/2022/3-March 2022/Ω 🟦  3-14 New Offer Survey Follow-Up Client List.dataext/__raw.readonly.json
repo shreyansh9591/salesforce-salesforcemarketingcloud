@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5A2B52A0-DFC1-413C-A08F-48ABD22BFAEE"
+  ],
+  "Name": [
+    "3-14 New Offer Survey Follow-Up Client List"
+  ]
+}

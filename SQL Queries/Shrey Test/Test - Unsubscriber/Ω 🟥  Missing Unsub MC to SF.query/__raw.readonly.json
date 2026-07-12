@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a5c4dff5-5725-4062-ab49-eb03f25066e7",
+  "name": "Missing Unsub MC to SF",
+  "key": "A5C4DFF5-5725-4062-AB49-EB03F25066E7",
+  "description": "",
+  "queryText": "\n\nSELECT S.SubscriberKey FROM ent._Subscribers S\nJoin ent.Account_Salesforce_4 A on S.SubscriberKey = A.PersoncontactID\nwhere Status = 'unsubscribed'and SubscriberKey not in (Select PersoncontactID from ent.Account_Salesforce_4 where PersonHasOptedOutOfEmail\n = 'true')",
+  "targetName": "Unsub Missing From MC to SF",
+  "targetKey": "05B0CDBD-8C01-4A30-9E84-1946DCDFDFC4",
+  "targetId": "63a24a28-c2dc-ee11-ba52-d4f5ef3de351",
+  "targetDescription": "Query activity AllUnSubscribers",
+  "createdDate": "2024-03-07T14:36:31.22",
+  "modifiedDate": "2024-03-07T14:43:56.397",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 98796,
+  "isFrozen": false
+}

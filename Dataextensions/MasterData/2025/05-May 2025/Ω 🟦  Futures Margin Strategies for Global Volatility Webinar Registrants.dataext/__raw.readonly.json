@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6D13AD70-1D9A-4A8E-8208-6D0106F75604"
+  ],
+  "Name": [
+    "Futures Margin Strategies for Global Volatility Webinar Registrants"
+  ]
+}

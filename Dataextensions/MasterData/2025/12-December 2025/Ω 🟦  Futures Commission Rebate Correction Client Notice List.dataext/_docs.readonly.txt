@@ -1,0 +1,5 @@
+Dataextension name: Futures Commission Rebate Correction Client Notice List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "22C6FAF1-6081-4FE8-A7CC-94B84076D289"
+  ],
+  "Name": [
+    "Crypto Approved Not Funded - 2020-10-20T064123340"
+  ]
+}

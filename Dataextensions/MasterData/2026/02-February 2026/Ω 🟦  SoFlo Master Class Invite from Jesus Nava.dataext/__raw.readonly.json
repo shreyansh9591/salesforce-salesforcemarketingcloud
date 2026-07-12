@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A9E0C9B5-4D63-4ECA-8799-3C70B2254850"
+  ],
+  "Name": [
+    "SoFlo Master Class Invite from Jesus Nava"
+  ]
+}

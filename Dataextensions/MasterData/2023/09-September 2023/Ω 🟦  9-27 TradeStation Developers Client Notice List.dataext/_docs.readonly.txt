@@ -1,0 +1,8 @@
+Dataextension name: 9-27 TradeStation Developers Client Notice List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

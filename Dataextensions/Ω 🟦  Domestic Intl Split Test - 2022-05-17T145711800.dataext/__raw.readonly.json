@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "166C20D1-972B-4D6F-B382-87E3E108E59C"
+  ],
+  "Name": [
+    "Domestic Intl Split Test - 2022-05-17T145711800"
+  ]
+}

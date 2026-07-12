@@ -1,0 +1,4 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 30px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	Hi %%=v(@GreetName)=%%,<br>
+	<br>
+	You did it &ndash; your account is funded and you are ready to take on the markets! Now that you are all set up at TradeStation, you have access to commission-free trading on Aries. Please reach out to us via chat or phone if you need any assistance.</div></td></tr></table>

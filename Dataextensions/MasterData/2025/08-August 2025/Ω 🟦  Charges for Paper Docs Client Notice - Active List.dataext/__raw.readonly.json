@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "60F027E9-E47D-4EFF-B693-DED7402A2292"
+  ],
+  "Name": [
+    "Charges for Paper Docs Client Notice - Active List"
+  ]
+}

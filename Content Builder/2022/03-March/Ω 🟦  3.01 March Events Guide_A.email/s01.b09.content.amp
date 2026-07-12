@@ -1,0 +1,259 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: #26a3ca !important;
+    background: -moz-linear-gradient(150deg, rgba(91,189,177,1) 0%, rgba(56,163,202,1) 50%, rgba(56,163,202,1) 100%) !important;
+    background: -webkit-linear-gradient(150deg, rgba(91,189,177,1) 0%, rgba(56,163,202,1) 50%, rgba(56,163,202,1) 100%) !important;
+    background: linear-gradient(150deg, rgba(91,189,177,1) 0%, rgba(56,163,202,1) 50%, rgba(56,163,202,1) 100%) !important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#2253A5",endColorstr="#5BBDB1",GradientType=1);
+  }
+
+  .bgGradientColor2 {
+    background: #26a3ca !important;
+    background: -moz-linear-gradient(150deg, rgba(56,163,202,1) 0%, rgba(56,163,202,1) 50%, rgba(32, 87, 168, 1) 100%) !important;
+    background: -webkit-linear-gradient(150deg, rgba(56,163,202,1) 0%, rgba(56,163,202,1) 50%, rgba(32, 87, 168, 1) 100%) !important;
+    background: linear-gradient(150deg, rgba(56,163,202,1) 0%, rgba(56,163,202,1) 50%, rgba(32, 87, 168, 1) 100%) !important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#2057A8",endColorstr="#3EB0BF",GradientType=1);
+  }
+
+  .bgGradientColor3 {
+    background: #26a3ca !important;
+    background: -moz-linear-gradient(130deg, rgba(47,136,190,1) 0%, rgba(40,113,180,1) 40%, rgba(34, 82, 165, 1) 100%) !important;
+    background: -webkit-linear-gradient(130deg, rgba(47,136,190,1) 0%, rgba(40,113,180,1) 40%, rgba(34, 82, 165, 1) 100%) !important;
+    background: linear-gradient(130deg, rgba(47,136,190,1) 0%, rgba(40,113,180,1) 40%, rgba(34, 82, 165, 1) 100%) !important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#2f88be",endColorstr="#2252a5",GradientType=1);
+  }
+
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    #outlookContainer{width: 100%;}
+
+    .bgGradientColor,
+    .bgGradientColor2,
+    .bgGradientColor3 {
+      background: #26a3ca !important;
+    }
+  }
+
+  @media (max-width: 640px){
+
+    .space_curve{width: 100px!important; height: auto!important; min-width: 100px!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .main-title{font-size: 60px!important; mso-line-height-rule: exactly; line-height: 63px!important;}
+
+    .main-subtitle{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .textList-name {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 25px!important;}
+
+    .textList-date {font-size: 17px!important; mso-line-height-rule: exactly; line-height: 20px!important;}
+
+    .textList-hide-spacer {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-hide-spacer td{display: block!important; width: 100%!important; height: 15px!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-middle-spacer{height: 35px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont{width: 100%!important; font-size: 17px!important;}
+
+    .button-generic{display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .mobile-center {margin: 0 auto !important; text-align: center !important;}
+
+    .img-mobile {margin: 0 auto 20px !important; max-width: 100% !important;}
+
+  }
+
+  @media (max-width: 460px){
+    .space_curve{width: 70px!important; height: auto!important; min-width: 70px!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .main-title{font-size: 45px!important; mso-line-height-rule: exactly; line-height: 45px!important;}
+
+    .main-subtitle{font-size: 14px!important; mso-line-height-rule: exactly; line-height: 17px!important;}
+
+
+
+  }
+</style>
+
+<!--[if mso]>
+<style type="text/css">
+body, table, td {font-family: Arial, Helvetica, sans-serif !important;}
+</style>
+<![endif]-->
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- Day Event: BEGIN -->
+          <tr class="mainSection">
+            <td class="bgGradientColor" bgcolor="#26a3ca" style="background-color: #26a3ca;">
+              <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                <tr id="spacer">
+                  <td>
+                    <img id="spacer-image" alt="" src="images/Event_Emails_Refresh_Multiple_01_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="textList-middle-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="86%" style="border-collapse: collapse; width: 86%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="textList-items" style="width:30%;" width="30%" valign="top">
+                          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0;">
+                            <tr>
+                              <td align="left" valign="top">
+                                  <img class="img-mobile" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/aad31a05-1aa1-4f8a-a3bf-2fc708a464d4.png" alt="Jose Blasco" width="160" height="160" border="none" style="width: 160px; height: 160px; display: block;">
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="textList-items" style="width:70%;" width="70%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="top" class="textList-name" style="color: #FFFFFF; font-size: 30px; mso-line-height-rule: exactly; line-height: 33px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.youcantrade.com/events/how-can-trading-options-expand-your-investment-opportunities/#disclaimer" target="_blank" style="text-decoration:none !important; color: #FFFFFF;"><span style="text-decoration: none;">How Can Trading Options Expand Your Investment Opportunities</span></a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="top" class="textList-date" style="color: #FFFFFF; font-size: 21px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Thursday 3 | 4:30 PM ET
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" class="textList-txt" style="color: #b5f2f5; font-size: 16px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Join Jose Blasco, Traddictiv, as he discusses taking ownership and avoiding ownership in options trading. Presented by Traddictiv.
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA WHITE: BEGIN -->
+                            <tr class="cta">
+                              <td align="center">
+                                <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                  <tr>
+                                    <td align="center" valign="middle" class="button-cont" bgcolor="#0089cf" style="background-color: #ffffff; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: left; padding: 15px 40px 15px 50px;">
+                                      <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                        <tr>
+                                          <td><a class="button-generic" href="https://www.youcantrade.com/events/how-can-trading-options-expand-your-investment-opportunities/#disclaimer" target="_blank" style="text-decoration:none !important; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Sign Me Up</a></td>
+                                          <td width="10" height="100%" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 10px; height: 100%;">&nbsp;</td>
+                                          <td><a href="https://www.youcantrade.com/events/how-can-trading-options-expand-your-investment-opportunities/#disclaimer" target="_blank" style="text-decoration:none !important; display:block;"><img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/7a692041-3b39-4493-ae34-8e08fb4389f5.png" alt="" width="10" height="15" border="none" style="width: 10px; height: 15px; display: block;"></a></td>
+                                        </tr>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA WHITE: END -->
+
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="textList-middle-spacer" width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- Day Event: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table>

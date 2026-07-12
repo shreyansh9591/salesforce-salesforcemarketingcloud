@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C8A83C88-9B2B-40CD-A6FD-CFA6718CCF38"
+  ],
+  "Name": [
+    "7-28 Inactivity Fee Change Client Notice List"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "85D64CBF-CF43-46DF-A4D0-15A883EFDF8F"
+  ],
+  "Name": [
+    "Active Options-Enabled Clients Segment B"
+  ]
+}

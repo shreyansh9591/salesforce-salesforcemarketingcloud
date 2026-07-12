@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "24EFE7B3-CF2B-483E-8CB8-F013D7C36B40"
+  ],
+  "Name": [
+    "10-1 V8 - International Pricing Heres Whats Changing - Remaining International Clients"
+  ]
+}

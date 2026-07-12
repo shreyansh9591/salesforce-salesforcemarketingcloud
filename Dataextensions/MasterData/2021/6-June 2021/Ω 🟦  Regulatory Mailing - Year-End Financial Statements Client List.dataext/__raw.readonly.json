@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "287759C6-E9CC-46CE-9729-0231AAEC1D3B"
+  ],
+  "Name": [
+    "Regulatory Mailing - Year-End Financial Statements Client List"
+  ]
+}

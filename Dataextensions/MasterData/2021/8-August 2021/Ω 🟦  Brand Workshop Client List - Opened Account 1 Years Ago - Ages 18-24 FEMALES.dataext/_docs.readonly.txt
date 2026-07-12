@@ -1,0 +1,8 @@
+Dataextension name: Brand Workshop Client List - Opened Account 1 Years Ago - Ages 18-24 FEMALES
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

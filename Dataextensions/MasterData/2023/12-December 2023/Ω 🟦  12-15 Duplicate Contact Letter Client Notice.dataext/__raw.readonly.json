@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A75B35A5-B619-40B7-8EDE-477B193DEA42"
+  ],
+  "Name": [
+    "12-15 Duplicate Contact Letter Client Notice"
+  ]
+}

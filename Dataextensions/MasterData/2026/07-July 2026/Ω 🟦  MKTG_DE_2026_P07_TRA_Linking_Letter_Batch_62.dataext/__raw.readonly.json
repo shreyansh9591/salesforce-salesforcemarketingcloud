@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AF6E55BD-5F3D-4D5D-831F-AAA86AA65FE8"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_TRA_Linking_Letter_Batch_62"
+  ]
+}

@@ -1,0 +1,16 @@
+Dataextension name: Sales-Close Lower Stage Opportunities - 2022-03-15T112341301
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Account:PersonEmail | EmailAddress    | false    | false    |                 |
+| Opportunity:Account:FirstName | Text(40)        | false    | false    |                 |
+| Opportunity:Account:LastName | Text(80)        | false    | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:StageName | Text(255)       | false    | false    |                 |
+| Opportunity:Created_On__c | Date            | false    | false    |                 |
+| Opportunity:CreatedDate | Date            | false    | false    |                 |
+| Opportunity:Application__c | Text(18)        | false    | false    |                 |
+| Opportunity:Status_Name__c | Text(255)       | false    | false    |                 |
+| Opportunity:Status__c | Text(255)       | false    | false    |                 |

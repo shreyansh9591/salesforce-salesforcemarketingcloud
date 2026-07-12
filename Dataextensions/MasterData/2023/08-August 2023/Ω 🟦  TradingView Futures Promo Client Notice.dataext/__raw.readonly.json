@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E6B3D7A9-9DA3-4E75-BEA6-8F4986C2C1CD"
+  ],
+  "Name": [
+    "TradingView Futures Promo Client Notice"
+  ]
+}

@@ -1,0 +1,45 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 30px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+	The current rates are as follows:</div>&nbsp;<table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+	
+		<tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					<b>Coin </b></div></td><td>
+			</td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					<b>Interest Rate* </b></div></td></tr><tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					USDC</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					USD Stablecoin</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					5%</div></td></tr><tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					ETH</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					Ethereum</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					0.5%</div></td></tr><tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					BTC</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					Bitcoin</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					0.5%</div></td></tr><tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					LTC</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					Litecoin</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					0.25%</div></td></tr><tr>
+			<td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					BCH</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					Bitcoin Cash</div></td><td>
+				<div style="line-height: 150%;font-family:'Montserrat','Segoe UI',Arial,Helvetica,sans-serif">
+					0.25%</div></td></tr></table></td></tr></table>

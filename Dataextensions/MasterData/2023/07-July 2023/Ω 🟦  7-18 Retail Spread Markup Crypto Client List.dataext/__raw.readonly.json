@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CC7C8DFA-BC5C-4938-9641-E8618D6AFCF9"
+  ],
+  "Name": [
+    "7-18 Retail Spread Markup Crypto Client List"
+  ]
+}

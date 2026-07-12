@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4ABFD4B6-9C88-4A96-B90E-A0D2325F027F"
+  ],
+  "Name": [
+    "Clients Who Switched to Hub as of 12-3"
+  ]
+}

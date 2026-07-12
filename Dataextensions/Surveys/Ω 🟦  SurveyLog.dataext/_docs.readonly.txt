@@ -1,0 +1,10 @@
+Dataextension name: SurveyLog
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | false    | false    |                 |
+| ContactID            | Text(50)        | true     | true     |                 |
+| InviteID             | Text(50)        | false    | false    |                 |
+| SurveyName           | Text(50)        | false    | false    |                 |
+| Sent                 | Text(50)        | false    | false    | False           |
+| CreateDate           | Date            | false    | false    |                 |

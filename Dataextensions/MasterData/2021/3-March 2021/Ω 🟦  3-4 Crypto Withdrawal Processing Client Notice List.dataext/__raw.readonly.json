@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AF1EAD0F-FE28-4C3D-A00E-3B2603152DCA"
+  ],
+  "Name": [
+    "3-4 Crypto Withdrawal Processing Client Notice List"
+  ]
+}

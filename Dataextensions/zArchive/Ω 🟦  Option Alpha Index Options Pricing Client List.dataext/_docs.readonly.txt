@@ -1,0 +1,7 @@
+Dataextension name: Option Alpha Index Options Pricing Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CC918E26-EB5E-4786-BCA3-7769F1C8CB36"
+  ],
+  "Name": [
+    "Futures Plus 5k notification - 2024-03-11T140011268"
+  ]
+}

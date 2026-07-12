@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D74D7F4F-4DE0-4265-97A5-1FD753E41479"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P05_WEB_Covered_Calls_Follow Up"
+  ]
+}

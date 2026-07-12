@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "95611A90-69E7-4842-A406-8FE1343C85D2"
+  ],
+  "Name": [
+    "TradingView Options Launch - Closed Account Client List"
+  ]
+}

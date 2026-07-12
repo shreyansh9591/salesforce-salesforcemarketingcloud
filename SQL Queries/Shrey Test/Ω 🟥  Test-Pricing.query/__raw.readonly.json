@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "07697b16-1e4b-4111-a1b6-329a2489f474",
+  "name": "Test-Pricing",
+  "key": "07697B16-1E4B-4111-A1B6-329A2489F474",
+  "description": "",
+  "queryText": "SELECT \n    A.AccountId,\n    A.trad_BrokerageAccountId,\n    F.DynamicsId__c,\n    F.Name as FinServ__FinancialAccountNumber__c\n    \nFROM [Test-Pricing] A\n\n\nLeft Join ENT.[FinServ__FinancialAccount__c_Salesforce_1] F\nON F.DynamicsId__c = A.trad_BrokerageAccountId",
+  "targetName": "Test-Pricing",
+  "targetKey": "92B3DE7D-F2CF-497C-B6F1-B9E00F2F4C47",
+  "targetId": "19af9e3e-d59e-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2025-10-01T08:57:45.953",
+  "modifiedDate": "2025-10-01T12:18:46.613",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 80168,
+  "isFrozen": false
+}

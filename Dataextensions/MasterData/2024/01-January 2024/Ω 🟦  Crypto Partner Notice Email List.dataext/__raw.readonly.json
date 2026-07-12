@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1CB7CDEC-9AFD-4458-9B3D-A0DED6B991A9"
+  ],
+  "Name": [
+    "Crypto Partner Notice Email List"
+  ]
+}

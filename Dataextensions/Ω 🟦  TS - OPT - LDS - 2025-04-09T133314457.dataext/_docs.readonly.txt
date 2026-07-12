@@ -1,0 +1,12 @@
+Dataextension name: TS - OPT - LDS - 2025-04-09T133314457
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Contact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Lead:Expressed_Interest__c | Text(4000)      | false    | false    |                 |
+| CampaignMember:Lead:Country | Text(80)        | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

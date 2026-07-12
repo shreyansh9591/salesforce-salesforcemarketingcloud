@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "80d807a3-f64e-4626-81e7-511c76381a0e",
+  "name": "MKTG_2026_P07_WEB_Options_Earnings_Invite_Audience_Build",
+  "key": "80D807A3-F64E-4626-81E7-511C76381A0E",
+  "description": "",
+  "queryText": "SELECT PersonContactId, EmailAddress, FirstName, Audience\nFROM (\n    SELECT\n        PersonContactId, EmailAddress, FirstName, Audience,\n        ROW_NUMBER() OVER (PARTITION BY EmailAddress ORDER BY \n            CASE WHEN Audience = 'Options' THEN 1 \n                 WHEN Audience = 'Equities' THEN 2 \n                 ELSE 3 END) AS RowNum\n    FROM (\n        SELECT PersonContactId, EmailAddress, FirstName, Audience\n        FROM (\n            SELECT\n                PersonContactId,\n                PersonEmail AS EmailAddress,\n                FirstName,\n                'Options' AS Audience,\n                ROW_NUMBER() OVER (PARTITION BY PersonEmail ORDER BY PersonContactId) AS RowNum\n            FROM [Active Options-Enabled Clients]\n        ) Options\n        WHERE RowNum = 1\n\n        UNION ALL\n\n        SELECT PersonContactId, EmailAddress, FirstName, Audience\n        FROM (\n            SELECT\n                PersonContactId,\n                PersonEmail AS EmailAddress,\n                FirstName,\n                'Equities' AS Audience,\n                ROW_NUMBER() OVER (PARTITION BY PersonEmail ORDER BY PersonContactId) AS RowNum\n            FROM [Active Equities Traders 90 days]\n            WHERE PersonEmail NOT IN (\n                SELECT PersonEmail FROM [Active Options-Enabled Clients]\n            )\n        ) Equities\n        WHERE RowNum = 1\n\n        UNION ALL\n\n        SELECT\n            SubscriberKey AS PersonContactId,\n            EmailAddress,\n            FirstName,\n            'Seeds' AS Audience\n        FROM [Lifecycle Team Seed List]\n    ) Combined\n) Final\nWHERE RowNum = 1",
+  "targetName": "MKTG_DE_2026_P07_WEB_Options_for_Another_Earnings_Season_Invite",
+  "targetKey": "2E23BD31-DFDF-4DD1-8F93-F1521BFC90FD",
+  "targetId": "f3906c2d-0b77-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-07-03T12:26:35.98",
+  "modifiedDate": "2026-07-06T08:43:32.78",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 225541,
+  "isFrozen": false
+}

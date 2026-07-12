@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "Financial Account: Financial Account Name",
+    "FieldType": "Text",
+    "ObjectID": "ad81da84-b7f7-419b-98ca-50c967b85fb5",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Primary Owner: Account Name",
+    "FieldType": "Text",
+    "ObjectID": "d7345d92-0d70-473a-935d-333a40f0a95a",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Primary Owner: Asset Classes for Accounts",
+    "FieldType": "Text",
+    "ObjectID": "fd8aafb1-55ee-454a-8ced-9ecce8aac01d",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Primary Owner: Is Person Account",
+    "FieldType": "Text",
+    "ObjectID": "07979da5-0573-43a9-8e21-a2ee37fb1e0b",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Primary Owner: Person Account",
+    "FieldType": "Text",
+    "ObjectID": "72864e29-4e91-46ec-b70e-61acb676b7fa",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Primary Owner: Primary Contact",
+    "FieldType": "Text",
+    "ObjectID": "7e4740fe-3297-413c-a437-46c4bd18c118",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Account Fund Date",
+    "FieldType": "Text",
+    "ObjectID": "1a930ae1-eaa1-4fcb-aea2-96f15cb68222",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

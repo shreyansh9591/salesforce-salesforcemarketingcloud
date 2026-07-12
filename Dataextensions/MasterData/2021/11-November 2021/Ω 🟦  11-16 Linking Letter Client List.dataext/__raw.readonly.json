@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4CCF83C2-1348-4425-A95F-F5D9EE9FAAC6"
+  ],
+  "Name": [
+    "11-16 Linking Letter Client List"
+  ]
+}

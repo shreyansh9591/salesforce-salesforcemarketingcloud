@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "77a374a2-209f-441f-b02d-38386d130916",
+  "name": "Market Insights Bounces",
+  "key": "32445d9f-15dd-49cf-bbc2-60148d4bfc7a",
+  "description": "",
+  "queryText": "SELECT \nb.SubscriberKey,\nb.BounceType,\nb.BounceCategory,\nb.BounceSubcategory, \nj.EmailName,\nj.JobId,\nb.domain\n\nFROM _Bounce b\nJOIN _Job as j ON b.JobID = j.JobID\n\nWHERE\nj.EmailName = 'Market Insights'\nAND b.IsUnique = 1\n\n",
+  "targetName": "Market Insight Bounces",
+  "targetKey": "E812ECA6-C1F8-4318-A48F-828D3FA9E8AB",
+  "targetId": "32431304-6836-ec11-a30a-48df370ef775",
+  "targetDescription": "",
+  "createdDate": "2021-09-15T14:18:34.04",
+  "modifiedDate": "2021-10-28T08:01:13.55",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 31297,
+  "isFrozen": false
+}

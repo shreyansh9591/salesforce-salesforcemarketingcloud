@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "15044A1F-42F9-4A07-8526-11EF87988A59"
+  ],
+  "Name": [
+    "Sales-Close Opportunity on Not Approved - 2022-03-04T142951249"
+  ]
+}

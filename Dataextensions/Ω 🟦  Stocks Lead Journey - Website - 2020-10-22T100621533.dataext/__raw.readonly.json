@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D6412300-D13F-48FE-A63F-43D81DB4AADF"
+  ],
+  "Name": [
+    "Stocks Lead Journey - Website - 2020-10-22T100621533"
+  ]
+}

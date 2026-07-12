@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a935374e-a268-4e68-a946-280dc13f46cc",
+  "name": "Lev Journey Log Demo",
+  "key": "1af488e9-fbec-4694-b8da-5ffc20878cf2",
+  "description": "",
+  "queryText": "SELECT *\nFROM Lev_Journey_Log_Demo_BrokerageAcct_Entry",
+  "targetName": "Lev_Journey_Log_Demo_BrokerageAcct_Archive",
+  "targetKey": "B7B2883D-B53C-4853-BAF7-FEEEA94A3DE0",
+  "targetId": "8e912f70-4c15-eb11-a2ec-1402ec8528c1",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-10-23T10:37:05.873",
+  "modifiedDate": "2020-10-26T16:56:51.49",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

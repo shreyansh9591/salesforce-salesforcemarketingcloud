@@ -1,0 +1,99 @@
+<table cellpadding="0" cellspacing="0" width="100%" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table cellpadding="0" cellspacing="0" width="100%" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-wrapper camarker-inner">
+<form id="smartcapture-block-zhg9vm5w198" class="smartcapture-content-wrapper fuelux" novalidate="novalidate">
+ 
+<style id="smartcapture-styles-zhg9vm5w198">
+	#smartcapture-block-zhg9vm5w198 {
+		background-color:transparent;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;text-align:left;margin:0px;padding:0px 50px;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .smartcapture-controls {
+		padding-bottom: 10px;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-label,
+	#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-label label,
+	#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-input label {
+		color:#000000;font-family:Arial, Helvetica, sans-serif;font-size:18px;
+	}
+
+	#smartcapture-block-zhg9vm5w198 input[type="radio"],
+	#smartcapture-block-zhg9vm5w198 input[type="checkbox"] {
+		margin: 0 0.4em 3px 0;
+		vertical-align: middle;
+	}
+
+	#smartcapture-block-zhg9vm5w198 input[type="text"],
+	#smartcapture-block-zhg9vm5w198 input[type="email"],
+	#smartcapture-block-zhg9vm5w198 input[type="number"] {
+		width:200px;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .sc-button {
+		background-color:#009DDC;border-color:#009DDC;border-radius:3px;border-style:solid;-webkit-border-radius:3px;-moz-border-radius:3px;color:#FFFFFF;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:normal;padding:10px;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .smartcapture-submit-button-wrapper {
+		padding-bottom:10px;text-align:center;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .date-dropdown-select-boxes input {
+		display: none;
+	}
+
+	#smartcapture-block-zhg9vm5w198 .date-dropdown-select-boxes .select {
+		max-height: 28em;
+		max-width: 6em;
+		overflow: auto;
+	}
+</style>
+
+ <div data-type="slot" data-key="v6bc6jn9ade"></div>
+ <div class="smartcapture-submit-button-wrapper">
+  <button type="submit" class="sc-button">Submit</button>
+ </div>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<script id="smartcapture-script-zhg9vm5w198">
+	var scFormLoaded = function () {
+		window.ScForm.init({"gearID":"zhg9vm5w198","smartCaptureFormID":0,"sourceKey":"1EC2905B-12FF-4349-9586-C9E1F07E492C","source":"dataExtension","triggeredSend":"","confirmationMessage":"Thank you for your submission.","buttonText":"Submit","formStyling":{"background-color":"transparent","margin-top":"0px","margin-right":"0px","margin-bottom":"0px","margin-left":"0px","padding-top":"0px","padding-right":"0px","padding-bottom":"0px","padding-left":"0px","text-align":"left","margin":"0px","padding":"0px 50px"},"fieldStyling":{"width":"200px"},"buttonStyling":{"background-color":"#009DDC","border-color":"#009DDC","border-radius":"3px","border-style":"solid","-webkit-border-radius":"3px","-moz-border-radius":"3px","color":"#FFFFFF","font-family":"Arial, Helvetica, sans-serif","font-size":"16px","line-height":"normal","padding":"10px"},"onSubmitGotoUrlType":2});
+	};
+	window.appDomain = window.appDomain || '<ctrl:eval>Platform.Variable.GetValue("@appDomain")||""</ctrl:eval>';
+	window.contentDetail = window.contentDetail || <ctrl:eval>Platform.Variable.GetValue('@contentDetail')||{}</ctrl:eval>;
+	if (!window.ScForm || !window.ScForm.init) {
+		var head = document.getElementsByTagName('head')[0];
+		var id = 'smartcapture-formjs-script';
+		var script = document.getElementById(id);
+		var domain = window.appDomain;
+		var el;
+		if (!script) {
+			if (domain) {
+				domain = '//' + domain;
+			}
+			el = document.createElement('script');
+			el.async = true;
+			el.id = id;
+			el.src = domain + '/CloudPages/lib/smartcapture-formjs.js';
+			el.onload = scFormLoaded;
+			head.appendChild(el);
+		} else {
+			if (script.addEventListener) {
+				script.addEventListener('load', scFormLoaded);
+			} else if (script.attachEvent) {
+				script.attachEvent('onload', scFormLoaded);
+			}
+		}
+	} else {
+		scFormLoaded();
+	}
+</script>
+
+</form>
+</td></tr></table></td></tr></table>

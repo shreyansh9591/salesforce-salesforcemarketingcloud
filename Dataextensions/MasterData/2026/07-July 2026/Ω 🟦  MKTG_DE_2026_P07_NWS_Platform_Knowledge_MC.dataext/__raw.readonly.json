@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A91E7F21-EC81-4316-8D87-1E9B768736B1"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_NWS_Platform_Knowledge_MC"
+  ]
+}

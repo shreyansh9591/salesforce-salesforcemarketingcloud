@@ -1,0 +1,8 @@
+Dataextension name: 5-10 TV Prospects List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email                | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |

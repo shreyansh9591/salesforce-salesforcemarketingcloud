@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "0850a7ca-2003-4843-923f-bad953c63371",
+  "name": "CATCHUP - Welcome Equities, Futures and Futures Plus",
+  "key": "f104aece-6ee0-4a7a-a979-19fdca6f00ec",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Equities Futures Futures Plus Entry - HELD]",
+  "targetName": "Equities Futures Futures Plus Entry",
+  "targetKey": "A56CA308-247A-4867-A898-71206CC60DE6",
+  "targetId": "b916e1d8-f81e-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-17T07:37:27.727",
+  "modifiedDate": "2020-11-17T07:37:27.727",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

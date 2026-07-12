@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8B752F25-EE49-4E0C-B6C6-A7DC746CD474"
+  ],
+  "Name": [
+    "Bitcoin 2021 Institutional Prospects"
+  ]
+}

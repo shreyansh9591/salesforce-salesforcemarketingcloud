@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "00D005A4-B9C1-4559-9781-760AA2DD4FC2"
+  ],
+  "Name": [
+    "Investment Trend Survey 2021 - 18-29 Years old - Openers"
+  ]
+}

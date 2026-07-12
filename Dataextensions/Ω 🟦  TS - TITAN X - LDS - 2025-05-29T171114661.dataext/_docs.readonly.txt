@@ -1,0 +1,12 @@
+Dataextension name: TS - TITAN X - LDS - 2025-05-29T171114661
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Contact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Lead:Country | Text(80)        | false    | false    |                 |
+| CampaignMember:Lead:FinServ__ExpressedInterest__c | Text(255)       | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

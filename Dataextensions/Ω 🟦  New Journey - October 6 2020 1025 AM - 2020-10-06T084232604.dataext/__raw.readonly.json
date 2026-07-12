@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6C4343BD-FA64-440B-9E0E-2CD00DD6AA58"
+  ],
+  "Name": [
+    "New Journey - October 6 2020 1025 AM - 2020-10-06T084232604"
+  ]
+}

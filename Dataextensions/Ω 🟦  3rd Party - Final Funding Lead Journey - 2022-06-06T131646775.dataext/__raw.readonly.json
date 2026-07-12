@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "00155B4E-CF1B-4C17-B7D4-217729965657"
+  ],
+  "Name": [
+    "3rd Party - Final Funding Lead Journey - 2022-06-06T131646775"
+  ]
+}

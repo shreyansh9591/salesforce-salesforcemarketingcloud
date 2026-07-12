@@ -1,0 +1,481 @@
+{
+  "id": 220705,
+  "customerKey": "65337b9f-2321-4593-abf0-096a86a59735",
+  "objectID": "cebb6d97-ea00-4d01-80a6-e25d422d3ddb",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "testshrey",
+  "description": "",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2025-01-08T14:39:35.99-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2025-01-08T15:22:28.853-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/220705/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "meta": {
+    "globalStyles": {
+      "isLocked": false,
+      "template": {
+        "background-color": "#FFFFFF",
+        "border-color": "",
+        "border-width": "0px",
+        "border-style": "solid"
+      },
+      "body": {
+        "background-color": "#FFFFFF",
+        "font-family": "Arial,helvetica,sans-serif",
+        "font-size": "16px",
+        "color": "#000000",
+        "line-height": 1,
+        "margin": "0px",
+        "padding": "0px",
+        "content-padding-top": "0px",
+        "content-padding-right": "0px",
+        "content-padding-bottom": "0px",
+        "content-padding-left": "0px"
+      },
+      "h1": {
+        "font-family": "Arial,helvetica,sans-serif",
+        "font-size": "28px",
+        "color": "#181818",
+        "line-height": 1,
+        "font-weight": "bold",
+        "font-style": "normal"
+      },
+      "h2": {
+        "font-family": "Arial,helvetica,sans-serif",
+        "font-size": "22px",
+        "color": "#181818",
+        "line-height": 1,
+        "font-weight": "bold",
+        "font-style": "normal"
+      },
+      "h3": {
+        "font-family": "Arial,helvetica,sans-serif",
+        "font-size": "20px",
+        "color": "#181818",
+        "line-height": 1,
+        "font-weight": "bold",
+        "font-style": "normal"
+      },
+      "links": {
+        "font-weight": "normal",
+        "color": "#0176d3",
+        "text-decoration": "none"
+      },
+      "buttons": {
+        "font-family": "Arial,helvetica,sans-serif",
+        "font-size": "16px",
+        "color": "#FFFFFF",
+        "background-color": "#5D5D5D",
+        "border-radius": "3px",
+        "padding": "10px",
+        "border-color": "#5D5D5D",
+        "border-width": "1px",
+        "border-style": "solid"
+      },
+      "mobile": {
+        "body": {
+          "padding": "0px",
+          "font-size": "16px",
+          "line-height": 1.5
+        },
+        "h1": {
+          "font-size": "22px",
+          "line-height": 1
+        },
+        "h2": {
+          "font-size": "20px",
+          "line-height": 1
+        },
+        "h3": {
+          "font-size": "18px",
+          "line-height": 1
+        },
+        "buttons": {
+          "font-family": "Arial,helvetica,sans-serif",
+          "font-size": "16px",
+          "color": "#FFFFFF",
+          "padding": "10px"
+        }
+      }
+    }
+  },
+  "views": {
+    "subjectline": {
+      "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+      "content": "Your TradeStation Account Application – Additional Information Needed – Reference # %%CID%%",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n    <style type=\"text/css\">\n      ReadMsgBody{ width: 100%;}\n      .ExternalClass {width: 100%;}\n      .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div {line-height: 100%;}\n      body {-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;margin:0 !important;}\n      p { margin: 1em 0;}\n      table td { border-collapse: collapse;}\n      img {outline:0;}\n      a img {border:none;}\n      @-ms-viewport{ width: device-width;}\n    </style>\n    <style type=\"text/css\">\n      @media only screen and (max-width: 480px) {\n        .container {width: 100% !important;}\n        .footer { width:auto !important; margin-left:0; }\n        .mobile-hidden { display:none !important; }\n        .logo { display:block !important; padding:0 !important; }\n        img { max-width:100% !important; height:auto !important; max-height:auto !important;}\n        .header img{max-width:100% !important;height:auto !important; max-height:auto !important;}\n        .photo img { width:100% !important; max-width:100% !important; height:auto !important;}\n        .drop { display:block !important; width: 100% !important; float:left; clear:both;}\n        .footerlogo { display:block !important; width: 100% !important; padding-top:15px; float:left; clear:both;}\n        .nav4, .nav5, .nav6 { display: none !important; }\n        .tableBlock {width:100% !important;}\n        .responsive-td {width:100% !important; display:block !important; padding:0 !important; }\n        .fluid, .fluid-centered {\n          width: 100% !important;\n          max-width: 100% !important;\n          height: auto !important;\n          margin-left: auto !important;\n          margin-right: auto !important;\n        }\n        .fluid-centered {\n          margin-left: auto !important;\n          margin-right: auto !important;\n        }\n        /* MOBILE GLOBAL STYLES - DO NOT CHANGE */\n        body { padding: 0px !important; font-size: 16px !important; line-height: 150% !important;}\n        h1 { font-size: 22px !important; line-height: normal !important;}\n        h2 { font-size: 20px !important; line-height: normal !important;}\n        h3 { font-size: 18px !important; line-height: normal !important;}\n        .buttonstyles {\n          font-family:arial,helvetica,sans-serif !important;\n          font-size: 16px !important;\n          color: #FFFFFF !important;\n          padding: 10px !important;\n        }\n        /* END OF MOBILE GLOBAL STYLES - DO NOT CHANGE */\n      }\n      @media only screen and (max-width: 640px) {\n        .container { width:100% !important; }\n        .mobile-hidden { display:none !important; }\n        .logo { display:block !important; padding:0 !important; }\n        .photo img { width:100% !important; height:auto !important;}\n        .nav5, .nav6 { display: none !important;}\n        .fluid, .fluid-centered {\n          width: 100% !important;\n          max-width: 100% !important;\n          height: auto !important;\n          margin-left: auto !important;\n          margin-right: auto !important;\n        }\n        .fluid-centered {\n          margin-left: auto !important;\n          margin-right: auto !important;\n        }\n      }\n    </style>\n    <!--[if mso]>\n      <style type=\"text/css\">\n          /* Begin Outlook Font Fix */\n          body, table, td {\n              font-family: Arial, Helvetica, sans-serif ;\n              font-size:16px;\n              color:#000000;\n              line-height:1;\n          }\n          /* End Outlook Font Fix */\n      </style>\n    <![endif]-->\n  </head>\n  <body bgcolor=\"#ffffff\" text=\"#000000\" style=\"background-color: #ffffff; color: #000000; padding: 0px; -webkit-text-size-adjust:none; font-size: 16px; font-family:arial,helvetica,sans-serif;\">\n    <div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\" /></div>\n    <table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" align=\"center\">\n      <tr>\n        <td align=\"center\" valign=\"top\">\n          <custom type=\"header\"/>\n        </td>\n      </tr>\n      <tr>\n        <td align=\"center\">\n          <table cellspacing=\"0\" cellpadding=\"0\" border=\"0\" width=\"600\" class=\"container\" align=\"center\">\n            <tr>\n              <td>\n                <table class=\"tb_properties border_style\" style=\"background-color:#FFFFFF;\" cellspacing=\"0\" cellpadding=\"0\" bgcolor=\"#ffffff\" width=\"100%\">\n                  <tr>\n                    <td align=\"center\" valign=\"top\">\n                      <table align=\"left\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                        <tr>\n                          <!-- added padding here -->\n                          <td class=\"content_padding\" style=\"\">\n                            <!-- end of comment -->\n                            <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                              <tr> <!-- top slot -->\n                                <td align=\"center\" class=\"header\" valign=\"top\">\n                                  <table align=\"left\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                                    <tbody>\n                                        <tr>\n                                          <td align=\"left\" valign=\"top\">\n                                            <table cellspacing=\"0\" cellpadding=\"0\" style=\"width:100%\">\n                                              <tbody>\n                                              <tr>\n                                                <td class=\"responsive-td\" valign=\"top\" style=\"width: 100%;\">\n                                                  <div data-type=\"slot\" data-key=\"banner\">\n\t\t\t\t\t\t\t\t\t\t\t\t  </div>\n                                                </td>\n                                              </tr>\n                                              </tbody>\n                                            </table>\n                                          </td>\n                                        </tr>\n                                    </tbody>\n                                  </table>\n                                </td>\n                              </tr>\n                            </table>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n      <tr>\n        <td valign=\"top\">\n          <custom type=\"footer\" />\n        </td>\n      </tr>\n    </table>\n  </body>\n</html>\n",
+      "availableViews": [],
+      "slots": {
+        "banner": {
+          "content": "<div data-type=\"block\" data-key=\"niqed74e2lb\"></div><div data-type=\"block\" data-key=\"nt7lp6t98d\"></div><div data-type=\"block\" data-key=\"qcl3ih7kwir\"></div><div data-type=\"block\" data-key=\"fd5pqx4l0ov\"></div><div data-type=\"block\" data-key=\"tiaau2785uk\"></div>",
+          "design": "<p style=\"font-family:Arial;color:#ccc;font-size:12px;text-align:center;vertical-align:middle;font-weight:bold;height:150px;display:flex;flex-direction:column;justify-content:center;padding:10px;margin:0;border: #cccccc dashed 1px;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "nt7lp6t98d": {
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><custom name=\"opencounter\" type=\"tracking\">\n\n\n  \n    <title>Important Account Notice\n    </title>\n    <!--[if !mso]><!-- -->\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <!--<![endif]-->\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <style type=\"text/css\">#outlook a {\n      padding:0;\n      }\n      body, .body {\n        margin:0;\n        padding:0;\n        -webkit-text-size-adjust:100%;\n        -ms-text-size-adjust:100%;\n      }\n      table {\n        border-spacing:0;\n      }\n      img {\n        border:0;\n        height:auto;\n        line-height:100%;\n        outline:none;\n        text-decoration:none;\n        -ms-interpolation-mode:bicubic;\n      }\n      p {\n        display:block;\n        margin:13px 0;\n      }\n    </style>\n    <!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings xmlns:o=\"urn:schemas-microsoft-com:office:office\">                    <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                   <w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\">               <w:DontUseAdvancedTypographyReadingMail/>             </w:WordDocument>                  </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]-->\n    <!--[if !mso]><!-->\n    <link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i\" rel=\"stylesheet\" type=\"text/css\">\n    <style type=\"text/css\">@import url(https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i);\n    </style>\n    <!--<![endif]-->\n    <style type=\"text/css\">@media only screen and (min-width:820px) {\n      .mj-column-per-100 {\n        width:100% !important;\n        max-width: 100%;\n      }\n      }\n    </style>\n    <style type=\"text/css\">.links-0089FF a {\n      color: #0089FF;\n      text-decoration: none;\n      }\n      #body #main [x-apple-data-detectors-type] {\n        color: inherit !important;\n        -webkit-text-decoration-color: inherit !important;\n        text-decoration: inherit !important;\n        font-weight: inherit !important;\n      }\n      u ~ div .img-container img + div {\n        display: none }\n      .links-363D58 a {\n        color: #363D58;\n        text-decoration: none;\n      }\n      @media only screen and (min-width:820px) {\n        .padding-10px-50px-10px-50px {\n          padding: 10px 50px 10px 50px !important}\n        .padding-50px-0px-40px-0px {\n          padding: 50px 0px 40px 0px !important}\n        .max-width-320px {\n          max-width: 320px !important}\n        .padding-0px-0px-25px-0px {\n          padding: 0px 0px 25px 0px !important}\n        .font-size-22px {\n          font-size: 22px !important}\n        .padding-25px-50px-15px-50px {\n          padding: 25px 50px 15px 50px !important}\n        .font-size-16px {\n          font-size: 16px !important}\n        .padding-10px-50px-50px-50px {\n          padding: 10px 50px 50px 50px !important}\n        .padding-50px-50px-10px-50px {\n          padding: 50px 50px 10px 50px !important}\n      }\n    </style>\n    <style type=\"text/css\">p{\n      margin: 0 0;\n      }\n      ul{\n        display: block;\n      }\n      sup, sub{\n        line-height:0;\n      }\n      body a{\n        text-decoration: none;\n        color: #0089FF;\n      }\n      .image-highlight{\n        transition: 0.3s;\n      }\n      .image-highlight:hover{\n        filter: brightness(1.2);\n      }\n      .button-highlight{\n        transition: 0.3s;\n      }\n      .button-highlight:hover{\n        filter: brightness(1.5);\n      }\n      @media only screen and (min-width: 820px) {\n        .hide-on-mobile{\n          display:block !important;\n        }\n        .hide-on-desktop{\n          display:none !important;\n        }\n      }\n      .hide-on-desktop{\n        display:block;\n      }\n      .hide-on-mobile{\n        display:none;\n      }\n    </style>\n    <!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]-->\n    <!--[if mso]>                 <style>                              .mso-font-size-22px { font-size: 22px !important; } .mso-font-size-16px { font-size: 16px !important; }                 </style>             <![endif]-->\n    <style>[class~=\"x_body\"] {\n      width: 99.9% }\n    </style>\n  \n  \n    <!--[if !mso 9]><!-->\n    <div id=\"emailPreHeader\" style=\"display: none;\">Open to learn more﻿.\n    </div>\n    <div style=\"display: none;\"> &nbsp;\n    </div>\n    <!--<![endif]-->\n    <div style=\"background-color:#FFFFFF;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\">\n      <!--[if mso]>\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      \n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n<tr>\n<td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"Margin:0px auto;max-width:800px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n<tr>\n<td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;mso-padding-alt:0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n<tr>\n<td class=\"padding-25px-50px-15px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:25px 50px 15px 50px;text-align:center;\">\n<div class=\"links-363D58\">\n<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:18px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:center;mso-line-height-alt:1.625em;color:#363D58;\" class=\"mso-font-size-22px font-size-22px\">\n<p style=\"margin: 0 0;\">\n                                </p>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                        <tr>\n                          <td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\">\n                            <div class=\"links-0089FF\">\n                              <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px\">\n<p style=\"margin: 0 0;\"> Dear %%Name%%, </p>\n<p style=\"margin: 0 0;\">\n <br>Thank you for choosing TradeStation! To finalize your account application, and in compliance with regulations, we are required to collect a full color image copy of the following documents:\n</p><ul>\n<li>\n<p style=\"margin: 0 0;\"> \n<b> A valid photo ID </b> (e.g., driver’s license, passport)\n</p></li>\n  \n<li>\n<p style=\"margin: 0 0;\"> \n<b> Proof of address \n</b>(e.g., utility bill, bank/broker statement, or lease/mortgage agreement)\n</p></li>\n                                 \n<li>\n<p style=\"margin: 0 0;\"> \n<b> Your Social Security Card </b> (Must be signed)\n </p> </li></ul> \n                                \n<p style=\"margin: 0 0;\">&nbsp; </p>\n <p style=\"margin: 0 0;\">To upload these documents, please log in to the Hub, our secure customer portal by clicking the link below. Once logged in, you will receive further instructions on how to complete the upload.</p>\n                                \n<style>\n        .container {\n            width: 100%;              /* Full width of the screen */\n            padding: 30px;            /* Add padding to container */\n            box-sizing: border-box;   /* Include padding in the total width calculation */\n        }\n\n        .centered-div {\n            width: 40%;               /* Set a specific width */\n            padding: 10px;            /* Add padding inside the div */\n            margin: 0 auto;           /* Center the div horizontally */\n            text-align: center;       /* Center text inside the div */\n        }\n    </style>\n\n\n</div>\n</div>\n</td>\n</tr>\n</table>\n</div>\n<!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      \n      \n      \n\n\n</div></custom></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "tiaau2785uk": {
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n <tr>\n <td align=\"center\">\n  <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"Margin:0px auto;max-width:800px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n<tr>\n <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n<tr>\n<td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\">\n<div style=\"margin:0 auto;\">\n <img alt=\"\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\">\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      \n      \n      \n      \n      \n      \n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n <tr>\n <td style=\"font-size:0px;padding:25px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 10px 50px;\" class=\"block-grid padding-50px-50px-10px-50px\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:700px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"> \n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n<tr>\n<td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\">\n<div class=\"links-0089FF\">\n<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\">\n<p style=\"margin: 0 0;\">IMPORTANT INFORMATION\n                                </p>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n            <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n              <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n                <tr>\n                  <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n                    <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                        <tr>\n                          <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\">\n                            <div class=\"links-0089FF\">\n                              <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                                <p style=\"margin: 0 0;\">TradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Please  \n                                  <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a>  for further important information explaining what this means.&nbsp;\n                                </p>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n            <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n              <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n                <tr>\n                  <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n                    <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                        <tr>\n                          <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\">\n                            <div class=\"links-0089FF\">\n                              <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                                <p style=\"margin: 0 0;\">© TradeStation. All rights reserved.&nbsp;\n                                </p>\n                                <p style=\"margin: 0 0;\">&nbsp;\n                                </p>\n                                <p style=\"margin: 0 0;\">We respect your right to privacy&nbsp;\n                                  <strong>–</strong> \n                                  <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.\n                                </p>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n            <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n              <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n                <tr>\n                  <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n                    <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                        <tr>\n                          <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\">\n                            <div class=\"links-0089FF\">\n                              <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                                <table cellpadding=\"2\" cellspacing=\"0\" width=\"600\" id=\"Table5\" border=\"0\">\n                                  <tr>\n                                    <td>\n                                      <font face=\"verdana\" size=\"1\" color=\"#444444\">This email was sent by: \n                                        <b>%%Member_Busname%%\n                                        </b>\n                                        <br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n                                        <br>\n                                        <br>\n                                      </font>\n                                    </td>\n                                  </tr>\n                                </table>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n            <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n              <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n                <tr>\n                  <td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n                    <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                        <tr>\n                          <td style=\"font-size:0px;padding:0 0 0 0;word-break:break-word;\">\n                            <div style=\"line-height:40px;height:40px;mso-line-height-alt:40px;\">&nbsp;\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n</table><![endif]-->\n    </td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "fd5pqx4l0ov": {
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n<tr>\n<td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"Margin:0px auto;max-width:800px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n<tr>\n<td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;mso-padding-alt:0px;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n<tr>\n<td class=\"padding-25px-50px-15px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:25px 50px 15px 50px;text-align:center;\">\n<div class=\"links-363D58\">\n<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:18px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:center;mso-line-height-alt:1.625em;color:#363D58;\" class=\"mso-font-size-22px font-size-22px\">\n<p style=\"margin: 0 0;\">\n                                </p>\n                              </div>\n                            </div>\n                          </td>\n                        </tr>\n                        <tr>\n                          <td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\">\n                            <div class=\"links-0089FF\">\n                              <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px\">\n\n                                \n<style>\n        .container {\n            width: 100%;              /* Full width of the screen */\n            padding: 30px;            /* Add padding to container */\n            box-sizing: border-box;   /* Include padding in the total width calculation */\n        }\n\n        .centered-div {\n            width: 40%;               /* Set a specific width */\n            padding: 10px;            /* Add padding inside the div */\n            margin: 0 auto;           /* Center the div horizontally */\n            text-align: center;       /* Center text inside the div */\n        }\n    </style>\n\n<p style=\"margin: 0 0;\">&nbsp; </p>\n <p style=\"margin: 0 0;\">We will follow-up with you promptly if we require any additional information and/or documentation. If you have any questions, please feel free to contact using the information provided below.\n</p>  \n<p style=\"margin: 0 0;\">&nbsp; </p>\n<p style=\"margin: 0 0;\">Thank you for your cooperation.</p>                                  \n <p style=\"margin: 0 0;\">&nbsp;</p>                                  \n \n<p style=\"margin: 0 0;\">Sincerely, </p>\n<p style=\"margin: 0 0;\">&nbsp; </p>\n<p style=\"margin: 0 0;\"> <b>Client Experience Department </b>\n</p>\n</div>\n</div>\n</td>\n</tr>\n</table>\n</div>\n<!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]--></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABtYAAACWBAMAAAC4IKEyAAAAMFBMVEUBAQGZmZmJiYlpaWk5OTmenp56enqUlJShoaFaWlqOjo6Dg4Ojo6P+/v7e3t68vLypNl01AAAADHRSTlMwy5hkQt57tfJXpItm2J+RAAAKc0lEQVR4XuzZMWsTYRzH8Ud7JqR2aAaLSIYQS3HIkDSCFDocdiiIg4LgkkWl4JDJyVGhi5JBqS8go4NDX4BD4nnY0N+LMkHkwMR4mH/D81y/n/HGe+7L/f93LiwAAAAAAAAAAAAAAAAAAADAfstdFgCt4aTjVgC0hprcSoHWaA20BloDrcW0thKgtRatrQRorU5rFwy0RmtY68y1R2u2aA0bmmtEawZoDbRmi9ZAa/ZoDbTmMVpD1GhqrrSxTWv2Hl3a1rCmv0pozd6wgK2B1uzR2kGnq3/+D8IBrS2L1pp5dnl8jt2MK1pg5GFrMa0Zi81bQ0WD8Fs73KQ1Y9vmreGakuBbeyBas7Zl3hqaSuPAW7vfD7617843761bQ0XSIOzWdvsKvrXE2fnkDFRGLr/dRk0TaWPHZTCvqnHQrfX6Eq1l2nq6E7tlXZfLr5nn0cBXSekf19arN7XAWXXL+eNQsmjteWNWPcTW2po4u/XCLaesVnFau7rEUdqJ+pqo53qrZb45b9yTTWs1zRq6VakkpqlNpa/uLvfJrF6c1jY09GSElMbBttZWIVpbS6xTm3p82/23h/lvaanazUaeAa0tGiGlNNTWnqkYrZXOnYmPZpt1T29yT2jKeLk4n+wr2fNkhJROw2ztSAVp7aXqzkLTrLUvGhemtZoX021ZvxyH2Fp0pIK0VpJ+eNZaV+e0ZqqXHUpwrUV3VJTWepKeeNValNVPa6YjpHQaWmtZauG3VtJE+sGn1kpSSmuWyvrtOLTWotcqTGs9Tb3zo7Wsn9jlsV69oYzeVjdpbZ6f7Nwxb9tGGMbxUpLtKukQtUWAAhlUpmhRwAMROpsGdmqHDkFhFAiQgUWXDhkMVCOHwMmYwUs2D16yZQiQNUMkRxITP7G+QEjnA0RwPoCsxBfGeiWZsnkwRR7J978awpHk/QjqDlYDJ/UyZq3iIEZr32BeRnJPPNdWyJoGINrxaFGeUGytcgfj7ExZKzvIjzUHQXtKWKMrssPW4usSqAeZsqYhP9boRX5DHWsNALfYWmjVmsiWvaBULyVrbM0hGpYy1p4DeMnWQitDVJfdQ6Fgp2KNrf0Oal0Zaw6AbpRnvHkTM+2aBls7a62W7nMZkdpla7F/Z4Z7oXX/EoC4rD2M+ETVENKLIlj7Vv9SpCmyjclep2GNra1gsgeKWKue82m2RtWlXyEBIwVrbE3DZLuKWFuGiK2FzxB5a5cx3XpRrZlmA/N6ZhpFtLYCkRGTNbb2B6Z7XVRrOLMXRbS2FHUWsTX8b5rm1jkLSNcw079rbE0EtvYnRBv5tVYxp1uTsyY3/bQwP9m1xtZWgfis3YXoXn7X/EuzB52ONbbG1p5A9CqJvWytNpOdO2vVm6f5rLE1tkZL1OjGYk12FtfzYo3S5swqtga2BhF6SljTx/2aK2tsja3RHOgoYQ3jXCNX1tgaW6OZaKllDV1Vrf2lWwWxxtYaCK11wYOyFbOGDUWtAUZi1thaSZ/sepat0czakTmB/kd5a40IswsUOlYM1giOmtbYmtTNaGfb2jaCbsmcwJG/eGu4nStrbI2tPadzl7B2kIA1186TNbbG1hyJw9EgGgGDt6Phwq2hvRhrndrpmkpau6FThmLWyvpxP7M16a1sif8W7Q98wHs/8IcxWdszKUzXjMNapFxbRWuroFpbalkr0aTLq7Vl3YnVWkXm85qg5vnoH1vzvKGsNek6VlLW0LOUtUZHGDm2toTJuhe4GvFZK0tZE9Q+WxseeZ53uGhruJKENUpNa/LY2FrlGiZzjexZ2z8W5g+x7wEjgS1Ba2wNm5Yy1m7oPypt7RGm28uctSXhC8AbHwG2dwlaY2vYVMbaKqCyteWHmKmZQWuHtL3WT9gaW8PfbC1STyS++qtrzR+Ot9eOErDG1uSxsbXfcLr7GbOmDYKXyMEBglWSD8laY2v4jq2dW/UOQnqaMWsIsHlvMfq8SpL02ghbww9s7bz+m7Ork7a1xwiCezXK4MKY3/feYyCoYUHW2FrVFDkIqcnWzu4SwltP25pDdzna4CNhbYiBdwAsyhpb0zC/JluT+AjVTtvaXTr5iIOP/H1h7RDpWGNr7k+ZtMbWtumyRh28v+8BH5GSNbYGt54La7XalWJZ+xoiuV8+fuNLPJzYWlsX/RKfNXTsPFgDWrUgoxjWVnCSHXnw0SFbk79BcVgjbHmwNq5bDGuXcZIlMXiK1koI2imyNbSMPFlrZ9DaPzXqquT+WuerbFnrWUW2htZWqtbY2ioo1OWstS5kraSHdH2R1nC70NbQs5SxxtZ6CVoLP7/2Qq25xvw/1nNsjbCpYo2t4fscWSNH1F6xrWHTUsUaW+tYcVv7xN4dqzQMxHEcR62CxaGnCBUytFd8ATPaIejqoCgFt9LZwcHRQRQEwaGPoM/QFzCRtsv/oTSN5q5esPHMhVzv9x2v0DbpfUoCyaVa1ujabWt0n/Vrqpm3Bmv0tMzWsv9MttKv5YA16hViDdaOeFpH01pUsrXsWv+0tsGT2qR06bg16rlr7dhP07emTs3IaWsrC1aac9ka7fzFGqnZZi3TRwnWYI0i161R2dYG/DMHrcEa3ZRrDda8eNRFa7A2DsqwBmuwBmv0kNsarKmvtvJYqzOp53i0Y8JazZ8vqJI1WFNvTzgp2hqsqYMUmbC2quzlvNbqjA1LsAZr04zbzCf2WhuzWU1Yy29tn2jkD41bgzW6UJ+6E2paY7M8g9b007fGOW8tqzVRw7w1WBtLxw+blBRoWBNZZS3Xlr4VYA3WYI0e1eXKXuyyBmtrnLerbw3WSF095a7q1mAtZPL7rZLICmuwdkVJk6pagzWR1dZgzRMbY7k1WBv5cd2Cran7waS1Go/r61nTaJsn3Zq3VkuHAqutwZrIWmvikxq/W3tlSXsG5pE5a3UxiWBNsQZrX7N6t1rWPEp6t8raejp0CmtyoZhjLlvzSE7fGqwdSIepU96BNaWF1mAtlM6vYE0t82llkVPWYO3c/66rZ03U0LXm/+xQy5p8lR6sDXha32ZrZ2y+ZpHWPtq7W52GoTAAwwQICajVoOEYDK7cAsGg0BPDo9C9BC4JM5ZmpheFWfaNtBNL01+e1zZpk7ZPKnr6tSdr9QazVtU6au386FLY7HA3rB1etMWErdUbyhpr0RSsvS+rqLxljbUOrLFWO/2bDu/Az3Sg+i1FK9Z2862eWGOt0xas7bb8sMZa61hjrczzvJigNdZYW6f7qViL+rbGGmsX+Z+KsNYu1lhjLVo3HHdM1lhjjTXWWGONNdZYY22b7/tmLWKNtT5ijTXW+o411lhjjTXWWMuybNmlNdZYYy06xRprrL0ObI011mZdWLv+Yq0Pa6yx9lGN0hpr8YnjwyyssXZTjdQaa1Fra8PH2tllMYi1MsZW/Q9rrLH2XA0ea6zNu/hl/KytscaaWItYm2asscaaWGvfhK1d7Ze1xcDmVVgTa+u0bG+NteZn8h1rrDXE2umxxhprrLH2whpr3acyXvmxxprEGmtibZwdnRa46c+axNqkkliTWKtSSkXjhm1Kj9WsE2uSWJNYk/QLCrLZZJTyaZMAAAAASUVORK5CYII=) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "qcl3ih7kwir": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table width=\"100%\" border=\"0\" cellspacing=\"0\" cellpadding=\"0\" role=\"presentation\"><tr><td align=\"center\"><table border=\"0\" cellspacing=\"0\" cellpadding=\"0\" role=\"presentation\"><tr><td class=\"innertd buttonblock\" bgcolor=\"#0089FF\" style=\" border-radius: 5px; -moz-border-radius: 5px; -webkit-border-radius: 5px; background-color: #0089FF;\"><a target=\"_blank\" class=\"buttonstyles\" style=\" font-size: 14px; font-family: &quot;Arial Black&quot;, Gadget, sans-serif; color: #FFFFFF; text-align: center; text-decoration: none; display: block; background-color: #0089FF; border: 1px solid #5D5D5D; padding: 12px 24px; border-radius: 5px; -moz-border-radius: 5px; -webkit-border-radius: 5px;\" href=\"https://my.tradestation.com/\" title=\"\" alias=\"\" conversion=\"false\" data-linkto=\"https://\">Upload Document</a></td></tr></table></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"margin:15px auto; width:60px;height:60px;\"><img src=\"data:image/png;base64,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\"></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "niqed74e2lb": {
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n<tr>\n<td align=\"center\">\n <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n<tr>\n<td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n <tr>\n<td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\">\n<div class=\"links-0089FF\">\n<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\">\n<p style=\"margin: 0 0;\">\n<a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a>\n </p>\n</div>\n</div>\n</td>\n</tr>\n</table>\n</div>\n<!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n      <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\">\n        <tr>\n          <td align=\"center\" style=\"mso-padding-left-alt:0;\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\">\n<tr>\n<td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:137px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]-->\n            <div role=\"header\">\n              <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:137px;\"><![endif]-->\n<div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\">\n<div style=\"line-height:0;font-size:0;\">\n<table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url(https://www.tradestation.com/);background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\">\n<tr>\n <td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\">\n                        <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n <tr>\n <td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\">\n <div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\">\n <a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/K2LJW8Xs5XTtINAykpxsjNS0U4YnPf3C7CdP4XjM.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a>\n                                </div>\n                              </td>\n                            </tr>\n                          </table>\n                        </div>\n                        <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                      </td>\n                    </tr>\n                  </table>\n                </div>\n              </div>\n              <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n</div>\n<!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table>\n      <!--[if mso]>\n</td>\n</tr><![endif]-->\n      <!--[if mso]>\n<tr>\n<td><![endif]-->\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n<tr>\n<td align=\"center\">\n            <!--[if mso | IE]>\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" >\n<tr>\n<td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"Margin:0px auto;max-width:800px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n <tr>\n <td style=\"font-size:0px;padding:0px 0px 15px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 25px 0px;\" class=\"block-grid padding-0px-0px-25px-0px\">\n                    <!--[if mso | IE]>\n<table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\">\n<tr>\n<td style=\"vertical-align:top;width:800px;\" ><![endif]-->\n<div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n<tr>\n<td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\">\n<div style=\"margin:0 auto;\">\n<img alt=\"\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\">\n                            </div>\n                          </td>\n                        </tr>\n                      </table>\n                    </div>\n                    <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n                  </td>\n                </tr>\n              </table>\n            </div>\n            <!--[if mso | IE]>\n</td>\n</tr>\n</table><![endif]-->\n          </td>\n        </tr>\n      </table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "slots": {},
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "template": {
+        "id": 0,
+        "assetType": {
+          "id": 214,
+          "name": "defaulttemplate"
+        },
+        "name": "CONTENTTEMPLATES_BLANK_PAGE",
+        "content": "",
+        "meta": {
+          "contentHash": 1850388723
+        },
+        "availableViews": [],
+        "slots": {
+          "banner": {
+            "locked": false,
+            "availableViews": [],
+            "data": {
+              "email": {
+                "options": {
+                  "generateFrom": ""
+                }
+              }
+            },
+            "modelVersion": 2
+          }
+        },
+        "data": {
+          "email": {
+            "options": {
+              "generateFrom": ""
+            }
+          }
+        },
+        "modelVersion": 2
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "text": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": "html"
+          }
+        }
+      },
+      "generateFrom": "html",
+      "modelVersion": 2
+    },
+    "viewAsAWebPage": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subscriptioncenter": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardHTML": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardText": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "subjectline",
+    "preheader",
+    "html",
+    "text",
+    "viewAsAWebPage",
+    "subscriptioncenter",
+    "forwardHTML",
+    "forwardText"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 65025,
+        "legacyKey": "65337b9f-2321-4593-abf0-096a86a59735",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 65025,
+    "legacyKey": "65337b9f-2321-4593-abf0-096a86a59735",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

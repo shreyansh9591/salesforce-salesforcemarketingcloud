@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "996F058C-D7E3-4548-BC39-AFBDEF6B0277"
+  ],
+  "Name": [
+    "CurrentMonthRevenueTradeDataForFinancialAccount"
+  ]
+}

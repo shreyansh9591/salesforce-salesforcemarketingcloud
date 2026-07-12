@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "842CB616-30FE-4324-BEFB-1D432DB4EE2B"
+  ],
+  "Name": [
+    "7-20 W8 Client Recertification Message Client List"
+  ]
+}

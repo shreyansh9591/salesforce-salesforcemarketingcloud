@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "dfd297c6-0951-4ec5-827c-9179973d5a51",
+  "name": "Duplicate Subs Query",
+  "key": "05249358-c670-442d-86f7-607d18a05103",
+  "description": "",
+  "queryText": "select top 5000000 s.SubscriberKey, s.EmailAddress\nfrom _Subscribers s join [Duplicate Emails] de on de.EmailAddress = s.EmailAddress\norder by s.EmailAddress Desc",
+  "targetName": "Duplicate Subs",
+  "targetKey": "43A2B060-BF9E-40AF-945A-8E4640669270",
+  "targetId": "5bdceb51-7f01-ed11-ba37-d4f5ef3de46d",
+  "targetDescription": "",
+  "createdDate": "2022-07-11T19:14:28.533",
+  "modifiedDate": "2022-07-12T05:42:15.387",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

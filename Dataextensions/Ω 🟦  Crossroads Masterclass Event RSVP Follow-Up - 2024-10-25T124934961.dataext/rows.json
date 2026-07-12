@@ -1,0 +1,402 @@
+[
+  {
+    "_CustomObjectKey": "1",
+    "CampaignMember:Id": "00vVz000003FwZpIAK",
+    "CampaignMember:Email": "testform2@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AhmWfMAJ",
+    "CampaignMember:Common:Email": "testform2@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "2",
+    "CampaignMember:Id": "00vVz000003FxsTIAS",
+    "CampaignMember:Email": "vanderlemr@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AhpmHMAR",
+    "CampaignMember:Common:Email": "vanderlemr@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "3",
+    "CampaignMember:Id": "00vVz000003FzB7IAK",
+    "CampaignMember:Email": "ssolis@tradestation.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00Q5w000020AK1qEAG",
+    "CampaignMember:Common:Email": "ssolis@tradestation.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "4",
+    "CampaignMember:Id": "00vVz000003FzkcIAC",
+    "CampaignMember:Email": "nflemens@outlook.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AhzvJMAR",
+    "CampaignMember:Common:Email": "nflemens@outlook.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "5",
+    "CampaignMember:Id": "00vVz000003G4NhIAK",
+    "CampaignMember:Email": "raulortega03@icloud.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Ai8nKMAR",
+    "CampaignMember:Common:Email": "raulortega03@icloud.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "6",
+    "CampaignMember:Id": "00vVz000003G5y5IAC",
+    "CampaignMember:Email": "leito15@aol.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AiMlRMAV",
+    "CampaignMember:Common:Email": "leito15@aol.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "7",
+    "CampaignMember:Id": "00vVz000003G5WhIAK",
+    "CampaignMember:Email": "llinaslf@aol.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "0035w00003F9FydAAF",
+    "CampaignMember:Common:Email": "llinaslf@aol.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Contact"
+  },
+  {
+    "_CustomObjectKey": "8",
+    "CampaignMember:Id": "00vVz000003G64XIAS",
+    "CampaignMember:Email": "leitos15aol1515@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AiNsnMAF",
+    "CampaignMember:Common:Email": "leitos15aol1515@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "9",
+    "CampaignMember:Id": "00vVz000003G6ZBIA0",
+    "CampaignMember:Email": "neo.nou@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz0000083WjVMAU",
+    "CampaignMember:Common:Email": "neo.nou@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "10",
+    "CampaignMember:Id": "00vVz000003G6irIAC",
+    "CampaignMember:Email": "nwhauler@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AiSdxMAF",
+    "CampaignMember:Common:Email": "nwhauler@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "11",
+    "CampaignMember:Id": "00vVz000003GAUjIAO",
+    "CampaignMember:Email": "sanetinvestor2014@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00Q5w000023asrfEAA",
+    "CampaignMember:Common:Email": "sanetinvestor2014@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "12",
+    "CampaignMember:Id": "00vVz000003GFKjIAO",
+    "CampaignMember:Email": "fertilus@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00Q5w000025CCcMEAW",
+    "CampaignMember:Common:Email": "fertilus@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "13",
+    "CampaignMember:Id": "00vVz000003GGqHIAW",
+    "CampaignMember:Email": "mmarzano@gencooffice.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AipvVMAR",
+    "CampaignMember:Common:Email": "mmarzano@gencooffice.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "14",
+    "CampaignMember:Id": "00vVz000003GNJtIAO",
+    "CampaignMember:Email": "yojhancel@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Aj3DhMAJ",
+    "CampaignMember:Common:Email": "yojhancel@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "15",
+    "CampaignMember:Id": "00vVz000003GOSrIAO",
+    "CampaignMember:Email": "ycorchon7@hotmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AhSXzMAN",
+    "CampaignMember:Common:Email": "ycorchon7@hotmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "16",
+    "CampaignMember:Id": "00vVz000003GOKqIAO",
+    "CampaignMember:Email": "mindtrader@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AjCKDMA3",
+    "CampaignMember:Common:Email": "mindtrader@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "17",
+    "CampaignMember:Id": "00vVz000003GQpdIAG",
+    "CampaignMember:Email": "herbtucker@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AjIyKMAV",
+    "CampaignMember:Common:Email": "herbtucker@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "18",
+    "CampaignMember:Id": "00vVz000003GovBIAS",
+    "CampaignMember:Email": "frankr346@outlook.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AkQZkMAN",
+    "CampaignMember:Common:Email": "frankr346@outlook.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "19",
+    "CampaignMember:Id": "00vVz000003HTrtIAG",
+    "CampaignMember:Email": "stockx@bellsouth.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "0035w000038TblxAAC",
+    "CampaignMember:Common:Email": "stockx@bellsouth.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Contact"
+  },
+  {
+    "_CustomObjectKey": "20",
+    "CampaignMember:Id": "00vVz000003HcVNIA0",
+    "CampaignMember:Email": "lgalterio@ieee.org",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AmOANMA3",
+    "CampaignMember:Common:Email": "lgalterio@ieee.org",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "21",
+    "CampaignMember:Id": "00vVz000003HnCHIA0",
+    "CampaignMember:Email": "ernestgavalda@hotmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AmwS9MAJ",
+    "CampaignMember:Common:Email": "ernestgavalda@hotmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "22",
+    "CampaignMember:Id": "00vVz000003IGXdIAO",
+    "CampaignMember:Email": "rrkreddy@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Ao75OMAR",
+    "CampaignMember:Common:Email": "rrkreddy@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "23",
+    "CampaignMember:Id": "00vVz000003ILFZIA4",
+    "CampaignMember:Email": "cristianoberrios24@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AoM9FMAV",
+    "CampaignMember:Common:Email": "cristianoberrios24@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "24",
+    "CampaignMember:Id": "00vVz000003JDhNIAW",
+    "CampaignMember:Email": "padillatozzic@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Apg98MAB",
+    "CampaignMember:Common:Email": "padillatozzic@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "25",
+    "CampaignMember:Id": "00vVz000003Jh7ZIAS",
+    "CampaignMember:Email": "gladis_eduard@yahoo.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Ar1UrMAJ",
+    "CampaignMember:Common:Email": "gladis_eduard@yahoo.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "26",
+    "CampaignMember:Id": "00vVz000003K7BhIAK",
+    "CampaignMember:Email": "sumantm@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AsHR7MAN",
+    "CampaignMember:Common:Email": "sumantm@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "27",
+    "CampaignMember:Id": "00vVz000003KrknIAC",
+    "CampaignMember:Email": "tomas.roseropena001@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuMWMMA3",
+    "CampaignMember:Common:Email": "tomas.roseropena001@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "28",
+    "CampaignMember:Id": "00vVz000003Kt8HIAS",
+    "CampaignMember:Email": "jan.trauer01@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuSwjMAF",
+    "CampaignMember:Common:Email": "jan.trauer01@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "29",
+    "CampaignMember:Id": "00vVz000003KtzVIAS",
+    "CampaignMember:Email": "paul.guillaume001@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuXrZMAV",
+    "CampaignMember:Common:Email": "paul.guillaume001@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "30",
+    "CampaignMember:Id": "00vVz000003Ku9BIAS",
+    "CampaignMember:Email": "jpartidas10@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuYsTMAV",
+    "CampaignMember:Common:Email": "jpartidas10@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "31",
+    "CampaignMember:Id": "00vVz000003KuSXIA0",
+    "CampaignMember:Email": "joshua.hzz99@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuZuzMAF",
+    "CampaignMember:Common:Email": "joshua.hzz99@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "32",
+    "CampaignMember:Id": "00vVz000003KudpIAC",
+    "CampaignMember:Email": "joshua.hernandez026@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AuWCNMA3",
+    "CampaignMember:Common:Email": "joshua.hernandez026@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "33",
+    "CampaignMember:Id": "00vVz000003LDDRIA4",
+    "CampaignMember:Email": "joseuti2005@gmsil.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AvDCTMA3",
+    "CampaignMember:Common:Email": "joseuti2005@gmsil.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "34",
+    "CampaignMember:Id": "00vVz000003LEELIA4",
+    "CampaignMember:Email": "josem.vasconcelos001@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000AvFHVMA3",
+    "CampaignMember:Common:Email": "josem.vasconcelos001@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "35",
+    "CampaignMember:Id": "00vVz000003M9PVIA0",
+    "CampaignMember:Email": "torresf9418@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000Ax5J6MAJ",
+    "CampaignMember:Common:Email": "torresf9418@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "36",
+    "CampaignMember:Id": "00vVz000003OS9XIAW",
+    "CampaignMember:Email": "daniel.celis001@mymdc.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000B3OInMAN",
+    "CampaignMember:Common:Email": "daniel.celis001@mymdc.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "37",
+    "CampaignMember:Id": "00vVz000003PA0rIAG",
+    "CampaignMember:Email": "fabio.guerrero003@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000B4vKkMAJ",
+    "CampaignMember:Common:Email": "fabio.guerrero003@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "38",
+    "CampaignMember:Id": "00vVz000003PAC9IAO",
+    "CampaignMember:Email": "jorge.partidas001@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000B51OZMAZ",
+    "CampaignMember:Common:Email": "jorge.partidas001@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "39",
+    "CampaignMember:Id": "00vVz000003PAosIAG",
+    "CampaignMember:Email": "nicole.dini001@mymdc.net",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000B5Fg2MAF",
+    "CampaignMember:Common:Email": "nicole.dini001@mymdc.net",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "40",
+    "CampaignMember:Id": "00vVz000003UaKTIA0",
+    "CampaignMember:Email": "ecastillo1116@gmail.com",
+    "CampaignMember:HasOptedOutOfEmail": "False",
+    "CampaignMember:Common:Id": "00QVz00000BJUYlMAP",
+    "CampaignMember:Common:Email": "ecastillo1116@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "MemberRecordType": "Lead"
+  }
+]

@@ -1,0 +1,9 @@
+Dataextension name: Journey_Entry
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(50)        | false    | false    |                 |
+| EmailAddress         | EmailAddress    | false    | false    |                 |
+| FirstName            | Text(100)       | false    | false    |                 |
+| LastName             | Text(100)       | false    | false    |                 |
+| CampaignID           | Text(100)       | false    | false    |                 |

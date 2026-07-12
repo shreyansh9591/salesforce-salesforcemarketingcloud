@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B7E397C8-6D1A-4962-BEC1-A58C907D1FC7"
+  ],
+  "Name": [
+    "Florida Retail Clients Excluding Concierge"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E8918F66-F91A-46B2-8D89-2DD2D3FC936D"
+  ],
+  "Name": [
+    "1-18 Jordan Account Closures Client Notice List"
+  ]
+}

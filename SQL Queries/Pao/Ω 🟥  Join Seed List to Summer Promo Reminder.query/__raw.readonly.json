@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "173b2e17-aa61-49cd-8621-461baa4731aa",
+  "name": "Join Seed List to Summer Promo Reminder",
+  "key": "173B2E17-AA61-49CD-8621-461BAA4731AA",
+  "description": "",
+  "queryText": "SELECT\r\n    EmailAddress,\r\n    PersonContactID,\r\n    FirstName,\r\n    LastName\r\nFROM [Summer Promo Reminder Email List]\r\nWHERE EmailAddress NOT LIKE '%@tradestation.com'\r\n\r\nUNION\r\n\r\nSELECT\r\n    EmailAddress,\r\n    SubscriberKey AS PersonContactID,\r\n    FirstName,\r\n    LastName\r\nFROM [Lifecycle Team Seed List]",
+  "targetName": "MKTG_DE_2026_P06_WEB_Summer_Promo_Reminder",
+  "targetKey": "6C0018E5-6A80-408B-BB6C-A28BDAB0A5DD",
+  "targetId": "e90e5ac5-a174-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-06-30T10:40:59.923",
+  "modifiedDate": "2026-06-30T12:33:30.913",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 225541,
+  "isFrozen": false
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "58e5d212-07f5-471c-b38d-9a3ec4dc2fc8",
+  "name": "Options Dates Analysis",
+  "key": "742e2549-1eed-48c6-b190-03d3c4b99f26",
+  "description": "",
+  "queryText": "Select distinct k.personcontactid , k.emailaddress, k.firstname, k.lastname, m.Last_Equities_Options_Trade_Date \nfrom [12-14 Options Clients - Never Traded Options] k \n    left join  [Options-Enabled Clients Who Never Placed an Options Trade] o\n                    on k.personcontactid = o.personcontactid\n    join Master_Client_DE m on m.personcontactid = k.personcontactid\nwhere o.personcontactid is null\nand m.[Options_Level__c] not in ( '1' )\nand m.Last_Equities_Options_Trade_Date is not null",
+  "targetName": "Test_Option_Trade_Dates",
+  "targetKey": "BE083E87-0F3A-4F8D-BAF7-CACC37A8CDA1",
+  "targetId": "35191c6c-e07f-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-12-19T15:05:29.713",
+  "modifiedDate": "2022-12-19T15:05:29.713",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 52287,
+  "isFrozen": false
+}

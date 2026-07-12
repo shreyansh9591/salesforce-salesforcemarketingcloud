@@ -1,0 +1,2 @@
+SELECT *
+FROM Lev_Journey_Log_Demo_BrokerageAcct_Entry

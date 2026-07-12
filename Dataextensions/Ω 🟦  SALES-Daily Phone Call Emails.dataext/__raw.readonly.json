@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "019B4947-0D19-4AEE-9452-F7AFDD74F97C"
+  ],
+  "Name": [
+    "SALES-Daily Phone Call Emails"
+  ]
+}

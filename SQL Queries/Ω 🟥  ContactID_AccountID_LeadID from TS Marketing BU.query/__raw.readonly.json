@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "7b5d97d4-44d5-4a46-9196-1d73331bb821",
+  "name": "ContactID_AccountID_LeadID from TS Marketing BU",
+  "key": "7B5D97D4-44D5-4A46-9196-1D73331BB821",
+  "description": "",
+  "queryText": "SELECT id,CreatedDate\nFROM ENT.[Account_Salesforce_4]  \n\nUNION\n\nSELECT id,CreatedDate\nFROM ENT.[Contact_Salesforce_4] \n\nUNION\n\nSELECT id,CreatedDate\nFROM ENT.[Lead_Salesforce_3] ",
+  "targetName": "ContactID_AccountID_LeadID In TS Marketing BU",
+  "targetKey": "B375B740-CEC1-4D2A-BAB5-C74BC25742C5",
+  "targetId": "31eba0b0-4ddf-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2025-12-22T09:10:05.49",
+  "modifiedDate": "2026-06-28T01:24:13.983",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

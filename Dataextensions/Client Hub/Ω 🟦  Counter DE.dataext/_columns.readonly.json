@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "CounterName",
+    "FieldType": "Text",
+    "ObjectID": "de2630e7-1594-4d42-9345-6b59eb178ca0",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "LastUsedID",
+    "FieldType": "Number",
+    "ObjectID": "4084521a-4363-48ec-8abd-0e4e61b59276",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  }
+]

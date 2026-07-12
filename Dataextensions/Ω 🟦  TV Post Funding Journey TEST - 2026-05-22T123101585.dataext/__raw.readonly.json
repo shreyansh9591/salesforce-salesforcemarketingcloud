@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0CC2E3EC-427C-487B-8555-E8D1897B59C4"
+  ],
+  "Name": [
+    "TV Post Funding Journey TEST - 2026-05-22T123101585"
+  ]
+}

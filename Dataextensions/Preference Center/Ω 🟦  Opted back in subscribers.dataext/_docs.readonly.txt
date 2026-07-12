@@ -1,0 +1,19 @@
+Dataextension name: Opted back in subscribers
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberID         | Number          | true     | false    |                 |
+| DateUndeliverable    | Date            | false    | false    |                 |
+| DateJoined           | Date            | false    | false    |                 |
+| DateUnsubscribed     | Date            | false    | false    |                 |
+| Domain               | Text(254)       | false    | false    |                 |
+| EmailAddress         | Text(254)       | true     | false    |                 |
+| BounceCount          | Number          | true     | false    |                 |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| SubscriberType       | Text(100)       | true     | false    |                 |
+| Status               | Text(50)        | false    | false    |                 |
+| Locale               | Locale          | false    | false    |                 |
+| AccountId            | Text(50)        | false    | false    |                 |
+| DynamicsID__C        | Text(50)        | false    | false    |                 |
+| NewStatus            | Text(50)        | false    | false    | Active          |
+| PersonHasOptedOutOfEmail | Boolean         | false    | false    | false           |

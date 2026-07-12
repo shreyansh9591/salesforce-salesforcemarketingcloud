@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "b0fa7d20-06a9-434b-8c0e-d9e4e9fa093b",
+  "name": "IP Warming Plan Staging",
+  "key": "9eca115c-61c7-4b3a-bcbd-66445097ecd7",
+  "description": "",
+  "queryText": "SELECT Top 100 percent\n\n_ContactKey as ContactID, Email, HasOptedOutOfEmail, FirstName, IsPersonAccount, LastName, CreatedDate, Securities_and_International_Opt_Out__c, YCT_Opt_Out__c, DoNotCall\n\nFROM Ent.[Contact_Salesforce_1]\n\nWHERE \n\nHasOptedOutOfEmail = 'False'\n\nAND\n\nEmail IS NOT NULL\n\n\nORDER BY \"CreatedDate\" DESC\n",
+  "targetName": "Master_IP_Warming",
+  "targetKey": "DF16D044-F72D-41E8-8BCA-63422FDBBAEB",
+  "targetId": "eba0c73f-39d7-ea11-a2f0-48df370ef735",
+  "targetDescription": "",
+  "createdDate": "2020-08-05T11:19:19.09",
+  "modifiedDate": "2020-08-06T08:16:06.18",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

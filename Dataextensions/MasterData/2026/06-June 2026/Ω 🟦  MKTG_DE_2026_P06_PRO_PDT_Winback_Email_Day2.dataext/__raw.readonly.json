@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D639C23E-CCDF-430D-9011-A3B8B86B8488"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_PRO_PDT_Winback_Email_Day2"
+  ]
+}

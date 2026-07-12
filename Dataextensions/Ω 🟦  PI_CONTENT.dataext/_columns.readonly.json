@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "content_id",
+    "FieldType": "Text",
+    "ObjectID": "0c7e6165-c1aa-46f0-bd55-dab1effa8648",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "availability",
+    "FieldType": "Boolean",
+    "ObjectID": "1f88fc02-6206-4022-989f-68e1f1a22aa2",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "title",
+    "FieldType": "Text",
+    "ObjectID": "18c94dc8-33de-40b4-9e91-8a794662cbdf",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "uuid",
+    "FieldType": "Text",
+    "ObjectID": "d3751c31-2718-4fdb-8c81-6f279cea9cbd",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

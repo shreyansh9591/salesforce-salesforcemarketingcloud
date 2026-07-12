@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2C39F566-B94F-48F3-A0C6-ADD46E506831"
+  ],
+  "Name": [
+    "5-19 TV Futures Pricing Equities - Prospects - NOT OPEN - 5-10"
+  ]
+}

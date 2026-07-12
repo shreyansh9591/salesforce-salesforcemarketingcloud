@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2B815102-D4B4-4A13-8CE8-3020D8511A5A"
+  ],
+  "Name": [
+    "Active Equities Only Clients with  Segment A"
+  ]
+}

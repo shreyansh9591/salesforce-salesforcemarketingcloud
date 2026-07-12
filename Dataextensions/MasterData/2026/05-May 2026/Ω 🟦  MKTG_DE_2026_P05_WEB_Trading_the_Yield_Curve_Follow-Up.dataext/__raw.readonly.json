@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "676B15EB-4909-4F72-B988-4F08655B6981"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P05_WEB_Trading_the_Yield_Curve_Follow-Up"
+  ]
+}

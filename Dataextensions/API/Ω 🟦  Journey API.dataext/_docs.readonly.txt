@@ -1,0 +1,8 @@
+Dataextension name: Journey API
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| Customer ID          | Text(50)        | false    | false    |                 |
+| Name                 | Text(50)        | false    | false    |                 |

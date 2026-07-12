@@ -1,0 +1,235 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px 0px 30px; " class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: #0089CF !important;
+    background: -moz-linear-gradient(180deg, rgba(96,195,173,1) 0%, rgba(56,171,187,1) 26%, rgba(0,137,207,1) 100%) !important;
+    background: -webkit-linear-gradient(180deg, rgba(96,195,173,1) 0%, rgba(56,171,187,1) 26%, rgba(0,137,207,1) 100%) !important;
+    background: linear-gradient(180deg, rgba(96,195,173,1) 0%, rgba(56,171,187,1) 26%, rgba(0,137,207,1) 100%) !important;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#0089cf",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    #outlookContainer{width: 100%;}
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img {width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title{font-size: 26px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont{width: 100%!important; font-size: 17px!important;}
+
+    .button-generic{display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .img-mobile {margin: 0 auto !important; max-width: 100% !important;}
+
+    .img-phone-mobile { margin-bottom: 20px !important;}
+
+    .br-mobile { display: none !important;}
+
+    .dot { margin-right: 5px !important;}
+
+    .dot-spacer { height: 2px !important;}
+
+    .mobile-center {text-align: center !important;}
+  }
+
+  @media (max-width: 460px){
+
+    .logo-header {width: 220px!important;height: auto!important;}
+
+    .main-title {font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/ddacfec1-4482-49f4-a89e-06a4c4220357.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+         <!-- MAIN TEXT BLOCK: BEGIN -->
+          <tr class="mainSection">
+            <td bgcolor="#ffffff" style="background-color: #ffffff;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 26px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly; height: 110px;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="dot-spacer" width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">
+         &nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/311beffc-6dfa-4684-87bd-a59a48845790.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 26px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; height: 110px;">
+                                <b>Micro Copper Futures (MHG)</b><br>
+At 1/10th the size of the benchmark Copper futures, the micro futures provide investors with a cost-effective way of gaining exposure to the commodities asset class.  These smaller contracts can help enable traders of many levels to manage Copper price risk while participating in the potential of the market.  
+
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="22" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 26px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly; height: 88px;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="dot-spacer" width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">
+         &nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/311beffc-6dfa-4684-87bd-a59a48845790.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 26px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; height: 88px;">
+                               <b> Micro E-mini S&amp;P 500 Index Futures: Expanded Weekly Options with Tuesday and Thursday Expirations</b><br>
+CME Group has added Weekly options with Tuesday and Thursday expiration, in addition to the existing Monday, Wednesday, and Friday options.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="22" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 26px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly; height: 26px;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td class="dot-spacer" width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">
+         &nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/311beffc-6dfa-4684-87bd-a59a48845790.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 26px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; height: 26px;">
+                                <b>Gold, Silver, and Copper Futures: Expanded Weekly Options</b><br>
+CME Group has added Monday and Wednesday Weekly options expirations in addition to the existing Friday Weekly, End-of-Month, and Quarterly options.                              </td>
+                            </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN TEXT BLOCK: END -->
+
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+
+
+
+
+
+
+</td></tr></table>

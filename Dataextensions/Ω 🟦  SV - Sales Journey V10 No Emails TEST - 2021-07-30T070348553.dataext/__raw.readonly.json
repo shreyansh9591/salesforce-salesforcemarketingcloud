@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4EF49FD9-E2F6-4904-AEF4-A72224E5FF37"
+  ],
+  "Name": [
+    "SV - Sales Journey V10 No Emails TEST - 2021-07-30T070348553"
+  ]
+}

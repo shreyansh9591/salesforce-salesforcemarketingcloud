@@ -1,0 +1,18 @@
+[
+  {
+    "_CustomObjectKey": "2409",
+    "FinServ__FinancialAccount__c:Id": "a08Vz00000SluWUIAZ",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id": "001Vz00000TnD8LIAV",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId": "003Vz00000eXPzwIAG",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Domestic_or_International__pc": "Domestic",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail": "wrj5518@gmail.com",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonHasOptedOutOfEmail": "False",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName": "Wang",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry": "US",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:No_More_Business__c": "False",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Segment__c": "Prospect",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Segment__pc": "Prospect",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__c": "Retail",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__pc": "Retail"
+  }
+]

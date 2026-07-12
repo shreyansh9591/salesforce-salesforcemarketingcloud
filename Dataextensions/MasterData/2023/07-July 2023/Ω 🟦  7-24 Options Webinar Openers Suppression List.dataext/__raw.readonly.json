@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B8618CB9-B870-404B-88A1-D5B1B27434CD"
+  ],
+  "Name": [
+    "7-24 Options Webinar Openers Suppression List"
+  ]
+}

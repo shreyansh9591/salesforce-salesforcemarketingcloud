@@ -1,0 +1,5 @@
+Dataextension name: 7-16 W8 Recertification Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |

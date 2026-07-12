@@ -1,0 +1,5 @@
+Dataextension name: Institutional Hedge Fund Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | false    | false    |                 |

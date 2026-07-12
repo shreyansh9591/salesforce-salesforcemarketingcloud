@@ -1,0 +1,8 @@
+Dataextension name: Test Leads
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| AccountID            | Text(50)        | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| ContactID            | Text(50)        | true     | true     |                 |
+| UpdatefromJB         | Text(50)        | false    | false    |                 |

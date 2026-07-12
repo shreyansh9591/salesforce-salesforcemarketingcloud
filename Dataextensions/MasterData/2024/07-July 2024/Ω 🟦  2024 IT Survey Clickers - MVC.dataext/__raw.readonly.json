@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "53B32D51-56F3-4FFD-B922-7B8B2123C24D"
+  ],
+  "Name": [
+    "2024 IT Survey Clickers - MVC"
+  ]
+}

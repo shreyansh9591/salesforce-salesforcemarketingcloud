@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "38a248b9-8378-4bca-8866-aea91bac35d2",
+  "name": "GetOppID",
+  "key": "38A248B9-8378-4BCA-8866-AEA91BAC35D2",
+  "description": "",
+  "queryText": "Select A.id as ID ,\nA.DynamicsId__c from ent.Opportunity_Salesforce_1 A\nJoin OpportunityID B\non A.DynamicsId__c = B.DynamicsId__c",
+  "targetName": "OpportunityID",
+  "targetKey": "F3D298A4-6EAD-46D1-A4F4-033EB13543AB",
+  "targetId": "5a4e36bf-2f77-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-10-30T10:15:32.17",
+  "modifiedDate": "2023-10-30T10:15:32.17",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

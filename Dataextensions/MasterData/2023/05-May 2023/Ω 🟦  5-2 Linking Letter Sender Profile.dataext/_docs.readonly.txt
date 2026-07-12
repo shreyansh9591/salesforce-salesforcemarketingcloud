@@ -1,0 +1,7 @@
+Dataextension name: 5-2 Linking Letter Sender Profile
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SendClassification   | Text(50)        | true     | false    |                 |
+| FromName             | Text(50)        | true     | false    |                 |
+| FromEmail            | EmailAddress    | true     | false    |                 |

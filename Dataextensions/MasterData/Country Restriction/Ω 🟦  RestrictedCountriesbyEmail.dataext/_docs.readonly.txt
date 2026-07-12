@@ -1,0 +1,5 @@
+Dataextension name: RestrictedCountriesbyEmail
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | true     | true     |                 |

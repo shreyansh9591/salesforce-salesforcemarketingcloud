@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "f10eaef5-578a-4f58-b717-93c1281db7cb",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:ActivityDate",
+    "FieldType": "Date",
+    "ObjectID": "21e729e8-6b6f-4b37-ab56-4097666735bf",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:Status",
+    "FieldType": "Text",
+    "ObjectID": "c2cc5192-6c45-4d49-b25a-d34e37917f76",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:Subject",
+    "FieldType": "Text",
+    "ObjectID": "58d48e7b-cff8-4ba8-861c-5bef32137222",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Task:Who:Contact:Id",
+    "FieldType": "Text",
+    "ObjectID": "2371da6e-bfca-4922-9232-aa8c1bcf1fc1",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Task:Who:Contact:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "e1796794-21d5-4ca6-9e00-7f956e69c70d",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Task:Who:Contact:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "9bd44c5c-765f-4f36-a06b-aa569e2e2d35",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Task:Who:Contact:Relationship_Manager__c",
+    "FieldType": "Text",
+    "ObjectID": "e83533b0-f58e-4b01-a404-5dbe659c0096",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

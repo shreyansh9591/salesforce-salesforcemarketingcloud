@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CDB4AEDE-846E-431F-B056-99FD51AFBB08"
+  ],
+  "Name": [
+    "Bitcoin 2021 Institutional Clients"
+  ]
+}

@@ -1,0 +1,18 @@
+Dataextension name: TSIL AOP Applications
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ApplicationID        | Text(50)        | true     | true     |                 |
+| ContactID            | Text(50)        | true     | false    |                 |
+| Email                | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(254)       | false    | false    |                 |
+| LastName             | Text(254)       | false    | false    |                 |
+| AccountID            | Text(50)        | false    | false    |                 |
+| RegionID             | Text(50)        | false    | false    |                 |
+| ApplicationName      | Text(254)       | false    | false    |                 |
+| CountryofResidence   | Text(254)       | false    | false    |                 |
+| CreatedOn            | Date            | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| SubmittedON          | Date            | false    | false    |                 |
+| MailingCountry       | Text(250)       | false    | false    |                 |
+| IsMIFID              | Boolean         | false    | false    |                 |

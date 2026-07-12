@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CC8C1279-EBBD-44E8-A71A-C0697C4FFE05"
+  ],
+  "Name": [
+    "Equities Crypto Futures Futures Plus Welcome DE - Entry"
+  ]
+}

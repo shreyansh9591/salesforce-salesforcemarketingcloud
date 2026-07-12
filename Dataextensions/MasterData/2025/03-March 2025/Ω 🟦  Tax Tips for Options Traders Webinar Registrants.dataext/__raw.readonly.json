@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "008D9129-1ACF-44B3-B77A-0672F77126C5"
+  ],
+  "Name": [
+    "Tax Tips for Options Traders Webinar Registrants"
+  ]
+}

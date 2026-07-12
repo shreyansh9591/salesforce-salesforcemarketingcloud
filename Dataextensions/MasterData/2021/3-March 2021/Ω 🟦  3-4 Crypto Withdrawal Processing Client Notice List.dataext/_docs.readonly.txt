@@ -1,0 +1,6 @@
+Dataextension name: 3-4 Crypto Withdrawal Processing Client Notice List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "0aa74134-eedd-446b-bc93-4c4947c1d0c1",
+  "name": "Master query test",
+  "key": "97196734-0ebf-4401-bea6-441981b24af3",
+  "description": "",
+  "queryText": "SELECT \nmt.[PersonContactId]\nFROM MasterAccountData_Final mt\nJOIN [Welcome Crypto Test] wt\nON mt.[PersonContactId] = wt.[PersonContactId]",
+  "targetName": "Master_Query_Test",
+  "targetKey": "DC877D64-DBDF-40EB-836A-32CCC47DD6DE",
+  "targetId": "00714e6a-421e-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-03T20:15:11.113",
+  "modifiedDate": "2020-11-04T07:51:58.093",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

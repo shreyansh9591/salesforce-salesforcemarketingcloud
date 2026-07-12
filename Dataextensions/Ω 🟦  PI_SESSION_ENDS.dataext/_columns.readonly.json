@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "user_id",
+    "FieldType": "Text",
+    "ObjectID": "1232dda9-6899-4816-9b21-287c26a7f79f",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "session_id",
+    "FieldType": "Text",
+    "ObjectID": "d701b982-5e4f-4d79-a0f7-b3474e6d8829",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "email_address",
+    "FieldType": "Text",
+    "ObjectID": "ff27bcd8-5c9e-4179-8427-b70bf99f7b78",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "contact_key",
+    "FieldType": "Text",
+    "ObjectID": "c583b40e-0c13-4b74-b511-39b396cb1121",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "timestamp",
+    "FieldType": "Date",
+    "ObjectID": "a9dbaa8c-4a7f-46a6-9122-51a23998358e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "getdate()",
+    "Ordinal": 5
+  }
+]

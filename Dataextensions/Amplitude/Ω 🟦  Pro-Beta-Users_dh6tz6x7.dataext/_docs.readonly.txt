@@ -1,0 +1,6 @@
+Dataextension name: Pro-Beta-Users_dh6tz6x7
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Contact Key          | Text(100)       | true     | true     |                 |
+| Pro-Beta-Users       | Boolean         | false    | false    | true            |

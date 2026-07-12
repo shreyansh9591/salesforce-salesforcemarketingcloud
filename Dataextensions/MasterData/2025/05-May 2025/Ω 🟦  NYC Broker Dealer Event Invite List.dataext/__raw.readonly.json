@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D9935CED-290F-4E0F-BA1F-6D5F1566809E"
+  ],
+  "Name": [
+    "NYC Broker Dealer Event Invite List"
+  ]
+}

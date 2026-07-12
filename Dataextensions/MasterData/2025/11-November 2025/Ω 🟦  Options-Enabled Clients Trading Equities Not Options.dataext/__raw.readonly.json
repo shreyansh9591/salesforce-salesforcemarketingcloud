@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7D564C33-62A5-4141-B638-8521C4EB20A2"
+  ],
+  "Name": [
+    "Options-Enabled Clients Trading Equities Not Options"
+  ]
+}

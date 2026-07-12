@@ -1,0 +1,22 @@
+[
+  {
+    "_CustomObjectKey": "1",
+    "CampaignMember:Id": "00vVz000008fFCzIAM",
+    "CampaignMember:Common:Id": "00QVz00000QzCi2MAF",
+    "CampaignMember:Common:Email": "perrinmariahj@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "CampaignMember:Contact:FinServ__CountryOfResidence__c": "",
+    "CampaignMember:Lead:Country": "United States",
+    "MemberRecordType": "Lead"
+  },
+  {
+    "_CustomObjectKey": "2",
+    "CampaignMember:Id": "00vVz000009DhgHIAS",
+    "CampaignMember:Common:Id": "00QVz00000SVNzWMAX",
+    "CampaignMember:Common:Email": "dukewolsey@gmail.com",
+    "CampaignMember:Common:HasOptedOutOfEmail": "False",
+    "CampaignMember:Contact:FinServ__CountryOfResidence__c": "",
+    "CampaignMember:Lead:Country": "United States",
+    "MemberRecordType": "Lead"
+  }
+]

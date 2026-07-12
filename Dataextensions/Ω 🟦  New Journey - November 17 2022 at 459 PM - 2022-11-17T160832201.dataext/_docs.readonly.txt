@@ -1,0 +1,24 @@
+Dataextension name: New Journey - November 17 2022 at 459 PM - 2022-11-17T160832201
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Account__r:Securities_and_International_Opt_Out__c | Boolean         | false    | false    | False           |
+| Application__c:Account__r:Securities_and_International_Opt_Out__pc | Boolean         | false    | false    | False           |
+| Application__c:Account__r:Asset_Classes_for_Accounts__pc | Text(4000)      | false    | false    |                 |
+| Application__c:Account__r:BillingCountry | Text(80)        | false    | false    |                 |
+| Application__c:Account__r:AccountNumber | Text(40)        | false    | false    |                 |
+| Application__c:Account__r:Business_Line_TS_International__c | Boolean         | false    | false    | False           |
+| Application__c:Account__r:Business_Line_TS_International__pc | Boolean         | false    | false    | False           |
+| Application__c:Account__r:Business_Line_TS_Securities__c | Boolean         | false    | false    | False           |
+| Application__c:Account__r:Business_Line_TS_Securities__pc | Boolean         | false    | false    | False           |
+| Application__c:Account__r:FinServ__CountryOfResidence__pc | Text(50)        | false    | false    |                 |
+| Application__c:Account__r:FirstName | Text(40)        | false    | false    |                 |
+| Application__c:Account__r:FinServ__LengthOfRelationship__c | Decimal(18,1)   | false    | false    |                 |
+| Application__c:Account__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| Application__c:DynamicsId__c | Text(36)        | false    | false    |                 |
+| Application__c:Date_of_birth__c | Date            | false    | false    |                 |
+| Application__c:Customer_email__c | EmailAddress    | false    | false    |                 |

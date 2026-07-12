@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AFFEA29C-38B2-467E-8285-C5CCE88C992D"
+  ],
+  "Name": [
+    "1-23 Linking Letter Client Reminder List"
+  ]
+}

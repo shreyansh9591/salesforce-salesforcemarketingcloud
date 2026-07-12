@@ -1,0 +1,505 @@
+<table cellpadding="0" cellspacing="0" width="100%" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">%%[
+SET @jobid = jobid
+SET @subkey = _subscriberkey
+SET @emailaddr = emailaddr
+SET @emailName = emailname_
+
+/* Main Page */
+/* configurable settings */
+set @heroImageUrl = "https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/d9b91ae9-744e-40f3-becf-f2519c5c0896.jpg"
+set @processingPageId = "195"
+set @enableMobile = false
+/*mobile only settings */
+set @clientId = ""
+set @clientSecret = ""
+set @smsCITA = "Msg &amp; Data rates may apply. Messages sent from automated system.  Approx 4 messages per month.  Reply HELP for help or STOP to cancel."
+/*end mobile settings */
+
+/*end settings*/
+
+
+
+/* determine if subscriber came from an email or external */
+var @isExternal
+set @hasEmail = true
+if not empty(queryParameter("subscriber")) then
+  set @isExternal = true
+  set @subKey = queryParameter("subscriber")
+
+  set @rr = CreateObject("RetrieveRequest")
+  SetObjectProperty(@rr,"ObjectType","Subscriber")
+  AddObjectArrayItem(@rr,"Properties","EmailAddress")
+  AddObjectArrayItem(@rr,"Properties","Status")
+  set @sfp = CreateObject("SimpleFilterPart")
+  SetObjectProperty(@sfp,"Property","SubscriberKey")
+  SetObjectProperty(@sfp,"SimpleOperator","equals")
+  AddObjectArrayItem(@sfp,"Value",@subkey)
+  SetObjectProperty(@rr,"Filter",@sfp)
+  set @sub = InvokeRetrieve(@rr)
+  if rowcount(@sub) > 0 then
+    set @subrow = row(@sub, 1)
+    set @email = field(@subrow, "EmailAddress")
+    set @processingPageURL = cloudpagesurl(@processingPageId,'isExternal',@isExternal,'subscriber',@subKey,'email',@email)
+  else
+    set @hasEmail = false
+    set @processingPageURL = cloudpagesurl(@processingPageId,'isExternal',@isExternal,'subscriber',@subKey)
+  endif
+  
+else
+  set @isExternal = false
+  set @subKey = _subscriberkey
+  set @email = emailaddr
+  set @processingPageURL = cloudpagesurl(@processingPageId,'isExternal',@isExternal)
+endif
+
+if queryParameter("test") then
+  set @subKey = "sample12345"
+  set @email = "sample@example.com"
+endif
+set @msg = queryParameter("msg")
+set @error = queryParameter("error")
+
+/* check if it's a valid subscriber */
+if not empty(@subKey) or queryParameter("test") then
+
+  /* get list of options that can be selected from */
+  set @options = LookupOrderedRows("Pref_Center_Options", 0, "order ASC", "active","true")
+
+  /* get preferences for the user */
+  var @subscriberRow
+  set @subscriberRows = LookupRows("Pref_Center_Selections","Subscriber_Key",@subKey)
+  if rowcount(@subscriberRows) > 0 then
+   set @subscriberRow = row(@subscriberRows, 1)
+  endif
+
+  set @output_html = ""
+  set @output_js_unsub_on = ""
+  set @output_js_unsub_off = ""
+  set @rowcount = Subtract(rowcount(@options),1)
+
+  for @option_idx = 1 to rowcount(@options) do
+   set @cur_option = row(@options, @option_idx)
+   set @output_html = concat(@output_html, "<li id='", concat(field(@cur_option,"field_name"),'_li'),"'><input type='checkbox' id='", field(@cur_option,"field_name"),"' name='",field(@cur_option,"field_name"),"'")
+   if field(@cur_option, "is_option_unsubscribe") == false then
+     set @output_html = concat(@output_html, " onclick='prefSelect();'")
+   endif
+  /* set if it's checked. Depends on if this user has preferences or if not, then pull defaults */
+   if not empty(@subscriberRow) then
+    if field(@subscriberRow, field(@cur_option,"field_name")) == true then
+     set @output_html = concat(@output_html, " checked")
+    endif
+   elseif field(@cur_option,"default_value") == true then
+    set @output_html = concat(@output_html, " checked")
+   endif
+     /* add javascript for all and unsub fields */
+   if field(@cur_option, "is_option_unsubscribe") == true then
+    set @output_html = concat(@output_html, " onClick='unsubscribe();'")
+   else
+    set @output_js_unsub_on = concat(@output_js_unsub_on, "document.getElementById('",field(@cur_option,"field_name"),"').checked = false; ")
+    set @output_js_unsub_off = concat(@output_js_unsub_off, "document.getElementById('",field(@cur_option,"field_name"),"').checked = ",lowercase(field(@cur_option,"default_value")),"; ")
+   endif
+     set @output_html = concat(@output_html, " />","<label style='display:inline-block;' for='",field(@cur_option,"field_name"),"'>")
+   set @output_html = concat(@output_html, field(@cur_option,"field_label"))
+     set @output_html = concat(@output_html, "</label></li>")
+     next @option_idx
+
+  set @smsSubscribed = False
+  if @enableMobile == true and rowcount(@subscriberRows) > 0 then
+    if field(@subscriberRow,"pref_mobile") == true then
+      set @smsSubscribed = True
+    else
+      VAR @response, @statusResponse
+      SET @authValues = concat('{"clientId":"', @clientId, '","clientSecret":"',@clientSecret,'"}')
+      SET @authUrl = 'https://auth.exacttargetapis.com/v1/requestToken'
+      SET @returnCode = HTTPPOST(@authUrl,"application/json",@authValues,@response)
+
+      IF @returnCode ==  200 THEN
+        SET @regex_token = '^{"accessToken":"(.*)",.*$'
+        SET @accessToken = REGEXMATCH(@response,@regex_token,1)
+ 
+        SET @statusData = CONCAT('{"subscriberkey":["',@subKey,'"]}')
+        SET @statusUrl = CONCAT("https://www.exacttargetapis.com/sms/v1/contacts/subscriptions/?access_token=",@accessToken)
+        SET @returnCode2 = HTTPPOST(@statusUrl,"application/json",@statusData,@statusResponse)
+        IF @returnCode2 ==  200 THEN
+          SET @regex_count = '^{"count":"(\d*)",.*$'
+          SET @count = REGEXMATCH(@statusResponse,@regex_count,1)
+          if @count == 0 then
+              set @smsSubscribed = False
+          else
+              set @smsSubscribed = True
+              SET @regex_phone = '^{"mobileNumber":"(.*)",.*$'
+              SET @phone = REGEXMATCH(@statusResponse,@regex_phone,1)
+          endif
+        else
+          set @smsSubscribed = False
+        endif
+      endif
+    endif
+  endif
+
+/* ending the if for the valid subscriber check */
+endif
+]%%
+
+
+
+ 
+ <meta charset="utf-8">
+ <title>TradeStation Preference Center</title>
+ <meta name="description" content="">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+   
+  <style>
+   body {
+    margin:0 0 10px 0;
+    padding:0;
+    color: #5c5c5c;
+    font-size: 14px;
+    font-family: sans-serif;
+   }
+   .container {
+    background-color:#fff;
+     margin: 0 auto 25px auto;
+     max-width:650px;
+     padding-bottom:50px;
+     padding-top: 20px;
+   }
+    
+   .header {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top:15px;
+    padding-bottom:10px;
+    vertical-align: middle;
+   }
+   .main {
+    width: 90%;
+    margin-right: auto;
+    margin-left: auto;
+   }  
+   @media (min-width: 768px) {
+    .header {
+     width: 90%;
+    }
+    .main {
+     width: 90%;
+    }
+   }
+   .header-container {
+    background-color: #f7f7f7;
+    display: block;
+    width: 100%;
+    /*padding:20px 0 0 0;*/
+    margin:0;
+    box-shadow: 0 4px 4px -4px #5c5c5c;
+   }
+   .link-container {
+    display: inline-block;
+    vertical-align: top;
+    margin-top:5px;
+   }
+   .link-container ul {
+    list-style-type: none;
+    list-style-position: outside;
+    list-style-image: none;
+    margin: 0;
+   }
+   .link-container ul li {
+    margin-left: 40px;
+    font-family: sans-serif;
+    display: inline-block;
+   }
+   .link-container ul li a {
+    margin-top: 4px;
+    padding: 16px;
+    color:#5c5c5c;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 28px;
+    text-decoration-line: none;
+    text-decoration-color: #5c5c5c;
+    text-decoration-style: solid;
+   }
+   h1 {
+    font-family: sans-serif;
+    font-size:35px;
+    font-weight: 100;
+    line-height: 35px;
+    margin: 36px 0 12px 0;
+    box-sizing: border-box;
+   }
+    
+   form ul {
+    list-style-type: none;
+    list-style-position: outside;
+    list-style-image: none;
+    margin-top: 10px;
+   }
+   form ul li {
+    margin-top:25px;
+   }
+
+   input.submit {
+    background-color: #0089CF;
+    color: #ffffff;
+    min-width: 104px;
+    height: 46px;
+    border-width: 0px;
+    border-radius: 3px;
+    line-height: 48px;
+    font-weight: 300;
+    font-size: 17px;
+    vertical-align: middle;
+    padding: 0px 16px;
+    margin-top: 20px;
+    -webkit-appearance: none;
+   }
+
+    textarea,
+    input.text,
+    input[type="text"],
+    input[type="button"],
+    .input-checkbox {
+      -webkit-appearance: none;
+      border-radius: 0;
+    }
+
+   form input.submit:hover {
+    background-color: #00c0ea;
+   }
+   
+   .mobile li {
+     margin-top: 15px;
+    }
+    
+   .msg {
+    background-color: #00c060;
+       color: white;
+       padding: 5px;
+       margin-top: 20px;
+   }
+   .error {
+    background-color: #d00000;
+       color: white;
+       padding: 5px;
+       margin-top: 20px; 
+   }
+   .close {
+    float: right;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+   }
+   .SvgIcon {
+     width:15rem;
+     margin: 20px 0 0 20px;
+    }
+    .center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+ /* nicer checkbox display;*/
+ /* Base for label styling */
+    [type="checkbox"]:not(:checked),
+    [type="checkbox"]:checked {
+      position: absolute;
+      left: -9999px;
+    }
+    [type="checkbox"]:not(:checked) + label,
+    [type="checkbox"]:checked + label {
+      position: relative;
+      padding-left: 2.5em;
+      cursor: pointer;
+    }
+
+    /* checkbox aspect */
+    [type="checkbox"]:not(:checked) + label:before,
+    [type="checkbox"]:checked + label:before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; 
+      width: 1.25em; height: 1.25em;
+      border: 2px solid #ccc;
+      background: #fff;
+      border-radius: 4px;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,.1);
+    }
+    /* checked mark aspect */
+    [type="checkbox"]:not(:checked) + label:after,
+    [type="checkbox"]:checked + label:after {
+      content: '✔';
+      position: absolute;
+      top: .2em; left: 3px;
+      font-size: 18px;
+      line-height: 0.8;
+      color: #60C3AD;
+      transition: all .2s;
+      font-family: Helvetica, Arial, sans-serif;
+    }
+    /* checked mark aspect changes */
+    [type="checkbox"]:not(:checked) + label:after {
+      opacity: 0;
+      transform: scale(0);
+    }
+    [type="checkbox"]:checked + label:after {
+      opacity: 1;
+      transform: scale(1);
+    }
+    /* disabled checkbox */
+    [type="checkbox"]:disabled:not(:checked) + label:before,
+    [type="checkbox"]:disabled:checked + label:before {
+      box-shadow: none;
+      border-color: #bbb;
+      background-color: #ddd;
+    }
+    [type="checkbox"]:disabled:checked + label:after {
+      color: #999;
+    }
+    [type="checkbox"]:disabled + label {
+      color: #aaa;
+    }
+    /* accessibility */
+    [type="checkbox"]:checked:focus + label:before,
+    [type="checkbox"]:not(:checked):focus + label:before {
+      border: 2px solid blue;
+    }
+
+    /* hover style just for information */
+    label:hover:before {
+      border: 2px solid #4778d9!important;
+    }
+    /* end checkbox formatting */
+
+   @media (min-width: 550px) {
+    .mobile-only {
+     display:none;
+    }
+   }
+  </style>
+ 
+ 
+   <div class="container">
+   <div>
+     <img src="%%=v(@heroImageUrl)=%%" style="width:70%" class="center">
+   </div>
+  <div class="main">
+   %%[ if empty(@subkey) and not queryParameter("test") then ]%%
+    <p>
+      There was an error loading the preference center. Please ensure you're using a valid link.
+    </p>
+   %%[ else ]%%
+   %%[ if not empty(@msg) then ]%%<div class="msg" id="msg">%%=v(@msg)=%%<span class="close" onclick="closeMsg();">close</span></div>%%[ endif ]%%
+   %%[ if not empty(@error) then ]%%<div class="error" id="error">%%=v(@error)=%%<span class="close" onclick="closeError();">close</span></div>%%[ endif ]%%
+   <form method="POST" action="%%=redirectto(@processingPageURL)=%%" id="pref_center">
+    <!-- Take this part out until the full Preference Center is live in OCT2020 -->
+     <!-- <h1>Email Preference Center</h1>
+     <p>Customize your TradeStation user experience by subscribing to the information that interests you the most. You will not receive any email categories that are not selected below.</p> -->
+     
+     <p>%%[if @hasEmail == true then ]%%<strong>Email:</strong> %%=v(@email)=%%%%[endif]%%</p>
+    <ul>
+     %%=v(@output_html)=%%
+     </ul>
+     %%[ if @enableMobile == true then ]%%
+        <h1>Mobile Preferences</h1>
+     %%[ if not @smsSubscribed then ]%%
+   <p>Would you like to receive SMS messages?</p>
+     
+     <ul class="mobile">
+       <li><label for="phone_number" style="margin-right:15px">Phone Number:</label><div style="display:flex;border:2px solid #bbbbbb; border-style:inset; width:228px;" id="phone_wrapper"><div style="background-color:#dddddd;display:flex;align-items:center; justify-content: center; width:25px; border-right: 1px solid #bbbbbb;"><div style="background-color:#dddddd; border-width:0;color:#444444; padding:0;">
+         <span>+1</span></div></div><input type="tel" placeholder="123-456-7890" pattern="[0-9]{10}" id="phone_number" name="phone_number" style="width:200px;height=22px;font-size:16px;border-width:0;"></div><div id="phone_validation_msg" style="display:none;color:red;font-size:10px;">Please enter your phone number to opt in to alerts</div></li>
+       <li><input type="checkbox" id="pref_mobile" name="pref_mobile"><label for="pref_mobile">Yes, please opt me in to mobile alerts.</label></li>
+       <li><div style="font-size:.7rem;font-style:italic;max-width:400px;margin-top:5px;">%%=v(@smsCITA)=%%</div></li>
+    </ul>
+     %%[ else ]%%
+     You are currently subscribed to SMS messages.
+     <ul class="mobile"><li><input type="checkbox" id="pref_mobile_unsub" name="pref_mobile_unsub"><label for="pref_mobile_unsub">Please opt me out of future SMS messages.</label></li>
+       </ul>
+       <input type="hidden" name="phone_number" id="phone_number" value="%%=v(@phone)=%%">
+     %%[ endif endif ]%%
+       <input class="submit" type="button" value="Save My Preferences" onclick="submitForm(this);">
+     <br><br><br>
+     <!-- Take this part out until the full Preference Center is live in OCT2020 -->
+     <!--
+     <p>
+       Please note that by law, you may not unsubscribe from transactional messages (e.g. regulatory messages, brokerage notifications, etc.). We value your time and your business. <br><br> Thanks for choosing TradeStation.
+     </p>
+     <p>
+       Click <a href="https://uploads.tradestation.com/uploads/privacy.pdf" target="_blank" style="color: #21409A;">here</a> to view our privacy policy. 
+     </p> -->
+     <input id="rowcount" type="hidden" value="%%=v(@rowcount)=%%">
+   </form>
+  </div>
+   </div>
+  <script type="text/javascript">
+    function submitForm(e) {
+      %%[ if @enableMobile == true then ]%%
+      var mobileOn = document.getElementById("pref_mobile");
+      if (mobileOn == null) {
+        e.form.submit();
+      }
+      else {
+        if (mobileOn.checked) {
+          var phoneNumField = document.getElementById("phone_number");
+          var phoneNumWrapper = document.getElementById("phone_wrapper");
+          if (phoneNumField.value.length == 10 || (phoneNumField.value.length == 11 && phoneNumField.value[0] == "1")) {
+            e.form.submit();
+            e.disabled = true;
+            e.value = "Saving...";
+          }
+          else {
+            phoneNumWrapper.style.borderColor = "red";
+            document.getElementById("phone_validation_msg").style.display="block";
+          }
+        }
+        else {
+          e.form.submit();
+        }
+      }
+      %%[ else ]%%
+      e.form.submit();
+      %%[ endif ]%%
+    }
+   function unsubscribe() {
+    if (document.getElementById("pref_unsubscribe").checked == true) {
+     %%=v(@output_js_unsub_on)=%%
+    }
+    else {
+     %%=v(@output_js_unsub_off)=%%
+    }
+   };
+   function prefSelect() {
+     var form = document.getElementById('pref_center');
+     var rowcount = document.getElementById("rowcount").value;
+  var inputs = form.getElementsByTagName('input');
+  var counter = 0;
+     var is_checked = false;
+  for(var x = 0; x < inputs.length; x++) {
+    if(inputs[x].type == 'checkbox' && inputs[x].name != 'pref_mobile') {
+      is_checked = inputs[x].checked;
+      if(is_checked){
+         counter++;
+          };
+        };
+      };
+     if(counter == rowcount){
+       document.getElementById("pref_unsubscribe_li").style.color = "#afafaf";
+     }
+ else{
+      document.getElementById("pref_unsubscribe_li").style.color = "#5c5c5c";
+     }
+     document.getElementById("pref_unsubscribe").checked = false;
+   }
+   function closeMsg() {
+    document.getElementById("msg").style.display = 'none';
+   };
+   function closeError() {
+    document.getElementById("error").style.display = 'none';
+   };
+  </script>
+   %%[ endif ]%%
+ 
+</td></tr></table>

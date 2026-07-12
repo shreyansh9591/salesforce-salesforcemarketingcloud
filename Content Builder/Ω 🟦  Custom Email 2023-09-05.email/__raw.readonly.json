@@ -1,0 +1,208 @@
+{
+  "id": 138252,
+  "customerKey": "6d1df2fb-08a1-4cc4-8a08-2663f99b84d2",
+  "objectID": "488d1c20-82b7-41c1-9bec-650054dc5883",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "Custom Email 2023-09-05",
+  "owner": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "createdDate": "2023-09-05T12:31:47.417-06:00",
+  "createdBy": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "modifiedDate": "2023-09-05T12:34:49.76-06:00",
+  "modifiedBy": {
+    "id": 713509346,
+    "email": "rloria@tradestation.com",
+    "name": "Rebeca Loria",
+    "userId": "713509346"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/138252/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "views": {
+    "text": {
+      "content": "\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "content": "",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "content": "",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title></title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block;margin:13px 0; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings>                          <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                    </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]--><style type=\"text/css\">@media only screen and (min-width:620px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; }       }</style><style type=\"text/css\">u ~ div .img-container img + div { display: none }</style><style type=\"text/css\">p{margin: 0 0;}ul{display: block;}ul li{list-style: disc;}li li{list-style: circle;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}.button-highlight{transition: 0.3s;}.button-highlight:hover{filter: brightness(1.5);}@media only screen and (min-width: 620px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }</style></head><body style=\"word-spacing:normal;background-color:#FFFFFF;\" class=\"body\"><!--[if !mso 9]><!--><div style=\"display: none;\">&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9;&#65279;&#9; &nbsp;</div><!--<![endif]--><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div style=\"background-color:#FFFFFF;background-position:center center;background-size:auto;background-repeat:repeat;\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:transparent;background-color:transparent;Margin:0px auto;max-width:600px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\"><tr><td style=\"font-size:0px;padding:0;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:600px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"hide-on-mobile img-container\" style=\"display: none; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"265333\"></div></td></tr></table></div></td></tr><!--[if !mso]><!--><tr><td class=\"hide-on-desktop img-container\" style=\"display: block; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;max-width:500px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"821744\"></div></td></tr></table></div></td></tr><!--<![endif]--></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "265333": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" role=\"presentation\" border=\"0\"><tr><td align=\"center\" class=\"sfmc-img-container\"><img src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/4jKrIRzqQ8S8tIrXocamI7W3cnrGoXB9TEUM50xT.jpg\" alt=\"\" width=\"600\" style=\"display: block; outline: none; text-decoration: none; height: auto; width: 100%; font-size: 13px; text-align: center; padding: 0px; border: none;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "821744": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"500\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/HJA61WItiUWJnrm6Sy41SIf3kbQ7IS7MPqEHD7v3.jpg\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "channels": {
+    "email": true,
+    "web": false
+  },
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "legacy": {
+        "legacyId": 44002,
+        "legacyKey": "6d1df2fb-08a1-4cc4-8a08-2663f99b84d2",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 44002,
+    "legacyKey": "6d1df2fb-08a1-4cc4-8a08-2663f99b84d2",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

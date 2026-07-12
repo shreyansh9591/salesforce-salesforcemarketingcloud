@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "23F3712F-F38B-4444-8DE5-FDCA42B08089"
+  ],
+  "Name": [
+    "8-3 Upcoming ETH Fork Client List"
+  ]
+}

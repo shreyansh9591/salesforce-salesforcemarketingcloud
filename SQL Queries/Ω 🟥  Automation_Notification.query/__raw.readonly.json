@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "5b51b565-d30b-4537-9c36-cce0eaf77c2a",
+  "name": "Automation_Notification",
+  "key": "09729f77-74ab-4a59-9671-597a9e344a1f",
+  "description": "",
+  "queryText": "SELECT\n  [Key],\n  Name,\n  Status\nFROM\n  Automation_Notification_For_Status\nWHERE\n  Status = 'Inactive trigger'\nOR\n  Status = 'Paused'",
+  "targetName": "Automation_Notification_Result_For_Status",
+  "targetKey": "76B3E143-91BC-4067-ADFB-8F8879A35419",
+  "targetId": "24209cf0-1a77-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-12-15T07:30:11.423",
+  "modifiedDate": "2024-04-23T07:49:25.117",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

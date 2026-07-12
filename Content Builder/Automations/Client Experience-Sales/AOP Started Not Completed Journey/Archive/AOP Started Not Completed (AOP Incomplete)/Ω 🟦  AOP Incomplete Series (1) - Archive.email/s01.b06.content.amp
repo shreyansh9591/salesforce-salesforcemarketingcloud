@@ -1,0 +1,7 @@
+<table cellpadding="0" cellspacing="0" width="100%" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 10px 30px 30px; " class="stylingblock-content-wrapper camarker-inner"><div style="color:#000000;">
+	<span style="font-family: Arial, Helvetica, sans-serif;">Best regards,<br>
+	<br>
+	<b>${Recipient.systemuser.nickname[0]!&quot;&quot;}</b><br>
+	${Recipient.systemuser.title[0]!&quot;&quot;} | TradeStation<br>
+	Direct: ${Recipient.systemuser.address1_telephone2[0]!&quot;&quot;} | Local: ${Recipient.systemuser.mobilephone[0]!&quot;&quot;}<br>
+	Email: ${Recipient.systemuser.internalemailaddress[0]!&quot;&quot;}</span></div></td></tr></table>

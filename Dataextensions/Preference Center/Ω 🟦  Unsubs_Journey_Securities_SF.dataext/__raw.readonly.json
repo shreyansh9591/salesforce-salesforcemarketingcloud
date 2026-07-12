@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E939E5A9-F52D-4193-8EE6-B4AD854D4523"
+  ],
+  "Name": [
+    "Unsubs_Journey_Securities_SF"
+  ]
+}

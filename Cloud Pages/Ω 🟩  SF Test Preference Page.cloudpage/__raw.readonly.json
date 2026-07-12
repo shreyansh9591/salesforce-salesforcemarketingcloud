@@ -1,0 +1,51 @@
+{
+  "id": 66631,
+  "customerKey": "c36f592c-fe81-4ded-9e39-022989d98d70",
+  "objectID": "d37f6e0f-2a05-4517-937d-665de709c78a",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "SF Test Preference Page",
+  "description": "",
+  "owner": {
+    "id": 713189293,
+    "email": "mblackledge@levdigital.com",
+    "name": "Maurice Blackledge",
+    "userId": "713189293"
+  },
+  "createdDate": "2022-02-23T16:22:35.343-06:00",
+  "createdBy": {
+    "id": 713189293,
+    "email": "mblackledge@levdigital.com",
+    "name": "Maurice Blackledge",
+    "userId": "713189293"
+  },
+  "modifiedDate": "2022-02-23T16:22:35.343-06:00",
+  "modifiedBy": {
+    "id": 713189293,
+    "email": "mblackledge@levdigital.com",
+    "name": "Maurice Blackledge",
+    "userId": "713189293"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/66631/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "content": "%%[ /*Processing Page */\n/* configurable settings */\nset @debug = false\nset @mainPrefPageId = \"143\"\nset @enableMobile = false\n/* mobile only settings */\nset @clientId = \"\"\nset @clientSecret = \"\"\nset @shortCode = \"\"\nset @joinKeyword = \"JOIN\"\nset @stopKeyword = \"STOP\"\n/* end mobile settings */\n\n/* end settings */\n\n\nset @error = false\n\n/* gather the input details */\nif not empty(queryParameter(\"isExternal\")) and queryParameter(\"isExternal\") == true then\n  set @isExternal = true\n  set @subKey = queryParameter(\"subscriber\")\n  set @email = queryParameter(\"email\")\nelse\n  set @isExternal = false\n  set @subKey = _subscriberkey\n  set @jobid = jobid\n  set @listid = listid\n  set @batchid = _JobSubscriberBatchID\n  set @email = emailaddr\nendif\n\nif empty(@subkey) then\n  Redirect(CloudPagesURL(@mainPrefPageId,\"error\",\"Invalid subscriber information.\"))\nendif\n\n/* get the list of pref center options */\nset @options = LookupOrderedRows(\"Pref_Center_Options\", 0, \"order ASC\", \"active\",\"true\")\n\n/* determine if they were already unsubscribed */\nset @was_unsubscribed = false\n\nset @rr = CreateObject(\"RetrieveRequest\")\nSetObjectProperty(@rr,\"ObjectType\",\"Subscriber\")\nAddObjectArrayItem(@rr,\"Properties\",\"EmailAddress\")\nAddObjectArrayItem(@rr,\"Properties\",\"Status\")\nset @sfp = CreateObject(\"SimpleFilterPart\")\nSetObjectProperty(@sfp,\"Property\",\"SubscriberKey\")\nSetObjectProperty(@sfp,\"SimpleOperator\",\"equals\")\nAddObjectArrayItem(@sfp,\"Value\",@subkey)\nSetObjectProperty(@rr,\"Filter\",@sfp)\nset @sub = InvokeRetrieve(@rr)\n\nif rowcount(@sub) > 0 then\n  set @subrow = row(@sub, 1)\n  if lowercase(field(@subrow, \"Status\")) == \"unsubscribed\" then\n    set @was_unsubscribed = true\n  endif\nendif\n\nfor @option_idx = 1 to rowcount(@options) do\n  set @cur_option = row(@options, @option_idx)\n  set @cur_value = requestparameter(field(@cur_option, \"field_name\"))\n  if not empty(@cur_value) then\n    set @cur_value = true\n  else\n    set @cur_value = false\n  endif\n\n  set @response = UpsertDATA(\"Pref_Center_Selections\",1, \"subscriber_key\", @subKey,field(@cur_option, \"field_name\"),@cur_value)\n\n  if (@response != 1) then\n    set @error = true\n  endif\n\n  if field(@cur_option, \"is_option_unsubscribe\") then\n    if @cur_value == true and @was_unsubscribed == false then\n\n      set @lue = CreateObject(\"ExecuteRequest\")\n      SetObjectProperty(@lue,\"Name\",\"LogUnsubEvent\")\n\n      set @lue_prop = CreateObject(\"APIProperty\")\n      SetObjectProperty(@lue_prop, \"Name\", \"SubscriberKey\")\n      SetObjectProperty(@lue_prop, \"Value\", @subKey)\n      AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n\n      if @isExternal == false then\n        set @lue_prop = CreateObject(\"APIProperty\")\n        SetObjectProperty(@lue_prop, \"Name\", \"JobID\")\n        SetObjectProperty(@lue_prop, \"Value\", @jobid)\n        AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n\n        set @lue_prop = CreateObject(\"APIProperty\")\n        SetObjectProperty(@lue_prop, \"Name\", \"ListID\")\n        SetObjectProperty(@lue_prop, \"Value\", @listid)\n        AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n\n        set @lue_prop = CreateObject(\"APIProperty\")\n        SetObjectProperty(@lue_prop, \"Name\", \"BatchID\")\n        SetObjectProperty(@lue_prop, \"Value\", @batchid)\n        AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n      endif\n\n      set @lue_prop = CreateObject(\"APIProperty\")\n      SetObjectProperty(@lue_prop, \"Name\", \"EmailAddress\")\n      SetObjectProperty(@lue_prop, \"Value\", @email)\n      AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n\n      SET @lue_prop = CreateObject(\"APIProperty\")\n      SetObjectProperty(@lue_prop, \"Name\", \"Reason\")\n      SetObjectProperty(@lue_prop, \"Value\", \"Profile Center Unsubscribe\")\n      AddObjectArrayItem(@lue, \"Parameters\", @lue_prop)\n\n      set @lue_statusCode = InvokeExecute(@lue, @overallStatus, @requestId)\n\n      if @overallStatus != \"OK\" then\n        SET @error = true\n      endif\n\n    elseif @cur_value == false and @was_unsubscribed == true then\n    /* subscriber was previously unsubscribed but now need to make active */\n\n      set @lue = CreateObject(\"Subscriber\")\n      SetObjectProperty(@lue,\"EmailAddress\",@email)\n      SetObjectProperty(@lue,\"SubscriberKey\",@subKey)\n      SetObjectProperty(@lue,\"Status\",\"Active\")\n\n      set @lue_statusCode = InvokeUpdate(@lue, @Message, @ErrorCode)\n    \n      if @lue_statusCode != \"OK\" then\n        set @error = true\n      endif\n    endif\n  endif\n\nnext @option_idx\n\nif @enableMobile == true then\n  if requestParameter(\"pref_mobile\") == \"on\" then\n    set @phoneNumber = requestParameter(\"phone_number\")\n    set @phoneNumber = replacelist(@phoneNumber, \"\", \"-\", \" \", \"(\", \")\", \"+\")\n    if substring(@phonenumber,1,1) != \"1\" then\n      set @phoneNumber = concat(\"1\", @phoneNumber)\n    endif\n    VAR @response, @queueResponse\n    SET @authValues = concat('{\"clientId\":\"', @clientId, '\",\"clientSecret\":\"',@clientSecret,'\"}')\n    SET @authUrl = 'https://auth.exacttargetapis.com/v1/requestToken'\n    SET @returnCode = HTTPPOST(@authUrl,\"application/json\",@authValues,@response)\n  \n    IF @returnCode ==  200 THEN\n      SET @regex = '^{\"accessToken\":\"(.*)\",.*$'\n      SET @accessToken = REGEXMATCH(@response,@regex,1)\n      SET @queueMoData = CONCAT('{\"subscribers\":[{\"subscriberkey\":\"', @subKey,'\", \"mobilenumber\":\"',@phoneNumber, '\"}],\"shortCode\":\"',@shortCode,'\",\"messageText\":\"',@joinKeyword,'\"}')\n      SET @queueMoUrl = CONCAT(\"https://www.exacttargetapis.com/sms/v1/queueMO/?access_token=\",@accessToken)\n      SET @returnCode2 = HTTPPOST(@queueMoUrl,\"application/json\",@queueMoData,@queueResponse)\n      IF @returnCode2 !=  200 THEN\n        set @error = true\n      endif\n    endif\n\n    UpsertDATA(\"Pref_Center_Selections\",1, \"subscriber_key\", @subKey, \"pref_mobile\", 1, \"phone_number\", @phoneNumber)\n\n  elseif requestParameter(\"pref_mobile_unsub\") == \"on\" then\n    VAR @response, @queueResponse\n    SET @authValues = concat('{\"clientId\":\"', @clientId, '\",\"clientSecret\":\"',@clientSecret,'\"}')\n    SET @authUrl = 'https://auth.exacttargetapis.com/v1/requestToken'\n    SET @returnCode = HTTPPOST(@authUrl,\"application/json\",@authValues,@response)\n  \n    IF @returnCode ==  200 THEN\n      SET @regex = '^{\"accessToken\":\"(.*)\",.*$'\n      SET @accessToken = REGEXMATCH(@response,@regex,1)\n      SET @queueMoData = CONCAT('{\"subscribers\":[{\"subscriberkey\":\"', @subKey,'\"}], \"shortCode\":\"',@shortCode,'\",\"messageText\":\"',@stopKeyword,'\"}')\n   /*SET @queueMoData = CONCAT('{\"subscribers\":[{\"subscriberkey\":\"', @subKey,'\", \"mobilenumber\":\"','13174099239', '\"}],\"shortCode\":\"',@shortCode,'\",\"messageText\":\"',@stopKeyword,'\"}') */\n      SET @queueMoUrl = CONCAT(\"https://www.exacttargetapis.com/sms/v1/queueMO/?access_token=\",@accessToken)\n      /*SET @returnCode2 = HTTPPOST(@queueMoUrl,\"application/json\",@queueMoData,@queueResponse)\n      IF @returnCode2 !=  200 THEN\n        set @error = true\n      endif*/\n    endif\n    UpsertDATA(\"Pref_Center_Selections\",1, \"subscriber_key\", @subKey, \"pref_mobile\", 0)\n  endif\nendif\n\nif @debug == false then\n  if @error == true then\n    if @isExternal == true then\n      Redirect(CloudPagesURL(@mainPrefPageId,\"error\",\"There was an error processing your request.\",'subscriber',@subKey))\n    else\n      Redirect(CloudPagesURL(@mainPrefPageId,\"error\",\"There was an error processing your request.\"))\n    endif\n  else\n    if @isExternal == true then\n      Redirect(CloudPagesURL(@mainPrefPageId,\"msg\",\"Your preferences have been updated.\",'subscriber',@subKey))\n    else\n      Redirect(CloudPagesURL(@mainPrefPageId,\"msg\",\"Your preferences have been updated.\"))\n    endif\n  endif\nendif\n\nif @debug == true then\n]%%\n\npref_mobile: %%=requestParameter(\"pref_mobile\")=%%<br>\npref_mobile_unsub: %%=requestParameter(\"pref_mobile_unsub\")=%%<br>\nAuth Status: %%=v(@returnCode)=%%<br>\nAuth Response: %%=v(@response)=%%<br>\nQueueMO URL: %%=v(@queueMoURL)=%%<br>\nQueueMO Data: %%=v(@queueMoData)=%%<br>\nQueueMO Response: %%=v(@queueResponse)=%%<br>\nQueueMO Status: %%=v(@returnCode2)=%%<br>\n\n\n%%[ endif ]%%\n\n<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+\"/_t?eventType=CLOUDPAGESVISIT\";o.width=0;o.height=0;o.style.display=\"none\";s.appendChild(o);})(document,window.location,\"body\",\"img\");</script>\n\t<script src=\"https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js\"></script>\n\t<script>\n\t\tif (_etmc && typeof _etmc.push === 'function') {\n\t\t\t_etmc.push(['setOrgId', '514006600']);\n\t\t\t_etmc.push(['trackPageView']);\n\t\t}\n\t</script>\n",
+  "availableViews": [],
+  "modelVersion": 2
+}

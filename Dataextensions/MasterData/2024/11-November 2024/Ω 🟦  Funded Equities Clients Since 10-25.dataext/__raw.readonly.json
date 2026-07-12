@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5CA3E5DA-B850-4A90-9B54-01B1C8D27C7A"
+  ],
+  "Name": [
+    "Funded Equities Clients Since 10-25"
+  ]
+}

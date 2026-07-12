@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A7A0BC12-3FDE-4462-A24E-0BBCF4EE557A"
+  ],
+  "Name": [
+    "Brand Survey Client List - Depositors"
+  ]
+}

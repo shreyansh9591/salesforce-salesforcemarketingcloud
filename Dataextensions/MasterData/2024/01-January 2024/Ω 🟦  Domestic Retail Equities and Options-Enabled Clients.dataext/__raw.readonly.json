@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A8F3EB06-33BA-441D-B74D-1D21CCCB290E"
+  ],
+  "Name": [
+    "Domestic Retail Equities and Options-Enabled Clients"
+  ]
+}

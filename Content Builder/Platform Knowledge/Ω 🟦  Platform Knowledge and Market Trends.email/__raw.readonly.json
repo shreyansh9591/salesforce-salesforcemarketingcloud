@@ -1,0 +1,982 @@
+{
+  "id": 190773,
+  "customerKey": "c642dd81-509c-453e-95af-62bc6c33016c",
+  "objectID": "55ba214e-35c2-4810-9b3f-6985fd3998be",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "fileProperties": {
+    "fileName": "Platform Knowledge and Market Trends - FOR TESTING"
+  },
+  "name": "Platform Knowledge and Market Trends",
+  "description": "",
+  "owner": {
+    "id": 713224536,
+    "email": "cwalsh@tradestation.com",
+    "name": "Colin Walsh",
+    "userId": "713224536"
+  },
+  "createdDate": "2024-07-15T14:16:09.147-06:00",
+  "createdBy": {
+    "id": 713224536,
+    "email": "cwalsh@tradestation.com",
+    "name": "Colin Walsh",
+    "userId": "713224536"
+  },
+  "modifiedDate": "2025-07-02T14:29:43.52-06:00",
+  "modifiedBy": {
+    "id": 714140018,
+    "email": "jgranados@tradestation.com",
+    "name": "Jesus Granados",
+    "userId": "714140018"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/190773/thumbnail"
+  },
+  "category": {
+    "id": 45999
+  },
+  "views": {
+    "text": {
+      "content": "[View online](%%view_email_url%%)\n\n[TradeStation Logo](https://www.tradestation.com/)\n\n[Platform knowledge](https://www.tradestation.com/insights/category/education/platform/)\n\nTake your TradeStation platform and technical analysis skills to the next level with these latest resources from our blog\n\nPlatform\n\nInsert RSS code here\n\nTechnical analysis\n\nInsert RSS code here\n\nVisit [Market Insights](https://www.tradestation.com/insights/) daily for even more.\n\nJoin us today at 2pm ET for a breakdown of the latest market trends, an up-to-date view of major indexes, live platform demos, and much more.\n\n[Register now](https://streamyard.com/watch/D3B7qtmt9GkR)\n[Explore all events](https://www.tradestation.com/learn/events-list/)\n\n[Facebook](https://www.facebook.com/tradeStation)\n[Twitter](https://twitter.com/tradestation)\n[Instagram](https://www.instagram.com/tradestation)\n[YouTube](https://www.youtube.com/tradestation)\n[Linkedin](https://linkedin.com/company/tradestation)\n\nIMPORTANT INFORMATION\n\n© TradeStation. All rights reserved.\n\nWe respect your right to privacy – [click here](https://www.tradestation.com/important-information/privacy-notice/) to view our Privacy Notice.\n\nThis email was sent by: %%Member_Busname%%\n%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n\n[Click here](%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%) to unsubscribe.\n\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+      "content": "New platform & technical analysis resources",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "contentType": "application/vnd.etmc.email.View; kind=preheader",
+      "content": "Plus, join us Thursdays at 2pm ET for a live Market Trends update.",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title>NEW Platform &amp; Technical Analysis Resources</title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block;margin:13px 0; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings>                          <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                    </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]--><!--[if !mso]><!--><link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@import url(https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i);</style><!--<![endif]--><style type=\"text/css\">@media only screen and (min-width:820px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; } .mj-column-per-50 { width:50% !important; max-width: 50%; }       }</style><style type=\"text/css\">.links-0089FF a { color: #0089FF; text-decoration: none; } #body #main [x-apple-data-detectors-type] {            color: inherit !important;            -webkit-text-decoration-color: inherit !important;            text-decoration: inherit !important;           font-weight: inherit !important;          } u ~ div .img-container img + div { display: none } .links-0089FF-underline a { color: #0089FF; text-decoration: underline; }                                         @media only screen and (min-width:820px) {                         .padding-10px-50px-10px-50px { padding: 10px 50px 10px 50px !important} .padding-50px-0px-40px-0px { padding: 50px 0px 40px 0px !important} .max-width-320px { max-width: 320px !important} .font-size-17px { font-size: 17px !important} .padding-50px-45px-15px-45px { padding: 50px 45px 15px 45px !important} .text-align-left { text-align: left !important} .padding-0px-0px-50px-0px { padding: 0px 0px 50px 0px !important} .font-size-22px { font-size: 22px !important} .padding-55px-50px-25px-50px { padding: 55px 50px 25px 50px !important} .font-size-16px { font-size: 16px !important} .padding-0px-25px-0px-25px { padding: 0px 25px 0px 25px !important} .text-align-right { text-align: right !important} .margin-0-0-0-auto { margin: 0 0 0 auto !important} .margin-0-auto-0-0 { margin: 0 auto 0 0 !important} .padding-50px { padding: 50px !important} .padding-20px-50px-10px-50px { padding: 20px 50px 10px 50px !important} .padding-10px-50px-50px-50px { padding: 10px 50px 50px 50px !important}             }</style><style type=\"text/css\">p{margin: 0 0;}ul{display: block;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}.button-highlight{transition: 0.3s;}.button-highlight:hover{filter: brightness(1.5);}@media only screen and (min-width: 820px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-17px { font-size: 17px !important; } .mso-text-align-left-font-size-17px { text-align: left !important; font-size: 17px !important; } .mso-font-size-22px { font-size: 22px !important; } .font-size-16px { font-size: 16px !important} .text-align-right { text-align: right !important} .text-align-left { text-align: left !important}                 </style>             <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }</style></head><body style=\"word-spacing:normal;background-color:#FFFFFF;\" class=\"body\" id=\"body\"><!--[if !mso]><!--><div style=\"display: none;\">&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &shy; &nbsp;</div><!--<![endif]--><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div style=\"background-color:#FFFFFF;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"601120\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\"><tr><td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:137px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"header\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:137px;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;Margin:0px auto;max-width:800px;\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url(https://www.tradestation.com/);background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"241799\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"hide-on-mobile img-container\" style=\"display: none; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"836024\"></div></td></tr></table></div></td></tr><!--[if !mso]><!--><tr><td class=\"hide-on-desktop img-container\" style=\"display: block; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;max-width:550px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"560466\"></div></td></tr></table></div></td></tr><!--<![endif]--></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"942599\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"568815\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"742252\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td style=\"font-size:0px;padding:25px 50px 25px 50px;word-break:break-word;text-align:center;\"><!--[if !mso]><!-- --><p style=\"border-top: solid 2px #363D58; font-size: 1px; margin: 0 auto; width: 100%; text-align: center;\"></p><!--<![endif]--><!--Divider--><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-top:solid 2px #363D58;font-size:1px;margin:0 auto;width:700px;text-align:center;\" role=\"presentation\" width=\"700px\" ><tr><td style=\"height:0;line-height:0;\"> &nbsp; </td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"854834\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"989527\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td style=\"font-size:0px;padding:0 0 0 0;word-break:break-word;\"><div style=\"line-height:20px;height:20px;mso-line-height-alt:20px;\">&nbsp;</div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"876046\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><v:rect style=\"width:800px;height:259px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/hd3brhC6OuvtfhnrzoVzW0pKbsZxrJYUHpOsKB72.jpg\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:259px;\"><![endif]--><div style=\"Margin:0px auto;max-width:800px;\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/hd3brhC6OuvtfhnrzoVzW0pKbsZxrJYUHpOsKB72.jpg\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / 100% 100% no-repeat;background-image:url(https://client-data.knak.io/production/email_assets/64e79b9bca90c/hd3brhC6OuvtfhnrzoVzW0pKbsZxrJYUHpOsKB72.jpg);background-position:center center;background-size:100% 100%;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 25px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 50px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-0px-0px-50px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"780575\"></div></td></tr><tr><td><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"font-size:0px;text-align:center;vertical-align:top;padding:0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:400px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"534016\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:400px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"987221\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:25px;text-align:center;vertical-align:top;mso-padding-alt:50px;\" class=\"block-grid padding-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"social-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.facebook.com/tradeStation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Facebook\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/OlFEN0cdgSCCpHzgHDhUxkXoVK44CCMOfX1RkpWK.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://twitter.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Twitter\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/wlYXXUXqBTd2PVhKXTcy9433AGfD3h0Yqwyqe4Tx.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.instagram.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Instagram\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/dTZ5unyitcA3zbMcMt73TXt1AhkHXYGeBTwEnyOM.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.youtube.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"YouTube\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jFSOzDonXE8JZBRWSzLE452PsJ3gz9ujqWxmCtYn.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://linkedin.com/company/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Linkedin\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/yznJgRnTGJjaMJrFg6KaSJOm4FptECXJH7HyYgFp.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:15px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:20px 50px 10px 50px;\" class=\"block-grid padding-20px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"530510\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"753905\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"834009\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"359185\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "241799": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/K2LJW8Xs5XTtINAykpxsjNS0U4YnPf3C7CdP4XjM.png\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "359185": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "530510": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "534016": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"text-align-right padding-0px-25px-0px-25px button-container\" style=\"font-size:0px;padding:0px 25px 25px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><!--[if mso]><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td><td align=\"right\"><![endif]--><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;margin:0 auto;\" class=\"margin-0-0-0-auto\"><tr><td align=\"center\" bgcolor=\"#0089FF\" role=\"presentation\" style=\"border:none;border-bottom:1px solid #0089FF;border-left:1px solid #0089FF;border-radius:8px;border-right:1px solid #0089FF;border-top:1px solid #0089FF;cursor:auto;mso-padding-alt:12px 24px 12px 24px;text-align:center;background:#0089FF;\" valign=\"middle\"><a href=\"https://streamyard.com/watch/D3B7qtmt9GkR\" style=\"display: inline-block; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px;\" target=\"_blank\" class=\"font-size-16px\">Register now</a></td></tr></table><!--[if mso]></td><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "560466": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/2amdB8lslIWLiKuL7bkuovF8ctOZ9KudeIH31ocJ.gif\" style=\"border:none;border-radius:0px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "568815": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:25px 50px 10px 50px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:16px;font-weight:700;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.375em;color:#001F91;\" class=\"mso-text-align-left-font-size-17px text-align-left font-size-17px\"><p style=\"margin: 0 0;\">Platform</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "601120": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "742252": {
+          "content": "<div data-type=\"block\" data-key=\"lm6uznrh8um\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "lm6uznrh8um": {
+              "id": 190764,
+              "customerKey": "8d550a51-0bd2-4230-a8d8-00e86e45761e",
+              "objectID": "02dfda34-c86f-422e-99dc-764e920156c9",
+              "assetType": {
+                "id": 220,
+                "name": "codesnippetblock",
+                "displayName": "Code Snippet Block"
+              },
+              "fileProperties": {
+                "fileName": "Platform Article RSS Code - FOR TESTING"
+              },
+              "name": "Platform Article RSS Code",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2024-07-18T19:31:02-06:00",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2024-07-18T19:46:58-06:00",
+              "modifiedBy": {
+                "id": 714140018,
+                "email": "jgranados@tradestation.com",
+                "name": "Jesus Granados",
+                "userId": "714140018"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/190764/thumbnail"
+              },
+              "category": {
+                "id": 135373,
+                "name": "Content Blocks",
+                "parentId": 45999
+              },
+              "content": "<style type=\"text/css\">\n  @media (max-width: 460px){\n\n.textList-items {\ndisplay: inline-block;\nwidth: 100% !important;\n}\n.button-table-cont {\n width: 100% !important;\n margin: 0 auto !important;\n}\n  }\n</style>\n\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width: 100%;\">\n    <tr>\n      <td align=\"center\">\n        <table class=\"wrapper\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#ffffff\" style=\"background-color: #ffffff;border-collapse: collapse; width:100%; margin: 0 auto; max-width: 100%; min-width: 100%;\">\n\n          <!-- DYNAMIC CONTENT: BEGIN --> \n          %%[\n  /* Fetch and process RSS feed */\n  Set @xml = HTTPGet('https://www.tradestation.com/insights/category/education/platform/feed/')\n  Set @titles = BuildRowsetFromXML(@xml,'//item/title',1)\n  Set @descs = BuildRowsetFromXML(@xml,'//item/description',1)\n  Set @links = BuildRowsetFromXML(@xml,'//item/link',1)\n  Set @imgRowSet = BuildRowSetFromXML(@xml, '//item/image', 1)\n\n  /* Limit rows to 1 article */\n  SET @rows = 1\n\n  IF RowCount(@titles) >= @rows THEN\n    for @cnt = 1 to @rows do\n      Set @title = Field(Row(@titles,@cnt),'Value')\n      Set @desc = Field(Row(@descs,@cnt), 'Value')\n      Set @link = Field(Row(@links,@cnt), 'Value')\n\n      /* Validate and fetch image */\n      IF RowCount(@imgRowSet) >= @cnt THEN\n        Set @imgURL = Field(Row(@imgRowSet,@cnt), 'Value')\n      ELSE\n        Set @imgURL = '' /* No image available */\n      ENDIF\n\n      /* Trim and process description */\n      set @newDesc = Substring(@desc, 1, Subtract(IndexOf(@desc,'</p>'),2))\n      SET @newDesc = Substring(@newDesc, 4, Subtract(length(@newDesc), 3))\n      IF Subtract(Length(@newDesc), 225) > 0 THEN\n        Set @newDesc = Substring(@newDesc, 0, 225)\n      ENDIF\n      SET @newDesc = iif(IndexOf(@newDesc, '[&#8230;]') > 1, Replace(@newDesc, ' [&#8230;]', '...'), Concat(@newDesc, '...'))\n]%%\n\n<tr class=\"textList\">\n  <td>\n    <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n      <tr>\n        <td>\n          <table class=\"table-internal-cont\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"90%\" style=\"border-collapse: collapse; width: 90%; margin: 0 auto;\">\n            <tr>\n              %%[if not empty(@imgURL) then]%%  \n              <td class=\"textList-items mobile-center icon-block-col\" style=\"width:25%;\" width=\"25%\" valign=\"top\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n                  <tr>\n                    <td align=\"center\" valign=\"top\">\n                       <!--[if !mso]><!-- -->\n<div style=\"height: 169px; overflow: hidden; border-radius: 8px;\">\n<!--<![endif]-->\n  <a href=\"%%=redirectto(@link)=%%\" target=\"_blank\">\n    <img src=\"%%=v(@imgURL)=%%\" alt=\"%%=v(@title)=%%\" width=\"auto\" height=\"169\" border=\"0\" style=\"display: block; width: auto; height: 169px; border-radius: 8px; margin: 0 auto;\">\n  </a>\n<!--[if !mso]><!-- -->\n</div>\n<!--<![endif]-->\n                    </td>\n                  </tr>\n                </table>\n              </td> \n              <td class=\"textList-items\" style=\"width:5%; height: 20px;\" valign=\"top\">&nbsp;</td>\n              %%[endif]%% \n              <td class=\"textList-items icon-block-col\" style=\"width:70%;\" width=\"70%\" valign=\"top\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n                  <tr>\n                    <td align=\"left\" valign=\"top\" class=\"textList-name\" style=\"color: #363D58; font-size: 16px; mso-line-height-rule: exactly; line-height: 19px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 700;\">\n                      <div style=\"padding: 0!important; margin:0!important; text-align: left;\">\n                        <p class=\"mobile-center\" style=\"padding: 0!important; margin: 0 0 10px 0!important;\">\n                          <a href=\"%%=redirectto(@link)=%%\" target=\"_blank\">\n                            <span style=\"font-weight: 700;\">%%=v(@title)=%%</span>\n                          </a>\n                        </p>\n                      </div>\n                    </td>\n                  </tr>\n                  <tr>\n                    <td align=\"left\" valign=\"middle\" class=\"textList-name\" style=\"color: #363D58; font-size: 16px; mso-line-height-rule: exactly; line-height: 19px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;\">\n                      <div style=\"padding: 0!important; margin:0!important; text-align: left;\">\n                        <p class=\"mobile-center\" style=\"padding: 0!important; margin:0!important;\">\n                          %%=v(@newDesc)=%%\n                        </p>\n                      </div>\n                    </td>\n                  </tr>\n                  <tr class=\"cta\">\n                    <td align=\"center\">\n                      <table class=\"button-table-cont\" align=\"left\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse: collapse; margin-top:15px !important;\">\n                        <tr>\n                          <td valign=\"middle\" class=\"button-cont\" bgcolor=\"#0089ff\" style=\"background-color: #0089ff; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 8px; text-align: left; padding: 12px 24px;\">\n                            <a class=\"button-generic\" href=\"%%=redirectto(@link)=%%\" target=\"_blank\" style=\"text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;\">\n                              Continue reading\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>\n\n%%[\n    NEXT @cnt\n  ENDIF\n]%%",
+              "design": "<div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div>",
+              "meta": {},
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "753905": {
+          "content": "<div data-type=\"block\" data-key=\"z2ggjyk4gea\"></div><div data-type=\"block\" data-key=\"cv9etaqfm5\"></div><div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0 0;\">&nbsp;</p><p style=\"margin: 0 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "cv9etaqfm5": {
+              "assetType": {
+                "id": 223,
+                "name": "referenceblock"
+              },
+              "content": "%%=ContentBlockbyID(\"141495\")=%%",
+              "design": "<div class=\"default-design\"><div style=\"width:100%;height:150px;background-size:cover;background-image: url(data:image/png;base64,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)\"></div></div>",
+              "meta": {
+                "options": {
+                  "id": 141495,
+                  "assetType": {
+                    "id": 196,
+                    "name": "textblock",
+                    "displayName": "Text Block"
+                  }
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "z2ggjyk4gea": {
+              "assetType": {
+                "id": 223,
+                "name": "referenceblock"
+              },
+              "content": "%%=ContentBlockbyID(\"141492\")=%%",
+              "design": "<div class=\"default-design\"><div style=\"width:100%;height:150px;background-size:cover;background-image: url(data:image/png;base64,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)\"></div></div>",
+              "meta": {
+                "options": {
+                  "id": 141492,
+                  "assetType": {
+                    "id": 196,
+                    "name": "textblock",
+                    "displayName": "Text Block"
+                  }
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "780575": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-55px-50px-25px-50px text-container\" style=\"font-size:0px;padding:50px 25px 10px 25px;word-break:break-word;mso-padding-alt:55px 50px 25px 50px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><!--[if mso]><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:50px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:50px;\">&nbsp;</td></tr></table></td><td align=\"center\"><![endif]--><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:20px;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.625em;color:#FFFFFF;\" class=\"mso-font-size-22px font-size-22px\"><p style=\"margin: 0 0;\">Join us today at 2pm ET for a breakdown of the latest market trends, an up-to-date view of major indexes, live platform demos, and much more.</p></div></div><!--[if mso]></td><td style=\"font-size:0;line-height:0;width:50px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:50px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "834009": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0;\">This email was sent by: %%Member_Busname%%<br>&nbsp;%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "836024": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/insights/category/education/platform/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Platform knowledge\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/XnxwRo8aKYz6XWqSW29oc5emseiTpxyV3oDmXQl5.gif\" style=\"border:none;border-radius:0px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "854834": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:25px 50px 10px 50px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:15px;font-weight:700;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.375em;color:#001F91;\" class=\"mso-text-align-left-font-size-17px text-align-left font-size-17px\"><p style=\"margin: 0 0;\">Technical analysis</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "876046": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"text-container\" style=\"font-size:0px;padding:45px 50px 55px 50px;word-break:break-word;text-align:center;\">\n    <div class=\"links-0089FF\">\n     <div class=\"mso-font-size-17px font-size-17px\" style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:15px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.375em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n       Visit <a href=\"https://www.tradestation.com/insights/\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\" title=\"Market Insights\">Market Insights</a> daily for even more.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "942599": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-50px-45px-15px-45px text-container\" style=\"font-size:0px;padding:50px 25px 15px 25px;word-break:break-word;mso-padding-alt:50px 45px 15px 45px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:16px;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.375em;color:#363D58;\" class=\"mso-font-size-17px font-size-17px\"><p style=\"margin: 0 0;\"><strong>Take your TradeStation platform and technical analysis skills to the next level </strong>with these latest resources from our blog</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "987221": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"text-align-left button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;margin:0 auto;\" class=\"margin-0-auto-0-0\"><tr><td align=\"center\" bgcolor=\"#FFFFFF\" role=\"presentation\" style=\"border:none;border-bottom:1px solid #0089FF;border-left:1px solid #0089FF;border-radius:8px;border-right:1px solid #0089FF;border-top:1px solid #0089FF;cursor:auto;mso-padding-alt:12px 24px 12px 24px;text-align:center;background:#FFFFFF;\" valign=\"middle\"><a href=\"https://www.tradestation.com/learn/events-list/\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px;\" target=\"_blank\" class=\"font-size-16px\">Explore all events</a></td></tr></table></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "989527": {
+          "content": "<div data-type=\"block\" data-key=\"h1c42mt6i9j\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "h1c42mt6i9j": {
+              "id": 190765,
+              "customerKey": "ae1295f8-2efb-4efb-b683-54e7e69b32a5",
+              "objectID": "20a8ed7d-a920-415a-9b9e-e6a78316eac9",
+              "assetType": {
+                "id": 220,
+                "name": "codesnippetblock",
+                "displayName": "Code Snippet Block"
+              },
+              "fileProperties": {
+                "fileName": "Technical Analysis Article RSS Code - FOR TESTING"
+              },
+              "name": "Technical Analysis Article RSS Code",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2024-07-18T17:31:17-06:00",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2024-07-18T17:47:25-06:00",
+              "modifiedBy": {
+                "id": 714140018,
+                "email": "jgranados@tradestation.com",
+                "name": "Jesus Granados",
+                "userId": "714140018"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/190765/thumbnail"
+              },
+              "category": {
+                "id": 135373,
+                "name": "Content Blocks",
+                "parentId": 45999
+              },
+              "content": "<style type=\"text/css\">\n  @media (max-width: 460px){\n\n.textList-items {\ndisplay: inline-block;\nwidth: 100% !important;\n}\n.button-table-cont {\n width: 100% !important;\n margin: 0 auto !important;\n}\n  }\n</style>\n\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width: 100%;\">\n    <tr>\n      <td align=\"center\">\n        <table class=\"wrapper\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#ffffff\" style=\"background-color: #ffffff;border-collapse: collapse; width:100%; margin: 0 auto; max-width: 100%; min-width: 100%;\">\n\n          <!-- DYNAMIC CONTENT: BEGIN --> \n          %%[\n  /* Fetch and process RSS feed */\n  Set @xml = HTTPGet('https://www.tradestation.com/insights/category/technical-analysis/feed/')\n  Set @titles = BuildRowsetFromXML(@xml,'//item/title',1)\n  Set @descs = BuildRowsetFromXML(@xml,'//item/description',1)\n  Set @links = BuildRowsetFromXML(@xml,'//item/link',1)\n  Set @imgRowSet = BuildRowSetFromXML(@xml, '//item/image', 1)\n\n  /* Limit rows to 1 article */\n  SET @rows = 1\n\n  IF RowCount(@titles) >= @rows THEN\n    for @cnt = 1 to @rows do\n      Set @title = Field(Row(@titles,@cnt),'Value')\n      Set @desc = Field(Row(@descs,@cnt), 'Value')\n      Set @link = Field(Row(@links,@cnt), 'Value')\n\n      /* Validate and fetch image */\n      IF RowCount(@imgRowSet) >= @cnt THEN\n        Set @imgURL = Field(Row(@imgRowSet,@cnt), 'Value')\n      ELSE\n        Set @imgURL = '' /* No image available */\n      ENDIF\n\n      /* Trim and process description */\n      set @newDesc = Substring(@desc, 1, Subtract(IndexOf(@desc,'</p>'),2))\n      SET @newDesc = Substring(@newDesc, 4, Subtract(length(@newDesc), 3))\n      IF Subtract(Length(@newDesc), 225) > 0 THEN\n        Set @newDesc = Substring(@newDesc, 0, 225)\n      ENDIF\n      SET @newDesc = iif(IndexOf(@newDesc, '[&#8230;]') > 1, Replace(@newDesc, ' [&#8230;]', '...'), Concat(@newDesc, '...'))\n]%%\n\n<tr class=\"textList\">\n  <td>\n    <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n      <tr>\n        <td>\n          <table class=\"table-internal-cont\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"90%\" style=\"border-collapse: collapse; width: 90%; margin: 0 auto;\">\n            <tr>\n              %%[if not empty(@imgURL) then]%%  \n              <td class=\"textList-items mobile-center icon-block-col\" style=\"width:25%;\" width=\"25%\" valign=\"top\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n                  <tr>\n                    <td align=\"center\" valign=\"top\">\n                       <!--[if !mso]><!-- -->\n<div style=\"height: 169px; overflow: hidden; border-radius: 8px;\">\n<!--<![endif]-->\n  <a href=\"%%=redirectto(@link)=%%\" target=\"_blank\">\n    <img src=\"%%=v(@imgURL)=%%\" alt=\"%%=v(@title)=%%\" width=\"auto\" height=\"169\" border=\"0\" style=\"display: block; width: auto; height: 169px; border-radius: 8px; margin: 0 auto;\">\n  </a>\n<!--[if !mso]><!-- -->\n</div>\n<!--<![endif]-->\n                    </td>\n                  </tr>\n                </table>\n              </td> \n              <td class=\"textList-items\" style=\"width:5%; height: 20px;\" valign=\"top\">&nbsp;</td>\n              %%[endif]%% \n              <td class=\"textList-items icon-block-col\" style=\"width:70%;\" width=\"70%\" valign=\"top\">\n                <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"border-collapse: collapse; width: 100%; margin: 0 auto;\">\n                  <tr>\n                    <td align=\"left\" valign=\"top\" class=\"textList-name\" style=\"color: #363D58; font-size: 16px; mso-line-height-rule: exactly; line-height: 19px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 700;\">\n                      <div style=\"padding: 0!important; margin:0!important; text-align: left;\">\n                        <p class=\"mobile-center\" style=\"padding: 0!important; margin: 0 0 10px 0!important;\">\n                          <a href=\"%%=redirectto(@link)=%%\" target=\"_blank\">\n                            <span style=\"font-weight: 700;\">%%=v(@title)=%%</span>\n                          </a>\n                        </p>\n                      </div>\n                    </td>\n                  </tr>\n                  <tr>\n                    <td align=\"left\" valign=\"middle\" class=\"textList-name\" style=\"color: #363D58; font-size: 16px; mso-line-height-rule: exactly; line-height: 19px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;\">\n                      <div style=\"padding: 0!important; margin:0!important; text-align: left;\">\n                        <p class=\"mobile-center\" style=\"padding: 0!important; margin:0!important;\">\n                          %%=v(@newDesc)=%%\n                        </p>\n                      </div>\n                    </td>\n                  </tr>\n                  <tr class=\"cta\">\n                    <td align=\"center\">\n                      <table class=\"button-table-cont\" align=\"left\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse: collapse; margin-top:15px !important;\">\n                        <tr>\n                          <td valign=\"middle\" class=\"button-cont\" bgcolor=\"#0089ff\" style=\"background-color: #0089ff; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 8px; text-align: left; padding: 12px 24px;\">\n                            <a class=\"button-generic\" href=\"%%=redirectto(@link)=%%\" target=\"_blank\" style=\"text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;\">\n                              Continue reading\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>\n\n%%[\n    NEXT @cnt\n  ENDIF\n]%%",
+              "design": "<div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div>",
+              "meta": {},
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "channels": {
+    "email": true,
+    "web": false
+  },
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "idaes",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 57660,
+        "legacyKey": "c642dd81-509c-453e-95af-62bc6c33016c",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 57660,
+    "legacyKey": "c642dd81-509c-453e-95af-62bc6c33016c",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

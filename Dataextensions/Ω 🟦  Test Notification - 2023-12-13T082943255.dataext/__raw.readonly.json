@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9ADDAA22-DB24-4845-96B5-1CA07236B677"
+  ],
+  "Name": [
+    "Test Notification - 2023-12-13T082943255"
+  ]
+}

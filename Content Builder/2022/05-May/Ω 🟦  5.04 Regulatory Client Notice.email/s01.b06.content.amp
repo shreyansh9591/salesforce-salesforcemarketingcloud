@@ -1,0 +1,415 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: rgb(96,195,173);
+    background: -moz-linear-gradient(77deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 46%, rgba(33,64,154,1) 78%);
+    background: -webkit-linear-gradient(77deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 46%, rgba(33,64,154,1) 78%);
+    background: linear-gradient(77deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 46%, rgba(33,64,154,1) 78%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#21409a",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .logo-header{width: 220px!important;height: auto!important;}
+
+    .header-margin-top{height: 35px!important;}
+
+    .header-margin-bottom{height: 25px!important;}
+
+    #outlookContainer{width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .main-description{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .icon-block { width: 100%!important;}
+
+    .icon-block .icon-block-col { width: 100%; display: block; float: none; border: 0 !important; background-color: transparent !important;}
+
+    .img-mobile {margin: 0 auto 20px !important;}
+
+    .footer-top-spacer{height: 30px!important;}
+
+    .footer-bottom-spacer{height: 40px!important;}
+
+    .dot {margin-right: 5px !important;}
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+    .mainSection-bottom-spacer {height: 25px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/e1042cea-f5b6-4ed1-9e20-052ffd213220.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- SEPARATOR GRADIENT: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px; background: linear-gradient(77deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 46%, rgba(33,64,154,1) 78%);">&nbsp;</td>
+          </tr>
+          <!-- SEPARATOR GRADIENT: END -->
+
+          <!-- MAIN TITLE: BEGIN -->
+          <tr class="mainSection">
+            <td bgcolor="#f6f6f6" style="background-color: #f6f6f6;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="100" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 100px;">&nbsp;</td>
+                </tr>
+
+                <tr class="mainTitle">
+                  <td class="main-title" style="color: #0089cf; font-size: 25px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Dear Client,
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-bottom-spacer" width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN TITLE: END -->
+
+          <!-- MAIN TEXT BLOCK: BEGIN -->
+          <tr class="mainSection">
+            <td bgcolor="#f6f6f6" style="background-color: #f6f6f6;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td align="left" valign="middle" class="textList-name" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        You are receiving this communication due to recent regulatory guidance TradeStation has received concerning Federal Reserve Board Reg T Rule 220.4. As such, please be advised that all margin transactions that may result in a debit balance should be housed in one margin account to ensure compliance with the above rule.
+                        <br><br>
+                        Regarding your accounts specifically, TradeStation has identified two or more open margin accounts associated with your Social Security number/Tax ID.  We ask that you review the below options and act on or  <span style="font-weight: 700;">before May 6<sup>th</sup>, 2022</span>:
+                        <br><br>
+                        <span style="font-weight: 700;">Option #1</span>:
+                        <br><br>
+                        Consolidate your margin accounts into one primary account. To request this transfer, please click <a href="https://clientcenter.tradestation.com/support/transfer_funds_cashiering.aspx?page=transfers" target="_blank" style="text-decoration: none;"><span style="font-weight: 700; color: #0089cf;">here</span></a> and select the Transfer Method: Smart Transfer. After selecting Smart Transfer, please select the accounts you would like the transfer funds from and to; input the amount you would like to transfer and select the preview button. After selecting preview, you will be prompted with a confirmation page. To complete your transfer, please select the submit button on the confirmation page.
+                        <br><br>
+                        If you have any trouble logging in, submitting your transfer or need to transfer positions please complete the TradeStation Transfer Letter of Authorization form located <a href="https://www.tradestation.com/single-forms/transfer-letter-of-authorization/" target="_blank" style="text-decoration: none;"><span style="font-weight: 700; color: #0089cf;">here</span></a> and return the form to <a href="mailto:clientservices@tradestation.com" target="_blank" style="text-decoration: none;"><span style="font-weight: 700; color: #0089cf;">clientservices@tradestation.com</span></a>. <span style="font-weight: 700;">Please allow up to 3 business days for any manual paperwork to be received and processed</span>.
+                        <br><br>
+                        <span style="font-weight: 700;">Option #2</span>:
+                        <br><br>
+                        Do Nothing.  Clients that decide not to consolidate margin accounts will have all but one of your margin accounts converted to ‘Limited Margin’ after May 6<sup>th</sup>, 2022.   TradeStation will identify your margin account with the largest balance as your primary account.  All subsequent margin accounts will be converted to a ‘Limited Margin’ account.
+                        <br><br>
+                        <span style="font-weight: 700;">Characteristics of a Limited Margin Account</span>:
+                        <br><br>
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="90%" style="border-collapse: collapse; width: 90%; margin: 0 auto;">
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                No Margin Leverage
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                May use sale proceeds immediately for new purchases
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                No debit balances or borrowing funds
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                No shorting stock
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                No uncovered (naked) call options
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                Day trading calls and violations may occur
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                Account value must be a minimum of 2k
+                              </td>
+                            </tr>
+                            <tr>
+                              <td colspan="2" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width="3%" valign="top" style="mso-line-height-rule: exactly;">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td width="100%" height="7" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 7px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <img class="dot" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/de6dd301-ed30-4c9f-8143-ede10f919d9f.png" alt="" width="15" height="15" border="none" style="width: 15px; display: block;">
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                              <td align="left" valign="top" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                Crypto functionality not available
+                              </td>
+                            </tr>
+
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-bottom-spacer" width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="left" valign="middle" class="textList-name" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Should you have any further questions please do not hesitate to contact Client Service at 1-800-822-0512.
+                        <br><br>
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td align="left" valign="middle" class="textList-name" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        Sincerely,
+                        <br><br>
+                        TradeStation Securities, Inc.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="100" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 100px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN TEXT BLOCK: END -->
+
+          <!-- SEPARATOR GRADIENT: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px; background: linear-gradient(77deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 46%, rgba(33,64,154,1) 78%);">&nbsp;</td>
+          </tr>
+          <!-- SEPARATOR GRADIENT: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table></td></tr></table>

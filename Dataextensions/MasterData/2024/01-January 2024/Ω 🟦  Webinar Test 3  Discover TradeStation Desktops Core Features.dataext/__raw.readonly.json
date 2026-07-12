@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0EF8C182-D72C-4805-B216-73442C8DE9D8"
+  ],
+  "Name": [
+    "Webinar Test 3  Discover TradeStation Desktops Core Features"
+  ]
+}

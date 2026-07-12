@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D2607F16-209A-4934-ADE2-1625DA13797F"
+  ],
+  "Name": [
+    "10-27 Regulatory Notice Client List - Transactional"
+  ]
+}

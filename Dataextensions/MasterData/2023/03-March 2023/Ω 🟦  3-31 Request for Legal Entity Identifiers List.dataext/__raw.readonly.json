@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E875B817-9B58-4C1B-9C73-D3023A13007A"
+  ],
+  "Name": [
+    "3-31 Request for Legal Entity Identifiers List"
+  ]
+}

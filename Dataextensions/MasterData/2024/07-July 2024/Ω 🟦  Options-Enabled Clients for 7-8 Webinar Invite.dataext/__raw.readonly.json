@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "33C1B7D8-9D88-4A9D-9C89-E80E6C7BFD0B"
+  ],
+  "Name": [
+    "Options-Enabled Clients for 7-8 Webinar Invite"
+  ]
+}

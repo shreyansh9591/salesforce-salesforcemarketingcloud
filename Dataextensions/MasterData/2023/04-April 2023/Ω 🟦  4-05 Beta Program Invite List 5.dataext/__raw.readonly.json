@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "686CE395-9DD0-43BF-BDEC-63F7875BC29B"
+  ],
+  "Name": [
+    "4-05 Beta Program Invite List 5"
+  ]
+}

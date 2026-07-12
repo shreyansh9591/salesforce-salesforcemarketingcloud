@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "9703f9cf-e60b-489c-80f5-7e03e02d766a",
+  "name": "Day2 - IP Warming",
+  "key": "e15bfde3-1e03-4200-a539-1305de71ed23",
+  "description": "",
+  "queryText": "SELECT Top 35 percent\n\nContactID, Email, HasOptedOutOfEmail, FirstName, IsPersonAccount, LastName, CreatedDate, Securities_and_International_Opt_Out__c, YCT_Opt_Out__c, DoNotCall\n\nFROM Master_IP_Warming a\n\nWHERE \n\nHasOptedOutOfEmail = 'False'\n\nAND\n\nEmail IS NOT NULL\n\nAND NOT EXISTS (\nSELECT *\n    FROM Day_1 b\n    WHERE b.ContactID = a.ContactID)\n    \nORDER BY \"CreatedDate\" DESC\n\n    \n",
+  "targetName": "Day_2",
+  "targetKey": "DDB340A1-6674-43AD-AD9F-8DF67CF3CEF2",
+  "targetId": "a0439784-e7d7-ea11-a2f0-48df370ef735",
+  "targetDescription": "",
+  "createdDate": "2020-08-06T07:30:31.817",
+  "modifiedDate": "2020-08-06T08:49:51.477",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

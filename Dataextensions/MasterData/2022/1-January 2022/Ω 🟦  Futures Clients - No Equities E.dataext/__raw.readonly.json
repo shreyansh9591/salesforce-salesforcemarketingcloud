@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3CFDB246-CE5D-41E5-9A2A-7EF8CEC870B6"
+  ],
+  "Name": [
+    "Futures Clients - No Equities E"
+  ]
+}

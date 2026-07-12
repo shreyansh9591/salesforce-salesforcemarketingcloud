@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "AccountNumber",
+    "FieldType": "Text",
+    "ObjectID": "408a7e16-c6c4-41d0-8544-3818c8b5d59b",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "PartnerOfferCode",
+    "FieldType": "Text",
+    "ObjectID": "564efa27-cada-483f-8698-29c958f9cc0f",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Customer",
+    "FieldType": "Text",
+    "ObjectID": "50f0bac5-4d33-4e83-bd70-27b82bef2593",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "c83600d3-e683-4e7d-9bef-d0be2d544123",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "c26e9e1f-faf4-425d-854f-f01173210f45",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CreatedOn",
+    "FieldType": "Date",
+    "ObjectID": "7f92c8bf-7138-4dc3-ad92-329c3756e1fe",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "ApprovedOn",
+    "FieldType": "Date",
+    "ObjectID": "046869cc-121a-4d64-8006-ca8c23a7e1d4",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FundDate",
+    "FieldType": "Date",
+    "ObjectID": "08a6ed36-48ce-4e74-9a6b-c41b0c8dd26c",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "AccountStatus",
+    "FieldType": "Text",
+    "ObjectID": "e8e233b4-ecb1-45be-ba8b-c306e2e85aab",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "DaysSinceFunding",
+    "FieldType": "Text",
+    "ObjectID": "4cb858bb-6c89-4682-83fe-e494d00e78e3",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "TipranksCode",
+    "FieldType": "Text",
+    "ObjectID": "f1fbe6f4-12af-4bba-84d9-d0a11279427e",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "TipranksCodeStatus",
+    "FieldType": "Text",
+    "ObjectID": "fe3d81c9-b9da-4fe2-98a4-8037ad5396f4",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  }
+]

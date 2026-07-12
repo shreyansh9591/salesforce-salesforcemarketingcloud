@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E9021BBF-E8E2-4FBA-AA1B-13D3696094C6"
+  ],
+  "Name": [
+    "5-18 Crypto Price Change Active Crypto Traders List"
+  ]
+}

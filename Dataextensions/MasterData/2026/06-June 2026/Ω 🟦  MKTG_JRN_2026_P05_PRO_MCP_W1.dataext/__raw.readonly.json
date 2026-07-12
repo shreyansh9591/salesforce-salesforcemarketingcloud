@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "MKTG_JRN_2026_P05_PRO_MCP_W1"
+  ],
+  "Name": [
+    "MKTG_JRN_2026_P05_PRO_MCP_W1"
+  ]
+}

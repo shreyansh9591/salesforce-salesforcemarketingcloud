@@ -1,0 +1,250 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class=hideAll] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    #outlookContainer{width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .main-description{font-size: 16px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .main-description{font-size: 15px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+<!--[if gte mso 9]>
+    <style type="text/css">
+      .bullet {vertical-align: middle;}
+    </style>
+<![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/1f14591a-1507-437a-b135-2d2040e4f045.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <tr class="mainBanner">
+            <td bgcolor="#ffffff" style="background-color: #ffffff">
+              <table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #ffffff; border-collapse: collapse; width: 100%; margin: 0 auto;">
+                <tr>
+                  <td class="hide_on_mobile2">
+                      <img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/b8fa97ab-31d2-4689-8eec-54e13406a0f5.jpg" alt="Executive Spotlight: Gerrit Schuller" width="100%" height="auto" border="none">
+                  </td>
+                  <!--[if !mso]><!-->
+                  <td class="show_on_mobile2" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                      <img style="width: 100%; height: auto!important; display: none;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/527e3286-7492-4658-9b1b-28524531cf74.jpg" alt="Executive Spotlight: Gerrit Schuller" width="100%" border="none">
+                  </td>
+                  <!--<![endif]-->
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr class="mainSection">
+            <td bgcolor="#ffffff" style="background-color: #ffffff;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="92%" style="border-collapse: collapse; width: 92%; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr class="mainTitle">
+                  <td class="main-title" style="color: #0089cf; font-size: 21px; mso-line-height-rule: exactly; line-height: 27px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        <span style="font-weight: 900;">Join Gerrit Schuller, Senior Director of Trading Platforms and Client Experience at TradeStation Technologies, </span><br>
+                        for this Executive Spotlight.<br><br>Executive Spotlight sessions are designed to give you the chance to learn more about and interact with a leader in the fintech space.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <!-- EVENT BLOCK: BEGIN -->
+          <tr class="textList">
+            <td>
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="87%" style="border-collapse: collapse; width: 87%; margin: 0 auto;">
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="87%" style="border-collapse: collapse; width: 87%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700; letter-spacing: 0.1px;">
+                                During this live event, you will have the opportunity to:
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td class="main-description" align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px; height: 24px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/151a0f33-a0a3-4631-8f68-03dde7ee458d.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+                                &nbsp;Preview new features
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                              <tr>
+                              <td class="main-description" align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/151a0f33-a0a3-4631-8f68-03dde7ee458d.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+                                &nbsp;Learn about the rise in popularity of web and mobile platforms 
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td class="main-description" align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/151a0f33-a0a3-4631-8f68-03dde7ee458d.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+                                &nbsp;Get a glimpse of new and upcoming analysis resources and tools 
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td class="main-description" align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/151a0f33-a0a3-4631-8f68-03dde7ee458d.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+                                &nbsp;Laugh along with Gerrit as he shares some of his sim trading mishaps                             </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="45" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 45px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        To participate in the event, visit the <a href="https://www.youcantrade.com/channels/tradestation-master-class/" target="_blank" style="text-decoration: none; color: #0089cf;"><span style="font-weight: 700; color: #0089cf;">TradeStation Master Class channel on YouCanTrade.com</span></a> and click Join Now from the channel dashboard.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- EVENT BLOCK: END -->
+
+          <!-- FINAL TEXT BLOCK: BEGIN -->
+                   <!-- FINAL TEXT BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+</td></tr></table>

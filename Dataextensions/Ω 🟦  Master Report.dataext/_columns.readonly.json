@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Financial Account: Financial Account Name",
+    "FieldType": "Text",
+    "ObjectID": "b702ed3a-f669-4723-b754-a7abeb052fed",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Primary Owner: Account Name",
+    "FieldType": "Text",
+    "ObjectID": "7e13aff4-5248-4af4-b1d4-9350ebb95941",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Primary Owner: Email",
+    "FieldType": "Text",
+    "ObjectID": "5abb5a6e-04e4-4198-9254-c08fb3f816ea",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Primary Owner: Primary Contact",
+    "FieldType": "Text",
+    "ObjectID": "f83e5850-39ab-48fc-82ef-e0e0fa975c02",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Primary Owner: Customer ID",
+    "FieldType": "Text",
+    "ObjectID": "a9f98a04-27d0-499c-a20d-0e751359a5cf",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Primary Owner: Person Account",
+    "FieldType": "Text",
+    "ObjectID": "54d77749-a717-4c09-9b62-34ba13cf2fef",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

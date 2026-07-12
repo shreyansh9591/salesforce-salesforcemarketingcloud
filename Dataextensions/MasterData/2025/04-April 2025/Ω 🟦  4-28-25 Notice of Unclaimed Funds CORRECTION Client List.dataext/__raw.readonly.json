@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B8AE2616-4F01-428B-AC21-D3ECD49555A1"
+  ],
+  "Name": [
+    "4-28-25 Notice of Unclaimed Funds CORRECTION Client List"
+  ]
+}

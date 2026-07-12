@@ -1,0 +1,6 @@
+Dataextension name: Bitcoin 2021 Institutional Clients
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

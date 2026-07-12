@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0D6115D8-5EE6-4223-A1BF-54A6C33F6595"
+  ],
+  "Name": [
+    "Master Class Clients - Master Class Headline"
+  ]
+}

@@ -1,0 +1,5 @@
+Dataextension name: 1-03 NYSE Audit Client Notice List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

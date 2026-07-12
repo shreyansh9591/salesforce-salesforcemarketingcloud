@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "42637F94-1C82-486E-8E61-FA3282DD4D47"
+  ],
+  "Name": [
+    "5-14 Sub-Penny Stocks Client List"
+  ]
+}

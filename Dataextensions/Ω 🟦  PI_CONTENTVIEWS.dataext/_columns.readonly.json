@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "content_id",
+    "FieldType": "Text",
+    "ObjectID": "6acf90ef-b4a4-4138-9d84-c44dae9a9a0d",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "user_Id",
+    "FieldType": "Text",
+    "ObjectID": "c1e074ce-ada7-458a-a5be-dc581501fb18",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "session_id",
+    "FieldType": "Text",
+    "ObjectID": "254079d2-1e63-458e-974c-551bada61513",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Search",
+    "FieldType": "Text",
+    "ObjectID": "9619916d-5a32-4950-b984-2923a4338fcd",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Timestamp",
+    "FieldType": "Date",
+    "ObjectID": "1370abc0-8ebe-415d-b3e5-74e9e061b508",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

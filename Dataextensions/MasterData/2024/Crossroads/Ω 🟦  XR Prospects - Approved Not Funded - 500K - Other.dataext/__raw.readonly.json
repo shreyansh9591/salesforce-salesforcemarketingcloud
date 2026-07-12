@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D596D7C8-4ADE-43A1-84F6-6B00DB09FEE0"
+  ],
+  "Name": [
+    "XR Prospects - Approved Not Funded - 500K - Other"
+  ]
+}

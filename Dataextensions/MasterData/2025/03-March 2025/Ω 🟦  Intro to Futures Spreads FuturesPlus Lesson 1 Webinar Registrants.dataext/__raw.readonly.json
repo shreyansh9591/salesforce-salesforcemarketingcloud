@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "818761AF-D15B-4A00-A153-79828B9EAA54"
+  ],
+  "Name": [
+    "Intro to Futures Spreads FuturesPlus Lesson 1 Webinar Registrants"
+  ]
+}

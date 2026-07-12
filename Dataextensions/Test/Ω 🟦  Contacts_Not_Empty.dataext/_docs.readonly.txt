@@ -1,0 +1,45 @@
+Dataextension name: Contacts_Not_Empty
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| _ContactKey          | Text(254)       | true     | false    |                 |
+| AccountId            | Text(18)        | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| FinServ__BillingAddress__c | Text(1300)      | false    | false    |                 |
+| FinServ__MailingAddress__c | Text(1300)      | false    | false    |                 |
+| FinServ__ReferredByContact__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(18)        | false    | false    |                 |
+| FirstName            | Text(40)        | false    | false    |                 |
+| HasOptedOutOfEmail   | Boolean         | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| IndividualId         | Text(18)        | false    | false    |                 |
+| IsPersonAccount      | Boolean         | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| LastName             | Text(80)        | false    | false    |                 |
+| MailingCity          | Text(40)        | false    | false    |                 |
+| MailingCountry       | Text(80)        | false    | false    |                 |
+| MailingPostalCode    | Text(20)        | false    | false    |                 |
+| MailingState         | Text(80)        | false    | false    |                 |
+| MailingStreet        | Text(255)       | false    | false    |                 |
+| MasterRecordId       | Text(18)        | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| RecordTypeId         | Text(18)        | false    | false    |                 |
+| ReportsToId          | Text(18)        | false    | false    |                 |
+| Asset_Classes_for_Accounts__c | Text(4000)      | false    | false    |                 |
+| Business_Line_TS_International__c | Boolean         | false    | false    |                 |
+| Business_Line_TS_Securities__c | Boolean         | false    | false    |                 |
+| Business_Line_YCT__c | Boolean         | false    | false    |                 |
+| Contact_Created_on__c | Date            | false    | false    |                 |
+| Domestic_or_International__c | Text(255)       | false    | false    |                 |
+| Industry__c          | Text(255)       | false    | false    |                 |
+| No_More_Business__c  | Boolean         | false    | false    |                 |
+| Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Securities_and_International_Opt_Out__c | Boolean         | false    | false    |                 |
+| TS_Customer_Segment__c | Text(255)       | false    | false    |                 |
+| TS_Customer_Type__c  | Text(255)       | false    | false    |                 |
+| TS_Sec_Business_Line__c | Boolean         | false    | false    |                 |
+| VIP_Level__c         | Text(255)       | false    | false    |                 |
+| YCT_Courses__c       | Text(4000)      | false    | false    |                 |
+| YCT_Customer_Segment__c | Text(255)       | false    | false    |                 |
+| YCT_Opt_Out__c       | Boolean         | false    | false    |                 |

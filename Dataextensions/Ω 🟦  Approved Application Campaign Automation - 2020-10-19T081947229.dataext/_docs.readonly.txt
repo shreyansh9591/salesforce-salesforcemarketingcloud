@@ -1,0 +1,11 @@
+Dataextension name: Approved Application Campaign Automation - 2020-10-19T081947229
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Promo_Code__c | Text(50)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:OtherSource__c | Text(200)       | false    | false    |                 |

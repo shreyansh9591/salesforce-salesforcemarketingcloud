@@ -1,0 +1,10 @@
+Dataextension name: External_Market_insghts_Upload
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| fullname             | Text(100)       | false    | false    |                 |
+| EMailAddress         | EmailAddress    | false    | false    |                 |
+| trad_icustomerid     | Text(50)        | false    | false    |                 |
+| Dynamics_Id          | Text(100)       | false    | false    |                 |
+| Account_ID           | Text(50)        | false    | false    |                 |
+| Campaign             | Text(100)       | false    | false    |                 |

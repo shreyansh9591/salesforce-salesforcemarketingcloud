@@ -1,0 +1,21 @@
+Dataextension name: Sales-Cash Back Offer Email - 2021-06-21T105920526
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:IsDeleted | Boolean         | false    | false    | False           |
+| CampaignMember:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:FirstName | Text(40)        | false    | false    |                 |
+| CampaignMember:LastName | Text(80)        | false    | false    |                 |
+| CampaignMember:Name  | Text(255)       | false    | false    |                 |
+| CampaignMember:Registration_Status__c | Text(255)       | false    | false    |                 |
+| CampaignMember:PostalCode | Text(20)        | false    | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Contact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Contact:Customer_ID__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Contact:Domestic_or_International__c | Text(255)       | false    | false    |                 |
+| CampaignMember:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

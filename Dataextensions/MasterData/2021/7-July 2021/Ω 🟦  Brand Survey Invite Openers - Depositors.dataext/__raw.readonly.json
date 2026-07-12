@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "245672A5-4D3B-40BB-83E6-98407AE4DA40"
+  ],
+  "Name": [
+    "Brand Survey Invite Openers - Depositors"
+  ]
+}

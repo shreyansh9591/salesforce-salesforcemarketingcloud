@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6AB84BC5-CAF8-46D2-9BCC-E473641FC4C4"
+  ],
+  "Name": [
+    "1-26 Earnings Straddles Webinar Follow Up"
+  ]
+}

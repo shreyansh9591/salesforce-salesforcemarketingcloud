@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "Contact Key",
+    "FieldType": "Text",
+    "ObjectID": "5ec2d483-523f-4cde-8421-7659309db000",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Hub-Beta-Users",
+    "FieldType": "Boolean",
+    "ObjectID": "105a6fb8-f288-466b-9b7c-cef6891cf40c",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 1
+  }
+]

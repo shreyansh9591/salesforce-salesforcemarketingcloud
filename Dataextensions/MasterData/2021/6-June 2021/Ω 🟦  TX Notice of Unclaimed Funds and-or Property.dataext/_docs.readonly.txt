@@ -1,0 +1,5 @@
+Dataextension name: TX Notice of Unclaimed Funds and-or Property
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | true     | true     |                 |

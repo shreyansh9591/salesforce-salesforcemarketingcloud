@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E80552CD-4FFE-40B3-A375-69A3F84B8EFC"
+  ],
+  "Name": [
+    "Sales-Application Completed Confirmation - 2023-10-11T143935972"
+  ]
+}

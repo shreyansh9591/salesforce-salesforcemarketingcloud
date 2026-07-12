@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "09e041d7-ef0b-4af9-b257-2b9ed6cebd51",
+  "name": "Funded Account Types AGGs",
+  "key": "09E041D7-EF0B-4AF9-B257-2B9ED6CEBD51",
+  "description": "",
+  "queryText": "SELECT a.[FinServ__PrimaryOwner__c] as accountid,\nfunded_accounttypes = STUFF(\n  (\n    SELECT DISTINCT ',' + b.Account_Type__c\n    FROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] b\n    WHERE a.[FinServ__PrimaryOwner__c] = b.[FinServ__PrimaryOwner__c]\n        AND  FinServ__Status__c = 'Completed' \n    FOR XML PATH('')\n  ), 1, 1, '')\nFROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] a\nWHERE FinServ__Status__c = 'Completed' \nGROUP BY [FinServ__PrimaryOwner__c] ",
+  "targetName": "FinancialAccount_AGG",
+  "targetKey": "8C0569A3-D16E-48F9-ADA1-7480EA10DA06",
+  "targetId": "c4f787f9-03db-ed11-ba3f-d4f5ef3de469",
+  "targetDescription": "Financial Account aggregates for personalization",
+  "createdDate": "2023-04-14T15:52:46.39",
+  "modifiedDate": "2023-08-10T20:21:03.73",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

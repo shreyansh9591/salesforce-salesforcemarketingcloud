@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "414B213E-1401-480B-A5CA-C3F6DDF0AB86"
+  ],
+  "Name": [
+    "9-13 Fall Escheatment Client Notice List"
+  ]
+}

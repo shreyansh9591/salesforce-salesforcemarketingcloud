@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E6E14DE4-D0F4-4FB9-8C06-F7EDE0283C05"
+  ],
+  "Name": [
+    "Options-Enabled Clients - Level 1 Only"
+  ]
+}

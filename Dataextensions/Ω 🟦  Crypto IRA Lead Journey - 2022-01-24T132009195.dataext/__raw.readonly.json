@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "83330DD4-F930-41A2-87AE-515AEE315C48"
+  ],
+  "Name": [
+    "Crypto IRA Lead Journey - 2022-01-24T132009195"
+  ]
+}

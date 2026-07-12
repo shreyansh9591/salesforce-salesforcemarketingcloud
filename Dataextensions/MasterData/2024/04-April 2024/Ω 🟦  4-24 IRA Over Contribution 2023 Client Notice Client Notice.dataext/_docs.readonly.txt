@@ -1,0 +1,5 @@
+Dataextension name: 4-24 IRA Over Contribution 2023 Client Notice Client Notice
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F882B544-CA7A-4E1D-B7FC-B7E1DF34D29F"
+  ],
+  "Name": [
+    "Contacts Who Have Not Clicked in Last 180 Days"
+  ]
+}

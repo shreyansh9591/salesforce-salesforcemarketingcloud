@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "ID",
+    "FieldType": "Text",
+    "ObjectID": "67e0a943-8ceb-4867-a3da-34bef6abffdf",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "c4e4f1a6-4d18-424f-92f1-4d0e119d34dc",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "CodeAssigned",
+    "FieldType": "Text",
+    "ObjectID": "f4b1d970-e734-47bb-b907-37e840bb42db",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CodeURL",
+    "FieldType": "Text",
+    "ObjectID": "86a6fa9f-9b7a-4b3f-9347-29a261358a8e",
+    "MaxLength": "250",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "ba75a87e-f2f5-4612-8a46-3f29cf450372",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "BaseURL",
+    "FieldType": "Text",
+    "ObjectID": "db36e886-e8e6-4a97-a5fc-bca6a3d85c11",
+    "MaxLength": "250",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

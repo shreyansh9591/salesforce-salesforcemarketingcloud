@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FCB1612B-F594-4D34-BBD2-39F500879638"
+  ],
+  "Name": [
+    "Equities Clients in Crypto-Approved States - Not Crypto Enabled"
+  ]
+}

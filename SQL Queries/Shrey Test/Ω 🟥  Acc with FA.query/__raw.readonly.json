@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "4ac43cda-e747-47de-83da-2c4477b9ff54",
+  "name": "Acc with FA",
+  "key": "4AC43CDA-E747-47DE-83DA-2C4477B9FF54",
+  "description": "",
+  "queryText": "Select A.ID_Acc as ID_Acc,\nB.Id as ID,\nA.DynamicsId__c as DynamicsId__c_Acc,\nB.DynamicsId__c as DynamicsId__c\nfrom [Acc ID] A\nJoin ent.FinServ__FinancialAccount__c_Salesforce_1 B\nON A.ID_Acc = B.FinServ__PrimaryOwner__c",
+  "targetName": "Acc with FA",
+  "targetKey": "F2099873-14D0-468C-9006-93D7C9070CA9",
+  "targetId": "0a43c6c7-c283-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T08:46:29.443",
+  "modifiedDate": "2023-11-17T10:28:16.49",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

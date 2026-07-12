@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A37637E0-33C6-407B-BBAE-096F533B2FEB"
+  ],
+  "Name": [
+    "Mainnet Lead Follow-Up - 2022-09-13T080349085"
+  ]
+}

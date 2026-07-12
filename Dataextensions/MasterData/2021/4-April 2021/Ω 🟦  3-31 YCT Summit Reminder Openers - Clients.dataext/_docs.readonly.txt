@@ -1,0 +1,6 @@
+Dataextension name: 3-31 YCT Summit Reminder Openers - Clients
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Subscriber Key       | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |

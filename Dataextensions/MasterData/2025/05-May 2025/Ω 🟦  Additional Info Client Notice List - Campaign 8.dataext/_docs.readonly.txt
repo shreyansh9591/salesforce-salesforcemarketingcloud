@@ -1,0 +1,5 @@
+Dataextension name: Additional Info Client Notice List - Campaign 8
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

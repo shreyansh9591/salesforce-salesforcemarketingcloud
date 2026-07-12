@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "54441C0E-F332-4149-B5B4-B7F547FF5801"
+  ],
+  "Name": [
+    "Funded Futures Client List - Updated 10-17-24"
+  ]
+}

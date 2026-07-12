@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "09451DDA-8DE0-4097-A27B-2E1B44E35DD2"
+  ],
+  "Name": [
+    "Domestic Retail Clients with Balance - Monday"
+  ]
+}

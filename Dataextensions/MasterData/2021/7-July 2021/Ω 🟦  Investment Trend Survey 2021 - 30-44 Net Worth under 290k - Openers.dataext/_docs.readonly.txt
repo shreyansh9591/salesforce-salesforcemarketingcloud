@@ -1,0 +1,6 @@
+Dataextension name: Investment Trend Survey 2021 - 30-44 Net Worth under 290k - Openers
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |

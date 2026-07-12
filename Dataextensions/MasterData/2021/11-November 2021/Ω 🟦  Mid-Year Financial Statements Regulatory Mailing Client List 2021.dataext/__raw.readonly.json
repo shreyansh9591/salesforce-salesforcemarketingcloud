@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "687AD43C-3151-498D-83C8-84BAC8601038"
+  ],
+  "Name": [
+    "Mid-Year Financial Statements Regulatory Mailing Client List 2021"
+  ]
+}

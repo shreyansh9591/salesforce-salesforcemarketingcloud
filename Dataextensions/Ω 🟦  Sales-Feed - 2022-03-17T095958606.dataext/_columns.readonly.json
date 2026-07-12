@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "FeedItem:Id",
+    "FieldType": "Text",
+    "ObjectID": "acda6ca1-563e-471e-8920-a1e8eea07a97",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FeedItem:Body",
+    "FieldType": "Text",
+    "ObjectID": "db412939-4528-4f6c-8d8c-aa80fa9ffd9f",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FeedItem:ParentId",
+    "FieldType": "Text",
+    "ObjectID": "50986f07-c8a2-4e3a-a152-ab18b567486a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FeedItem:CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "d3aff9b3-e42a-44ae-851f-f74cae6242c6",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FeedItem:Parent:Contact:Id",
+    "FieldType": "Text",
+    "ObjectID": "135c4744-fe9d-45ce-b0b1-ec3d7fb1aba5",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FeedItem:Parent:Contact:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "abbcd9d3-7248-42e6-9bed-a538c30c6a55",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FeedItem:Parent:Contact:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "d7851966-2b82-47cb-9b45-fd096344ae28",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FeedItem:Parent:Contact:Name",
+    "FieldType": "Text",
+    "ObjectID": "110e66ee-8c8b-4df9-a998-7bc24457d47e",
+    "MaxLength": "121",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "FeedItem:Parent:Contact:LastName",
+    "FieldType": "Text",
+    "ObjectID": "be6c1c2e-c015-43d5-b337-56cc132ca9b9",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

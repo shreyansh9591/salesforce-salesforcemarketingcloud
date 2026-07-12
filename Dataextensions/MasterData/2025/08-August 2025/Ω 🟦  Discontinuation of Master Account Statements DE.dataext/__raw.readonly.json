@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0E3F2D32-F26C-4D77-9891-B86922DCC05E"
+  ],
+  "Name": [
+    "Discontinuation of Master Account Statements DE"
+  ]
+}

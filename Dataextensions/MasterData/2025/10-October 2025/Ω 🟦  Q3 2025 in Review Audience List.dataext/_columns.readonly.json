@@ -1,0 +1,123 @@
+[
+  {
+    "Name": "PersonContactID",
+    "FieldType": "Text",
+    "ObjectID": "2d40640b-e12c-4177-b0a2-eaa50613b71b",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "6471d559-7d93-44e1-b981-27ef5f569f7c",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "0727e94b-9dd6-4ca9-881f-05fddaea1901",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "win_rate",
+    "FieldType": "Number",
+    "ObjectID": "dbff279d-f32f-41f6-9e0f-231c96c9642a",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "avg_trade_size",
+    "FieldType": "Decimal",
+    "ObjectID": "25e91dc2-f606-4ea6-bb04-4008f4623cd8",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "largest_single_trade",
+    "FieldType": "Decimal",
+    "ObjectID": "133b73b6-9025-4d26-a6d4-e4b6b11b2cc6",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "top_pct_ranking",
+    "FieldType": "Number",
+    "ObjectID": "e5703d81-0c55-4362-883d-190be1a5cc72",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "highest_single_day_profit",
+    "FieldType": "Decimal",
+    "ObjectID": "19c1eda8-94db-4eff-b453-3a4498078e2f",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "max_win_streak",
+    "FieldType": "Number",
+    "ObjectID": "728cc97e-2f2c-491d-9bea-01cda4caabb5",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "top_3_symbols",
+    "FieldType": "Text",
+    "ObjectID": "314a3723-1ee3-4e1b-afdd-70a10fce1607",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "total_profitloss",
+    "FieldType": "Decimal",
+    "ObjectID": "aafe2e57-5567-4f81-867e-716cae6920d9",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  }
+]

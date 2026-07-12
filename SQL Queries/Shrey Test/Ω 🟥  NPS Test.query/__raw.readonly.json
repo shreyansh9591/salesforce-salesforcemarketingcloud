@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c73896f3-38c5-485c-8be0-f5dab5f49d8f",
+  "name": "NPS Test",
+  "key": "C73896F3-38C5-485C-8BE0-F5DAB5F49D8F",
+  "description": "",
+  "queryText": "Select A.PersonContactId as PersonContactId , \nA.FinServ__Id as FinServ__Id,\nA.Account_ID as Account_ID,\nA.PersonEmail as PersonEmail\n\nfrom [High and Medium-Value Clients for NPS Advocacy Survey] A\n\nLeft Join  [Test NPS 3] B on A.PersonContactId = B.PersonContactId\nwhere B.PersonContactId = null",
+  "targetName": "NPS Final",
+  "targetKey": "C09EF050-A79E-4329-9A12-5659B135BA7B",
+  "targetId": "706181f0-21a0-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2023-12-21T11:03:37.15",
+  "modifiedDate": "2023-12-21T11:12:39.997",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

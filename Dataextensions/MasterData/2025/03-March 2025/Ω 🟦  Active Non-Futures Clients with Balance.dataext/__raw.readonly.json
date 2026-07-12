@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "17DF599A-7F42-44B1-99FE-FA51AC3A841D"
+  ],
+  "Name": [
+    "Active Non-Futures Clients with Balance"
+  ]
+}

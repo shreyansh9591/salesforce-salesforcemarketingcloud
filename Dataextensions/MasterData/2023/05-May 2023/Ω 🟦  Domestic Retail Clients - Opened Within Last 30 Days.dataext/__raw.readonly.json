@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "966D898D-AEC2-4958-8525-2B2040FD40F2"
+  ],
+  "Name": [
+    "Domestic Retail Clients - Opened Within Last 30 Days"
+  ]
+}

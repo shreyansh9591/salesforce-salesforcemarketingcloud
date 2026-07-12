@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BD10B0B4-1770-4E8C-B4E7-58BCED530C7E"
+  ],
+  "Name": [
+    "AOP Incomplete-Test Kevin - 2021-01-29T102802838"
+  ]
+}

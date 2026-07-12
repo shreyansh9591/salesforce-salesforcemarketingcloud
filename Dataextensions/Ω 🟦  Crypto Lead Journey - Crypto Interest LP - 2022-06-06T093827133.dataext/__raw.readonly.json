@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AF2DBE26-C105-4DBE-B65A-5CD008CB6ABF"
+  ],
+  "Name": [
+    "Crypto Lead Journey - Crypto Interest LP - 2022-06-06T093827133"
+  ]
+}

@@ -1,0 +1,26 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">  <!-- MAIN TITLE: BEGIN -->
+          
+            
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="100" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 100px;">&nbsp;</td>
+                </tr>
+
+                <tr class="mainTitle">
+                  <td class="main-title" style="color: #0089cf; font-size: 25px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        %%=v(@GreetName)=%%,
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-bottom-spacer" width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                </tr>
+              </table>
+            
+          
+          <!-- MAIN TITLE: END -->
+</td></tr></table>

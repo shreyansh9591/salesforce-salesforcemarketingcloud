@@ -1,0 +1,6 @@
+Dataextension name: Plaid Implementation Exclusion List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email                | EmailAddress    | false    | false    |                 |

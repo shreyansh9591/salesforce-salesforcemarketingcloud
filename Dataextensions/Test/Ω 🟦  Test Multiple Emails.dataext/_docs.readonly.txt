@@ -1,0 +1,7 @@
+Dataextension name: Test Multiple Emails
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ContactID            | Text(50)        | true     | true     |                 |
+| ContactEmail         | Text(50)        | false    | false    |                 |
+| Exit                 | Boolean         | false    | false    | False           |

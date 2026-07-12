@@ -1,0 +1,8 @@
+Dataextension name: YCT Unsubs
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |
+| PersonEmail          | EmailAddress    | true     | false    |                 |
+| PersonContactId      | Text(50)        | true     | true     |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1AB1CF66-F4BD-434C-8698-BBF8C2FB969A"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P03_TRA_W8_Recertification_Reminder"
+  ]
+}

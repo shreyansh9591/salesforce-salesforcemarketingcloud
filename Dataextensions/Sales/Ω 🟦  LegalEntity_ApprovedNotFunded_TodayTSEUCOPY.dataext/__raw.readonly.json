@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "373583FD-04E5-4B6F-9528-A87B18B76111"
+  ],
+  "Name": [
+    "LegalEntity_ApprovedNotFunded_TodayTSEUCOPY"
+  ]
+}

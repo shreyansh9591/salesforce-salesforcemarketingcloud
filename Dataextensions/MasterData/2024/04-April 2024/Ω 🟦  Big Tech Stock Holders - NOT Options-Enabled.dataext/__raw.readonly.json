@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "ABCAD829-0903-44FA-B340-6FACBB04374B"
+  ],
+  "Name": [
+    "Big Tech Stock Holders - NOT Options-Enabled"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BDB489C2-4C26-48ED-98BF-FA9AAA65C3C8"
+  ],
+  "Name": [
+    "October Newsletter Clients Segment 1"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B087FB92-3735-4BAB-B8BF-F9C1BFC1A858"
+  ],
+  "Name": [
+    "Sales-Feed2 - 2022-03-17T103959560"
+  ]
+}

@@ -1,0 +1,18 @@
+Dataextension name: Welcome Journey Revamp 2022 - 2022-08-01T100146730
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__RecordTypeName__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__CountryOfResidence__pc | Text(50)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |

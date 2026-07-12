@@ -1,0 +1,8 @@
+Dataextension name: Test Exit Criteria Extensions - Lhieren - 2021-02-26T180947222
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Account:Id           | Text(18)        | true     | false    |                 |
+| Account:PersonContact:Id | Text(18)        | true     | false    |                 |
+| Account:PersonContact:Email | EmailAddress    | false    | false    |                 |
+| Account:PersonContact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |

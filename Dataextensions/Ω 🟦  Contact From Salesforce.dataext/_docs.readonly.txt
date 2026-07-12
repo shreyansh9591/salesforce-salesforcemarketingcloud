@@ -1,0 +1,13 @@
+Dataextension name: Contact From Salesforce
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | false    | false    |                 |
+| ContactKey           | Text(254)       | false    | false    |                 |
+| AccountId            | Text(18)        | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| FinServ__CurrentEmployer__c | Text(50)        | false    | false    |                 |
+| FinServ__CreatedFromLead__c | Boolean         | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(18)        | false    | false    |                 |
+| FinServ__IndividualId__c | Text(1300)      | false    | false    |                 |

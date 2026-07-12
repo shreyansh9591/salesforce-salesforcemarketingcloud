@@ -1,0 +1,5 @@
+Dataextension name: 3-1 MoneyShow Leads
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

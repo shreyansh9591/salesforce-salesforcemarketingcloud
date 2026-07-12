@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C4AE6D27-0AAD-4D8A-B74E-AB66C2FBF559"
+  ],
+  "Name": [
+    "Active Futures Clients Segment B"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "94738A2F-559E-49CB-A532-DD5C9BB76AB1"
+  ],
+  "Name": [
+    "Submission Test - 2021-02-08T133037128"
+  ]
+}

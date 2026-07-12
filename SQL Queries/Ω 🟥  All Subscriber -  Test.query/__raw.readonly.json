@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "2f032849-edce-4428-b557-53dee2cc6c4d",
+  "name": "All Subscriber -  Test",
+  "key": "2F032849-EDCE-4428-B557-53DEE2CC6C4D",
+  "description": "",
+  "queryText": "Select A.Subscriberkey as Subscriberkey,\nA.AccountId as AccountId,\nB.DynamicsId as DynamicsId__c\n\nfrom AllSubscribers A\nInner Join DeletedInactiveAccounts B\nON A.AccountId = B.Id",
+  "targetName": "All Subscriber Test",
+  "targetKey": "C5B5C13E-F035-4224-AC16-CA965B91E4D7",
+  "targetId": "96e2c288-6690-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "Query activity AllSubscribers",
+  "createdDate": "2023-12-01T11:43:58.107",
+  "modifiedDate": "2023-12-01T11:43:58.107",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

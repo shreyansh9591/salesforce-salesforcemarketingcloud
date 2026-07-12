@@ -1,0 +1,14 @@
+Dataextension name: MKTG CSAT Survey 2 - 380 Days Post-Funding - 2023-10-26T071635335
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Primary_owner_email__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonHasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Created_By__r:Contact:Id | Text(18)        | false    | false    |                 |

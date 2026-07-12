@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B0639E85-F75D-44ED-A0F1-7F6BD6F7CB49"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P04_TRA_2025_Excess_Contributions"
+  ]
+}

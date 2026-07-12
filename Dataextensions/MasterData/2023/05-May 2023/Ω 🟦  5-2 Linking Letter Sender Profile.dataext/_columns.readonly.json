@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "SendClassification",
+    "FieldType": "Text",
+    "ObjectID": "da4e0ebf-dec5-499a-bc2e-d0e9f72612c7",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FromName",
+    "FieldType": "Text",
+    "ObjectID": "8cb91210-b47d-4a3b-b0bd-fb9dc75efcd2",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FromEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "c3d95708-7fcb-490d-a8f1-79771a103cd5",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  }
+]

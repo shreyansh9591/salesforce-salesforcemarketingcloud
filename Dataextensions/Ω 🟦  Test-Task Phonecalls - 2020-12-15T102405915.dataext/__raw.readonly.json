@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7183E8BB-CDF2-4262-A412-6733652481C5"
+  ],
+  "Name": [
+    "Test-Task Phonecalls - 2020-12-15T102405915"
+  ]
+}

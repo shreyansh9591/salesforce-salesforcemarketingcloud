@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "73BAAC12-3336-4A63-B24C-51E516CEBEB9"
+  ],
+  "Name": [
+    "11-15 Options Growth - Diagonal Spreads Follow-Up"
+  ]
+}

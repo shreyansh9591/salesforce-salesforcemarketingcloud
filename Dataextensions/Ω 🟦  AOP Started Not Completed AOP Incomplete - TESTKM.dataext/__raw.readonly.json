@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BC02ECFA-D74C-4D80-97AC-F0D54A2E6CF7"
+  ],
+  "Name": [
+    "AOP Started Not Completed AOP Incomplete - TESTKM"
+  ]
+}

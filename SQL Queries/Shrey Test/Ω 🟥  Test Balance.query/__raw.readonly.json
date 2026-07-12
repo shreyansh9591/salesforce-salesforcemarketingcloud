@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "719d87d8-4866-469b-8da5-a97c1c386135",
+  "name": "Test Balance",
+  "key": "719D87D8-4866-469B-8DA5-A97C1C386135",
+  "description": "",
+  "queryText": "/*select \nM.FinServ__Name as FAAccfromSF,\nM.FinServ__Status__c as Status\n\nfrom Master_Client_DE M\n\nLeft join CurrentMonthRevenueTradeDataForFinancialAccount C on M.FinServ__Name = C.account_number\nwhere C.account_number is null*/\n\nSelect \nC.account_number as FaAccNumber,\nF.name as FAAccfromSF,\nC.total_equity_tss as fromcurrentmonthfile,\nF.FinServ__Balance__c as BalanceFromSF,\nC.account_type as AccountType\n\nfrom CurrentMonthRevenueTradeDataForFinancialAccount C\nJoin Master_Client_DE M on C.account_number = M.FinServ__Name \nJoin ent.FinServ__FinancialAccount__c_Salesforce_1 F on C.account_number = F.name\n\n\n/* Select \nC.account_number as FaAccNumber,\nF.name as FAAccfromSF,\nC.total_equity_tss as fromcurrentmonthfile,\nF.FinServ__Balance__c as BalanceFromSF,\nC.account_type as AccountType\n\nfrom CurrentMonthRevenueTradeDataForFinancialAccount C\nJoin ent.FinServ__FinancialAccount__c_Salesforce_1 F on \nC.account_number = F.name */",
+  "targetName": "TestBalance",
+  "targetKey": "46F03DD8-9BA0-4F93-97D5-C973A04079A8",
+  "targetId": "15dc789e-c8db-ee11-ba52-d4f5ef3de351",
+  "targetDescription": "",
+  "createdDate": "2024-03-06T08:50:25.443",
+  "modifiedDate": "2024-03-07T10:44:01.603",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

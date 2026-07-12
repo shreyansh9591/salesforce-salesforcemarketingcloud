@@ -1,0 +1,12 @@
+Dataextension name: Market Insights - Entry AudienceStep1
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(50)        | true     | true     |                 |
+| PersonEmail          | EmailAddress    | false    | false    |                 |
+| PC_MarketInsights    | Boolean         | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| TS_Customer_Segment__pc | Text(255)       | false    | false    |                 |
+| TS_Customer_Type__pc | Text(255)       | false    | false    |                 |
+| PersonMailingCountry | Text(100)       | false    | false    |                 |
+| Run_Rate_Status__c   | Text(50)        | false    | false    |                 |

@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Key",
+    "FieldType": "Text",
+    "ObjectID": "d440536a-a783-4534-b2dd-3376a9b3d041",
+    "MaxLength": "255",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Name",
+    "FieldType": "Text",
+    "ObjectID": "dd458e54-097a-43bf-9bf7-4d48a0d3d8d9",
+    "MaxLength": "255",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Status",
+    "FieldType": "Text",
+    "ObjectID": "9fc3f3c8-af2f-4989-a269-d057ddce24cc",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  }
+]

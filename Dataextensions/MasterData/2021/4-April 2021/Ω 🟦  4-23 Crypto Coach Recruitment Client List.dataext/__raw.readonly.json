@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FC0288E9-BE0A-4CCE-91F5-35DD15960AE9"
+  ],
+  "Name": [
+    "4-23 Crypto Coach Recruitment Client List"
+  ]
+}

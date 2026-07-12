@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "91085A74-57F1-44E7-AAF1-B01181A0A643"
+  ],
+  "Name": [
+    "Equities Crypto Futures Futures Plus Welcome - Log"
+  ]
+}

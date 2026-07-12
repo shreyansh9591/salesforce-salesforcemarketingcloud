@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DB84D94B-1F51-465A-AD69-3A417F9E9D6C"
+  ],
+  "Name": [
+    "5-01 Plaid Implementation List - Log In"
+  ]
+}

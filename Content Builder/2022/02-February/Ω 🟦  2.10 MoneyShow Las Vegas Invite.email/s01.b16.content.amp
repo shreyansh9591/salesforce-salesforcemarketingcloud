@@ -1,0 +1,168 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 20px 0px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner">  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .logo-header{width: 220px!important;height: auto!important;}
+
+    .header-margin-top{height: 35px!important;}
+
+    .header-margin-bottom{height: 25px!important;}
+
+    #outlookContainer{width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .main-description{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .icon-block { width: 100%!important;}
+
+    .icon-block .icon-block-col { width: 100%; display: block; float: none; border: 0 !important; background-color: transparent !important;}
+
+    .img-mobile {margin: 0 auto 20px !important;}
+
+    .footer-top-spacer{height: 30px!important;}
+
+    .footer-bottom-spacer{height: 40px!important;}
+
+    .bullet span {line-height: 1 !important;}
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+<!--[if gte mso 9]>
+    <style type="text/css">
+      .bullet {vertical-align: middle;}
+    </style>
+<![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="images/template_A_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        
+          
+          <!-- MAIN TITLE: END -->
+
+        </td></tr></table>
+<table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#eef6fb" style="background-color: #eef6fb;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN TITLE: BEGIN -->
+          <tr class="mainSection">
+            <td bgcolor="#F8F8F8" style="background-color: #F8F8F8;">
+              
+                  <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">
+      &nbsp;</td>
+                </tr>
+
+                <tr class="mainTitle"><td class="main-title" style="color: #0088cf; font-size: 22px; mso-line-height-rule: exactly; line-height: 33px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                         <span style="color: #58595b; font-size: 20px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-weight: 400;"><b>Friday, February 25 at 3:20pm PST</b></span>
+                         <br>
+                         <span style="font-size: 20px;"><a href="https://conferences.moneyshow.com/tradersexpo-las-vegas/workshop/c51184d04aca481c891724fbe61614ac/using-free-scanning-tools-to-help-you-trade-with-efficiency/?scode=055309" style="color:#0089cf; font-size: 20px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;"><b>Using Free Scanning Tools to Help You Trade with Efficiency</b></a></span>        
+                         <br> <br>
+      <span style="color: #58595b; font-size: 20px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-weight: 400;"><b>Saturday, February 26 at 11:45am PST</b></span>
+      <br>
+      <span style="font-size: 20px;"><a href="https://conferences.moneyshow.com/tradersexpo-las-vegas/workshop/6acaa0685400471fa0f3d55965baf5be/ways-to-evaluate-and-assess-your-open-winning-and-losing-trades/?scode=055309" style="color:#0089cf; font-size: 20px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;"><b>Ways to Evaluate and Assess Your Open Winning and Losing Trades*</b></a></span>
+                        <br><span style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-weight: 400;">*This session is included with the Free Exhibit Hall Pass.</span>
+                      </p>
+                    </div>
+                  </td>
+                  
+                </tr>
+<tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+                
+              </table>
+              
+            </td>
+          </tr>
+          <!-- MAIN TITLE: END -->
+
+        </table>
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+</td></tr></table></td></tr></table>

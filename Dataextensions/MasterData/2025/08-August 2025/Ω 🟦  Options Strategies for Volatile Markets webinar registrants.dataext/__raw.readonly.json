@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F3A229AD-FF2E-4C0B-817F-BD3FEB63BC02"
+  ],
+  "Name": [
+    "Options Strategies for Volatile Markets webinar registrants"
+  ]
+}

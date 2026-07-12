@@ -1,0 +1,145 @@
+[
+  {
+    "Name": "Formstack_Survey_Invite__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "9c450571-8d0a-4f86-a889-366e26c9bb1e",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Contact__c",
+    "FieldType": "Text",
+    "ObjectID": "4a777e50-439b-46f3-9f6a-909dce909d20",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:CreatedById",
+    "FieldType": "Text",
+    "ObjectID": "9e59e949-47a8-40aa-b61f-32b78b5b1ee8",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:FormStack_Survey__c",
+    "FieldType": "Text",
+    "ObjectID": "08c6f0ac-d633-4ba1-90ca-5443cf01e2c7",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Name",
+    "FieldType": "Text",
+    "ObjectID": "5260f836-fc69-48b9-b16c-c0d89571c45c",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Invitation_Link__c",
+    "FieldType": "Text",
+    "ObjectID": "a86464df-a9ed-4d98-8038-802387939194",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:LastViewedDate",
+    "FieldType": "Date",
+    "ObjectID": "571acf60-2b66-463c-a8db-3c7bc8a8db2b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:LastReferencedDate",
+    "FieldType": "Date",
+    "ObjectID": "37b4cb1b-74a6-46c6-8a86-89a090844e3b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:LastModifiedDate",
+    "FieldType": "Date",
+    "ObjectID": "dfc37f08-0386-49a9-8a1b-73e4c76604e7",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Lead_and_Referral__r:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "a0c458c6-75d3-4cf0-a2f7-6af15b31ae7f",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Lead_and_Referral__r:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "833db6eb-1f98-4c33-9da7-211e9c4abafe",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Lead_and_Referral__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "050db386-79ca-466e-9e7d-d9bd4e7c4ec6",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "Formstack_Survey_Invite__c:Contact__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "24882206-0b4f-424c-8379-6becb09fb778",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  }
+]

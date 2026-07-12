@@ -1,0 +1,8 @@
+Dataextension name: Multi-login Non-IRA Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| FName                | Text(50)        | true     | false    |                 |
+| LName                | Text(50)        | true     | false    |                 |

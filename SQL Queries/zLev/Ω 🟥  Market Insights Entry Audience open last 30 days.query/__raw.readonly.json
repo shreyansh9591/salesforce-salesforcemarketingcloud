@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "13679acb-eeab-4677-9019-397e033f0904",
+  "name": "Market Insights Entry Audience open last 30 days",
+  "key": "Market Insights Entry Audience open",
+  "description": "",
+  "queryText": "select Distinct\na.FirstName,\na.PersonContactId,\na.PersonEmail\n\nFrom \n[Market Insights - Entry AudienceStep1] a\nJOIN [OpensLast30Days] b\non a.PersonContactId=b.SubscriberKey\n\n",
+  "targetName": "Market Insights - Entry Audience",
+  "targetKey": "1DEF0EB6-1C7C-4B82-A375-228823677716",
+  "targetId": "c6c89bc0-b810-ec11-a309-48df370ef734",
+  "targetDescription": "",
+  "createdDate": "2022-03-09T09:48:49.123",
+  "modifiedDate": "2022-06-12T14:43:06.897",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 38706,
+  "isFrozen": false
+}

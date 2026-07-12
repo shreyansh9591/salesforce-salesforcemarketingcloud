@@ -1,0 +1,24 @@
+Dataextension name: SV - Sales Journey V20  no emails test - 2021-10-13T081633080
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Account__r:Asset_Classes_for_Accounts__pc | Text(4000)      | false    | false    |                 |
+| Application__c:Account__r:FirstName | Text(40)        | false    | false    |                 |
+| Application__c:Account__r:LastName | Text(80)        | false    | false    |                 |
+| Application__c:Account__r:FinServ__NetWorth__c | Text            | false    | false    |                 |
+| Application__c:Account__r:Relationship_Manager__pc | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Account__c | Text(18)        | false    | false    |                 |
+| Application__c:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| Application__c:Date_of_birth__c | Date            | false    | false    |                 |
+| Application__c:Lead_Source__c | Text(200)       | false    | false    |                 |
+| Application__c:Promo_Code__c | Text(100)       | false    | false    |                 |
+| Application__c:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| Application__c:Net_Worth__c | Text(255)       | false    | false    |                 |
+| Application__c:Net_Worth_currency__c | Text            | false    | false    |                 |
+| Application__c:OtherSource__c | Text(200)       | false    | false    |                 |
+| Application__c:Submitted_On__c | Date            | false    | false    |                 |

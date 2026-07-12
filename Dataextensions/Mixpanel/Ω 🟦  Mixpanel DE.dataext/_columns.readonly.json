@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "51d8bdbc-e090-47bf-b185-e026ae14a993",
+    "MaxLength": "250",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Test",
+    "FieldType": "Boolean",
+    "ObjectID": "886665b7-3820-4414-bffc-439aef3f06a5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D5BA60DD-C45D-4EA3-82DB-3062C418DFFB"
+  ],
+  "Name": [
+    "Sales-Close Opportunity on Declined App Status - 2022-03-04T141036811"
+  ]
+}

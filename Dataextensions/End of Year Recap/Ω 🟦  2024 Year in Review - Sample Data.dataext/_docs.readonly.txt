@@ -1,0 +1,21 @@
+Dataextension name: 2024 Year in Review - Sample Data
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(100)       | false    | false    |                 |
+| top_pct_ranking      | Number          | false    | false    |                 |
+| total_pl             | Number          | false    | false    |                 |
+| win_rate             | Number          | false    | false    |                 |
+| longest_win_streak   | Number          | false    | false    |                 |
+| longest_trade_streak | Number          | false    | false    |                 |
+| highest_day_profit   | Number          | false    | false    |                 |
+| avg_trade_size       | Number          | false    | false    |                 |
+| top_3_symbols        | Text            | false    | false    |                 |
+| mobile_trades        | Number          | false    | false    |                 |
+| largest_single_trade | Text(100)       | false    | false    |                 |
+| favorite_trade_time  | Text(100)       | false    | false    |                 |
+| Email                | EmailAddress    | true     | true     |                 |
+| record_trade_day     | Date            | false    | false    |                 |
+| total_trades         | Number          | false    | false    |                 |
+| time_logged_in       | Number          | false    | false    |                 |
+| days_in_market       | Number          | false    | false    |                 |

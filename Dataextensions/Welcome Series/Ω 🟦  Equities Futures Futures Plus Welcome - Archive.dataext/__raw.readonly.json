@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "31F04B35-9AC4-45EB-BA1A-4833A3FE0DB2"
+  ],
+  "Name": [
+    "Equities Futures Futures Plus Welcome - Archive"
+  ]
+}

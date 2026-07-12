@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "17BA762D-DBA8-47E1-A1F4-EB8048380D1B"
+  ],
+  "Name": [
+    "10-1 V2 - International Pricing Changes Optional - 1A International Clients"
+  ]
+}

@@ -1,0 +1,6 @@
+Dataextension name: 3-26 YCT Summit Invite Openers - Prospects 1-2 Years Back
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |

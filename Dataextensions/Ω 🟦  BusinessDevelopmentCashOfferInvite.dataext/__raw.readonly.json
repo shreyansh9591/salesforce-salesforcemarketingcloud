@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "41CE9EED-A936-436C-ACBE-37FEC1E08793"
+  ],
+  "Name": [
+    "BusinessDevelopmentCashOfferInvite"
+  ]
+}

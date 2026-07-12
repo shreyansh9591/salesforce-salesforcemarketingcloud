@@ -1,0 +1,11 @@
+Dataextension name: Equities Futures Futures Plus_Test
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Financial Account: Financial Account Name | Text(255)       | false    | false    |                 |
+| Primary Owner: Account Name | Text(255)       | false    | false    |                 |
+| Primary Owner: Asset Classes for Accounts | Text(255)       | false    | false    |                 |
+| Primary Owner: Is Person Account | Text(255)       | false    | false    |                 |
+| Primary Owner: Person Account | Text(255)       | false    | false    |                 |
+| Primary Owner: Primary Contact | Text(255)       | false    | false    |                 |
+| Account Fund Date    | Text(255)       | false    | false    |                 |

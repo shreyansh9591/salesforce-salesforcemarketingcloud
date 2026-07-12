@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>February 2026 — Lifecycle Marketing Performance</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  :root{
+    --ts-navy:#040D2E;
+    --ts-blue:#0089FF;
+    --ts-dark-blue:#001F91;
+    --ts-green:#60DEAD;
+    --ts-gold:#FFB600;
+    --ts-purple:#6D00CC;
+    --ts-red:#FF351B;
+    --ts-gray:#9B9EAB;
+    --ts-white:#FFFFFF;
+    --card-bg:#0A1535;
+    --surface:#060E22;
+  }
+
+  body{font-family:'Montserrat',sans-serif;background:var(--ts-navy);color:var(--ts-white);min-height:100vh;overflow-x:hidden;}
+
+  /* ── HEADER ── */
+  .header{
+    background:linear-gradient(135deg,#040D2E 0%,#001F91 60%,#040D2E 100%);
+    padding:48px 40px 36px;position:relative;overflow:hidden;
+    border-bottom:2px solid rgba(0,137,255,.35);
+  }
+  .header::before{content:'';position:absolute;top:-60px;right:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(0,137,255,.15) 0%,transparent 70%);pointer-events:none;}
+  .header::after{content:'';position:absolute;bottom:-80px;left:20%;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(0,31,145,.25) 0%,transparent 70%);pointer-events:none;}
+
+  .header-title{font-size:clamp(26px,4vw,42px);font-weight:900;line-height:1.1;letter-spacing:-1px;}
+  .header-title span{background:linear-gradient(90deg,#0089FF,#60DEAD);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+  .header-badge{display:inline-block;margin-top:12px;margin-bottom:4px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.15);border-radius:4px;padding:3px 10px;}
+  .header-sub{font-size:15px;color:var(--ts-gray);margin-top:8px;font-weight:400;max-width:640px;line-height:1.6;}
+
+  /* ── HERO METRICS ── */
+  .hero-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:16px;padding:32px 40px;background:var(--surface);border-bottom:1px solid rgba(255,255,255,.06);}
+  .hero-stat{background:var(--card-bg);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:22px 20px;text-align:center;transition:transform .2s,border-color .2s;cursor:default;position:relative;overflow:hidden;}
+  .hero-stat::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;border-radius:16px 16px 0 0;}
+  .hero-stat.cyan::before{background:linear-gradient(90deg,#0089FF,#001F91);}
+  .hero-stat.green::before{background:linear-gradient(90deg,#60DEAD,#00a866);}
+  .hero-stat.gold::before{background:linear-gradient(90deg,#FFB600,#ff8c00);}
+  .hero-stat.purple::before{background:linear-gradient(90deg,#6D00CC,#4a0090);}
+  .hero-stat.red::before{background:linear-gradient(90deg,#FF351B,#c0392b);}
+  .hero-stat:hover{transform:translateY(-3px);border-color:rgba(0,137,255,.3);}
+  .hero-stat .stat-value{font-size:clamp(20px,3vw,30px);font-weight:900;line-height:1;margin-bottom:4px;}
+  .hero-stat .stat-label{font-size:10px;font-weight:600;color:var(--ts-gray);text-transform:uppercase;letter-spacing:1px;}
+  .hero-stat .stat-sub{font-size:11px;color:var(--ts-gray);margin-top:6px;}
+
+  /* ── MOM COMPARISON STRIP ── */
+  .mom-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:20px 40px;background:#070F24;border-bottom:1px solid rgba(255,255,255,.06);}
+  .mom-item{display:flex;align-items:center;gap:10px;background:var(--card-bg);border-radius:10px;padding:12px 16px;}
+  .mom-label{font-size:10px;color:var(--ts-gray);font-weight:600;text-transform:uppercase;letter-spacing:.8px;flex:1;}
+  .mom-vals{text-align:right;}
+  .mom-curr{font-size:14px;font-weight:800;}
+  .mom-delta{font-size:10px;font-weight:600;margin-top:2px;}
+  .up{color:#60DEAD;} .down{color:#FF351B;} .flat{color:var(--ts-gray);}
+
+  /* ── SECTION ── */
+  .section{padding:36px 40px;}
+  .section-title{font-size:11px;font-weight:700;color:#0089FF;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+  .section-title::after{content:'';flex:1;height:1px;background:rgba(0,137,255,.25);}
+
+  /* ── CAMPAIGN CARDS ── */
+  .campaigns-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px;}
+  .campaign-card{background:var(--card-bg);border:1px solid rgba(255,255,255,.07);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s;cursor:pointer;}
+  .campaign-card:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.4);}
+
+  .card-header{padding:22px 24px 18px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+  .card-accent{width:4px;flex-shrink:0;border-radius:4px;align-self:stretch;min-height:40px;}
+  .card-meta{flex:1;}
+  .card-tag{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border-radius:4px;padding:3px 8px;margin-bottom:8px;}
+  .card-name{font-size:17px;font-weight:800;line-height:1.2;margin-bottom:4px;}
+  .card-desc{font-size:12px;color:var(--ts-gray);line-height:1.5;}
+
+  .card-quick-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.06);}
+  .qs{flex:1;padding:14px 16px;text-align:center;border-right:1px solid rgba(255,255,255,.06);}
+  .qs:last-child{border-right:none;}
+  .qs-val{font-size:18px;font-weight:800;line-height:1;}
+  .qs-key{font-size:9px;font-weight:600;color:var(--ts-gray);text-transform:uppercase;letter-spacing:.8px;margin-top:3px;}
+
+  .card-toggle{background:none;border:none;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s;flex-shrink:0;margin-top:4px;color:#fff;font-size:16px;font-weight:300;}
+  .card-toggle:hover{background:rgba(0,137,255,.25);}
+
+  .card-detail{display:none;padding:0 24px 22px;border-top:1px solid rgba(255,255,255,.06);animation:fadeIn .2s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:translateY(0);}}
+
+  .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;}
+  .detail-item{background:rgba(255,255,255,.04);border-radius:10px;padding:12px 14px;}
+  .detail-label{font-size:9px;font-weight:600;color:var(--ts-gray);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px;}
+  .detail-value{font-size:15px;font-weight:700;}
+
+  .ab-row{display:flex;align-items:center;gap:8px;margin-top:12px;background:rgba(255,255,255,.04);border-radius:10px;padding:10px 14px;}
+  .ab-badge{font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border-radius:4px;padding:2px 7px;flex-shrink:0;}
+  .ab-badge.a{background:rgba(0,137,255,.2);color:#0089FF;}
+  .ab-badge.b{background:rgba(109,0,204,.25);color:#c9b8e8;}
+  .ab-badge.v1{background:rgba(96,222,173,.2);color:#60DEAD;}
+  .ab-badge.v2{background:rgba(255,182,0,.18);color:#FFB600;}
+  .ab-badge.v3{background:rgba(255,53,27,.18);color:#FF351B;}
+  .ab-badge.v4{background:rgba(0,31,145,.25);color:#79b8ff;}
+  .ab-badge.win{background:rgba(96,222,173,.25);color:#60DEAD;}
+  .ab-text{font-size:11px;color:var(--ts-gray);flex:1;}
+  .ab-val{font-size:12px;font-weight:700;}
+
+  .insight-box{margin-top:14px;background:rgba(0,137,255,.1);border-left:3px solid #0089FF;border-radius:0 8px 8px 0;padding:10px 14px;font-size:11px;color:#a8c8e0;line-height:1.6;}
+  .insight-box strong{color:#0089FF;}
+
+  /* ── STANDOUT ── */
+  .standout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:0;}
+  .standout-card{background:var(--card-bg);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:20px;text-align:center;position:relative;overflow:hidden;}
+  .standout-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
+  .standout-card.gold::before{background:linear-gradient(90deg,#FFB600,#ff8c00);}
+  .standout-card.green::before{background:linear-gradient(90deg,#60DEAD,#00a866);}
+  .standout-card.blue::before{background:linear-gradient(90deg,#0089FF,#001F91);}
+  .standout-emoji{font-size:28px;margin-bottom:8px;}
+  .standout-val{font-size:26px;font-weight:900;margin-bottom:4px;}
+  .standout-label{font-size:10px;font-weight:700;color:var(--ts-gray);text-transform:uppercase;letter-spacing:1px;}
+  .standout-desc{font-size:11px;color:var(--ts-gray);margin-top:6px;line-height:1.5;}
+
+  /* ── BAR CHART ── */
+  .bar-chart-wrap{margin-top:16px;}
+  .bar-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .bar-label{font-size:11px;font-weight:600;width:160px;flex-shrink:0;color:#d0dce8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .bar-track{flex:1;height:10px;background:rgba(255,255,255,.07);border-radius:6px;overflow:hidden;}
+  .bar-fill{height:100%;border-radius:6px;transition:width 1s cubic-bezier(.4,0,.2,1);}
+  .bar-val{font-size:11px;font-weight:700;width:48px;text-align:right;flex-shrink:0;}
+
+  /* ── SEGMENT COMPARE ── */
+  .segment-compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .segment-card{background:var(--card-bg);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:24px;}
+  .seg-title{font-size:13px;font-weight:800;letter-spacing:.5px;margin-bottom:16px;}
+  .seg-stat-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05);}
+  .seg-stat-row:last-child{border:none;}
+  .seg-stat-label{font-size:11px;color:var(--ts-gray);}
+  .seg-stat-val{font-size:14px;font-weight:700;}
+
+  /* ── DIVIDER ── */
+  .divider{border:none;border-top:1px solid rgba(255,255,255,.06);margin:0 40px;}
+
+  /* ── FOOTER ── */
+  .footer{background:#080F1A;padding:28px 40px;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .footer-left{font-size:11px;color:var(--ts-gray);line-height:1.7;}
+  .footer-right{font-size:11px;color:rgba(255,255,255,.3);}
+
+  /* ── COLORS ── */
+  .c-blue{color:#0089FF;} .c-green{color:#60DEAD;} .c-gold{color:#FFB600;} .c-purple{color:#a06ede;} .c-red{color:#FF351B;}
+  .bg-blue{background:#0089FF;} .bg-green{background:#60DEAD;} .bg-gold{background:#FFB600;} .bg-purple{background:#6D00CC;} .bg-red{background:#FF351B;}
+  .tag-blue{background:rgba(0,137,255,.18);color:#0089FF;}
+  .tag-green{background:rgba(96,222,173,.18);color:#60DEAD;}
+  .tag-gold{background:rgba(255,182,0,.15);color:#FFB600;}
+  .tag-purple{background:rgba(109,0,204,.2);color:#a06ede;}
+  .tag-red{background:rgba(255,53,27,.15);color:#FF351B;}
+  .tag-cyan{background:rgba(0,137,255,.15);color:#0089FF;}
+
+  @media(max-width:700px){
+    .header,.hero-metrics,.section{padding:24px 20px;}
+    .mom-strip{padding:16px 20px;}
+    .divider{margin:0 20px;}
+    .footer{padding:20px;}
+    .segment-compare{grid-template-columns:1fr;}
+    .detail-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<div class="header">
+  <div class="header-title">TradeStation Lifecycle Marketing<br><span>February 2026 Ad Hoc Campaign Performance Report</span></div>
+  <div class="header-badge">Internal Use Only</div>
+  <div class="header-sub">Ad Hoc Sends — Engagement, A/B Results & Audience Insights across 19 campaigns, 8 initiatives, ~188K sends.</div>
+</div>
+
+<!-- ═══ HERO METRICS ═══ -->
+<div class="hero-metrics">
+  <div class="hero-stat cyan">
+    <div class="stat-value c-blue">188,323</div>
+    <div class="stat-label">Total Sends</div>
+    <div class="stat-sub">Clients + Prospects</div>
+  </div>
+  <div class="hero-stat green">
+    <div class="stat-value c-green">45.1%</div>
+    <div class="stat-label">Avg Open Rate</div>
+    <div class="stat-sub">Clients: 45.5% · Prospects: 40.6%</div>
+  </div>
+  <div class="hero-stat gold">
+    <div class="stat-value c-gold">2,084</div>
+    <div class="stat-label">Unique Clicks</div>
+    <div class="stat-sub">Clients 2,022 · Prospects 62</div>
+  </div>
+  <div class="hero-stat purple">
+    <div class="stat-value c-purple">1.11%</div>
+    <div class="stat-label">Avg CTR</div>
+    <div class="stat-sub">Best: Webinar F/U at 18.2%</div>
+  </div>
+  <div class="hero-stat red">
+    <div class="stat-value c-red">205</div>
+    <div class="stat-label">Unsubscribes</div>
+    <div class="stat-sub">0.11% rate — healthy</div>
+  </div>
+</div>
+
+<!-- ═══ MOM COMPARISON ═══ -->
+<div class="mom-strip">
+  <div class="mom-item">
+    <div class="mom-label">Total Sends</div>
+    <div class="mom-vals">
+      <div class="mom-curr c-blue">188,323</div>
+      <div class="mom-delta down">▼ 19% vs Jan (232,689)</div>
+    </div>
+  </div>
+  <div class="mom-item">
+    <div class="mom-label">Avg Open Rate</div>
+    <div class="mom-vals">
+      <div class="mom-curr c-green">45.1%</div>
+      <div class="mom-delta up">▲ +1.0pp vs Jan (44.0%)</div>
+    </div>
+  </div>
+  <div class="mom-item">
+    <div class="mom-label">Unique CTR</div>
+    <div class="mom-vals">
+      <div class="mom-curr c-gold">1.11%</div>
+      <div class="mom-delta down">▼ -0.34pp vs Jan (1.45%)</div>
+    </div>
+  </div>
+  <div class="mom-item">
+    <div class="mom-label">Unsub Rate</div>
+    <div class="mom-vals">
+      <div class="mom-curr c-green">0.11%</div>
+      <div class="mom-delta up">▲ Better vs Jan (0.13%)</div>
+    </div>
+  </div>
+  <div class="mom-item">
+    <div class="mom-label">Deliverability</div>
+    <div class="mom-vals">
+      <div class="mom-curr c-green">99.86%</div>
+      <div class="mom-delta flat">— Flat vs Jan (99.82%)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STANDOUT STATS ═══ -->
+<div class="section" style="padding-bottom:12px;">
+  <div class="section-title">February Highlights</div>
+  <div class="standout-row">
+    <div class="standout-card gold">
+      <div class="standout-emoji">🏆</div>
+      <div class="standout-val c-gold">50.5%</div>
+      <div class="standout-label">Top Open Rate</div>
+      <div class="standout-desc">Tax Prep Resources — highest mass-send OR of the month</div>
+    </div>
+    <div class="standout-card green">
+      <div class="standout-emoji">🔥</div>
+      <div class="standout-val c-green">18.2%</div>
+      <div class="standout-label">Best CTR</div>
+      <div class="standout-desc">Custom Grouping Webinar F/U — registrant follow-ups dominate again</div>
+    </div>
+    <div class="standout-card green">
+      <div class="standout-emoji">📈</div>
+      <div class="standout-val c-green">3.23%</div>
+      <div class="standout-label">Best Mass CTR</div>
+      <div class="standout-desc">Tax Prep Resources — highest CTR of any large-audience send</div>
+    </div>
+    <div class="standout-card blue">
+      <div class="standout-emoji">✉️</div>
+      <div class="standout-val c-blue">14.52%</div>
+      <div class="standout-label">Click/Open Rate</div>
+      <div class="standout-desc">Tax Prep — most action-driving email relative to openers</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ BAR CHART ═══ -->
+<div class="section" style="padding-bottom:12px;">
+  <div class="section-title">Open Rate by Campaign Send</div>
+  <div class="bar-chart-wrap" id="barChart"></div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ CAMPAIGN CARDS ═══ -->
+<div class="section">
+  <div class="section-title">Campaign Breakdown — Click to expand</div>
+  <div class="campaigns-grid" id="campaignsGrid"></div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ CLIENT vs PROSPECT ═══ -->
+<div class="section">
+  <div class="section-title">Clients vs. Prospects Comparison</div>
+  <div class="segment-compare">
+    <div class="segment-card" style="border-top:3px solid #0089FF;">
+      <div class="seg-title c-blue">👤 Client Segment</div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Sends</span><span class="seg-stat-val">175,145</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Delivered</span><span class="seg-stat-val c-green">174,940 — 99.88%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unique Opens</span><span class="seg-stat-val">79,572</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Open Rate</span><span class="seg-stat-val c-blue">45.49%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unique Clicks</span><span class="seg-stat-val">2,022</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">CTR</span><span class="seg-stat-val c-gold">1.16%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unsubscribes</span><span class="seg-stat-val">153 — 0.09%</span></div>
+    </div>
+    <div class="segment-card" style="border-top:3px solid #6D00CC;">
+      <div class="seg-title c-purple">🎯 Prospect Segment</div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Sends</span><span class="seg-stat-val">13,178</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Delivered</span><span class="seg-stat-val c-green">13,126 — 99.61%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unique Opens</span><span class="seg-stat-val">5,330</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Open Rate</span><span class="seg-stat-val c-purple">40.61%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unique Clicks</span><span class="seg-stat-val">62</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">CTR</span><span class="seg-stat-val c-gold">0.47%</span></div>
+      <div class="seg-stat-row"><span class="seg-stat-label">Unsubscribes</span><span class="seg-stat-val">52 — 0.39%</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<div class="footer">
+  <div class="footer-left">
+    <strong style="color:#fff;">TradeStation Lifecycle Marketing</strong><br>
+    February 2026 Ad Hoc Campaign Performance Report · Internal Use Only<br>
+    Data reflects campaigns deployed Feb 2 – Feb 25, 2026
+  </div>
+  <div class="footer-right">Prepared by Lifecycle Marketing · March 2026</div>
+</div>
+
+<script>
+const campaigns = [
+  {
+    id:'taxprep',
+    tag:'Tax Season',tagClass:'tag-gold',accentClass:'bg-gold',colorClass:'c-gold',
+    name:'Tax Prep Resources',
+    desc:'Timely tax season send to active clients. Standout performer of the month.',
+    sends:23626,opens:11900,or:50.45,ctr:3.23,clicks:762,unsub:18,
+    quick:[{k:'Sent',v:'23.6K'},{k:'Open Rate',v:'50.5% 🏆',c:'c-gold'},{k:'CTR',v:'3.23%',c:'c-gold'},{k:'Unsubs',v:'18'}],
+    abTests:[],
+    insight:'<strong>Top performer of February</strong> — 50.5% open rate and 3.23% CTR make this the strongest mass-send of the month. Tax season urgency + direct utility drove exceptional engagement. 14.52% click-to-open rate signals high content relevance.',
+  },
+  {
+    id:'401k',
+    tag:'Retirement',tagClass:'tag-blue',accentClass:'bg-blue',colorClass:'c-blue',
+    name:'401(k) Rollover Campaign',
+    desc:'4-version segmented campaign targeting active traders by IRA/retirement profile.',
+    sends:13453+4631+4423+258,opens:6654+2338+2220+102,or:49.7,ctr:0.65,clicks:133,unsub:20,
+    quick:[{k:'Sent',v:'22.8K'},{k:'Best OR',v:'50.5%',c:'c-blue'},{k:'Best CTR',v:'1.94%',c:'c-gold'},{k:'Segments',v:'4'}],
+    abTests:[
+      {badge:'A1',bClass:'v1',label:'MAT — "One Roof for Your Retirement" (13,453 sends)',val:'49.5% OR · 0.50% CTR'},
+      {badge:'A2',bClass:'v2',label:'SAT — "Put Your Trading Skills to Work" (4,631 sends)',val:'50.5% OR 🏆 · 0.67% CTR'},
+      {badge:'A3',bClass:'v3',label:'IRAT — "Consolidate Your 401(k). Grow Your IRA" (4,423 sends)',val:'50.2% OR · 0.68% CTR'},
+      {badge:'A4',bClass:'v4',label:'IRAP — "Roll Over Your 401(k). Wake Your IRA Up" (258 sends)',val:'39.5% OR · 1.94% CTR 🔥'},
+    ],
+    insight:'Consistent ~50% open rates across A1–A3 validate strong audience fit. The smallest segment (A4, passive IRA holders, 258 sends) had the <strong>highest CTR at 1.94%</strong> — hyper-targeted messaging resonates. Subject line "Put Your Trading Skills to Work" (A2) edged out on open rate.',
+  },
+  {
+    id:'platformknowledge',
+    tag:'Platform Education',tagClass:'tag-blue',accentClass:'bg-blue',colorClass:'c-blue',
+    name:'Platform Knowledge',
+    desc:'Two-module send series on platform insights and advanced technical analysis.',
+    sends:23640+23408,opens:11284+10252,or:45.8,ctr:1.18,clicks:554,unsub:37,
+    quick:[{k:'Sent',v:'47.0K'},{k:'Module A OR',v:'47.8%',c:'c-blue'},{k:'Module B OR',v:'43.8%',c:'c-blue'},{k:'CTR',v:'1.18%',c:'c-gold'}],
+    abTests:[
+      {badge:'A',bClass:'a',label:'Module A — "New Platform Insights & Advanced Technical Analysis" (2/5)',val:'47.8% OR 🏆 · 1.13% CTR'},
+      {badge:'B',bClass:'b',label:'Module B — "New Platform Insights & Advanced Technical Analysis" (2/18)',val:'43.8% OR · 1.22% CTR ⬆'},
+    ],
+    insight:'Module A had the stronger open rate (47.8%) while <strong>Module B drove higher CTR (1.22%)</strong> — suggesting the second send attracted more action-ready openers. Consistent audience across both modules shows strong retention.',
+  },
+  {
+    id:'optionsunchained',
+    tag:'Options Education',tagClass:'tag-gold',accentClass:'bg-gold',colorClass:'c-gold',
+    name:'Options Unchained',
+    desc:'Recurring education series for active options clients. Two sends in February.',
+    sends:8644+8497,opens:4137+4082,or:48.0,ctr:1.04,clicks:177,unsub:10,
+    quick:[{k:'Sent',v:'17.1K'},{k:'Avg OR',v:'48.0%',c:'c-gold'},{k:'CTR',v:'1.04%',c:'c-gold'},{k:'Unsubs',v:'10'}],
+    abTests:[
+      {badge:'2/10',bClass:'v1',label:'"Options Unchained: Insights with Legs"',val:'47.9% OR · 0.81% CTR'},
+      {badge:'2/25',bClass:'win',label:'"Options Ideas for Born Traders"',val:'48.1% OR 🏆 · 1.26% CTR 🏆'},
+    ],
+    insight:'Feb Options Unchained <strong>outperformed January</strong> (48% vs 42% avg OR). The "Born Traders" framing again proved stronger — mirroring January\'s pattern where trader-identity language drives higher action rates.',
+  },
+  {
+    id:'webinars',
+    tag:'Webinar',tagClass:'tag-purple',accentClass:'bg-purple',colorClass:'c-purple',
+    name:'Webinars',
+    desc:'Futures Spreads + Custom Grouping for Mobile — invites and follow-ups.',
+    sends:5736+62+8547+55,opens:2495+40+3692+34,or:43.8,ctr:2.54,clicks:154,unsub:9,
+    quick:[{k:'Sent',v:'14.4K'},{k:'Best F/U OR',v:'64.5%',c:'c-purple'},{k:'Best F/U CTR',v:'18.2%',c:'c-gold'},{k:'Unsubs',v:'9'}],
+    abTests:[
+      {badge:'INV',bClass:'v1',label:'Futures Spreads Webinar Invite (5,736 sends)',val:'43.5% OR · 1.17% CTR'},
+      {badge:'F/U',bClass:'win',label:'Futures Spreads Follow-Up — registrants (62 sends)',val:'64.5% OR 🔥 · 16.1% CTR 🔥'},
+      {badge:'INV',bClass:'v2',label:'Custom Grouping Mobile Webinar Invite (8,547 sends)',val:'43.2% OR · 0.78% CTR'},
+      {badge:'F/U',bClass:'win',label:'Custom Grouping Follow-Up — registrants (55 sends)',val:'61.8% OR 🔥 · 18.2% CTR 🏆'},
+    ],
+    insight:'Webinar follow-ups to registrants continue to be the <strong>highest-engagement touchpoint in the entire program</strong> — 61–65% open rates and 16–18% CTR across both sends. Small audience, maximum intent.',
+  },
+  {
+    id:'soflo',
+    tag:'Live Event',tagClass:'tag-red',accentClass:'bg-red',colorClass:'c-red',
+    name:'SoFlo Master Class',
+    desc:'Three reminder sends + personalized invite from Jesus Nava to clients and prospects.',
+    sends:8011+18428+353+3939+9239,opens:3308+7474+185+1610+3720,or:41.0,ctr:0.55,clicks:225,unsub:98,
+    quick:[{k:'Sent',v:'39.0K'},{k:'Avg OR',v:'41.0%',c:'c-red'},{k:'Best CTR',v:'9.82%',c:'c-gold'},{k:'Unsubs',v:'98'}],
+    abTests:[
+      {badge:'R1',bClass:'v1',label:'Reminder I — Clients "LTO: Get 20% Off" (8,011 sends)',val:'41.4% OR · 0.39% CTR'},
+      {badge:'R2',bClass:'v2',label:'Reminder II — Clients "Only a Few Seats Left!" (18,428 sends)',val:'40.6% OR · 0.54% CTR'},
+      {badge:'VIP',bClass:'win',label:'Personal Invite from Jesus Nava (353 sends)',val:'56.8% OR 🏆 · 9.82% CTR 🔥'},
+      {badge:'R1',bClass:'v3',label:'Reminder I — Prospects (3,939 sends)',val:'41.1% OR · 0.71% CTR'},
+      {badge:'R2',bClass:'v4',label:'Reminder II — Prospects (9,239 sends)',val:'40.4% OR · 0.37% CTR'},
+    ],
+    insight:'The <strong>personalized send from Jesus Nava dramatically outperformed</strong> all broadcast reminders — 56.8% OR and 9.82% CTR vs ~0.4–0.5% CTR for mass reminders. Personal sender identity is a powerful conversion lever worth scaling.',
+  },
+  {
+    id:'market',
+    tag:'Market Content',tagClass:'tag-gold',accentClass:'bg-gold',colorClass:'c-gold',
+    name:'Market & On the Move',
+    desc:'"On the Move + Pricing" market insight send to active clients.',
+    sends:23373,opens:9375,or:40.13,ctr:0.34,clicks:79,unsub:13,
+    quick:[{k:'Sent',v:'23.4K'},{k:'Open Rate',v:'40.1%',c:'c-gold'},{k:'CTR',v:'0.34%',c:'c-gold'},{k:'Unsubs',v:'13'}],
+    abTests:[],
+    insight:'Lowest CTR of the month at 0.34% — the automaker market angle had broad open appeal but <strong>didn\'t drive action as strongly</strong> as platform-specific or tax content. Content relevance to trading action matters for click engagement.',
+  },
+];
+
+// ── RENDER CARDS ──
+const grid = document.getElementById('campaignsGrid');
+campaigns.forEach((c,i) => {
+  const abHTML = c.abTests.length ? c.abTests.map(ab=>`
+    <div class="ab-row">
+      <span class="ab-badge ${ab.bClass}">${ab.badge}</span>
+      <span class="ab-text">${ab.label}</span>
+      <span class="ab-val">${ab.val}</span>
+    </div>`).join('') : '<div class="ab-row"><span class="ab-text" style="color:var(--ts-gray)">Single send — no A/B test</span></div>';
+
+  const card = document.createElement('div');
+  card.className = 'campaign-card';
+  card.innerHTML = `
+    <div class="card-header">
+      <div class="card-accent ${c.accentClass}"></div>
+      <div class="card-meta">
+        <span class="card-tag ${c.tagClass}">${c.tag}</span>
+        <div class="card-name">${c.name}</div>
+        <div class="card-desc">${c.desc}</div>
+      </div>
+      <button class="card-toggle" onclick="toggle(this,'detail-${i}')" aria-label="Expand">+</button>
+    </div>
+    <div class="card-quick-stats">
+      ${c.quick.map(q=>`<div class="qs"><div class="qs-val ${q.c||''}">${q.v}</div><div class="qs-key">${q.k}</div></div>`).join('')}
+    </div>
+    <div class="card-detail" id="detail-${i}">
+      <div class="detail-grid">
+        <div class="detail-item"><div class="detail-label">Total Sends</div><div class="detail-value">${c.sends.toLocaleString()}</div></div>
+        <div class="detail-item"><div class="detail-label">Unique Opens</div><div class="detail-value">${c.opens.toLocaleString()}</div></div>
+        <div class="detail-item"><div class="detail-label">Open Rate</div><div class="detail-value ${c.colorClass}">${c.or}%</div></div>
+        <div class="detail-item"><div class="detail-label">Unique CTR</div><div class="detail-value c-gold">${c.ctr}%</div></div>
+        <div class="detail-item"><div class="detail-label">Unique Clicks</div><div class="detail-value">${c.clicks.toLocaleString()}</div></div>
+        <div class="detail-item"><div class="detail-label">Unsubscribes</div><div class="detail-value">${c.unsub}</div></div>
+      </div>
+      <div style="margin-top:14px;font-size:10px;font-weight:700;color:var(--ts-gray);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Versions / A/B Tests</div>
+      ${abHTML}
+      <div class="insight-box">💡 ${c.insight}</div>
+    </div>`;
+  grid.appendChild(card);
+});
+
+function toggle(btn,id){
+  const det=document.getElementById(id);
+  const open=det.style.display==='block';
+  det.style.display=open?'none':'block';
+  btn.textContent=open?'+':'−';
+  btn.style.background=open?'rgba(255,255,255,.08)':'rgba(0,137,255,.25)';
+}
+
+// ── BAR CHART ──
+const barData = [
+  {label:'Webinar F/U (Custom)',val:61.82,color:'#6D00CC'},
+  {label:'Webinar F/U (Futures)',val:64.52,color:'#6D00CC'},
+  {label:'Jesus Nava Invite',val:56.75,color:'#FF351B'},
+  {label:'Tax Prep Resources',val:50.45,color:'#FFB600'},
+  {label:'401k — A2 SAT',val:50.52,color:'#0089FF'},
+  {label:'401k — A3 IRAT',val:50.24,color:'#0089FF'},
+  {label:'401k — A1 MAT',val:49.51,color:'#0089FF'},
+  {label:'Options Unchained 2/25',val:48.06,color:'#FFB600'},
+  {label:'Options Unchained 2/10',val:47.92,color:'#FFB600'},
+  {label:'Platform Knowledge A',val:47.78,color:'#0089FF'},
+  {label:'Platform Knowledge B',val:43.83,color:'#0089FF'},
+  {label:'Futures Webinar Invite',val:43.54,color:'#6D00CC'},
+  {label:'SoFlo Reminder I',val:41.37,color:'#FF351B'},
+  {label:'On the Move',val:40.13,color:'#FFB600'},
+  {label:'SoFlo Reminder II',val:40.62,color:'#FF351B'},
+].sort((a,b)=>b.val-a.val);
+
+const maxVal=70;
+const bc=document.getElementById('barChart');
+barData.forEach(d=>{
+  const pct=(d.val/maxVal*100).toFixed(1);
+  bc.innerHTML+=`
+    <div class="bar-row">
+      <div class="bar-label" title="${d.label}">${d.label}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${d.color};"></div></div>
+      <div class="bar-val" style="color:${d.color};">${d.val}%</div>
+    </div>`;
+});
+</script>
+</body>
+</html>

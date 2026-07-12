@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0D71E4DA-A01D-4372-9500-568E5FB9E4DF"
+  ],
+  "Name": [
+    "7-26 Options Reactivation Webinar Registrants"
+  ]
+}

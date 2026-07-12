@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3F13531A-B0EB-4862-BDB6-DEA1F438D1C0"
+  ],
+  "Name": [
+    "12-30 New Offer Invite - Version 1 - Openers"
+  ]
+}

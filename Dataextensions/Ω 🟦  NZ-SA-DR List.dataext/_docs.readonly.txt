@@ -1,0 +1,8 @@
+Dataextension name: NZ-SA-DR List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SF Contact ID        | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |
+| Email                | EmailAddress    | true     | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E55DDE45-C268-45AC-B00D-16B1395E3075"
+  ],
+  "Name": [
+    "4-30 Concierge Event Not Connected Client List"
+  ]
+}

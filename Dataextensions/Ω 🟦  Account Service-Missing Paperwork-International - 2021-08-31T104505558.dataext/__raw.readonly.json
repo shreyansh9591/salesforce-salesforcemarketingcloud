@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "98FD517D-B0D0-4E87-BB36-BE4B03CDB4B7"
+  ],
+  "Name": [
+    "Account Service-Missing Paperwork-International - 2021-08-31T104505558"
+  ]
+}

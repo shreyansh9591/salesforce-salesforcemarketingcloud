@@ -1,0 +1,25 @@
+Dataextension name: region_test
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Country__c           | Text(255)       | false    | false    |                 |
+| CountryCode__c       | Text(5)         | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| Is_MiFID__c          | Boolean         | false    | false    |                 |
+| IsDeleted            | Boolean         | false    | false    |                 |
+| LastActivityDate     | Date            | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| LastModifiedDate     | Date            | false    | false    |                 |
+| LastReferencedDate   | Date            | false    | false    |                 |
+| LastViewedDate       | Date            | false    | false    |                 |
+| Name                 | Text(80)        | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| Region__c            | Text(255)       | false    | false    |                 |
+| RegionCode__c        | Text(5)         | false    | false    |                 |
+| SystemModstamp       | Date            | false    | false    |                 |
+| AllowCrypto__c       | Boolean         | false    | false    |                 |
+| CountryRestrictions__c | Text(255)       | false    | false    |                 |
+| DynamicsId__c        | Text(36)        | false    | false    |                 |
+| RegionRestriction__c | Text(255)       | false    | false    |                 |

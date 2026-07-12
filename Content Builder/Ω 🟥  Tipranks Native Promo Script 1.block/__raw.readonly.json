@@ -1,0 +1,51 @@
+{
+  "id": 277889,
+  "customerKey": "7916d6d1-bf58-4269-a824-9a820958996a",
+  "objectID": "ae4199d0-a74c-46cd-8bef-09353cf99124",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "Tipranks Native Promo Dynamic Offer Code Insertion 1"
+  },
+  "name": "Tipranks Native Promo Script 1",
+  "owner": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "createdDate": "2025-11-28T08:11:20.527-06:00",
+  "createdBy": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "modifiedDate": "2025-11-28T09:25:36.603-06:00",
+  "modifiedBy": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/277889/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "content": "%%[\n    /* Set base URL */\n    SET @baseURL = \"https://tipranks.com/lp/tradestation?token=\"\n    /* Retrieve dynamic parameters from the subscriber's data */\n    SET @TipranksCode = AttributeValue(\"TipranksCode\") /* Assuming \"TipranksCode\" is a field in your data */\n    /* Concatenate URL parameters to the base URL */\n    SET @dynamicURL = Concat(@baseURL, @TipranksCode)\n]%%\n<a href=\"%%=RedirectTo(@dynamicURL)=%%\">View Your Profile</a>",
+  "availableViews": [],
+  "modelVersion": 2
+}

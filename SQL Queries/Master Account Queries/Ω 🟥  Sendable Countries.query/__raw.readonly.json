@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "afa1eb2e-cf8e-4696-b3c0-ec3e40a7f10e",
+  "name": "Sendable Countries",
+  "key": "b6d65e49-65cf-4550-9d77-25ab3d43e992",
+  "description": "",
+  "queryText": "SELECT \ndistinct Country__c,\nCountryRestrictions__c\n\nFROM [Master_Country_DE]\n\nWHERE CountryRestrictions__c IS NULL",
+  "targetName": "Sendable Countries",
+  "targetKey": "F181A9BE-B3C4-4DBD-B2FF-A530069620EC",
+  "targetId": "9d15842f-02f5-eb11-a2ff-1402ec8528c1",
+  "targetDescription": "",
+  "createdDate": "2021-08-04T02:59:19.177",
+  "modifiedDate": "2022-06-13T13:59:00.833",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 28308,
+  "isFrozen": false
+}

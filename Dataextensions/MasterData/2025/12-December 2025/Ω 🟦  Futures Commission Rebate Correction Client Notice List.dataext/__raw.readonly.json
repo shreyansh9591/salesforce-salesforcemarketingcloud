@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D55F48E4-450A-4C6A-8159-38A8DD63D815"
+  ],
+  "Name": [
+    "Futures Commission Rebate Correction Client Notice List"
+  ]
+}

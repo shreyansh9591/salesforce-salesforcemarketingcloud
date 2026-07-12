@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DAD2D9E2-18B6-405B-B1AE-5CCBAFE898F0"
+  ],
+  "Name": [
+    "South Florida Clients for Crossroads Invite"
+  ]
+}

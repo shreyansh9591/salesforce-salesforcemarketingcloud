@@ -1,0 +1,21 @@
+[
+  {
+    "_CustomObjectKey": "1",
+    "FinServ__FinancialAccount__c:Id": "a085w00000zl6K7AAI",
+    "FinServ__FinancialAccount__c:Account_Type__c": "Individual - Equities",
+    "FinServ__FinancialAccount__c:Crypto_Account_Enabled__c": "False",
+    "FinServ__FinancialAccount__c:FinServ__Status__c": "Completed",
+    "FinServ__FinancialAccount__c:FinServ__State__c": "",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id": "0015w00002K98M5AAJ",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId": "0035w00003EYe2KAAT",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Description": "",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Type": "",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__c": "Retail",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__pc": "Retail",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry": "US",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingState": "CA",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__MailingAddress__pc": "19263 Foxtail Lane<br>Riverside, CA 92508<br>US",
+    "FinServ__FinancialAccount__c:Application__r:Id": "a0w5w00000BhruOAAR",
+    "FinServ__FinancialAccount__c:Application__r:Asset_Class__c": "Equities"
+  }
+]

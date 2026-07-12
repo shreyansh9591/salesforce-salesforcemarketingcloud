@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "956d9b2e-a884-4c1f-906b-ea156faef34b",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Account:PersonContact:Id",
+    "FieldType": "Text",
+    "ObjectID": "9b620ded-7287-45d5-9322-fd83d7acd5f2",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Account:PersonContact:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "8a0624b1-c892-440f-b0c6-97a5dcf3e379",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Account:PersonContact:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "90f6cda1-8a6b-4517-8d88-73edff5ef65f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 3
+  }
+]

@@ -1,0 +1,16 @@
+Dataextension name: Tipranks Native Promo
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| AccountNumber        | Text(50)        | false    | false    |                 |
+| PartnerOfferCode     | Text(50)        | false    | false    |                 |
+| Customer             | Text(100)       | false    | false    |                 |
+| PersonContactID      | Text(100)       | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| CreatedOn            | Date            | false    | false    |                 |
+| ApprovedOn           | Date            | false    | false    |                 |
+| FundDate             | Date            | false    | false    |                 |
+| AccountStatus        | Text(50)        | false    | false    |                 |
+| DaysSinceFunding     | Text(50)        | false    | false    |                 |
+| TipranksCode         | Text(100)       | false    | false    |                 |
+| TipranksCodeStatus   | Text(50)        | false    | false    |                 |

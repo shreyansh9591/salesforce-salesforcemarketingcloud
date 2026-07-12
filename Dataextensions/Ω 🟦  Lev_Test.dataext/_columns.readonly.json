@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "subscriber_key",
+    "FieldType": "Text",
+    "ObjectID": "5e3ae30f-f973-45e5-87a5-7c9f24c829f3",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "pref_unsubscribe",
+    "FieldType": "Boolean",
+    "ObjectID": "e2589103-68ce-4fe0-a824-5eb6a1be6206",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 1
+  },
+  {
+    "Name": "news_events",
+    "FieldType": "Boolean",
+    "ObjectID": "667d68b1-b21c-4d77-8e2c-797456aab472",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 2
+  },
+  {
+    "Name": "education",
+    "FieldType": "Boolean",
+    "ObjectID": "3f363f82-42c7-482c-843f-4a1f1178240c",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 3
+  },
+  {
+    "Name": "tradestation",
+    "FieldType": "Boolean",
+    "ObjectID": "a26bb145-95df-4630-8cd7-288b65443c27",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 4
+  },
+  {
+    "Name": "promotions",
+    "FieldType": "Boolean",
+    "ObjectID": "1b382819-70c9-47a0-a2c0-32fdc147d4ed",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 5
+  },
+  {
+    "Name": "marketinsights",
+    "FieldType": "Boolean",
+    "ObjectID": "44a9d861-4cbe-4ebd-b58f-2f629d5c1cf3",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 6
+  },
+  {
+    "Name": "newsletter",
+    "FieldType": "Boolean",
+    "ObjectID": "8da1a06f-4486-4ffd-9edb-cf7fc9c777d4",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 7
+  }
+]

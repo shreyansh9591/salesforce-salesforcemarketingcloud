@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5582B0D9-DD1A-4C5B-BEAB-F94347E144E4"
+  ],
+  "Name": [
+    "Q1 2025 in Review Audience List Segment B"
+  ]
+}

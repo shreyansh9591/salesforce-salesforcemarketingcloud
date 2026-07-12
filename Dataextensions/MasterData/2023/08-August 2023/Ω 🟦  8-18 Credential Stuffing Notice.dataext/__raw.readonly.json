@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BE55C200-8F4D-4CB7-B314-DD02DB644CB1"
+  ],
+  "Name": [
+    "8-18 Credential Stuffing Notice"
+  ]
+}

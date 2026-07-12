@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "subscriber_key",
+    "FieldType": "Text",
+    "ObjectID": "2884e7c1-e69b-4896-bae6-4096c6882c04",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "pref_unsubscribe",
+    "FieldType": "Boolean",
+    "ObjectID": "e0f2a181-4b9f-4dc0-a84c-381fda54d044",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 1
+  },
+  {
+    "Name": "IdeasAndEducation",
+    "FieldType": "Boolean",
+    "ObjectID": "a751e9ca-95fd-42b0-979c-1fef89f11a14",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 2
+  },
+  {
+    "Name": "OffersAndAnnouncements",
+    "FieldType": "Boolean",
+    "ObjectID": "de8684e0-9573-46e9-8b60-be149cdf5150",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 3
+  },
+  {
+    "Name": "NewsAndAffiliates",
+    "FieldType": "Boolean",
+    "ObjectID": "4b2edcd5-ad1d-4d4b-9199-2fbf8cb6bc3e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Events",
+    "FieldType": "Boolean",
+    "ObjectID": "2eab4ecb-46fe-41c4-88ee-def2a2542994",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 5
+  },
+  {
+    "Name": "MarketInsights",
+    "FieldType": "Boolean",
+    "ObjectID": "a391800a-1ccf-4ac4-a1dd-d2d210b35b0f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Newsletter",
+    "FieldType": "Boolean",
+    "ObjectID": "0d87d32d-8f6c-4698-a2ab-43f00fa2f650",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 7
+  },
+  {
+    "Name": "OptionsNewsAndResources",
+    "FieldType": "Boolean",
+    "ObjectID": "0bee7298-f6b2-4381-8365-15ce5bb16c53",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 8
+  }
+]

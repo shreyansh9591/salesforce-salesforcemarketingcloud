@@ -1,0 +1,12 @@
+Dataextension name: Task Testv2 - 2021-02-11T164603623
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Task:Id              | Text(18)        | true     | false    |                 |
+| Task:ActivityDate    | Date            | false    | false    |                 |
+| Task:Status          | Text(40)        | false    | false    |                 |
+| Task:Subject         | Text(255)       | false    | false    |                 |
+| Task:Who:Contact:Id  | Text(18)        | true     | false    |                 |
+| Task:Who:Contact:Email | EmailAddress    | false    | false    |                 |
+| Task:Who:Contact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Task:Who:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |

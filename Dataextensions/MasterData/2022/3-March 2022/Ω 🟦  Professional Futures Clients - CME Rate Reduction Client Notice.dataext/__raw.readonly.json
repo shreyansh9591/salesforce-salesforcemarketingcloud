@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C598D08B-5160-42A4-B9AB-368A2052B4A8"
+  ],
+  "Name": [
+    "Professional Futures Clients - CME Rate Reduction Client Notice"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B2BE7CFB-3109-490A-B4E6-79AAE8D586C0"
+  ],
+  "Name": [
+    "Born Trader Bullish - Futures - 2026-01-12T192720629"
+  ]
+}

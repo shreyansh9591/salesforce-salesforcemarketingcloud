@@ -1,0 +1,8 @@
+Dataextension name: Sales Access Expiring Monthly Email Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| LastName             | Text(50)        | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| ID                   | Text(100)       | false    | false    |                 |

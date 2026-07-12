@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "Contact ID",
+    "FieldType": "Text",
+    "ObjectID": "570f9994-cde1-43ba-8da4-d49bde024372",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  }
+]

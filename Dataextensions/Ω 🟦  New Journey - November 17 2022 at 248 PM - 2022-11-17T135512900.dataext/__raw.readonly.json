@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A9619B46-FDE1-401F-8E23-5EE6200BA2D7"
+  ],
+  "Name": [
+    "New Journey - November 17 2022 at 248 PM - 2022-11-17T135512900"
+  ]
+}

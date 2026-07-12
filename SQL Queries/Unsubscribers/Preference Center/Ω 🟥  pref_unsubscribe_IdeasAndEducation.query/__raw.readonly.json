@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "711fa9c6-5f19-47f4-8789-5ce023934e51",
+  "name": "pref_unsubscribe_IdeasAndEducation",
+  "key": "c258d16b-6944-4561-a248-4f0229d4e9c0",
+  "description": "",
+  "queryText": "Select subscriber_key, pref_unsubscribe\n\nFrom pref_center_selections\n\nWhere IdeasAndEducation = 'False'",
+  "targetName": "pref_unsubscribe_IdeasAndEducation",
+  "targetKey": "50DE47A8-22D1-4AE4-9F1F-FCD1FA59D7FB",
+  "targetId": "28e01719-f677-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2022-01-17T18:49:25.937",
+  "modifiedDate": "2022-01-17T18:49:25.937",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50580,
+  "isFrozen": false
+}

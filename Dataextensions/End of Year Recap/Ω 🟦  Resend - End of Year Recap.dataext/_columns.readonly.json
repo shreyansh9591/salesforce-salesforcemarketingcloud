@@ -1,0 +1,178 @@
+[
+  {
+    "Name": "PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "d1f82b1b-bcba-4171-9e34-9eba275129d6",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "LastName",
+    "FieldType": "Text",
+    "ObjectID": "78e92167-d15a-4b39-ac05-4b73e0baa33c",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "ae29a055-206f-45ca-86bd-f7d19bab9bdb",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 21
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "Text",
+    "ObjectID": "44cc6671-2921-4518-aa85-1c485e44942f",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 22
+  },
+  {
+    "Name": "total_number_trades",
+    "FieldType": "Number",
+    "ObjectID": "1be34c51-0706-4372-93f4-6d7dfc1c4599",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 23
+  },
+  {
+    "Name": "top_5_symbols",
+    "FieldType": "Text",
+    "ObjectID": "ecff78d4-bb39-49a4-ae9f-e34a0c4d07e7",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 24
+  },
+  {
+    "Name": "total_notional_volume",
+    "FieldType": "Text",
+    "ObjectID": "474ebb17-c3f9-4f9e-a6ef-df27b05bd59f",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 35
+  },
+  {
+    "Name": "long_trad_prop",
+    "FieldType": "Text",
+    "ObjectID": "4188cf8c-41ee-4c95-a69d-2e04d07bb415",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 36
+  },
+  {
+    "Name": "short_trad_prop",
+    "FieldType": "Text",
+    "ObjectID": "19f38b33-f26d-4436-9cde-d64e7c1963ba",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 37
+  },
+  {
+    "Name": "record_trading_day",
+    "FieldType": "Text",
+    "ObjectID": "f6cdfaf0-d601-4434-9b5a-62f8f81320ac",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 38
+  },
+  {
+    "Name": "record_trading_day_volume",
+    "FieldType": "Number",
+    "ObjectID": "8195a2ee-1af8-43d9-9ba0-1559805f8d31",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 39
+  },
+  {
+    "Name": "consecutive_trad_streak",
+    "FieldType": "Number",
+    "ObjectID": "fe42e4a7-ff55-4fef-a969-069d34dd9abb",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 40
+  },
+  {
+    "Name": "trad_streak_start",
+    "FieldType": "Text",
+    "ObjectID": "2bb99e4b-4441-44f1-aee0-54f6f8a6b96d",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 41
+  },
+  {
+    "Name": "trad_streak_end",
+    "FieldType": "Text",
+    "ObjectID": "fd09028d-3eda-4d6e-9a67-3b9df58a48ad",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 42
+  },
+  {
+    "Name": "total_time_market",
+    "FieldType": "Number",
+    "ObjectID": "c8443ba2-b7eb-4dda-94de-200f9336f335",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 43
+  },
+  {
+    "Name": "peak_trading_day",
+    "FieldType": "Text",
+    "ObjectID": "c965b5d8-7328-4c85-aa07-52a1bf514674",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 44
+  }
+]

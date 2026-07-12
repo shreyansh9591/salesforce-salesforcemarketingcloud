@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "ABFEF4EC-FBB2-4BB1-8F5B-E5F6EA814FB5"
+  ],
+  "Name": [
+    "Intermediate to Advanced Traders Group F"
+  ]
+}

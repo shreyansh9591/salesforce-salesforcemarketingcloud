@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B90F16FE-AB97-4A8A-B822-63229B5EFCEB"
+  ],
+  "Name": [
+    "10-06 Monthly Futures Account Statement List"
+  ]
+}

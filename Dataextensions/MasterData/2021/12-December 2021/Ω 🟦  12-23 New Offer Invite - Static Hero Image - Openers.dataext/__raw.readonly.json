@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E3CFEABF-AFA2-4E14-9D3E-2E2BC47FD785"
+  ],
+  "Name": [
+    "12-23 New Offer Invite - Static Hero Image - Openers"
+  ]
+}

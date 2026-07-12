@@ -1,0 +1,5 @@
+Dataextension name: 6-2 Monthly Account Statement Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

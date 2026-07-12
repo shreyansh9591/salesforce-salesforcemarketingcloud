@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "email_address",
+    "FieldType": "Text",
+    "ObjectID": "a98e7c91-f237-499f-b7ed-3e9cf4132b14",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "EmailClickLikelihood",
+    "FieldType": "Text",
+    "ObjectID": "5f423d65-81e4-467c-a8b7-d3557fbb54fa",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "EmailClickScore",
+    "FieldType": "Decimal",
+    "ObjectID": "3a2ec78f-159d-4f92-a96c-d398a54e2e21",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "EmailOpenLikelihood",
+    "FieldType": "Text",
+    "ObjectID": "a59e0237-10ce-4167-97d1-a9ddc3d53a27",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "EmailOpenScore",
+    "FieldType": "Decimal",
+    "ObjectID": "a5917b6b-1582-4aad-a2fb-bf4e85ed3901",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "EmailSubscribeLikelihood",
+    "FieldType": "Text",
+    "ObjectID": "a5926832-e4c9-49d0-b129-5096f04ed5f4",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "EmailSubscribeScore",
+    "FieldType": "Decimal",
+    "ObjectID": "1bbdc367-1d81-4a66-8713-4186ddb79c7c",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "EmailEngagementPersona",
+    "FieldType": "Text",
+    "ObjectID": "c9e4eb92-0cb5-4ddb-a239-dc7e34a3be71",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "ConversionLikelihood",
+    "FieldType": "Text",
+    "ObjectID": "eedbdf96-c66a-4eba-812a-66f35c40fa93",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "ConversionScore",
+    "FieldType": "Decimal",
+    "ObjectID": "790ef105-4512-44fd-8615-10d35e4dc2c2",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "UpdatedDate",
+    "FieldType": "Date",
+    "ObjectID": "08671289-da84-48e9-b839-2376124d7160",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "getdate()",
+    "Ordinal": 11
+  },
+  {
+    "Name": "CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "64c73a1b-97fe-4afd-bd02-f8ac4e8cfc56",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "getdate()",
+    "Ordinal": 12
+  }
+]

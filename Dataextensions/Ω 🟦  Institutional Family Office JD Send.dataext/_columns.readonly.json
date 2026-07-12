@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "ClientType",
+    "FieldType": "Text",
+    "ObjectID": "1987b15b-356e-4a27-b1c5-86a82fa472ec",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CID",
+    "FieldType": "Text",
+    "ObjectID": "a7eaa5aa-ad66-4a4f-b0c9-d14d1ddeca26",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "f06690a6-bb18-49be-b3a2-3f761e022cd4",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Location",
+    "FieldType": "Text",
+    "ObjectID": "90618590-4f54-4f25-ad83-34d12d1d6ab3",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "PhoneNumber",
+    "FieldType": "Phone",
+    "ObjectID": "5666e6f6-af3e-4001-9c2e-4cc5808f35bb",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Company",
+    "FieldType": "Text",
+    "ObjectID": "acd40b64-f41f-4b73-a7fb-8e397be5dbf8",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Address",
+    "FieldType": "Text",
+    "ObjectID": "1d3b22d4-72d4-4fb1-97c4-5b0520d9dae0",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

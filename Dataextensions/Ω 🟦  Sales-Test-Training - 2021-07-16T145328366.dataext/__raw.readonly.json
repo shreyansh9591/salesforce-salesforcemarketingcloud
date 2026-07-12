@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A0AEF439-5C61-4652-AC67-5FDCBD12EAAE"
+  ],
+  "Name": [
+    "Sales-Test-Training - 2021-07-16T145328366"
+  ]
+}

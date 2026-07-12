@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CF709C35-9208-4D32-9B78-4C698B82C3AE"
+  ],
+  "Name": [
+    "7-12 TS & CQG Integration Invite List"
+  ]
+}

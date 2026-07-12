@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "PersonEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "2770050d-3f14-4b76-b4ee-87fcf3f4c183",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FirstName",
+    "FieldType": "Text",
+    "ObjectID": "a581a2ad-e821-4abd-9cef-40e7debe398b",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "LastName",
+    "FieldType": "Text",
+    "ObjectID": "f9b9f9c4-476e-4fb6-9349-ae5ce718ba84",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Customer_ID__pc",
+    "FieldType": "Text",
+    "ObjectID": "a82557dd-bacd-40d8-981c-3aad359d762b",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Balance",
+    "FieldType": "Decimal",
+    "ObjectID": "2387da31-d8be-4525-bfee-489730fbbc92",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Asset_Class__c",
+    "FieldType": "Text",
+    "ObjectID": "d3fc7c09-2a5f-46c0-9edc-712e13eda50d",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FinServ__Status__c",
+    "FieldType": "Text",
+    "ObjectID": "608f710b-18a1-49cb-b975-086b326f447a",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Last_Equities_Trade_Date",
+    "FieldType": "Date",
+    "ObjectID": "89951823-ce52-42d0-9e30-5f6a9a023392",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Last_Equities_Options_Trade_Date",
+    "FieldType": "Date",
+    "ObjectID": "a93743c2-c5ed-4780-9bc1-0b5981ee39da",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Domestic_or_International__pc",
+    "FieldType": "Text",
+    "ObjectID": "42776bfe-26b7-4399-92cc-e3a6b65b639e",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "PersonMailingCountry",
+    "FieldType": "Text",
+    "ObjectID": "f0d1884a-6f8c-4bd7-b1ff-32994a2d4061",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Application__c",
+    "FieldType": "Text",
+    "ObjectID": "104ea73e-4e3b-4e6a-96fd-9a2c2b26ed81",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  }
+]

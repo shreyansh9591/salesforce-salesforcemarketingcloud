@@ -1,0 +1,6 @@
+Dataextension name: Additional Info Letter Notice List - Campaign 13
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| CID                  | Text(50)        | true     | false    |                 |

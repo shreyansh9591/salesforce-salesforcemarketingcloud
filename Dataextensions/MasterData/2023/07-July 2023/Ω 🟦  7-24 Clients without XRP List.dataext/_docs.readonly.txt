@@ -1,0 +1,8 @@
+Dataextension name: 7-24 Clients without XRP List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| LastName             | Text(50)        | true     | false    |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| EmailAddress         | Text(50)        | true     | false    |                 |

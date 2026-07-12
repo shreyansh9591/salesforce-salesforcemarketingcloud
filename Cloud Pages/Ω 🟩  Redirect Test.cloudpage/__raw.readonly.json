@@ -1,0 +1,51 @@
+{
+  "id": 66637,
+  "customerKey": "4d5cd331-2e54-4d24-9d3c-db93032c8d05",
+  "objectID": "2d5d204b-aeaa-4ed6-8c0a-b90b133fd808",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "Redirect Test",
+  "description": "",
+  "owner": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "createdDate": "2022-02-23T16:22:37.473-06:00",
+  "createdBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "modifiedDate": "2022-02-23T16:22:37.473-06:00",
+  "modifiedBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/66637/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "content": "%%[\nSET @subkey = _subscriberkey\nRedirect(CloudPagesURL(771,'subscriber',@subkey))\n]%%\n<!doctype html>\n<html>\n<head>\n <meta charset=\"utf-8\">\n <title></title>\n <meta name=\"description\" content=\"\">\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n</head>\n<body>\n\n<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+\"/_t?eventType=CLOUDPAGESVISIT\";o.width=0;o.height=0;o.style.display=\"none\";s.appendChild(o);})(document,window.location,\"body\",\"img\");</script>\n\n\t<script src=\"https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js\"></script>\n\t<script>\n\t\tif (_etmc && typeof _etmc.push === 'function') {\n\t\t\t_etmc.push(['setOrgId', '514006600']);\n\t\t\t_etmc.push(['trackPageView']);\n\t\t}\n\t</script>\n\n</body>\n</html>\n",
+  "availableViews": [],
+  "modelVersion": 2
+}

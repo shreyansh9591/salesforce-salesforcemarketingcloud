@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "b6640a73-032e-4256-a10b-b93fb27f1a1a",
+  "name": "JourneySends24Hours",
+  "key": "JourneySends24Hours",
+  "description": "",
+  "queryText": "select\nj.JourneyName,\nj.VersionNumber,\nja.ActivityName as 'EmailName',\ns.EventDate as 'SendTime',\nsu.EmailAddress,\nsu.SubscriberKey as 'ContactKey',\ns.SubscriberID as 'ContactID'    ,\ns.JobID,\ns.ListID,\ns.BatchID\nfrom [_Sent] s\njoin [_JourneyActivity] ja \non s.TriggererSendDefinitionObjectID = ja.JourneyActivityObjectID\njoin [_Journey] j\non ja.VersionID = j.VersionID\njoin [_Subscribers] su\non s.SubscriberID = su.SubscriberID\nwhere ja.ActivityType in  ('EMAIL','EMAILV2')\nand j.JourneyName = 'Market Insights'\nand s.EventDate > dateadd(hh,-24,getdate())",
+  "targetName": "JourneySends24Hours",
+  "targetKey": "B6EF0927-EC76-4193-86F2-0E4A58DFB79B",
+  "targetId": "eaea5266-c1f3-ec11-ba37-d4f5ef3de46d",
+  "targetDescription": "",
+  "createdDate": "2022-06-24T07:30:47.297",
+  "modifiedDate": "2022-06-24T07:52:35.613",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 38706,
+  "isFrozen": false
+}

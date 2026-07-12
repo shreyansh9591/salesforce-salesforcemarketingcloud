@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f3ed44a9-eb76-4356-bc30-5c5d33420a60",
+  "name": "Automation_Notification_For_Error",
+  "key": "c9384b43-4e2e-4578-929a-a4d80802a4de",
+  "description": "",
+  "queryText": "SELECT\n  A.automationcustomerkey,\n  B.[Key],\n  Name,\n  A.automationinstancestatus as Status\nFROM\n  [All Automation Instance Status] A\nJOIN [Automation_Notification_For_Error] B\non A.automationcustomerkey = B.[Key]\nWHERE A.automationinstancestatus = 'Error'\n",
+  "targetName": "Automation_Notification_Result_For_Error",
+  "targetKey": "51188A3F-861A-4123-9F45-450149585D6C",
+  "targetId": "6bd9b3f0-8a87-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-12-29T09:08:45.05",
+  "modifiedDate": "2024-04-23T08:24:16.93",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

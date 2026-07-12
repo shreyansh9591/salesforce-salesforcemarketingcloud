@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "493998DB-C113-42E9-BD7A-170D02E696DA"
+  ],
+  "Name": [
+    "Investment Trend Survey 2021 - 30-44 Net Worth under 290k - 6-17 Clickers"
+  ]
+}

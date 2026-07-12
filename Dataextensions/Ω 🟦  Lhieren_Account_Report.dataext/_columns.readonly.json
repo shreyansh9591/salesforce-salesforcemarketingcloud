@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Financial Account: Financial Account Name",
+    "FieldType": "Text",
+    "ObjectID": "7a076433-2360-47a7-9b85-a98fe39ddadc",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Primary Owner: Account Name",
+    "FieldType": "Text",
+    "ObjectID": "fffe94ab-629c-426d-a9f6-864c2506f115",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Primary_Owner: Email",
+    "FieldType": "Text",
+    "ObjectID": "d544f64a-0282-4ca4-a284-62ab1a77ef10",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Primary Owner: Primary Contact",
+    "FieldType": "Text",
+    "ObjectID": "13ca9d15-44b4-4734-bfa3-e558a5c0e55d",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Primary Owner: Customer ID",
+    "FieldType": "Text",
+    "ObjectID": "520bfd22-5174-4557-bb40-b74cafad6f33",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Account Fund Date",
+    "FieldType": "Date",
+    "ObjectID": "569181c5-a860-4ab3-98c5-252333214120",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

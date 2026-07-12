@@ -1,0 +1,32 @@
+<script runat=server>
+    Platform.Load("core", "1.1.5");
+    var log_de_name = "PC_Audit"
+var de = {
+    Name: "PreferenceCenter_Audit"
+    ,CustomerKey: "PreferenceCenter_Audit"
+    ,Description: "This data extension has a record written to each time there is a request processed by the preference center"
+    ,RowBasedRetention: true
+    //,DataRetentionPeriodLength:2 // standard 2 month data retention row policy cannot be implemented at the time of this development. An error from MC is being returned when attempting: The Data Extension Manage Data Retention user permission must be set in order to use the Data Extension Retention policies 
+    //,DataRetentionPeriod:"Months"
+    ,DeleteAtEndOfRetentionPeriod:false
+    ,IsSendable:false
+    ,Fields: [
+     { FieldType: "Text", Name: "CallID", MaxLength: 40, IsPrimaryKey: false, IsNillable: true, IsRequired: false }
+    ,{Name:"DateLogged",FieldType:"Date",IsRequired:false,StorageType:"Plain",DefaultValue:"GetDate()",IsPrimaryKey:"false"}
+    ,{ FieldType: "Text", Name: "SubscriberKey", MaxLength: 100, IsPrimaryKey: false, IsNillable: true, IsRequired: false }
+    ,{ FieldType: "Text", Name: "Message", MaxLength: 500, IsPrimaryKey: false, IsNillable: true, IsRequired: false }
+    ,{ FieldType: "Text", Name: "Details", MaxLength: 4000, IsPrimaryKey: false, IsNillable: true, IsRequired: false }
+    ]
+}
+
+ try{var prox = new Script.Util.WSProxy(); var res = prox.createItem("DataExtension", de); Write(Stringify(res.Results[0].StatusMessage)); } catch(e) { Write(e.message)}
+
+</script>
+<script>(function(a,m,i,g,o,s){o=a.createElement(g);s=a.getElementsByTagName(i)[0];o.src=m.origin+m.pathname+"/_t?eventType=CLOUDPAGESVISIT";o.width=0;o.height=0;o.style.display="none";s.appendChild(o);})(document,window.location,"body","img");</script>
+	<script src="https:&#x2F;&#x2F;514006600.collect.igodigital.com&#x2F;collect.js"></script>
+	<script>
+		if (_etmc && typeof _etmc.push === 'function') {
+			_etmc.push(['setOrgId', '514006600']);
+			_etmc.push(['trackPageView']);
+		}
+	</script>

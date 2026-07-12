@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "5a39c05d-8d4d-4bbe-b91a-b6793af49491",
+  "name": "Market Insight Copy_One_Time",
+  "key": "fb951145-984d-405c-b362-3a1a058ff6fd",
+  "description": "Copy everyone from External Market insights campaign to new and final MI campaign which will be a part of the automation",
+  "queryText": "Select PersonEmail as Email, FirstName, PersonHasOptedOutOfEmail as HasOptedOutOfEmail, LastName, PersonContactId as LeadOrContactId, Name, Type\nFROM Market_Insights",
+  "targetName": "Market_Insights_Final",
+  "targetKey": "68335FFF-7E8D-4B8E-AE34-307130490F24",
+  "targetId": "925c5c8a-ca59-eb11-a2f2-1402ec8528c1",
+  "targetDescription": "",
+  "createdDate": "2021-01-15T09:39:33.11",
+  "modifiedDate": "2021-01-18T14:21:55.23",
+  "targetUpdateTypeId": 2,
+  "targetUpdateTypeName": "Append",
+  "categoryId": 16337,
+  "isFrozen": false
+}

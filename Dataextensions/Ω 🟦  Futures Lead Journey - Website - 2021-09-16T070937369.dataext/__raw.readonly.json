@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7B89007C-47F9-43BF-A9D3-6A12AFDA48DA"
+  ],
+  "Name": [
+    "Futures Lead Journey - Website - 2021-09-16T070937369"
+  ]
+}

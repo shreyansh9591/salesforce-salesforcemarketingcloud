@@ -1,0 +1,9 @@
+Dataextension name: All Automation Instance Status
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| automationcustomerkey | Text(400)       | false    | false    |                 |
+| automationinstanceid | Text(100)       | false    | false    |                 |
+| automationinstancestatus | Text(400)       | false    | false    |                 |
+| automationinstanceendtime_utc | Date            | false    | false    |                 |
+| AutomationName       | Text(400)       | false    | false    |                 |

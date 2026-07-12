@@ -1,0 +1,51 @@
+{
+  "id": 19847,
+  "customerKey": "29cb58ac-6c96-4271-9628-e5695d241ca4",
+  "objectID": "a9fd1bfa-4a51-4f77-8f22-e9fd1668d08b",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "FinServe_dynamic_Sender_Email"
+  },
+  "name": "FinServe_dynamic_Sender_Email",
+  "owner": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "createdDate": "2020-11-11T13:49:51.35-06:00",
+  "createdBy": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "modifiedDate": "2020-12-08T08:18:07.253-06:00",
+  "modifiedBy": {
+    "id": 713323848,
+    "email": "eczekner@levdigital.com",
+    "name": "Eric Czekner",
+    "userId": "713323848"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/19847/thumbnail"
+  },
+  "category": {
+    "id": 28349,
+    "name": "Personalized Signatures",
+    "parentId": 19153
+  },
+  "content": "%%[\n\n/*GET ATTRIBUTE*/\nset @rmID = attributevalue('FinServ__FinancialAccount__c:Sales_Rep__c')\n\n/*DO LOOKUP*/\nset @rs = LookupRows('ENT.User_Salesforce_Local', 'id', @rmID)\n\n\n/*SEND INFO TO SENDER PROFILE*/\nif @var == 'FromName' then\n if RowCount(@rs) > 0 then\n   set @result = Field(Row(@rs,1), 'Name')\n else\n   set @result = 'Tradestation Support'\n endif\nendif \n\n\nif @var == 'FromEmail' then\n if RowCount(@rs) > 0 then\n   set @Alias = Substring(Field(Row(@rs,1), 'email'),1, Subtract(IndexOf(Field(Row(@rs,1), 'email'),\"@\"),1))\n   set @result = Concat(@Alias, '@e.tradestation.com')\n else\n   set @result = 'donotreply@e.tradestation.com'\n endif\nendif\n\n\nif @var == 'ReplyEmail' then\n if RowCount(@rs) > 0 then\n   set @result = Field(Row(@rs,1), 'email')\n else\n   set @result = 'sales@tradestation.com'\n endif\nendif\n\nif @var == 'ReplyName' then\n if RowCount(@rs) > 0 then\n   set @result = Field(Row(@rs,1), 'Name')\n else\n   set @result = 'Tradestation Support'\n endif\nendif\n\n\n\n]%%\n",
+  "availableViews": [],
+  "modelVersion": 2
+}

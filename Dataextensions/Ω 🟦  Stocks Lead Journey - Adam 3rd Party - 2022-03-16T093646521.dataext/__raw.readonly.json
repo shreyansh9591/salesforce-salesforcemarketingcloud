@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BC4FF22E-642F-4541-A00A-8217C7A790BD"
+  ],
+  "Name": [
+    "Stocks Lead Journey - Adam 3rd Party - 2022-03-16T093646521"
+  ]
+}

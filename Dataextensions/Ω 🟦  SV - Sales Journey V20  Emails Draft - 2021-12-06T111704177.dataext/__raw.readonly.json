@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "50760E8E-AEAB-4FBF-8CC8-2F01FFE8E790"
+  ],
+  "Name": [
+    "SV - Sales Journey V20  Emails Draft - 2021-12-06T111704177"
+  ]
+}

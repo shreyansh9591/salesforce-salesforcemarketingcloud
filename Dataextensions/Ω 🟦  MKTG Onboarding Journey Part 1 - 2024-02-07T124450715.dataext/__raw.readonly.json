@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "35FBD9D9-A7CA-4CA7-B4BF-FC8CED58A071"
+  ],
+  "Name": [
+    "MKTG Onboarding Journey Part 1 - 2024-02-07T124450715"
+  ]
+}

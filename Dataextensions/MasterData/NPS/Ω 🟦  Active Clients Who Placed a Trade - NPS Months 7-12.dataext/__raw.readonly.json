@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6A1315F7-4663-48BD-98CE-BD0E21C36E06"
+  ],
+  "Name": [
+    "Active Clients Who Placed a Trade - NPS Months 7-12"
+  ]
+}

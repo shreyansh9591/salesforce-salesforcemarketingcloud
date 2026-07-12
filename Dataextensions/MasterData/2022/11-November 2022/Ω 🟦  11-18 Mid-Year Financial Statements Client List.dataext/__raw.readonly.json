@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F0BC33B3-6EAB-4117-BF6F-6DAC15DB7663"
+  ],
+  "Name": [
+    "11-18 Mid-Year Financial Statements Client List"
+  ]
+}

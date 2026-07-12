@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "172D1E6D-014A-473B-A991-220F15CE64B4"
+  ],
+  "Name": [
+    "Domestic Retail Clients with Balance - NOT Options-Enabled"
+  ]
+}

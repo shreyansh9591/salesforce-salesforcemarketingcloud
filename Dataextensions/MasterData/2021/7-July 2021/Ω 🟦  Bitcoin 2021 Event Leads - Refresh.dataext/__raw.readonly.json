@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "66FB2178-9ECB-4B27-89EF-C87A252D848B"
+  ],
+  "Name": [
+    "Bitcoin 2021 Event Leads - Refresh"
+  ]
+}

@@ -1,0 +1,6 @@
+Dataextension name: Invited-to-Pro-Beta_ds5jcmz5
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Contact Key          | Text(100)       | true     | true     |                 |
+| Invited-to-Pro-Beta  | Boolean         | false    | false    | true            |

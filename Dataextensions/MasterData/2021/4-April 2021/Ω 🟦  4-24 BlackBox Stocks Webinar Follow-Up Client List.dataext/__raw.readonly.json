@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C0D65618-A534-4A92-A9A8-F0047927E688"
+  ],
+  "Name": [
+    "4-24 BlackBox Stocks Webinar Follow-Up Client List"
+  ]
+}

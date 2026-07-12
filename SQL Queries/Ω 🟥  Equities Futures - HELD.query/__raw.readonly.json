@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f204d406-5d6d-4e3e-868a-87de50acfdfc",
+  "name": "Equities Futures - HELD",
+  "key": "c51ba4d9-90a6-4fb0-80ec-61d1fbf6d39d",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Equities Futures Entry - HELD]\n",
+  "targetName": "Equities Futures Log v2",
+  "targetKey": "C01E2FB1-E654-44FC-A8E4-1A7605091D9A",
+  "targetId": "5045d55b-cd25-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-16T07:02:00.08",
+  "modifiedDate": "2020-11-19T07:41:36.513",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4aa8331e-5aaa-43e8-b209-a3de5e7f49d1"
+  ],
+  "Name": [
+    "Invited-to-Pro-Beta_ds5jcmz5"
+  ]
+}

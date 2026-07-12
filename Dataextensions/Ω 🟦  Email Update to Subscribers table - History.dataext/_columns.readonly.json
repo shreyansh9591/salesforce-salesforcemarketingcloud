@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "3b56d994-cfc7-44ad-83b2-e7afec0a12df",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "AllSubscribers_Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "e8bce992-4b81-41f2-9108-ef382a713a1b",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Contact_Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "e82f9311-db3f-4389-b8eb-c3a4c072fff9",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "SubscriberStatus",
+    "FieldType": "Text",
+    "ObjectID": "a93ce0b2-acb9-40a7-89c7-4d3482746c3a",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Date",
+    "FieldType": "Date",
+    "ObjectID": "19a01f4f-a50e-436e-bdbd-ed873de92830",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GetDate()",
+    "Ordinal": 7
+  }
+]

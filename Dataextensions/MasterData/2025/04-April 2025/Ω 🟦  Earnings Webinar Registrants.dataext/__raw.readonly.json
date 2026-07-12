@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "78DE9DC4-F7AD-4082-8C71-B8EAAE08A79B"
+  ],
+  "Name": [
+    "Earnings Webinar Registrants"
+  ]
+}

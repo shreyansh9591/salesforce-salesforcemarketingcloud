@@ -1,0 +1,14 @@
+Dataextension name: Crypto Lead Journey - Website - 2020-10-22T133112565
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:Country         | Text(80)        | false    | false    |                 |
+| Lead:CreatedBy__c    | Text(255)       | false    | false    |                 |
+| Lead:FirstName       | Text(40)        | false    | false    |                 |
+| Lead:LastName        | Text(80)        | false    | false    |                 |
+| Lead:IndividualId    | Text(18)        | false    | false    |                 |
+| Lead:State           | Text(80)        | false    | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |

@@ -1,0 +1,5 @@
+Dataextension name: 4-5 Escheatment Client List - IL
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email Address        | EmailAddress    | true     | true     |                 |

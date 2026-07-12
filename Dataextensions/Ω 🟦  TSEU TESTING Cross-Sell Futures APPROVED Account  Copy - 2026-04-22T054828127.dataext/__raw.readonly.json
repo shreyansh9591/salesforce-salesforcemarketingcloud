@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "90EDB1CF-E29A-4CE8-AEB8-73546986E39C"
+  ],
+  "Name": [
+    "TSEU TESTING Cross-Sell Futures APPROVED Account  Copy - 2026-04-22T054828127"
+  ]
+}

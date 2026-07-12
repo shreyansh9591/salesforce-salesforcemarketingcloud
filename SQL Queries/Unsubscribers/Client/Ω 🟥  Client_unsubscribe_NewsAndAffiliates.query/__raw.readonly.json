@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8a49321b-7611-4489-b697-6a927b42d27d",
+  "name": "Client_unsubscribe_NewsAndAffiliates",
+  "key": "2ed01c1a-f82e-4583-a6c2-a589c68196bf",
+  "description": "",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, ParentId, PersonEmail, Name , Account_ID\n\nFrom Master_Client_DE\n\nWhere PC_NewsAndAffiliates = 'False'",
+  "targetName": "Client_unsubscribe_NewsAndAffiliates",
+  "targetKey": "5DA99B80-F386-467C-906A-78056E62863A",
+  "targetId": "6198c46f-d777-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2022-01-17T15:25:32.03",
+  "modifiedDate": "2022-01-17T17:18:38.09",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50571,
+  "isFrozen": false
+}

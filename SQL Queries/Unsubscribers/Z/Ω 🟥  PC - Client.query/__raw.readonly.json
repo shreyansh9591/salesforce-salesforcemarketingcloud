@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "ec24524f-a2f5-4876-b97a-09cb75a5cd93",
+  "name": "PC - Client",
+  "key": "e203f57f-c1fa-4405-ab93-6b70f2cbb12d",
+  "description": "Preference Center's subscriber key match with Master Client DE (PersoncontactID)\nwhere pref_unsubscribe = 'True'",
+  "queryText": "SELECT Distinct subscriber_key,PersonContactId, pref_unsubscribe\nFROM pref_center_selections A\nINNER JOIN\nMaster_Client_DE B\nON A.subscriber_key = B.PersonContactId \n\nWhere pref_unsubscribe = 'True'\n",
+  "targetName": "PC - Client",
+  "targetKey": "569E7FD2-A255-446A-817D-A4A93824192C",
+  "targetId": "4a77ba16-1678-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2022-01-17T22:24:32.327",
+  "modifiedDate": "2022-01-17T22:35:08.153",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50582,
+  "isFrozen": false
+}

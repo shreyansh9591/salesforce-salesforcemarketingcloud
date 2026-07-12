@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DD0FDA7E-981C-4E0E-802E-B9DBA89F9C0C"
+  ],
+  "Name": [
+    "1-29 Escheatment Client List - NY"
+  ]
+}

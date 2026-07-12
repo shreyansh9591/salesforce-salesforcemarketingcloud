@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "404f72bd-fcee-4a9d-abe2-0326cf3c591a",
+  "name": "NonFutures_Client",
+  "key": "7ae38f35-6c8b-42b9-b73c-9dec963e8405",
+  "description": "Clients that do not have an active Futures brokerage account",
+  "queryText": "SELECT DISTINCT \n       \n        a.[FinServ__PrimaryContact__c],\n        a.[FinServ__ReferredByContact__c],\n        a.[FinServ__ReferredByContact__pc],\n        a.[FinServ__ReferredByUser__c],\n        a.[FinServ__ReferredByUser__pc],\n        a.[FirstName],\n        a.[ID] AS [Account_ID],\n        a.[IsPersonAccount],\n        a.[LastModifiedById],\n        a.[LastName],\n        a.[MasterRecordId],\n        a.[OwnerId],\n        a.[ParentId],\n        a.[PersonContactId],\n        a.[PersonEmail],\n        a.[PersonHasOptedOutOfEmail],\n        a.[PersonIndividualId],\n        a.[RecordTypeId],\n        a.[Name],\n        a.[Type],\n        a.[Asset_Classes_for_Accounts__pc],\n        a.[Business_Line_TS_International__pc],\n        a.[Business_Line_TS_Securities__pc],\n        a.[Contact_Created_on__pc],\n        a.[FinServ__ContactPreference__pc],\n        a.[CreatedBy__pc],\n        a.[CreatedDate],\n        a.[FinServ__CreatedFromLead__pc],\n        a.[Customer_ID__pc],\n        a.[Domestic_or_International__pc],\n        a.[DynamicsId__pc],\n        a.[FinServ__IndividualId__pc],\n        a.[FinServ__IndividualType__pc],\n        a.[Industry__pc],\n        a.[LastModifiedBy__pc],\n        a.[No_More_Business__pc],\n        a.[Region__pc],\n        a.[Relationship_Manager__c],\n        a.[Relationship_Manager__pc],\n        a.[Securities_and_International_Opt_Out__pc],\n        a.[TS_Customer_Segment__pc],\n        a.[TS_Customer_Type__pc],\n        a.[TS_Sec_Business_Line__pc],\n        a.[VIP_Level__pc],\n        a.[YCT_Courses__pc],\n        a.[YCT_Customer_Segment__pc],\n        a.[YCT_Opt_Out__pc],\n        a.[PersonMailingCountry],r.[Country__c],\n        a.PersonMailingState\nFROM ENT.[Account_Salesforce_4] a\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs  ON ( a.[ID] = fs.[FinServ__PrimaryOwner__c]\n                AND  fs.[Run_Rate_Status__c] in ('Active', 'MaxDelete'))\n    LEFT JOIN ENT.[Region__c_Salesforce_1] r ON ( r.[ID] = a.[Region_Id__pc])\nWHERE [Securities_and_International_Opt_Out__pc] = 'False'\nAND a.[PersonHasOptedOutOfEmail] = 'False'\nAND a.[No_More_Business__pc] = 'False'\nAND a.[IsPersonAccount] = 'True'\nAND a.[PersonContactId] IS NOT NULL\nAND a.[PersonEmail] IS NOT NULL\nAND r.[Country__c] = 'United States'\nAND a.[TS_Customer_Type__pc] = 'Retail'\nAND a.[PersonEmail] NOT LIKE '123%'\nAND a.[ID] not in (SELECT fs2.[FinServ__PrimaryOwner__c] FROM  ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs2 \n    WHERE fs2.[FinServ__Status__c] = 'Completed'\n        AND fs2.[Asset_Class__c] = 'Futures')\n",
+  "targetName": "Non_Futures_Client_DE",
+  "targetKey": "8DD198AC-ED06-4EF6-B648-77BFE481C03E",
+  "targetId": "75394e88-fa84-ec11-ba29-d4f5ef3de38f",
+  "targetDescription": "Clients without an active Futures Account",
+  "createdDate": "2022-02-03T09:42:17.443",
+  "modifiedDate": "2022-02-08T08:24:01.273",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 52287,
+  "isFrozen": false
+}

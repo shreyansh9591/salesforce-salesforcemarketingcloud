@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B0D34086-D8C1-4802-8E9F-519CC08FA630"
+  ],
+  "Name": [
+    "Sales-Opportunity Creation - 2021-09-08T124440500"
+  ]
+}

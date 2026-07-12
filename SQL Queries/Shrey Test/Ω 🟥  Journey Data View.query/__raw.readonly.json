@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "21079d78-aad6-4a52-8add-1ec1a9c69097",
+  "name": "Journey Data View",
+  "key": "21079D78-AAD6-4A52-8ADD-1EC1A9C69097",
+  "description": "",
+  "queryText": "Select JourneyID , JourneyName ,JourneyStatus ,VersionNumber ,CreatedDate ,LastPublishedDate ,ModifiedDate\nFrom _Journey\n\nWhere JourneyStatus = 'Running'",
+  "targetName": "Journey Data view",
+  "targetKey": "F39601A6-3434-4B9F-B2F5-5FDE578D204F",
+  "targetId": "0b84f674-34c7-ed11-ba3f-d4f5ef3de469",
+  "targetDescription": "",
+  "createdDate": "2023-03-20T08:54:16.143",
+  "modifiedDate": "2023-03-23T12:09:28.56",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

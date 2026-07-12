@@ -1,0 +1,7 @@
+Dataextension name: 5-1 iOS Beta Program - FormStack List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | true     | false    |                 |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |

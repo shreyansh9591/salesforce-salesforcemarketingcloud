@@ -1,0 +1,51 @@
+{
+  "id": 277890,
+  "customerKey": "edf62069-cf40-4753-9526-b61951c8c2ab",
+  "objectID": "153ac924-da66-41b6-9b4a-3de2ca0ba50e",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "Tipranks Native Promo CTA Link"
+  },
+  "name": "Tipranks Native Promo CTA Link",
+  "owner": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "createdDate": "2025-11-28T08:12:21.853-06:00",
+  "createdBy": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "modifiedDate": "2025-11-28T08:12:21.853-06:00",
+  "modifiedBy": {
+    "id": 713597055,
+    "email": "svazquez@tradestation.com",
+    "name": "Steven Vazquez",
+    "userId": "713597055"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/277890/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "content": "%%=RedirectTo(@dynamicURL)=%%",
+  "availableViews": [],
+  "modelVersion": 2
+}

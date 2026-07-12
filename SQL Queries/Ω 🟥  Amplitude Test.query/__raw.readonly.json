@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "4546d2a0-89e2-413b-8bd5-f769c5c1d245",
+  "name": "Amplitude Test",
+  "key": "4546D2A0-89E2-413B-8BD5-F769C5C1D245",
+  "description": "",
+  "queryText": "Select [Contact Key], [Hub-Beta-Users],\r\nA.FirstName,\r\nA.LastName,\r\nA.PersonEmail,\r\nA.PersonMailingCountry,\r\nA.Domestic_or_International__pc\r\nFrom [Hub-Beta-Users_tg4khnj3] B\r\nLEFT JOIN ent.Account_Salesforce_4 A\r\n   on B.[Contact Key] = A.PersoncontactID ",
+  "targetName": "Hub-Beta-Users_tg4khnj3",
+  "targetKey": "2c050180-f136-4391-963e-c6a96c05fb7e",
+  "targetId": "1a9d1f90-dd25-f011-a5dd-d4f5ef66b0c7",
+  "targetDescription": "",
+  "createdDate": "2025-05-06T07:46:31.233",
+  "modifiedDate": "2025-05-06T07:46:31.233",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

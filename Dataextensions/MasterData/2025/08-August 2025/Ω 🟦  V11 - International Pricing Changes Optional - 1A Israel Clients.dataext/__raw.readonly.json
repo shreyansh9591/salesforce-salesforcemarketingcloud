@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1EEB40C8-0FE4-4D68-8114-11898FEF9566"
+  ],
+  "Name": [
+    "V11 - International Pricing Changes Optional - 1A Israel Clients"
+  ]
+}

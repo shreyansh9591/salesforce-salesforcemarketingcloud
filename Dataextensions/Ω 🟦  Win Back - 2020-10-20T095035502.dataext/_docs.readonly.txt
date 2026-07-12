@@ -1,0 +1,15 @@
+Dataextension name: Win Back - 2020-10-20T095035502
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Account:BillingCountry | Text(80)        | false    | false    |                 |
+| Opportunity:Account:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:Actual_Revenue__c | Text            | false    | false    |                 |
+| Opportunity:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Opportunity:Status_Name__c | Text(255)       | false    | false    |                 |
+| Opportunity:Status__c | Text(255)       | false    | false    |                 |
+| Opportunity:IsWon    | Boolean         | false    | false    | False           |
+| Opportunity:Account:Domestic_or_International__pc | Text(255)       | false    | false    |                 |

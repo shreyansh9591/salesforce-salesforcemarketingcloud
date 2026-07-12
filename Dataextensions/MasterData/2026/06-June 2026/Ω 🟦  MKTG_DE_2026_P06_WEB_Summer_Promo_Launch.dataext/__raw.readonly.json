@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "26FA519E-2D58-4335-AF74-50A53E8FF594"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_WEB_Summer_Promo_Launch"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e82d1d66-133a-41b1-ab0a-b4d4db161a7e",
+  "name": "Email Update to Subscribers table",
+  "key": "E82D1D66-133A-41B1-AB0A-B4D4DB161A7E",
+  "description": "",
+  "queryText": "/* ================================================================\n   QUERY: Email Mismatch — All Subscribers vs. Synchronized Contact\n   TARGET: Temporary / Audit Data Extension\n   PURPOSE: Identify subscribers whose All Subscribers email address\n            no longer matches the current email on the contact record.\n   ================================================================ */\n\nSELECT\n    sub.SubscriberKey,\n    sub.EmailAddress            AS AllSubscribers_Email,\n    cnt.PersonEmail             AS Contact_Email,       \n    sub.Status                  AS SubscriberStatus\n\nFROM\n    ent._Subscribers            sub \n    \n    INNER JOIN\n    ent.Account_Salesforce_4      cnt  \n    ON sub.SubscriberKey = cnt.PersoncontactId  \n\nWHERE\n    \n    LOWER(LTRIM(RTRIM(sub.EmailAddress)))\n        <>\n    LOWER(LTRIM(RTRIM(cnt.PersonEmail)))\n\n    AND sub.EmailAddress    IS NOT NULL\n    AND cnt.PersonEmail IS NOT NULL",
+  "targetName": "Email Update to Subscribers table",
+  "targetKey": "5EDA3C81-FD5D-48D1-A8A5-4D0571B9A576",
+  "targetId": "5c09eff0-0b5b-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-05-28T21:18:37.23",
+  "modifiedDate": "2026-05-28T21:37:59.627",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

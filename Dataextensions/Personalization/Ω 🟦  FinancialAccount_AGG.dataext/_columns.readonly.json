@@ -1,0 +1,156 @@
+[
+  {
+    "Name": "Approved_AccountTypes",
+    "FieldType": "Text",
+    "ObjectID": "c603df37-5de9-4f77-b13b-fbcd484cd63b",
+    "MaxLength": "4000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "accountid",
+    "FieldType": "Text",
+    "ObjectID": "b024c564-ed8b-4b3f-b3fa-0ace7c52fcc4",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Options_Level__c",
+    "FieldType": "Number",
+    "ObjectID": "a9146f54-e1f4-4496-a89d-b52b35897ac2",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "last_trade_date_futures",
+    "FieldType": "Date",
+    "ObjectID": "02ba49ba-5144-40b4-b9c0-f8107f3c6385",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Funded_AccountTypes",
+    "FieldType": "Text",
+    "ObjectID": "2069516c-c677-4332-a7ff-82bc24db132c",
+    "MaxLength": "4000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "last_trade_date_options",
+    "FieldType": "Date",
+    "ObjectID": "1b4483d7-e196-48a0-bd81-24d49b065968",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "last_trade_date_equities",
+    "FieldType": "Date",
+    "ObjectID": "3a265af4-8e08-42d0-8ec3-8d195ef79255",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Number_Trades",
+    "FieldType": "Number",
+    "ObjectID": "763b097b-0ed0-4a28-afeb-1a1475ca6a9e",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Commission_Profiles__c",
+    "FieldType": "Text",
+    "ObjectID": "856e000d-c0f5-4691-8e79-eefc093ac277",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Pro_Status__c",
+    "FieldType": "Number",
+    "ObjectID": "440a24a6-6f23-4eba-b66b-e39fc917df9b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Average_Monthly_Trades",
+    "FieldType": "Number",
+    "ObjectID": "6e601359-6521-4db0-9b31-394585168fdd",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "total_equity",
+    "FieldType": "Decimal",
+    "ObjectID": "88d6910f-4024-4582-880e-f29854323763",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "total_cash",
+    "FieldType": "Decimal",
+    "ObjectID": "150a6a2c-d3c4-41c2-b593-079cab42842e",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "total_revenue",
+    "FieldType": "Decimal",
+    "ObjectID": "5a4d738a-1f90-44d3-b2dc-3c92557cc6b0",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  }
+]

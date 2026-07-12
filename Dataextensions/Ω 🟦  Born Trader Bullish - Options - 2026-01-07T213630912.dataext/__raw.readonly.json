@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DF5C6985-0B40-4D4D-9C1E-F4AED61EA32C"
+  ],
+  "Name": [
+    "Born Trader Bullish - Options - 2026-01-07T213630912"
+  ]
+}

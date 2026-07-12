@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "40B00F24-1731-422D-BCD8-7ED2F30830F1"
+  ],
+  "Name": [
+    "11-01 Options Clients - Never Traded Options"
+  ]
+}

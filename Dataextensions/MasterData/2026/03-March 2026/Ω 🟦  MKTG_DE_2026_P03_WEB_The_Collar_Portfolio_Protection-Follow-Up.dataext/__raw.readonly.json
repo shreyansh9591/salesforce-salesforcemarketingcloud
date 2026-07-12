@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3085090D-6A93-446E-93A1-779DA319FD9E"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P03_WEB_The_Collar_Portfolio_Protection-Follow-Up"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "2fa77030-8be1-4ae6-95ce-8a23ac87756c",
+  "name": "Client_unsubscribe_Newsletter",
+  "key": "bebbec0d-b19a-470b-b4f3-d855d66eac29",
+  "description": "",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, ParentId, PersonEmail, Name , Account_ID\n\nFrom Master_Client_DE\n\nWhere PC_Newsletter = 'False'",
+  "targetName": "Client_unsubscribe_Newsletter",
+  "targetKey": "2CEC15C9-83A3-4BD0-AD4F-9778DCE8A2FC",
+  "targetId": "014eb363-d777-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2022-01-17T15:23:24.917",
+  "modifiedDate": "2022-01-17T17:19:08.49",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50571,
+  "isFrozen": false
+}

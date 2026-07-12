@@ -1,0 +1,7 @@
+Dataextension name: 2-21 Linking Letter Client Reminder List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

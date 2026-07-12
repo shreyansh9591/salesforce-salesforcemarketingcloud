@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f1142773-074e-4a72-917e-7d5e130aaa5c",
+  "name": "Acc with task",
+  "key": "F1142773-074E-4A72-917E-7D5E130AAA5C",
+  "description": "",
+  "queryText": "Select A.ID_Acc as ID_Acc,\nB.Id as ID,\nA.DynamicsId__c as DynamicsId__c_Acc,\nB.DynamicsId__c as DynamicsId__c\nfrom [Acc ID] A\nJoin ent.Task_Salesforce_1 B\nON A.ID_Acc = B.AccountId",
+  "targetName": "Acc with Task",
+  "targetKey": "AAC77738-16B4-4F93-9519-87E0F16B4C20",
+  "targetId": "bc99d339-ef83-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2023-11-15T14:01:49.873",
+  "modifiedDate": "2023-11-17T10:30:58.75",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

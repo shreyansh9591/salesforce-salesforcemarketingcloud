@@ -1,0 +1,1568 @@
+{
+  "id": 322970,
+  "customerKey": "b72f64fe-6679-4034-9f4c-b4e8be7e9565",
+  "objectID": "270e9e1b-c48b-4828-86fa-8a202643d815",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "AOP - Started Not Completed - Email 4 - Platforms [Phase 1]",
+  "owner": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "createdDate": "2026-07-10T22:20:20.27-06:00",
+  "createdBy": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "modifiedDate": "2026-07-10T22:21:16.433-06:00",
+  "modifiedBy": {
+    "id": 713509346,
+    "email": "rloria@tradestation.com",
+    "name": "Rebeca Loria",
+    "userId": "713509346"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/322970/thumbnail"
+  },
+  "category": {
+    "id": 219583,
+    "name": "AOP Started Not Completed Journey [Phase 1]",
+    "parentId": 146573
+  },
+  "views": {
+    "text": {
+      "content": "[View online](%%view_email_url%%)\n\n[TradeStation Logo](https://www.tradestation.com/)\n\nYou’ve already started your TradeStation application. Finishing it opens the door to an ecosystem of technology built for serious traders.\n\n[Complete application](https://getstarted2.tradestation.com/intro)\n\nFrom TITAN X, our most advanced desktop platform, to the TradeStation Mobile App, and HUB, our browser-based portfolio command center, you get access to institutional-grade analysis, seamless account management, and full-platform performance wherever the market takes you.\n\nTITAN X\n\nOur next-generation platform for Windows and Mac, engineered to get you from idea to execution faster.\n\n- Advanced charting including new styles like Equivolume and Heikin-Ashi charts\nEnhanced options ordering for complex, multi-leg strategies\n- Fully customizable workspaces with massive multi-monitor support\n\nMobile App\n\nPlatform power in the palm of your hand to help you stay on top of your strategies.\n\n- Intelligent layout adapts to how you trade, putting your most-used tools front and center\n- Group complex options strategies to monitor multi-leg positions at a glance\n- Overlay 45+ technical studies on mobile charts for deep analysis\n\nHUB\n\nYour portfolio command center in any browser — seamlessly connected to TITAN X and our Mobile App.\n\n- View your portfolio, positions, and balances in one unified dashboard\n- Execute trades in context — move from portfolio to position to trade in seconds\n- Watchlists and alerts stay in sync with TITAN X and the Mobile App automatically\n\nTITAN X\n\nOur next-generation platform for Windows and Mac, engineered to get you from idea to execution faster.\n\n- Advanced charting including new styles like Equivolume and Heikin-Ashi charts\n- Enhanced single- and multi-leg options tools & strategies\n- Fully customizable multi-asset workspaces\n\nMobile app\n\nPlatform power in the palm of your hand to help you stay on top of your strategies.\n\n- Intelligent layout adapts to how you trade, putting your most-used tools front and center\n- Group complex options strategies to monitor multi-leg positions at a glance\n- Overlay 45+ technical studies on mobile charts for deep analysis\n\nHUB\n\nYour portfolio command center in any browser — seamlessly connected to TITAN X and our Mobile App.\n\n- Central portal for account management, research, and trading\n- Execute trades in context — move from portfolio to position to trade in seconds\n- Watchlists and alerts stay in sync with TITAN X and the Mobile App automatically\n\nDesktop platform\n\nThe classic TradeStation experience for advanced traders, backed by years of continual development.\n\n- Automate with EasyLanguage and build custom indicators and complex strategies\n- Harness OptionStation© Pro's advanced options analysis tools\n\nDesktop platform\n\nThe classic TradeStation experience for advanced traders, backed by years of continual development.\n\n- Automate with EasyLanguage and build custom indicators and complex strategies\n- Harness OptionStation© Pro's advanced options analysis tools\n\nNeed some assistance?\n\n[Call us](tel:9546527677)\n[Email us](mailto:newaccountservices@tradestation.com)\n\n[Facebook](https://www.facebook.com/tradeStation)\n[Twitter](https://x.com/tradestation)\n[Instagram](https://www.instagram.com/tradestation)\n[YouTube](https://www.youtube.com/tradestation)\n[Linkedin](https://linkedin.com/company/tradestation)\n\nIMPORTANT INFORMATION\n\n%%=ContentBlockbyID(\"161102\")=%%%%=ContentBlockbyID(\"161101\")=%%%%=ContentBlockbyID(\"141495\")=%%\n\nID5236216 D022026 P11300330345\n\n© TradeStation. All rights reserved.\n\nWe respect your right to privacy – [click here](https://www.tradestation.com/important-information/privacy-notice/) to view our Privacy Notice.\n\nThis email was sent by: %%Member_Busname%%\n%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n\n[Click here](%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%) to unsubscribe.\n\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "content": "An Ecosystem Built for Born Traders",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "content": "Synchronized trading across desktop, web, and mobile.",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title>An Ecosystem Built for Born Traders</title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block; }           :root { color-scheme: light dark; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings xmlns:o=\"urn:schemas-microsoft-com:office:office\">                    <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                   <w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\">               <w:DontUseAdvancedTypographyReadingMail/>             </w:WordDocument>                  </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }           </style>                  <![endif]--><!--[if !mso]><!--><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css); @import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css);</style><!--<![endif]--><style type=\"text/css\">@media only screen and (min-width:480px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; } .mj-column-per-10 { width:10% !important; max-width: 10%; } .mj-column-per-90 { width:90% !important; max-width: 90%; } .mj-column-per-30 { width:30% !important; max-width: 30%; } .mj-column-per-70 { width:70% !important; max-width: 70%; } .mj-column-per-50 { width:50% !important; max-width: 50%; }       }</style><style type=\"text/css\">body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; } .links-0089FF a { color: #0089FF; text-decoration: none; } #body #main [x-apple-data-detectors-type] {            color: inherit !important;            -webkit-text-decoration-color: inherit !important;            text-decoration: inherit !important;           font-weight: inherit !important;          } [data-ogsc] .img-container img:hover, [data-ogsb] .img-container img:hover { background-color: transparent !important } u ~ div .img-container img + div { display: none } .links-0089FF-underline a { color: #0089FF; text-decoration: underline; } .mso-button-dark-mode a {background: transparent !important;} .no-stack-equal-height-table { display: flex !important; }        .no-stack-equal-height-td { display: inline-block !important; }       .no-stack-equal-height-content { display: table !important; vertical-align: initial !important; }        u ~ div ul, u ~ div ol {margin-left: -3px} [data-ogsc] .social-container img:hover, [data-ogsb] .social-container img:hover { background-color: transparent !important }                                         @media only screen and (min-width:480px) {                         .padding-10px-50px-10px-50px { padding: 10px 50px 10px 50px !important} .padding-50px-0px-40px-0px { padding: 50px 0px 40px 0px !important} .max-width-320px { max-width: 320px !important} .padding-50px-50px-0px-50px { padding: 50px 50px 0px 50px !important} .font-size-16px { font-size: 16px !important} .line-height-1-50 { line-height: 1.50 !important} .padding-50px-50px-50px-50px { padding: 50px 50px 50px 50px !important} .padding-0px-50px-50px-50px { padding: 0px 50px 50px 50px !important}        .equal-height-column {         display: flex;       } .padding-0px-0px-0px-0px { padding: 0px 0px 0px 0px !important} .img-full-width { max-width: 100% !important} .text-align-left { text-align: left !important} .padding-0px-0px-0px-25px { padding: 0px 0px 0px 25px !important}          .equal-height-content { height: 100%; }        .padding-50px-0px-0px-0px { padding: 50px 0px 0px 0px !important} .padding-25px-25px-50px-150px { padding: 25px 25px 50px 150px !important} .padding-25px-150px-50px-25px { padding: 25px 150px 50px 25px !important} .padding-50px { padding: 50px !important} .padding-50px-50px-10px-50px { padding: 50px 50px 10px 50px !important} .padding-10px-50px-50px-50px { padding: 10px 50px 50px 50px !important}             }                               @media screen and (prefers-color-scheme: dark) {                         .dark-mode-background-color-000000:not([class^=\"x_\"]) { background-color: #000000 !important} .dark-mode-link-color-FFFFFF:not([class^=\"x_\"]) a { color: #FFFFFF !important} .light-mode-image:not([class^=\"x_\"]) { display: none !important } .dark-mode-image:not([class^=\"x_\"]) { display: block !important } .dark-mode-color-FFFFFF:not([class^=\"x_\"]) { color: #FFFFFF !important}             }</style><style type=\"text/css\">ul{display: block;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}@media only screen and (min-width: 480px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-16px { font-size: 16px !important; } .font-size-16px { font-size: 16px !important} .ul-d2f50420-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d2f50420-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } ul li { tab-stops: 100%; } .ul-d2f970f0-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d2f970f0-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .ul-d2fdddc0-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d2fdddc0-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .mso-text-align-left-font-size-16px { text-align: left !important; font-size: 16px !important; } .ul-d3018740-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d3018740-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .ul-d30557d0-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d30557d0-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .ul-d3088c20-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d3088c20-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .ul-d30c0e90-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d30c0e90-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           } .ul-d3102d40-7cdf-11f1-b39f-af9b52061b1a li {            margin-left: -47px !important;            text-indent: -17px; }         .ul-d3102d40-7cdf-11f1-b39f-af9b52061b1a li li {            margin-left: -47px !important;           text-indent: -17px;           }                 </style>             <![endif]--><!--[if gte mso 16]>                 <style>                     .mso-text-white a { mso-style-textfill-type: gradient; mso-style-textfill-fill-gradientfill-stoplist: \"0 \\#FFFFFF 0 100000\\,100000 \\#FFFFFF 0 100000\"; color: #000000 !important; }                  </style>             <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }               @supports(--css:variables) {                         td[style*=\"border-radius\"] { -webkit-filter: drop-shadow(0 0 1px transparent); }             }</style></head><body style=\"word-spacing:normal;background-color:#F9FAFC;\" class=\"body dark-mode-background-color-000000\" id=\"body\"><!--[if !mso]><!--><div style=\"display: none;\">&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &nbsp;</div><!--<![endif]--><img             id=\"k_trk\"             src=\"https://production.k-trk.com/ktrack/?k=69cbe43852409\"             style=\"height:1px !important;                 width:1px !important;                 border-width:0 !important;                 margin-top:0 !important;                 margin-bottom:0 !important;                 margin-right:0 !important;                 margin-left:0 !important;                 padding-top:0 !important;                 padding-bottom:0 !important;                 padding-right:0 !important;                 padding-left:0 !important;                 display:block;\"             alt=\"\"             title=\"\"             border=\"0\"             width=\"1\"             height=\"1\"         /><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div class=\"dark-mode-background-color-000000\" style=\"background-color:#F9FAFC;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"461342\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\"><tr><td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:167px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"header\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:167px;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url('https://www.tradestation.com/');background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"913022\"></div></td></tr></table><!--[if !mso]><!--><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"275801\"></div></td></tr></table><!--<![endif]--></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"250993\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: block; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:550px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"730694\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--<![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:20px 25px 0px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 0px 50px;\" class=\"block-grid padding-50px-50px-0px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"318583\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:20px 25px 20px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 50px 50px;\" class=\"block-grid padding-50px-50px-50px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"468851\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px 25px 20px 25px;text-align:center;vertical-align:top;mso-padding-alt:0px 50px 50px 50px;\" class=\"block-grid padding-0px-50px-50px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"102737\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-desktop block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:75px;\" ><![endif]--><div class=\"mj-column-per-10 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:10%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"743364\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:675px;\" ><![endif]--><div class=\"mj-column-per-90 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:90%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;mso-padding-alt:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"783510\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"225889\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 20px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"931946\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-desktop block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:75px;\" ><![endif]--><div class=\"mj-column-per-10 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:10%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"754960\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:675px;\" ><![endif]--><div class=\"mj-column-per-90 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:90%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;mso-padding-alt:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"546297\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"981194\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 20px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"754609\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-desktop block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:75px;\" ><![endif]--><div class=\"mj-column-per-10 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:10%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"852156\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:675px;\" ><![endif]--><div class=\"mj-column-per-90 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:90%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;mso-padding-alt:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"420299\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"869171\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 20px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"578897\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 50px 25px 50px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-mobile block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:30%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0 0 0 0;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:210px;\" class=\"img-full-width\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"624442\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:70%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"931734\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"833392\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"220315\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 50px 25px 50px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-mobile block-grid equal-height-column\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"equal-height-content\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0 0 0 0;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:210px;\" class=\"img-full-width\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"432000\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"equal-height-content\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"451742\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"202950\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"596545\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 50px 50px 50px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-mobile block-grid equal-height-column\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"equal-height-content\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0 0 0 0;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:210px;\" class=\"img-full-width\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"609894\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"equal-height-content\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"668465\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"477853\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"712035\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section dark-mode-background-color-000000\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 50px 25px 50px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-mobile block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:210px;\" ><![endif]--><div class=\"mj-column-per-30 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:30%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0 0 0 0;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:210px;\" class=\"img-full-width\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"187015\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:490px;\" ><![endif]--><div class=\"mj-column-per-70 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:70%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:top;mso-border-alt:none;padding:0;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"695136\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"503428\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"262304\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:75px;\" ><![endif]--><div class=\"mj-column-per-10 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:10%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"374737\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:675px;\" ><![endif]--><div class=\"mj-column-per-90 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:90%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"border-radius:0px;vertical-align:middle;padding:0px 25px 0px 0px;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"976044\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 25px 5px 25px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:middle;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"885779\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 10px 10px 10px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:780px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0;line-height:0;text-align:left;display:inline-block;width:100%;direction:ltr;vertical-align:top;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:780px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"border-radius:0px;vertical-align:top;padding:0px 25px 0px 25px;mso-padding-alt:0px 0px 0px 0px;\" class=\"padding-0px-0px-0px-0px\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"812680\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px 10px 25px 10px;text-align:center;vertical-align:top;mso-padding-alt:0px 50px 50px 50px;\" class=\"block-grid padding-0px-50px-50px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#0F2451;border-radius:8px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"445176\"></div></td></tr><tr><td><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"font-size:0px;text-align:center;vertical-align:top;padding:0px;word-break:break-word;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:350px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"984593\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:350px;\" ><![endif]--><div class=\"mj-column-per-50 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"762514\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:25px;text-align:center;vertical-align:top;mso-padding-alt:50px;\" class=\"block-grid padding-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"social-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.facebook.com/tradeStation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Facebook\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/OlFEN0cdgSCCpHzgHDhUxkXoVK44CCMOfX1RkpWK.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://x.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Twitter\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/wlYXXUXqBTd2PVhKXTcy9433AGfD3h0Yqwyqe4Tx.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.instagram.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Instagram\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/dTZ5unyitcA3zbMcMt73TXt1AhkHXYGeBTwEnyOM.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.youtube.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"YouTube\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jFSOzDonXE8JZBRWSzLE452PsJ3gz9ujqWxmCtYn.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://linkedin.com/company/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Linkedin\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/yznJgRnTGJjaMJrFg6KaSJOm4FptECXJH7HyYgFp.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:15px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 10px 50px;\" class=\"block-grid padding-50px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"539228\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"521982\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"902310\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"108417\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"964492\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "102737": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px;word-break:break-word;mso-padding-alt:0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">From TITAN X, our most advanced desktop platform, to the TradeStation Mobile App, and HUB, our browser-based portfolio command center, you get access to institutional-grade analysis, seamless account management, and full-platform performance wherever the market takes you.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "108417": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">This email was sent by: %%Member_Busname%%<br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "187015": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"210\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/UI3wvvmCKlDzRwrpRJH4tg8DfTDn84usqKoXw23z.png?utm_source=email:69cbe43852409\" style=\"border:none;border-radius:8px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "202950": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Platform power in the palm of your hand to help you stay on top of your strategies.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "220315": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:0px 0px 0px 12px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><ul class=\"ul-d3018740-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 19px; list-style-type: disc; mso-para-margin-left: 19px;\"><li style=\"padding-left: 0px; margin-left: 0px; margin-top: 16px; margin-bottom: 7px;\">Advanced charting including new styles like Equivolume and Heikin-Ashi charts</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 7px;\">Enhanced single- and multi-leg options tools &amp; strategies</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 16px;\">Fully customizable multi-asset workspaces</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "225889": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Our next-generation platform for Windows and Mac, engineered to get you from idea to execution faster.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "250993": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Z1SCrkbakbFIeKRCcosNUhOIV6jyVslajrVwOl6J.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "262304": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:0px 0px 0px 12px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><ul class=\"ul-d30c0e90-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 19px; list-style-type: disc; mso-para-margin-left: 19px;\"><li style=\"padding-left: 0px; margin-left: 0px; margin-top: 16px; margin-bottom: 7px;\">Automate with EasyLanguage and build custom indicators and complex strategies</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 16px;\">Harness OptionStation© Pro's advanced options analysis tools</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "275801": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" alias=\"TS logo\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Zlc7ImEG42E4u3sh5T8YseVuqZ3RWzrd1JgVToxZ.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "318583": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px;word-break:break-word;mso-padding-alt:0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">You’ve already started your TradeStation application. <span style=\"color: #0089ff;\"><strong>Finishing it opens the door to an ecosystem of technology built for serious traders.&nbsp;</strong></span></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "374737": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/28rDwguxBG1s4ybZDv2eSLG3Sm6YKTR8NvGENN6j.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "420299": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-0px text-container\" style=\"font-size:0px;padding:0px 0px 0px 20px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:bold;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">HUB</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "432000": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"210\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/khWBjEnvJMjHB7hMgYyWaUi09EG3M2IBZYVWaBQ2.png?utm_source=email:69cbe43852409\" style=\"border:none;border-radius:8px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "445176": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-50px-0px-0px-0px text-container\" style=\"font-size:0px;padding:25px 0px 0px 0px;word-break:break-word;mso-padding-alt:50px 0px 0px 0px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#FFFFFF;\" class=\"mso-font-size-16px font-size-16px\"><p style=\"margin: 0;\"><strong>Need some assistance?</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "451742": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>Mobile app</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "461342": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:right;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:right;mso-line-height-alt:0.875em;color:#0089FF;\" class=\"dark-mode-link-color-FFFFFF\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "468851": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://getstarted2.tradestation.com/intro\" fillcolor=\"#0089FF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:171.75pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://getstarted2.tradestation.com/intro\" style=\"display: inline-block; width: auto; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"230\" class=\"font-size-16px\">Complete application</a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "477853": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Your portfolio command center in any browser — seamlessly connected to TITAN X and our Mobile App.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "503428": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">The classic TradeStation experience for advanced traders, backed by years of continual development.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "521982": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">%%=ContentBlockbyID(\"161102\")=%%%%=ContentBlockbyID(\"161101\")=%%%%=ContentBlockbyID(\"141495\")=%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "539228": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "546297": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-0px text-container\" style=\"font-size:0px;padding:0px 0px 0px 20px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>Mobile App</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "578897": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><ul class=\"ul-d2fdddc0-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 15px; list-style-type: disc; mso-para-margin-left: 15px;\"><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-top: 0px; margin-bottom: 0px;\">View your portfolio, positions, and balances in one unified dashboard</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Execute trades in context — move from portfolio to position to trade in seconds</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Watchlists and alerts stay in sync with TITAN X and the Mobile App automatically</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "596545": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:0px 0px 0px 12px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><ul class=\"ul-d30557d0-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 19px; list-style-type: disc; mso-para-margin-left: 19px;\"><li style=\"padding-left: 0px; margin-left: 0px; margin-top: 16px; margin-bottom: 7px;\">Intelligent layout adapts to how you trade, putting your most-used tools front and center</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 7px;\">Group complex options strategies to monitor multi-leg positions at a glance</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 16px;\">Overlay 45+ technical studies on mobile charts for deep analysis</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "609894": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"210\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/JnGiYhpNkQPr8UCgKC1lwcVDLQCHv3L2EMZBpPAa.png?utm_source=email:69cbe43852409\" style=\"border:none;border-radius:8px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "624442": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"210\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/59KbjBv7syWAdnFSaKN8daNDFy0OtMEmjfCcDFpi.png?utm_source=email:69cbe43852409\" style=\"border:none;border-radius:8px;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "668465": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>HUB</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "695136": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>Desktop platform</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "712035": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:0px 0px 0px 12px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><ul class=\"ul-d3088c20-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 19px; list-style-type: disc; mso-para-margin-left: 19px;\"><li style=\"padding-left: 0px; margin-left: 0px; margin-top: 16px; margin-bottom: 7px;\">Central portal for account management, research, and trading</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 7px;\">Execute trades in context — move from portfolio to position to trade in seconds</li><li style=\"padding-left: 0px; margin-left: 0px; margin-bottom: 16px;\">Watchlists and alerts stay in sync with TITAN X and the Mobile App automatically</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "730694": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/ZA9WbF5bHokDPDymwpjPzjTvkwTw3fM9itUz9NUB.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "743364": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/28rDwguxBG1s4ybZDv2eSLG3Sm6YKTR8NvGENN6j.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "754609": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><ul class=\"ul-d2f970f0-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 15px; list-style-type: disc; mso-para-margin-left: 15px;\"><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-top: 0px; margin-bottom: 0px;\">Intelligent layout adapts to how you trade, putting your most-used tools front and center</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Group complex options strategies to monitor multi-leg positions at a glance</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Overlay 45+ technical studies on mobile charts for deep analysis</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "754960": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/26urs55jvvHtWx8Np27KEFdGkoVOIsBFLvUpQO1d.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "762514": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-150px-50px-25px button-container\" style=\"font-size:0px;padding:0px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 150px 50px 25px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"mailto:newaccountservices@tradestation.com\" fillcolor=\"#FFFFFF\" arcsize=\"19%\" style=\"v-text-anchor:middle;width:129pt;height:31.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"mailto:newaccountservices@tradestation.com\" style=\"display: inline-block; width: auto; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 8px 50px 8px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"173\" class=\"font-size-16px\">Email us</a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "783510": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-0px text-container\" style=\"font-size:0px;padding:0px 0px 0px 20px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>TITAN X</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "812680": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><ul class=\"ul-d3102d40-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 15px; list-style-type: disc; mso-para-margin-left: 15px;\"><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-top: 0px; margin-bottom: 0px;\">Automate with EasyLanguage and build custom indicators and complex strategies</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Harness OptionStation© Pro's advanced options analysis tools</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "833392": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Our next-generation platform for Windows and Mac, engineered to get you from idea to execution faster.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "852156": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/QBxWouFV1Fi6XDQugt88eCGv2oVxUnIj7NXcAaZJ.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "869171": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Your portfolio command center in any browser — seamlessly connected to TITAN X and our Mobile App.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "885779": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">The classic TradeStation experience for advanced traders, backed by years of continual development.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "902310": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">ID5236216 D022026 P11300330345</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a href=\"https://www.tradestation.com/important-information/privacy-notice/\" title=\"click here\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "913022": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" alias=\"TS logo\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:69cbe43852409\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "931734": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-25px text-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.50;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-text-align-left-font-size-16px text-align-left font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>TITAN X</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "931946": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><ul class=\"ul-d2f50420-7cdf-11f1-b39f-af9b52061b1a\" style=\"display: block; margin-top: 0px; margin-bottom: 0px; padding-left: 15px; list-style-type: disc; mso-para-margin-left: 15px;\"><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-top: 0px; margin-bottom: 0px;\">Advanced charting including new styles like Equivolume and Heikin-Ashi charts<br>Enhanced options ordering for complex, multi-leg strategies</li><li style=\"font-size: 14px; padding-left: 0px; margin-left: 0px; margin-bottom: 0px;\">Fully customizable workspaces with massive multi-monitor support</li></ul></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "964492": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "976044": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-0px-0px text-container\" style=\"font-size:0px;padding:0px 0px 0px 20px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\"><strong>Desktop platform</strong></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "981194": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:0px;line-height:1.30;text-align:left;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">Platform power in the palm of your hand to help you stay on top of your strategies.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "984593": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"padding-25px-25px-50px-150px button-container\" style=\"font-size:0px;padding:25px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 25px 50px 150px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"tel:9546527677\" fillcolor=\"#FFFFFF\" arcsize=\"19%\" style=\"v-text-anchor:middle;width:117pt;height:31.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\"><![endif]--> <a href=\"tel:9546527677\" style=\"display: inline-block; width: auto; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 8px 50px 8px 50px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"157\" class=\"font-size-16px\">Call us</a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "channels": {
+    "email": true,
+    "web": false
+  },
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "legacy": {
+        "legacyId": 89659,
+        "legacyKey": "b72f64fe-6679-4034-9f4c-b4e8be7e9565",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 89659,
+    "legacyKey": "b72f64fe-6679-4034-9f4c-b4e8be7e9565",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

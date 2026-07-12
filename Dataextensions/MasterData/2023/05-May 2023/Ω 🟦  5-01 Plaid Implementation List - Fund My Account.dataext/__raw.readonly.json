@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "836AED1F-6EC4-460A-A93F-5FD98D156CDC"
+  ],
+  "Name": [
+    "5-01 Plaid Implementation List - Fund My Account"
+  ]
+}

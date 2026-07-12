@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0C9813F6-3067-4592-99B1-DF95FDC2B66F"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_WEB_Technical_Trading_Across_Stocks_and_Futures_Invite"
+  ]
+}

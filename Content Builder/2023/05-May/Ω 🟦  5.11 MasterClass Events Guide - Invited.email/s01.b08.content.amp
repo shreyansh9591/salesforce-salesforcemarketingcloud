@@ -1,0 +1,370 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;700&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: rgb(0,137,207);
+    background: -moz-linear-gradient(170deg, rgba(112, 198, 167, 1) 0%, rgba(20, 149, 207, 1) 50%, rgba(32, 86, 168, 1) 100%);
+    background: -webkit-linear-gradient(170deg, rgba(112, 198, 167, 1) 0%, rgba(20, 149, 207, 1) 50%, rgba(32, 86, 168, 1) 100%);
+    background: linear-gradient(170deg, rgba(112, 198, 167, 1) 0%, rgba(20, 149, 207, 1) 50%, rgba(32, 86, 168, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#2056A8', endColorstr='#70C6A7', GradientType=1);
+  }
+  @media (min-width: 800px){
+    .br-mobile {display: none !important;}
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    #outlookContainer{width: 100%;}
+  }
+
+  @media (max-width: 640px){
+
+    .main-title{font-size: 60px!important; mso-line-height-rule: exactly; line-height: 63px!important;}
+
+    .main-subtitle{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .textList-name {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 20px!important;}
+
+    .textList-date {width: 100%!important; display: block!important; float: left!important;font-size: 17px!important; mso-line-height-rule: exactly; line-height: 20px!important;}
+
+    .textList-border {width: 100%!important; display: block!important; float: left!important;height:20px!important;border:0!important;border-top:1px solid #60c3ad!important}
+
+    .textList-hide-spacer {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-hide-spacer td{display: block!important; width: 100%!important; height: 15px!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont{width: 100%!important; font-size: 17px!important;}
+
+    .button-generic{display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .mobile-center {margin: 0 auto !important; text-align: center !important;}
+
+    .img-mobile {margin: 0 auto 20px !important; max-width: 100% !important;}
+
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 45px!important; mso-line-height-rule: exactly; line-height: 45px!important;}
+
+    .main-subtitle{font-size: 14px!important; mso-line-height-rule: exactly; line-height: 17px!important;}
+
+
+
+  }
+</style>
+
+<!--[if mso]>
+<style type="text/css">
+body, table, td {font-family: Arial, Helvetica, sans-serif !important;}
+</style>
+<![endif]-->
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table role="presentation" class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="images/Event_Emails_Refresh_Multiple_02_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- Day Multi Events: BEGIN -->
+                           <tr><td class="textList-middle-spacer" width="100%" height="65" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table role="presentation" class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="86%" style="border-collapse: collapse; width: 86%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="textList-date" width="30%" valign="top" align="center" style="width:30%; color: #21409a; font-size: 21px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+                            <div style="padding: 0!important; margin:0!important; text-align: center;">
+                              <p style="padding: 0!important; margin:0!important;">
+                                MAY <br>
+                                </p><p style="padding: 0!important; margin:0!important;font-size: 80px; font-weight: 700; line-height: 80px; color: #1e89ca">16</p>
+                                <span style="color: #7f7f7f">11:00 AM ET</span><br><br class="br-mobile">
+                              <p></p>
+                            </div>
+                        </td>
+
+                        <td class="textList-border" width="5%" height="100%" style="mso-line-height-rule: exactly; line-height: 100%; font-size: 1px; width: 5%; height: 100%; border-left: 1px solid #60c3ad;">&nbsp;</td>
+
+                        <td class="textList-items" style="width:65%;" width="65%" valign="top">
+                          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="top" class="textList-name" style="color: #1e89ca; font-size: 25px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/" target="_blank" style="text-decoration:none !important; color: #1e89ca;"><span style="text-decoration: none;">Strategy Elements – Trade Analysis in the Strategy Performance Report</span></a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" class="textList-txt" style="color: #abacad; font-size: 16px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Learn how to measure the performance of trading strategies to gauge the effectiveness and profitability of trades in the historical backtest during a strategy development process.                                </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA BLUE: BEGIN -->
+                            <tr class="cta">
+                              <td align="center">
+                                <table role="presentation" class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                  <tr>
+                                    <td align="center" valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 27px; text-align: left; padding: 15px 40px;">
+                                      <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                        <tr>
+                                          <td><a class="button-generic" href="https://tradestation.zoom.us/webinar/register/9216834987906/WN_lOtBL89VTtK_O501UcnACw" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Sign Me Up</a></td>
+                                        </tr>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA BLUE: END -->
+
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="textList-middle-spacer" width="100%" height="65" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 65px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table role="presentation" class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="86%" style="border-collapse: collapse; width: 86%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="textList-date" width="30%" valign="top" align="center" style="width:30%; color: #21409a; font-size: 21px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; height: 100%;">
+                            <div style="padding: 0!important; margin:0!important; text-align: center;">
+                              <p style="padding: 0!important; margin:0!important;">
+                               MAY <br>
+                                </p><p style="padding: 0!important; margin:0!important;font-size: 80px; font-weight: 700; line-height: 80px; color: #1e89ca">23</p>
+                                <span style="color: #7f7f7f">11:00 AM ET</span><br><br class="br-mobile">
+                              <p></p>
+                            </div>
+                        </td>
+
+                        <td class="textList-border" width="5%" style="mso-line-height-rule: exactly; line-height: 100%; font-size: 1px; width: 5%; height: 100%; border-left: 1px solid #60c3ad;"></td>
+
+                        <td class="textList-items" style="width:65%; height: 100%;" width="65%" valign="top">
+                          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="top" class="textList-name" style="color: #1e89ca; font-size: 25px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/" target="_blank" style="text-decoration:none !important; color: #1e89ca;"><span style="text-decoration: none;">Technical Analysis – Futures Open Interest and Commitments of Traders Data</span></a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">
+         &nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" class="textList-txt" style="color: #abacad; font-size: 16px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Learn a variety of ways to view and interpret open interest in futures markets thru the CFTC’s Commitments of Traders (COT) data.                                 </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">
+         &nbsp;</td>
+                            </tr>
+
+                            <!-- CTA BLUE: BEGIN -->
+                            <tr class="cta">
+                              <td align="center">
+                                <table role="presentation" class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                  <tr>
+                                    <td align="center" valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 27px; text-align: left; padding: 15px 40px;">
+                                      <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                        <tr>
+                                          <td><a class="button-generic" href="https://tradestation.zoom.us/webinar/register/2016834988513/WN_ZVBHWcfMTEuurKWahIdd1Q" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Sign Me Up</a></td>
+                                        </tr>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA BLUE: END -->
+
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="textList-middle-spacer" width="100%" height="65" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 65px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table role="presentation" class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="86%" style="border-collapse: collapse; width: 86%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="textList-date" width="30%" valign="top" align="center" style="width:30%; color: #21409a; font-size: 21px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+                            <div style="padding: 0!important; margin:0!important; text-align: center;">
+                              <p style="padding: 0!important; margin:0!important;">
+                                MAY <br>
+                                </p><p style="padding: 0!important; margin:0!important;font-size: 80px; font-weight: 700; line-height: 80px; color: #1e89ca">30</p>
+                                <span style="color: #7f7f7f">11:00 AM ET</span><br><br class="br-mobile">
+                              <p></p>
+                            </div>
+                        </td>
+
+                        <td class="textList-border" width="5%" height="100%" style="mso-line-height-rule: exactly; line-height: 100%; font-size: 1px; width: 5%; height: 100%; border-left: 1px solid #60c3ad;">&nbsp;</td>
+
+                        <td class="textList-items" style="width:65%;" width="65%" valign="top">
+                          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="top" class="textList-name" style="color: #1e89ca; font-size: 25px; mso-line-height-rule: exactly; line-height: 31px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/" target="_blank" style="text-decoration:none !important; color: #1e89ca;"><span style="text-decoration: none;">Leveraging EasyLanguage – Using Print and Commentary</span></a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" class="textList-txt" style="color: #abacad; font-size: 16px; mso-line-height-rule: exactly; line-height: 23px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                   Learn how to use Print and Commentary in studies and strategies to provide inline market commentary or a printout of calculated values when needed.                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA BLUE: BEGIN -->
+                            <tr class="cta">
+                              <td align="center">
+                                <table role="presentation" class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                  <tr>
+                                    <td align="center" valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 27px; text-align: left; padding: 15px 40px;">
+                                      <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;margin:0 auto;">
+                                        <tr>
+                                          <td><a class="button-generic" href="https://tradestation.zoom.us/webinar/register/8416834989298/WN_mA0vtiPdTQCPmLJ0v2SRDg" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Sign Me Up</a></td>
+                                        </tr>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA BLUE: END -->
+
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="textList-middle-spacer" width="100%" height="65" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 65px;">&nbsp;</td>
+                </tr>
+
+             
+          <!-- Day Multi Events: END -->
+
+     
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+
+
+</table>
+
+
+
+</td></tr></table></td></tr></table>

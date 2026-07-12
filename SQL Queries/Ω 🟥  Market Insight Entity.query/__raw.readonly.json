@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8245aead-8ede-4cd4-8ce6-ec7742b926a6",
+  "name": "Market Insight Entity",
+  "key": "5d4bbfb9-295c-4464-b91d-1a20f5b101ea",
+  "description": "",
+  "queryText": "Select FirstName, LastName, MasterRecordId, OwnerId, ParentId, PersonEmail, Account_ID, PersonIndividualId, RecordTypeId, Name, Type, Customer_ID__pc, Domestic_or_International__pc, FinServ__IndividualId__pc, FinServ__IndividualType__pc, Industry__pc, LastModifiedBy__pc, No_More_Business__pc, Region__pc, Relationship_Manager__c, Relationship_Manager__pc, Securities_and_International_Opt_Out__pc, TS_Customer_Segment__pc, TS_Customer_Type__pc, TS_Sec_Business_Line__pc, VIP_Level__pc, YCT_Courses__pc, YCT_Customer_Segment__pc, YCT_Opt_Out__pc, PersonContactId, PersonHasOptedOutOfEmail, PersonMailingCountry\nFROM ENT.[Account_Salesforce_4] a\nJOIN [External_Market_insghts_Upload_Entities] mi\nON mi.[Account_ID] = a.[ID]\n",
+  "targetName": "Market_Insights",
+  "targetKey": "2627F571-29E9-4F5D-B5F9-FD7A75D4B18A",
+  "targetId": "82f416b3-b834-eb11-a2f4-48df370ef735",
+  "targetDescription": "",
+  "createdDate": "2020-12-02T14:13:29.943",
+  "modifiedDate": "2020-12-02T14:13:29.943",
+  "targetUpdateTypeId": 2,
+  "targetUpdateTypeName": "Append",
+  "categoryId": 16337,
+  "isFrozen": false
+}

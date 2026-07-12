@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B06F3ABA-B18F-45FA-A726-DA587BE69D6C"
+  ],
+  "Name": [
+    "Improved Options Management on TradeStation Mobile Webinar Registrants"
+  ]
+}

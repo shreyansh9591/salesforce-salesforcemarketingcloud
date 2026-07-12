@@ -1,0 +1,13 @@
+Dataextension name: Sales-Feed - 2022-03-17T095958606
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FeedItem:Id          | Text(18)        | true     | false    |                 |
+| FeedItem:Body        | Text(4000)      | false    | false    |                 |
+| FeedItem:ParentId    | Text(18)        | false    | false    |                 |
+| FeedItem:CreatedDate | Date            | false    | false    |                 |
+| FeedItem:Parent:Contact:Id | Text(18)        | true     | false    |                 |
+| FeedItem:Parent:Contact:Email | EmailAddress    | false    | false    |                 |
+| FeedItem:Parent:Contact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| FeedItem:Parent:Contact:Name | Text(121)       | false    | false    |                 |
+| FeedItem:Parent:Contact:LastName | Text(80)        | false    | false    |                 |

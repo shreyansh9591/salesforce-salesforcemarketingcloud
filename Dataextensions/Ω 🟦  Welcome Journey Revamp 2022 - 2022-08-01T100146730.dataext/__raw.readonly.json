@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E58028A6-3DF7-4515-8DA9-FCDBD6DC896F"
+  ],
+  "Name": [
+    "Welcome Journey Revamp 2022 - 2022-08-01T100146730"
+  ]
+}

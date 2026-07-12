@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B355D210-BA4E-4C31-B02F-5146CC098FDA"
+  ],
+  "Name": [
+    "8-29 Retail Spread Markup Crypto Client Reminder List"
+  ]
+}

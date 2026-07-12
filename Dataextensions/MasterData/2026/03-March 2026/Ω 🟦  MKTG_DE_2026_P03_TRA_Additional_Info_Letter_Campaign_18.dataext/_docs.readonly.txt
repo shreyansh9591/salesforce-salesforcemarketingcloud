@@ -1,0 +1,6 @@
+Dataextension name: MKTG_DE_2026_P03_TRA_Additional_Info_Letter_Campaign_18
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| CID                  | Text(50)        | true     | false    |                 |

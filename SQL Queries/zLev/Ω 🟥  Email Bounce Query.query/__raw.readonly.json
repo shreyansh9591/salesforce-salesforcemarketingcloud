@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "98aca81b-e433-49ed-94e0-6284f8d6804c",
+  "name": "Email Bounce Query",
+  "key": "b076f2c1-6241-4fa6-a982-ff291654e38f",
+  "description": "",
+  "queryText": "SELECT\r\n    SubscriberKey\r\n    , EventDate\r\n    , Domain\r\n    , BounceCategoryID\r\n    , BounceCategory\r\n    , BounceTypeID\r\n    , BounceType\r\n    , SMTPBounceReason\r\n    , SMTPMessage\r\n    , SMTPCode\r\n    , BounceSubcategory\r\n    , BounceSubcategoryID\r\n    , TriggeredSendCustomerKey\r\n    , JobID\r\nFROM _Bounce\r\n\r\nwhere JOBID = '165250'\r\n",
+  "targetName": "Email Bounces",
+  "targetKey": "2EF5F9D9-B6C0-4E69-9D47-473931FB9298",
+  "targetId": "d24ad5f2-4fa1-ec11-ba31-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-03-11T09:33:25.82",
+  "modifiedDate": "2022-03-29T07:00:04.383",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 38706,
+  "isFrozen": false
+}

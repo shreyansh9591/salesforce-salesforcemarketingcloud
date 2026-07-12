@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "34721746-4E42-4F11-AD90-6C72616D4444"
+  ],
+  "Name": [
+    "2-8-24 End of Crypto Business IRA Client Reminder List"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": 5267,
+  "customerKey": "a1d93b6d-23a3-4cce-9346-07d5535dffe3",
+  "objectID": "2cbe3a5d-e516-4144-a458-76db1e8018ad",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "jake test",
+  "owner": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "createdDate": "2020-06-26T08:27:09.043-06:00",
+  "createdBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "modifiedDate": "2021-02-04T09:01:16.733-06:00",
+  "modifiedBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/5267/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "meta": {
+    "globalStyles": {
+      "isLocked": false,
+      "body": {
+        "max-width": "1280px"
+      },
+      "styling": {
+        "buttonstyling": {
+          "border": {
+            "allowUnlinking": true
+          }
+        }
+      }
+    }
+  },
+  "views": {
+    "html": {
+      "thumbnail": {},
+      "content": "%%[\nSET @subkey = _subscriberkey\nRedirect(CloudPagesURL(771,'subscriber',@subkey))\n]%%\n<!DOCTYPE html>\n<html>\n<head>\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\" />\n <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n <style class=\"main_style\">\n.layout-canvas-g { background-color: #FFFFFF; border: none; box-sizing: border-box; padding: 0px; width: 100%; }\n.layout-canvas-g > .header, .layout-canvas-g > .section, .layout-canvas-g > .footer { position: relative; overflow: hidden; width: 100%; overflow-wrap: break-word; }\n.layout-canvas-g > .section { margin: 10px 0px; }\n.layout-canvas-g > .section > .columns { box-sizing: border-box; overflow-wrap: break-word; }\nbody { color: #000000; font-family: Arial; font-size: 12px; margin: 0px auto; max-width: 1280px; }\n@media only screen and (max-width: 480px) {\n  .mobile-hidden { display: none !important; }\n  .responsive-td { width: 100% !important; display: block !important; padding: 0px !important; }\n}\n.layout-canvas-g > .section > .columns { width: 100%; }\n</style>\n\n</head>\n<body>\n<div class=\"layout layout-canvas-g\">\n <div class=\"section\">\n  <div class=\"columns col1\">\n   <div data-type=\"slot\" data-key=\"col1\"></div>\n  </div>\n </div>\n</div>\n</body>\n</html>\n",
+      "meta": {},
+      "slots": {
+        "col1": {
+          "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+          "maxBlocks": 0,
+          "allowedBlocks": [],
+          "modelVersion": 2
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "html"
+  ],
+  "modelVersion": 2
+}

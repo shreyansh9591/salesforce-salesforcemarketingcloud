@@ -1,0 +1,9 @@
+Dataextension name: TSIB Automation - English - 2020-10-29T092017797
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Account:Id           | Text(18)        | true     | false    |                 |
+| Account:BillingCountry | Text(80)        | false    | false    |                 |
+| Account:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| Account:Parent:Id    | Text(18)        | false    | false    |                 |
+| Account:Parent:PersonContactId | Text(18)        | true     | false    |                 |

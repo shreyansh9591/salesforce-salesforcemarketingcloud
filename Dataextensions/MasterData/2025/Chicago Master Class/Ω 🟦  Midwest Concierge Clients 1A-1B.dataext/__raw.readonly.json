@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "753454F9-C7F9-4A1E-AF89-BCD386B99EE1"
+  ],
+  "Name": [
+    "Midwest Concierge Clients 1A-1B"
+  ]
+}

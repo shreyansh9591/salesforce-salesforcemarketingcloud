@@ -1,0 +1,3 @@
+Select Distinct ContactID
+
+FROM Master_IP_Warming

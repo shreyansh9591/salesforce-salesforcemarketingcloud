@@ -1,0 +1,145 @@
+[
+  {
+    "Name": "ContactID",
+    "FieldType": "Text",
+    "ObjectID": "ccd1ebf3-0ec9-4eef-a606-de075de1d924",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "LeadID",
+    "FieldType": "Text",
+    "ObjectID": "82bfbd0a-81d8-41e4-a6f9-2813672fac10",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "SurveyName",
+    "FieldType": "Text",
+    "ObjectID": "024fcdbd-e6b4-4c88-91c4-e2f63af89708",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "SurveyQuestion",
+    "FieldType": "Text",
+    "ObjectID": "f02ccf31-1286-4042-814b-e38b77375eb1",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "SurveyResponse",
+    "FieldType": "Text",
+    "ObjectID": "28855413-b046-4b07-a723-b38d5b89f0e9",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "35d3b868-b2c4-4c37-8c9e-d0e36abce001",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "customerName",
+    "FieldType": "Text",
+    "ObjectID": "13cdc5c9-02d3-49a3-9f6c-4a694a5e6dce",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "InvitationLink",
+    "FieldType": "Text",
+    "ObjectID": "35649c90-c61e-4da1-b64b-37b32f939660",
+    "MaxLength": "1000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "InviteStatus",
+    "FieldType": "Text",
+    "ObjectID": "9c52e2fd-2d4a-4c6a-8d18-6669b3c34b08",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "SurveyInviteID",
+    "FieldType": "Text",
+    "ObjectID": "72874bba-479e-4e8b-9f45-63ecbce04e3a",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Rating",
+    "FieldType": "Text",
+    "ObjectID": "ea01a5ce-eafd-461f-9e44-4851b334127e",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "ResponseDate",
+    "FieldType": "Date",
+    "ObjectID": "13a1231d-b948-4d64-b020-66ea1cb79c69",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "InvitationDate",
+    "FieldType": "Date",
+    "ObjectID": "9f9bbf51-ef9a-4d91-ab5b-a7492339b5ac",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  }
+]

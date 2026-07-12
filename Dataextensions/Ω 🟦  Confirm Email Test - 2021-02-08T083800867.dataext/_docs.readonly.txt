@@ -1,0 +1,16 @@
+Dataextension name: Confirm Email Test - 2021-02-08T083800867
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:TS_Customer_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:CreatedBy__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Created_By__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:CreatedBy__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Linking_RepID_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |

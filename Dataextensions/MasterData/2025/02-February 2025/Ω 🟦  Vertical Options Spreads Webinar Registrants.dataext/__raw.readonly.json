@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B3B0F2CB-31D0-4814-B20C-F1CF23C1CC6F"
+  ],
+  "Name": [
+    "Vertical Options Spreads Webinar Registrants"
+  ]
+}

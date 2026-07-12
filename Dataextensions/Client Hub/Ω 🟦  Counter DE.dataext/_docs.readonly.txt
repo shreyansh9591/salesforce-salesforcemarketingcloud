@@ -1,0 +1,6 @@
+Dataextension name: Counter DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CounterName          | Text(50)        | true     | true     |                 |
+| LastUsedID           | Number          | true     | false    |                 |

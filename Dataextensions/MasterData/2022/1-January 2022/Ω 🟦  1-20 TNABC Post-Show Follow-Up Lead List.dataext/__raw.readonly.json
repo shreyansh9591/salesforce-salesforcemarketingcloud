@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "490F9906-B4EA-405C-8F9D-2C20F2C9D22C"
+  ],
+  "Name": [
+    "1-20 TNABC Post-Show Follow-Up Lead List"
+  ]
+}

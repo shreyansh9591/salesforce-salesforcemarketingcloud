@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0DDE0EB8-FF1B-40B6-B62F-B8EA47C63E65"
+  ],
+  "Name": [
+    "Equities Futures Welcome DE - Entry"
+  ]
+}

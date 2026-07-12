@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8A90DDDB-4430-49A7-A1A6-C27C52946069"
+  ],
+  "Name": [
+    "Global Investor Survey 2023 Invite Clickers"
+  ]
+}

@@ -1,0 +1,20 @@
+Dataextension name: Options Lead Journey - Website - 2020-10-22T072813316
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:Country         | Text(80)        | false    | false    |                 |
+| Lead:State           | Text(80)        | false    | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |
+| Lead:LastName        | Text(80)        | false    | false    |                 |
+| Lead:FirstName       | Text(40)        | false    | false    |                 |
+| Lead:IndividualId    | Text(18)        | false    | false    |                 |
+| Lead:ConvertedContact:Id | Text(18)        | false    | false    |                 |
+| Lead:ConvertedContact:FirstName | Text(40)        | false    | false    |                 |
+| Lead:ConvertedContact:LastName | Text(80)        | false    | false    |                 |
+| Lead:ConvertedContact:FinServ__Citizenship__c | Text(50)        | false    | false    |                 |
+| Lead:ConvertedContact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| Lead:ConvertedAccount:Id | Text(18)        | false    | false    |                 |
+| Lead:ConvertedAccount:FirstName | Text(40)        | false    | false    |                 |

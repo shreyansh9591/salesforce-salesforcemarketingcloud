@@ -1,0 +1,10 @@
+{
+  "ssjsActivityId": "1abaee4d-9f73-4b43-b42d-a6fc34e9859d",
+  "name": "Check_Automation_Status",
+  "key": "904770f8-e7ae-4442-be8d-403da0001700",
+  "description": "",
+  "script": "<script runat=\"server\">\n  Platform.Load(\"Core\", \"1\");\n\n  function getStatusName(status) {\n    switch (status) {\n      case -1: return 'Error';\n      case 0: return 'Building error';\n      case 1: return 'Building';\n      case 2: return 'Ready';\n      case 3: return 'Running';\n      case 4: return 'Paused';\n      case 5: return 'Stopped';\n      case 6: return 'Scheduled';\n      case 7: return 'Awaiting trigger';\n      case 8: return 'Inactive trigger';\n      default: return 'Unknown status';\n    }\n  }\n\n  var api = new Script.Util.WSProxy();\n  var automationDE = DataExtension.Init(\"2A69FE9B-D5AC-4652-9B67-7AF2EF268D65\");\n  var data = automationDE.Rows.Retrieve();\n  \n  var cols = [\"CustomerKey\", \"Status\"];\n  var filter = {\n    Property: \"CustomerKey\",\n    SimpleOperator: \"equals\"\n  };\n  \n  for (var i = 0; i < data.length; i++) {\n    filter[\"Value\"] = data[i].Key;\n\n    var result = api.retrieve(\"Automation\", cols, filter);\n    var status = getStatusName(result.Results[0].Status);\n    var res = Platform.Function.UpdateData(\"Automation_Notification_For_Status\", [\"Key\"], [data[i].Key], [\"Status\"], [status]);\n  }\n</script>",
+  "categoryId": 16343,
+  "createdDate": "2022-12-08T13:47:39.62",
+  "modifiedDate": "2024-04-25T08:39:20.737"
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E04EA6F5-9EB6-4801-A451-9E9F82B4B3C3"
+  ],
+  "Name": [
+    "Additional Info Letter Client Notice - C14 DE"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B44F2A00-6684-460D-BF18-9CAF2D17D8E3"
+  ],
+  "Name": [
+    "Crypto Now Available in NJ & TN Openers"
+  ]
+}

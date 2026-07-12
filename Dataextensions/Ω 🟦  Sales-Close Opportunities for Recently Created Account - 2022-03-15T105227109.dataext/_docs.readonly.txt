@@ -1,0 +1,15 @@
+Dataextension name: Sales-Close Opportunities for Recently Created Account - 2022-03-15T105227109
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Account:PersonEmail | EmailAddress    | false    | false    |                 |
+| Opportunity:Account:FirstName | Text(40)        | false    | false    |                 |
+| Opportunity:Account:LastName | Text(80)        | false    | false    |                 |
+| Opportunity:Created_On__c | Date            | false    | false    |                 |
+| Opportunity:Name     | Text(120)       | false    | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:StageName | Text(255)       | false    | false    |                 |
+| Opportunity:Status__c | Text(255)       | false    | false    |                 |
+| Opportunity:Status_Name__c | Text(255)       | false    | false    |                 |

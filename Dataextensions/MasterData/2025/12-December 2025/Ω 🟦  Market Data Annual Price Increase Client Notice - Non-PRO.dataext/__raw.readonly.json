@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "97BF41F9-B295-4A06-AD0D-495B7AB9C17B"
+  ],
+  "Name": [
+    "Market Data Annual Price Increase Client Notice - Non-PRO"
+  ]
+}

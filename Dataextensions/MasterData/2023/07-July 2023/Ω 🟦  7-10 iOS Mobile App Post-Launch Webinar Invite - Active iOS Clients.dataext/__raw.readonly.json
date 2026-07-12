@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5BF99B03-0FAA-48DF-8875-AB046CC60EDB"
+  ],
+  "Name": [
+    "7-10 iOS Mobile App Post-Launch Webinar Invite - Active iOS Clients"
+  ]
+}

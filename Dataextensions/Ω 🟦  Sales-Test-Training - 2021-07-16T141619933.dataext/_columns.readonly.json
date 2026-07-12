@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Application__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "3ec1c59a-82cb-4071-a269-9cfaf46ea738",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Application__c:CreatedBy:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "334e1b70-8a24-4565-914c-a5aadc925e5e",
+    "MaxLength": "128",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Application__c:CreatedBy:Id",
+    "FieldType": "Text",
+    "ObjectID": "80a86dbe-a2d6-45e2-94d4-b6ed49538d3e",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  }
+]

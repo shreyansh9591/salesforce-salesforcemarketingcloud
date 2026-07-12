@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "dac079dc-7671-4815-bf94-2bad55f33f66",
+  "name": "Decision and Exit Criteria - Stage 3",
+  "key": "3b3123e6-0e42-466b-a689-d2f3e7ad98d4",
+  "description": "",
+  "queryText": "SELECT\n    d.ContactID\n    , ap.Annual_Income__c\n    , ap.Country_Of_Residence__c\n    , ap.Liquid_Net_Worth__c\n    , ap.Lead_Source__c\n    , ap.Net_Worth__c\n    , ap.Promo_Code__c\n    , ap.OtherSource__c\n    , ap.Submitted_On__c\n    , ap.Years_Trading_Futures__c\n    , ap.Years_Trading_Options__c\n    , ap.Years_Trading_Stocks__c \n    , ap.asset_class__C as Application_Asset_Class__c\nFROM [Decision and Exit Criteria - Master] d\nLEFT JOIN ENT.[Application__c_Salesforce] ap\n    ON d.AccountID = ap.Account__c\nWHERE\n    d.createdDate = ap.createddate",
+  "targetName": "Decision and Exit Criteria - Master",
+  "targetKey": "FD3C0923-3291-4876-A03F-0481B70147CD",
+  "targetId": "5307485f-6478-eb11-a2f9-48df370ef774",
+  "targetDescription": "",
+  "createdDate": "2021-02-26T15:21:45.22",
+  "modifiedDate": "2021-02-26T15:28:05.59",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 33595,
+  "isFrozen": false
+}

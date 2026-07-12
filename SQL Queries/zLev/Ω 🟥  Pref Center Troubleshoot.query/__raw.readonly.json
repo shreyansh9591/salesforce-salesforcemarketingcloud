@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c99a2d6d-fbc6-43c7-873f-c3170331fc89",
+  "name": "Pref Center Troubleshoot",
+  "key": "a0b3b3b0-3e9c-47a5-bb5a-88efccc5389b",
+  "description": "",
+  "queryText": "SELECT TOP 10000000\nPersonContactId,\nAccount_ID,\ncount(PersonContactId) as total\n\nFROM Master_Client_DE\n\nGROUP BY PersonContactId, Account_ID\n\nORDER BY count(personcontactid) DESC",
+  "targetName": "Pref Center Troubleshoot",
+  "targetKey": "8F672D83-ADC1-43CA-9F59-2099BBE93D15",
+  "targetId": "53c3098a-1bd5-eb11-a31f-48df371f1771",
+  "targetDescription": "",
+  "createdDate": "2021-06-24T12:50:36.45",
+  "modifiedDate": "2021-06-24T12:54:01.78",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 38706,
+  "isFrozen": false
+}

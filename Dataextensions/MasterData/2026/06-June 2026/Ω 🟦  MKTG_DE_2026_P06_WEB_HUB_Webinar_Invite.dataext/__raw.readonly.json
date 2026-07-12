@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "82236083-FC34-4E6A-BD5F-855ACF64D18D"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_WEB_HUB_Webinar_Invite"
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "a8f600a7-3064-487d-8a63-797a1504ae81",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "ContactID",
+    "FieldType": "Text",
+    "ObjectID": "b7709de1-81be-4b0b-8b46-b885b84ba06f",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "InviteID",
+    "FieldType": "Text",
+    "ObjectID": "d43f064d-32a9-4062-91dc-1c06b7d2bcc6",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "SurveyName",
+    "FieldType": "Text",
+    "ObjectID": "5b6431db-c73d-48c3-b7a2-a36f4b3bdc25",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Sent",
+    "FieldType": "Text",
+    "ObjectID": "919a8e2e-d7e4-4945-bcb0-4fa2b1c762e6",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 7
+  },
+  {
+    "Name": "CreateDate",
+    "FieldType": "Date",
+    "ObjectID": "08a6dbfa-1cdd-4ed3-b8b3-d1256ca95db3",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

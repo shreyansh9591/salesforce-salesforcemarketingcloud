@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7E703E8A-B76C-486D-9DCB-E135D4646A66"
+  ],
+  "Name": [
+    "4-14 Crypto Deposit Withdrawal Client Notice List"
+  ]
+}

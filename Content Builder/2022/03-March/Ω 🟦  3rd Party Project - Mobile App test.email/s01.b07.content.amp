@@ -1,0 +1,373 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: rgb(96,195,173);
+    background: -moz-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: -webkit-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#0089cf",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+
+    .wrapper {width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88%!important;}
+
+    .header-margin-top {height: 35px!important;}
+
+    .header-margin-bottom {height: 25px!important;}
+
+    #outlookContainer {width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+
+    .hide_on_mobile2 {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .hide_on_mobile2 img {width: 0!important; height: 0!important; display: none!important;}
+
+    .table-internal-cont {width: 100% !important;}
+
+    .main-banner-title {font-size: 24px!important; mso-line-height-rule: exactly; line-height: 30px!important;}
+
+    .main-title {font-size: 25px!important; mso-line-height-rule: exactly; line-height: 32px!important;}
+
+    .secondary-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 24px!important;}
+
+    .mainSection-top-spacer {height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .img-mobile {margin: 0 auto 20px !important; max-width: 100% !important;}
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-banner-title {font-size: 23px!important; mso-line-height-rule: exactly; line-height: 28px!important;}
+
+    .main-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 26px!important;}
+
+    .secondary-title {font-size: 19px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr>
+            <td>
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-banner-title" style="color: #150958; font-size: 36px; mso-line-height-rule: exactly; line-height: 40px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        THE ALL-IN-1 BROKERAGE
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-title" style="color: #58595b; font-size: 30px; mso-line-height-rule: exactly; line-height: 34px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Trade what you want 
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table width="40" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 40px;">
+                      <tr>
+                        <td height="3" bgcolor="#FAA61B" style="height: 3px; background-color: #FAA61B; mso-line-height-rule: exactly; line-height: 1px; font-size: 1px;">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-title" style="color: #0089cf; font-size: 30px; mso-line-height-rule: exactly; line-height: 34px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Hey there,
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        
+                         Did you know XPEL stock turned $500 into $5 MILLION between 2010-2021? Well, it’s true! The sky really is the limit  when it comes to investing in assets. But there are risks as well. Like when PAYS stock decreased over 90% between  2019-2021. Knowing how to navigate the markets may help you identify and take advantage of opportunities.  
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+          <!-- 3 ICONS + TEXT BLOCK: BEGIN -->
+          <tr>
+            <td bgcolor="#f6f6f6" style="background-color: #f6f6f6;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" valign="top">
+                    <img src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_icon_01.png" width="82" height="82" role="presentation" alt="" border="none" style="width: 82px; height: auto!important; display: block;">
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        <span style="font-weight: 700;">We are TradeStation: the All-in-1 broker where you can trade many assets.</span> If you’re looking to trade something, we most likely have what you’re looking for. 
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" valign="top">
+                    <img src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_icon_02.png" width="82" height="82" alt="" role="presentation" border="none" style="width: 82px; height: auto!important; display: block;">
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Whether you are new to trading or a seasoned professional, through a full suite of powerful trading technology, online brokerage services, and trading education, <span style="font-weight: 700;">we are committed to providing tools and resources to help you navigate the markets.</span>
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" valign="top">
+                    <img src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_icon_03.png" width="82" height="70" alt="" role="presentation" border="none" style="width: 82px; height: auto!important; display: block;">
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        If you’re ready to take the next step towards investing in your future, get started with us now! <span style="font-weight: 700;">We’ll even give you $10 worth of crypto just for completing your application.</span> 
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- 3 ICONS + TEXT BLOCK: END -->
+
+          <!-- APPS BLOCK: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF;">
+              <table class="table-cont" border="0" align="center" width="620" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 620px;">
+                
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+                
+                <tr>
+                  <td width="100%" align="center" style="color: #ffffff; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        To get started, <span style="font-weight: 700;">our mobile app is the best route</span>. Not only is it the quickest way to get started, but you can also place trades and track your returns instantly from your phone.  
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td width="100%" align="center" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Your journey awaits.   
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="58%" style="border-collapse: collapse; width: 58%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" class="textList-items" style="width: 50%;" width="50%" valign="top">
+                          <a href="https://apps.apple.com/us/app/tradestation-trade-invest/id581548081" target="_blank">
+                            <img class="img-mobile" src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_app_store.png" alt="App Store" width="154" height="46" border="none" style="width: 154px; height: auto!important; display: block;">
+                          </a>
+                        </td>
+                        <td align="center" class="textList-items" style="width: 50%;" width="50%" valign="top">
+                          <a href="https://play.google.com/store/apps/details?id=com.tradestation.MobileTrading&hl=en_US" target="_blank">
+                            <img src="https://assets-tradestation.451.com/The_All-in-1_Brokerage/The_All-in-1_Brokerage_play_store.png" alt="Google Play Store" width="154" height="46" border="none" style="width: 154px; height: auto!important; display: block;">
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+            </table>
+            </td>
+          </tr>
+          <!-- APPS BLOCK: END -->
+
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table>

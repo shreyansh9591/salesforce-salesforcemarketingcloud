@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C06D4D84-9A30-4382-85D0-E4A55A8AF1CD"
+  ],
+  "Name": [
+    "Midwest Non-VIP Active Clients"
+  ]
+}

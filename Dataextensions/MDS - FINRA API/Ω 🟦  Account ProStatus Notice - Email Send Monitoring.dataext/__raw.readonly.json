@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "82BC56EC-096F-47CF-9426-7274D50FC5FA"
+  ],
+  "Name": [
+    "Account ProStatus Notice - Email Send Monitoring"
+  ]
+}

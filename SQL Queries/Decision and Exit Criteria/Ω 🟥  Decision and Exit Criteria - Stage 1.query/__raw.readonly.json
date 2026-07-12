@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "3eb583f5-9723-4732-8b14-9d518cd4a714",
+  "name": "Decision and Exit Criteria - Stage 1",
+  "key": "3b6d8e7c-49e0-4e5a-b15f-970a455b9756",
+  "description": "",
+  "queryText": "SELECT\n    MAX(Account_Fund_Date__c) as Account_Fund_Date__c \n    , C.ID as ContactID\n    , MAX(fs.FinServ__ApplicationDate__c) as FinServ__ApplicationDate__c\n    , MAX(fs.FinServ__OpenDate__c) as FinServ__OpenDate__c\n    , MAX(fs.FinServ__LastTransactionDate__c) as FinServ__LastTransactionDate__c\n    , MIN(fs.First_Trade_Date__c) as First_Trade_Date__c\n    , MIN(fs.Linking_RepID_Type__c) as Linking_RepID_Type__c\n    , MAX(ap.CreatedDate) as CreatedDate\nFROM ENT.[Contact_Salesforce_4] c\nJOIN ENT.[Account_Salesforce_4] a \n    ON c.[AccountId] = a.[id]\nJOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs \n    ON a.[id] = fs.[FinServ__PrimaryOwner__c]\nLEFT JOIN ENT.[Application__c_Salesforce] ap \n    ON ap.[Account__c] = a.[id]\nGROUP BY C.ID",
+  "targetName": "Decision and Exit Criteria - Master",
+  "targetKey": "FD3C0923-3291-4876-A03F-0481B70147CD",
+  "targetId": "5307485f-6478-eb11-a2f9-48df370ef774",
+  "targetDescription": "",
+  "createdDate": "2021-02-26T14:35:40.44",
+  "modifiedDate": "2021-02-26T16:24:31.677",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 33595,
+  "isFrozen": false
+}

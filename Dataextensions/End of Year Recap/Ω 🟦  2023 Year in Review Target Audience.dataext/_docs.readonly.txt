@@ -1,0 +1,20 @@
+Dataextension name: 2023 Year in Review Target Audience
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(50)        | true     | true     |                 |
+| LastName             | Text(50)        | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| EmailAddress         | Text(100)       | false    | false    |                 |
+| total_number_trades  | Number          | false    | false    |                 |
+| top_5_symbols        | Text(100)       | false    | false    |                 |
+| total_notional_volume | Text(50)        | false    | false    |                 |
+| long_trad_prop       | Text(50)        | false    | false    |                 |
+| short_trad_prop      | Text(50)        | false    | false    |                 |
+| record_trading_day   | Text(50)        | false    | false    |                 |
+| record_trading_day_volume | Number          | false    | false    |                 |
+| consecutive_trad_streak | Number          | false    | false    |                 |
+| trad_streak_start    | Text(50)        | false    | false    |                 |
+| trad_streak_end      | Text(50)        | false    | false    |                 |
+| total_time_market    | Number          | false    | false    |                 |
+| peak_trading_day     | Text(50)        | false    | false    |                 |

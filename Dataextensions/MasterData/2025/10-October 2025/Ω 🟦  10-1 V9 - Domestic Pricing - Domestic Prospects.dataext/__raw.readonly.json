@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4CA70069-9429-44D7-A955-39575D7A6DF4"
+  ],
+  "Name": [
+    "10-1 V9 - Domestic Pricing - Domestic Prospects"
+  ]
+}

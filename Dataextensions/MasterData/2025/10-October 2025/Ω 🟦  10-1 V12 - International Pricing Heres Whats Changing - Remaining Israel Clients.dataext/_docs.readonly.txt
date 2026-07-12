@@ -1,0 +1,6 @@
+Dataextension name: 10-1 V12 - International Pricing Heres Whats Changing - Remaining Israel Clients
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

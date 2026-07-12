@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "55DD251E-1D72-48F5-90C4-2CE2FF91E872"
+  ],
+  "Name": [
+    "XR Clients - Inactive - 1M - Other"
+  ]
+}

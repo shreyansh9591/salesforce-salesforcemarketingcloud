@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "94185E81-67A0-443C-B93C-FC8B19601F99"
+  ],
+  "Name": [
+    "Test Phone Call - Change and Close - 2021-03-01T094328095"
+  ]
+}

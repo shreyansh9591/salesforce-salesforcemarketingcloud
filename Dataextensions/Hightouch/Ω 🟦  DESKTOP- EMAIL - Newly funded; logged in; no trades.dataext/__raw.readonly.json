@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DESKTOP- EMAIL - Newly funded; logged in; no trades"
+  ],
+  "Name": [
+    "DESKTOP- EMAIL - Newly funded; logged in; no trades"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "78B33C1B-E6B4-4DF7-AC96-5DFD34D8D4A1"
+  ],
+  "Name": [
+    "4-05 Fraud Email List"
+  ]
+}

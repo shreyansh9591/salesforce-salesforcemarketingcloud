@@ -1,0 +1,5 @@
+Dataextension name: CME Agreement Client Notice - Batch 1 Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

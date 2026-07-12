@@ -1,0 +1,5 @@
+Dataextension name: 8-11 Crypto Maintenance Client Notice
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

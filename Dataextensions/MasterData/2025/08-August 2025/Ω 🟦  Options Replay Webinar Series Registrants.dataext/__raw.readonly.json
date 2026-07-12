@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F24FCE09-CEB3-44FB-B739-B7F4BFF7C01C"
+  ],
+  "Name": [
+    "Options Replay Webinar Series Registrants"
+  ]
+}

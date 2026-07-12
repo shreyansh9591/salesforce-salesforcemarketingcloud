@@ -1,0 +1,6 @@
+Dataextension name: Investment Trends - 45 Under 1M - 6-24 Openers
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |

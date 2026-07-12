@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9B7F2BBC-DAA4-4877-80C0-90F10C306DEB"
+  ],
+  "Name": [
+    "4-22 Escheatment Reminder Client List - FL"
+  ]
+}

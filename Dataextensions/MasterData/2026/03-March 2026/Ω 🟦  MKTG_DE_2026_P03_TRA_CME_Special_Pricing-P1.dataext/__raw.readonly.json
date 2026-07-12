@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "42EAE9AE-3D8C-40E6-ABD9-83A8AC5D6C2B"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P03_TRA_CME_Special_Pricing-P1"
+  ]
+}

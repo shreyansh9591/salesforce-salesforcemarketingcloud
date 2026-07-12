@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "08C98B54-C5A9-470C-A622-CA6B256E37E9"
+  ],
+  "Name": [
+    "Sales-Crypto-AOP Started Not Completed AOP Incomplete - 2021-11-01T132824808"
+  ]
+}

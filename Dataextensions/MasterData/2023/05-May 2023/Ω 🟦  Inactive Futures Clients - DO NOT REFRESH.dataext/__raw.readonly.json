@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4498B370-E472-441C-B838-1426CAE78C01"
+  ],
+  "Name": [
+    "Inactive Futures Clients - DO NOT REFRESH"
+  ]
+}

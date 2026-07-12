@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "key",
+    "FieldType": "Text",
+    "ObjectID": "4022a36b-1307-4b71-9f82-4cda10a0d73c",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "account_number",
+    "FieldType": "Text",
+    "ObjectID": "6c88ca76-92e9-4d52-b6ce-f5d11277627f",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "as_of_date",
+    "FieldType": "Date",
+    "ObjectID": "0aadde18-38bb-427d-a621-73f46ecdc331",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "adds",
+    "FieldType": "Number",
+    "ObjectID": "0ab67879-a31a-48d6-a2ea-0ec1ecf9fee5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "initial_deposit",
+    "FieldType": "Decimal",
+    "ObjectID": "815e5689-ae4a-4755-91ab-727ba49cbdb7",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "account_sfid",
+    "FieldType": "Text",
+    "ObjectID": "1a05ef04-1a8c-4cae-bb7d-94041b42de4a",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "contact_id",
+    "FieldType": "Text",
+    "ObjectID": "aa2b71a6-ab61-480c-9551-d17ee0564ba9",
+    "MaxLength": "36",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "contact_sfid",
+    "FieldType": "Text",
+    "ObjectID": "83fcaf41-be56-4917-b842-add6df89f622",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "date",
+    "FieldType": "Date",
+    "ObjectID": "a9bbbb10-1ddb-4b97-8e53-1f582c1c77be",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "createdon",
+    "FieldType": "Date",
+    "ObjectID": "aefc8f9f-bb3d-4ca8-8314-a6d51fa3e748",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "account_status",
+    "FieldType": "Text",
+    "ObjectID": "c047185e-b770-4173-9cde-90f3cff606fd",
+    "MaxLength": "128",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "status_date",
+    "FieldType": "Date",
+    "ObjectID": "f3c88aea-ae3c-4f3d-a2e3-8ec7fdccad21",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  }
+]

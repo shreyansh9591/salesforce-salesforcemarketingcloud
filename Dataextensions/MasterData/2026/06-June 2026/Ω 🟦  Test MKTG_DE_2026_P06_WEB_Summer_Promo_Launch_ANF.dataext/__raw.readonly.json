@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D4B03734-DCAD-4F28-81EF-7FC1D6BCB2AE"
+  ],
+  "Name": [
+    "Test MKTG_DE_2026_P06_WEB_Summer_Promo_Launch_ANF"
+  ]
+}

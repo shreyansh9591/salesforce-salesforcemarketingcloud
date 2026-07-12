@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f50ca0a2-21fe-4fae-bdb1-6686001fa6dc",
+  "name": "CRMFA",
+  "key": "F50CA0A2-21FE-4FAE-BDB1-6686001FA6DC",
+  "description": "",
+  "queryText": "select a.Division__c, a.trad_pldivision, a.RN, ap.DynamicsId__c, ap.Id, a.Crm_DynamicsId__c from FA_CRM a\n\ninner join ent.FinServ__FinancialAccount__c_Salesforce_1 ap on ap.DynamicsId__c = a.Crm_DynamicsId__c\n ",
+  "targetName": "FA_CRM",
+  "targetKey": "1E8C1C37-6260-4374-AA75-D8EA0EA3DCE9",
+  "targetId": "0a7a7b2f-c4d9-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2025-12-15T09:10:21.893",
+  "modifiedDate": "2025-12-16T12:56:32.767",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 80168,
+  "isFrozen": false
+}

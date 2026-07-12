@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FFD5B183-C488-4963-A31B-1B19BBE21491"
+  ],
+  "Name": [
+    "July 2021 Depositors for Trade Ideas Campaigns"
+  ]
+}

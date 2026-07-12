@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "5F7B0A23-D55B-422F-BAC7-E3B27E27F38E"
+  ],
+  "Name": [
+    "Q1 2025 in Review Sample File for Testing"
+  ]
+}

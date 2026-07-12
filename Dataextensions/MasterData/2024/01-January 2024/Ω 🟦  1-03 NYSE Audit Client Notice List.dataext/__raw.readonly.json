@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3482355C-B1D9-45B6-96EA-CE04F46A0127"
+  ],
+  "Name": [
+    "1-03 NYSE Audit Client Notice List"
+  ]
+}

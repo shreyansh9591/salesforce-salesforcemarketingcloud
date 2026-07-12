@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "862976bf-870f-4c96-9a4e-a4fff410e412",
+  "name": "Open - Test Shrey",
+  "key": "862976BF-870F-4C96-9A4E-A4FFF410E412",
+  "description": "",
+  "queryText": "Select Top 100\nSubscriberKey,\nJobID, EventDate, \nTriggeredSendCustomerKey, \nTriggererSendDefinitionObjectID\n\nFrom _Open \nwhere JobID = '1009836'\n\nOrder by EventDate desc",
+  "targetName": "Open - Test Shrey",
+  "targetKey": "B9D2E8B1-58E8-49AC-9203-17DFC4AB0330",
+  "targetId": "1e167d8c-6a8a-f011-a5de-d4f5ef66b067",
+  "targetDescription": "",
+  "createdDate": "2025-09-05T09:15:51.773",
+  "modifiedDate": "2025-09-05T09:25:58.643",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

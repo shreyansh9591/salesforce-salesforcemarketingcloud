@@ -1,0 +1,8 @@
+Dataextension name: Eurex Webinar Lead Journey LP - 2023-06-19T212051958
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |

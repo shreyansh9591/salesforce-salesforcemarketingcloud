@@ -1,0 +1,79 @@
+ <custom name="opencounter" type="tracking"/></tr><table cellpadding="2" cellspacing="0" width="600" ID="Table5" Border=0><tr><td><font face="verdana" size="1" color="#444444">This email was sent by: <b>%%Member_Busname%%</b><br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%<br><br></font></td></tr></table>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Template</title>
+    <style>
+        /* Inline styles for email compatibility */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Email content -->
+<h2 style="text-align:center;">Customer Data Table</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>FDCN</th>
+            <th>Customer Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        %%[
+            VAR @csvData, @records, @record, @fdcn, @customerName, @i, @splitRecord, @numFields
+            SET @csvData = "1 Shrey, 2 Shrey1, 3 Alice Johnson, 4 Bob Brown" /* Replace with your Data Extension field */
+
+            /* Split the string into individual records */
+            SET @records = BuildRowsetFromString(@csvData, ",")
+            FOR @i = 1 TO RowCount(@records) DO
+                SET @record = Row(@records, @i)
+                SET @splitRecord = BuildRowsetFromString(Field(@record, 1), " ") /* Split the record by space */
+
+                /* Access the FDCN and Customer Name */
+                SET @fdcn = Field(@splitRecord, 1) /* First part is FDCN */
+                SET @customerName = ""
+
+                /* Concatenate name parts if there's more than one */
+                SET @numFields = RowCount(@splitRecord)
+                IF @numFields > 1 THEN
+                    FOR @j = 2 TO @numFields DO
+                        SET @customerName = Concat(@customerName, Field(@splitRecord, @j), " ")
+                    NEXT @j
+                ENDIF
+
+                /* Trim the customer name to remove any extra spaces */
+                SET @customerName = Trim(@customerName)
+
+                /* Output table rows */
+        ]%%
+        <tr>
+            <td>%%=v(@fdcn)=%%</td>
+            <td>%%=v(@customerName)=%%</td>
+        </tr>
+        %%[ 
+            NEXT @i 
+        ]%%
+    </tbody>
+</table>
+
+
+</body>
+</html>

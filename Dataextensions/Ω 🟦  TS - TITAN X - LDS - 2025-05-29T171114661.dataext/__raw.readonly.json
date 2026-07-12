@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9D49FAD1-6889-4353-8D38-C4961BD5A827"
+  ],
+  "Name": [
+    "TS - TITAN X - LDS - 2025-05-29T171114661"
+  ]
+}

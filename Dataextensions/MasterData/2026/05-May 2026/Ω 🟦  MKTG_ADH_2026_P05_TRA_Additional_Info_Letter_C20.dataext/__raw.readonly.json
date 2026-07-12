@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BFFFD3ED-AF27-4BEE-AA98-BB3E449C42D1"
+  ],
+  "Name": [
+    "MKTG_ADH_2026_P05_TRA_Additional_Info_Letter_C20"
+  ]
+}

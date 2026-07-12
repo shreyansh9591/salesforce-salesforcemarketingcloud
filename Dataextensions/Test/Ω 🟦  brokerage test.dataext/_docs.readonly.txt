@@ -1,0 +1,36 @@
+Dataextension name: brokerage test
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Account_Closed_Date__c | Date            | false    | false    |                 |
+| Account_Fund_Date__c | Date            | false    | false    |                 |
+| Account_Type__c      | Text(255)       | false    | false    |                 |
+| Application__c       | Text(18)        | false    | false    |                 |
+| Application_Approval_Date__c | Date            | false    | false    |                 |
+| Asset_Class__c       | Text(255)       | false    | false    |                 |
+| Brokerage_Account__c | Text(36)        | false    | false    |                 |
+| Created_By__c        | Text(18)        | false    | false    |                 |
+| CreatedBy__c         | Text(255)       | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Crypto_Account_Enabled__c | Boolean         | false    | false    |                 |
+| EQ__c                | Text(255)       | false    | false    |                 |
+| FinServ__AssetRebalance__c | Boolean         | false    | false    |                 |
+| FinServ__Household__c | Text(18)        | false    | false    |                 |
+| FinServ__JointOwner__c | Text(18)        | false    | false    |                 |
+| FinServ__PrimaryOwner__c | Text(18)        | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| Last_Modified_By__c  | Text(18)        | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| Linking_Rep_ID__c    | Text(100)       | false    | false    |                 |
+| Name                 | Text(80)        | false    | false    |                 |
+| Opportunity__c       | Text(18)        | false    | false    |                 |
+| Option_Trades__c     | Decimal(18,0)   | false    | false    |                 |
+| Options_Enabled__c   | Boolean         | false    | false    |                 |
+| Options_Level__c     | Text(255)       | false    | false    |                 |
+| Owner_Email__c       | Text(1300)      | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| RecordTypeId         | Text(18)        | false    | false    |                 |
+| Run_Rate_Status__c   | Text(255)       | false    | false    |                 |
+| RunRate_Status_Date__c | Date            | false    | false    |                 |
+| Sales_Rep__c         | Text(18)        | false    | false    |                 |

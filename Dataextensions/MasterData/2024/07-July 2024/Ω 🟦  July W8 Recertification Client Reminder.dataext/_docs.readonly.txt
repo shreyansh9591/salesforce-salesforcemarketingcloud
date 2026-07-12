@@ -1,0 +1,5 @@
+Dataextension name: July W8 Recertification Client Reminder
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

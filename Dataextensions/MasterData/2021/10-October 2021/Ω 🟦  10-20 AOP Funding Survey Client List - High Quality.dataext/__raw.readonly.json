@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9ED43987-0E0D-4271-ABEB-947F8EEB7860"
+  ],
+  "Name": [
+    "10-20 AOP Funding Survey Client List - High Quality"
+  ]
+}

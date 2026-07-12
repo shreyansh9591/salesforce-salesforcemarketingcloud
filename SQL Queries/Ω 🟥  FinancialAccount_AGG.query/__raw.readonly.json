@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "1eb71980-e449-4465-af91-93cbb717bad3",
+  "name": "FinancialAccount_AGG",
+  "key": "1EB71980-E449-4465-AF91-93CBB717BAD3",
+  "description": "Aggregate financial account data for personalization",
+  "queryText": "SELECT a.[FinServ__PrimaryOwner__c] as accountid,\nMIN(a.Pro_Status__c+0) as Pro_Status__c,\nMax(case when Options_Level__c = 'Not Approved' then 0 else Options_Level__c end) as Options_Level__c,\nSUM(isnull(total_trades,0)) as Number_Trades,\nAVG(isnull(total_trades, 0)) as Average_Monthly_Trades ,\nMax(f.last_trade_date_options) as last_trade_date_options, \nMax(f.last_trade_date_futures) as last_trade_date_futures ,\nMax(f.last_trade_date_equities) as last_trade_date_equities,\nSUM(isnull(total_equity_tss,0)) as total_equity,\nSUM(isnull(total_cash,0)) as total_cash,\nSUM(isnull(a.Total_Revenue__c,0)) as total_revenue\n\n\nFROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] a\n    LEFT JOIN PreviousMonthRevenueTradeDataForFinancialAccount pm ON pm.account_number = a.[Name]\n    LEFT JOIN MarketingCloud_FinancialAccounts_Data f ON f.account_number = a.[Name]\nGROUP BY [FinServ__PrimaryOwner__c]",
+  "targetName": "FinancialAccount_AGG",
+  "targetKey": "8C0569A3-D16E-48F9-ADA1-7480EA10DA06",
+  "targetId": "c4f787f9-03db-ed11-ba3f-d4f5ef3de469",
+  "targetDescription": "Financial Account aggregates for personalization",
+  "createdDate": "2023-04-14T15:45:00.733",
+  "modifiedDate": "2024-02-08T15:11:34.137",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

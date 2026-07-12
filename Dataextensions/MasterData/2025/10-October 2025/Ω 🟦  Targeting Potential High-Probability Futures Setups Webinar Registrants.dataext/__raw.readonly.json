@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "146D47C4-45A9-4D6D-AA70-B2CF13E32203"
+  ],
+  "Name": [
+    "Targeting Potential High-Probability Futures Setups Webinar Registrants"
+  ]
+}

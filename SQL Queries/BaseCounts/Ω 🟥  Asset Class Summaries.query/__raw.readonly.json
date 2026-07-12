@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e2f21640-b8d5-44f6-85a7-a8681bd821d7",
+  "name": "Asset Class Summaries",
+  "key": "7b897d1b-e805-49ad-b0b8-3f9778a6bc51",
+  "description": "",
+  "queryText": "SELECT \n        a.[ID] as Account_ID,\n        a.[PersonContactId],\n        SUM(IIF(fs.[Asset_Class__c] = 'Equities' AND fs.[Crypto_Account_Enabled__c] = 'False',1,0)) as [Equities_Cnt],\n        SUM(IIF(fs.[Asset_Class__c] = 'Equities' AND fs.[Crypto_Account_Enabled__c] = 'True',1,0)) as [Equities_Crypto_Cnt],\n        SUM(IIF(fs.[Asset_Class__c] = 'Futures' AND fs.[Platform__c] = 'Tradestation',1,0)) as [Futures_Cnt],\n        SUM(IIF(fs.[Asset_Class__c] = 'Futures' AND fs.[Platform__c] = 'Futures Plus (TT)',1,0)) as [Futures_Plus_Cnt]\nFROM ENT.[Account_Salesforce_4] a\nJOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs \n  ON a.[ID] = fs.[FinServ__PrimaryOwner__c]\nWHERE  a.[PersonContactId] IS NOT NULL\nAND fs.[FinServ__Status__c] = 'Completed'\nGROUP BY a.[ID], a.[PersonContactId]\n",
+  "targetName": "Asset Class Summary",
+  "targetKey": "767D321D-58BC-41FF-A36A-004144842AA6",
+  "targetId": "9dc26005-6524-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-09T13:30:37.97",
+  "modifiedDate": "2020-11-11T15:32:50.59",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 27624,
+  "isFrozen": false
+}

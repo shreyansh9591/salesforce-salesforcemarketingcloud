@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "94C857DD-0C86-4D37-A615-908F7FFC52B2"
+  ],
+  "Name": [
+    "3-26 YCT Summit Invite Openers - Prospects 3-6 Years Back"
+  ]
+}

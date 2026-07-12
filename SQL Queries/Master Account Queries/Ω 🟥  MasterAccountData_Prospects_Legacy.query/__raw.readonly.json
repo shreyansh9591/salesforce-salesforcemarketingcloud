@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e62d97a8-d810-446d-8039-60c772a0ba3a",
+  "name": "MasterAccountData_Prospects_Legacy",
+  "key": "02448169-de58-4a2d-84d1-af7511257c3e",
+  "description": "",
+  "queryText": "SELECT \n        a.[BillingCity],\n        a.[BillingCountry],\n        a.[BillingPostalCode],\n        a.[BillingState],\n        a.[BillingStreet],\n        a.[Business_Line_TS_Securities__c],\n        a.[CreatedById],\n        a.[FinServ__PrimaryContact__c],\n        a.[FinServ__ReferredByContact__c],\n        a.[FinServ__ReferredByContact__pc],\n        a.[FinServ__ReferredByUser__c],\n        a.[FinServ__ReferredByUser__pc],\n        a.[FirstName],\n        a.[ID] AS [Account_ID],\n        a.[IsPersonAccount],\n        a.[LastModifiedById],\n        a.[LastName],\n        a.[MasterRecordId],\n        a.[OwnerId],\n        a.[ParentId],\n        a.[PersonContactId],\n        a.[PersonEmail],\n        a.[PersonHasOptedOutOfEmail],\n        a.[PersonIndividualId],\n        a.[RecordTypeId],\n        a.[Name],\n        a.[Type],\n        a.[Asset_Classes_for_Accounts__pc],\n        a.[Business_Line_TS_International__pc],\n        a.[Business_Line_TS_Securities__pc],\n        a.[Contact_Created_on__pc],\n        a.[FinServ__ContactPreference__pc],\n        a.[CreatedBy__pc],\n        a.[CreatedDate],\n        a.[FinServ__CreatedFromLead__pc],\n        a.[Customer_ID__pc],\n        a.[Domestic_or_International__pc],\n        a.[DynamicsId__pc],\n        a.[FinServ__IndividualId__pc],\n        a.[FinServ__IndividualType__pc],\n        a.[Industry__pc],\n        a.[LastModifiedBy__pc],\n        a.[No_More_Business__pc],\n        a.[Region__pc],\n        a.[Relationship_Manager__c],\n        a.[Relationship_Manager__pc],\n        a.[Securities_and_International_Opt_Out__pc],\n        a.[TS_Customer_Segment__pc],\n        a.[TS_Customer_Type__pc],\n        a.[TS_Sec_Business_Line__pc],\n        a.[VIP_Level__pc],\n        a.[YCT_Courses__pc],\n        a.[YCT_Customer_Segment__pc],\n        a.[YCT_Opt_Out__pc],\n        a.[PersonMailingCountry],\n        r.[Is_MiFID__C],\n        r.AllowCrypto__C,\n        r.[CountryRestrictions__c],\n        r.[RegionRestriction__c],\n        a.Region_Id__pc,\n        a.PersonMailingState\nFROM ENT.[Account_Salesforce_4] a\nLEFT JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs\n    ON ( a.[ID] = fs.[FinServ__PrimaryOwner__c]\n        AND fs.FinServ__Status__c = 'Completed' )\nLEFT JOIN ENT.[Region__c_Salesforce_1] r\n    on ( r.[ID] = a.[Region_Id__pc])\nWHERE [Securities_and_International_Opt_Out__pc] = 'False'\nAND a.[PersonHasOptedOutOfEmail] = 'False'\nAND a.[No_More_Business__pc] = 'False'\nAND a.[IsPersonAccount] = 'True'\nAND a.[PersonContactId] IS NOT NULL\nAND fs.[FinServ__PrimaryOwner__c] IS NULL\nAND a.[PersonEmail] IS NOT NULL\nAND r.[CountryRestrictions__c] IS NULL",
+  "targetName": "Master_Prospect_DE",
+  "targetKey": "E5F9AA82-A11F-4BE7-9422-5A0FF21BEA56",
+  "targetId": "45897a67-ea29-eb11-a2f4-48df370ef735",
+  "targetDescription": "Includes all Accounts - no optouts",
+  "createdDate": "2022-06-29T08:06:08.773",
+  "modifiedDate": "2022-06-29T08:06:08.773",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 28308,
+  "isFrozen": false
+}

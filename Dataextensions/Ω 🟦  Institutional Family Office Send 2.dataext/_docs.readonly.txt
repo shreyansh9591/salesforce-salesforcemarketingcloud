@@ -1,0 +1,5 @@
+Dataextension name: Institutional Family Office Send 2
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Email                | EmailAddress    | false    | false    |                 |

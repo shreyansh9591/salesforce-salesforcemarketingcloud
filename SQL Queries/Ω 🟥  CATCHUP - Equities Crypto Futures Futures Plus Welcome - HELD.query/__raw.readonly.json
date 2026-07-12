@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f36c9ebd-f9d2-45f3-94fa-1e0e9cb75b8c",
+  "name": "CATCHUP - Equities Crypto Futures Futures Plus Welcome - HELD",
+  "key": "9da65245-c6ba-4610-aadc-a1c8d48f5fe3",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Equities Crypto Futures Futures Plus Welcome - Entry - HELD]",
+  "targetName": "Equities Crypto Futures Futures Plus Welcome - Entry",
+  "targetKey": "6FC1F9F9-F5AD-4B21-B1BC-CF84CDE57AFB",
+  "targetId": "cc734abf-ee1e-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-17T07:54:11.927",
+  "modifiedDate": "2020-11-17T07:54:11.927",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

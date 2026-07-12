@@ -1,0 +1,211 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 0px 0px 10px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner">  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class=hideAll] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  u + .body .glist { margin-left: 0 !important; }
+
+  .bgGradientColor {
+    background: rgb(98,229,194);
+    background: -moz-linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+    background: -webkit-linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+    background: linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#62e5c2",endColorstr="#036be2",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont{width: 88%!important;}
+
+    .logo-header{width: 220px!important;height: auto!important;}
+
+    .header-margin-top{height: 35px!important;}
+
+    .header-margin-bottom{height: 25px!important;}
+
+    #outlookContainer{width: 100%;}
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}
+
+    .header-top-margin{height: 30px!important;}
+
+    .header-bottom-margin{height: 25px!important;}
+
+    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .main-description{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .secondary-description{font-size: 16px!important; mso-line-height-rule: exactly; line-height: 22px!important;}
+
+    .mainSection-top-spacer{height: 40px!important;}
+
+    .mainSection-bottom-spacer{height: 40px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .textList-name {font-size: 18px!important; mso-line-height-rule: exactly; line-height: 24px!important;}
+
+    .textList-hide-spacer {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-hide-spacer td{display: block!important; width: 100%!important; height: 15px!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .textList-internal-spacer{height: 15px!important;}
+
+    .textList-middle-spacer{height: 35px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont{width: 100%!important; font-size: 17px!important;}
+
+    .button-generic{display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .icon-block { width: 100%!important;}
+
+    .icon-block tr > td { width: 100% !important; display: block !important; float: none !important; border: 0 !important; background-color: transparent !important;}
+
+    .mobile-center {margin: 0 auto !important; text-align: center !important;}
+
+    .img-mobile {margin: 0 auto 20px !important;}
+
+    u + .body .glist { margin-left: 25px !important; }
+  }
+
+  @media (max-width: 460px){
+
+    .logo-header{width: 220px!important;height: auto!important;}
+
+    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+    .mainSection-bottom-spacer{height: 35px!important;}
+
+    .footer-top-spacer{height: 30px!important;}
+
+    .footer-bottom-spacer{height: 40px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="images/template_D_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- EVENT BLOCK: BEGIN -->
+          <tr class="textList">
+            <td>
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        <td align="center" valign="middle" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="left" valign="middle" style="color: #0080c9; font-size: 20px; mso-line-height-rule: exactly; line-height: 25px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700; letter-spacing: 0.1px; height: 25px;">
+                              During this live presentation, they will cover: <br><br>                              </td>
+                            </tr>
+       <tr>
+                              <td width="100%" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">
+               </td>
+                            </tr>
+                            <tr>
+                          <td align="center" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/e4519324-3319-4225-b9f8-c8c24289afc1.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+Fausto’s system for spotting and following the trades to potentially improve entry and exit efficiency.                           </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">
+         &nbsp;</td>
+                            </tr>
+                            <tr>
+                               <td align="center" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/e4519324-3319-4225-b9f8-c8c24289afc1.png" alt="Thick" width="15" height="14" border="none" style="width: 15px; display: inline;">
+The evolving landscape of ECNs, high-frequency trading, and algorithmic trading and how they may impact the market.                                                            </td>
+                            </tr>
+                                                 
+                      
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">
+      &nbsp;</td>
+                </tr>
+
+               
+              </table>
+            </td>
+          </tr>
+          <!-- EVENT BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table></td></tr></table></td></tr></table></td></tr></table>

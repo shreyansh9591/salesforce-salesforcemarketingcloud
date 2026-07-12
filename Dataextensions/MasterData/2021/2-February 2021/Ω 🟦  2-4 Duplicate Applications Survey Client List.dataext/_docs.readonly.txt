@@ -1,0 +1,8 @@
+Dataextension name: 2-4 Duplicate Applications Survey Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Subscriber Key       | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |
+| Email Address        | EmailAddress    | true     | false    |                 |

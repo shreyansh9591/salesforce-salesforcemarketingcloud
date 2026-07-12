@@ -1,0 +1,15 @@
+Dataextension name: FormStack Reactivation Campaign - 2022-03-26T105751540
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Formstack_Survey_Invite__c:Contact__r:Id | Text(18)        | true     | false    |                 |
+| Formstack_Survey_Invite__c:Contact__r:Email | EmailAddress    | false    | false    |                 |
+| Formstack_Survey_Invite__c:Contact__r:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Formstack_Survey_Invite__c:Id | Text(18)        | true     | false    |                 |
+| Formstack_Survey_Invite__c:Contact__c | Text(18)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:Name | Text(80)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:FormStack_Survey__c | Text(18)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:CreatedDate | Date            | false    | false    |                 |
+| Formstack_Survey_Invite__c:FormStack_Survey__r:Name | Text(80)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:FormStack_Survey__r:Id | Text(18)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:FormStack_Survey__r:CreatedDate | Date            | false    | false    |                 |

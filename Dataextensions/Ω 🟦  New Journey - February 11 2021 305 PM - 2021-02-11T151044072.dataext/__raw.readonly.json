@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "39846E33-D701-4082-B7A7-D740FA8C2CBE"
+  ],
+  "Name": [
+    "New Journey - February 11 2021 305 PM - 2021-02-11T151044072"
+  ]
+}

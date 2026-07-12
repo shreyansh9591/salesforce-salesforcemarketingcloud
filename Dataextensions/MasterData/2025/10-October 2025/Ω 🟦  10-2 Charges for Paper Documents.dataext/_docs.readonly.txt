@@ -1,0 +1,5 @@
+Dataextension name: 10-2 Charges for Paper Documents
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

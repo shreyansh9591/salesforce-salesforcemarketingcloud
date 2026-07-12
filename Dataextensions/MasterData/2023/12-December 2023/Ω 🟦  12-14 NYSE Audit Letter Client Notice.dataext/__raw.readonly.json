@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CABCB68A-41D9-4CBD-B922-0C7379742E36"
+  ],
+  "Name": [
+    "12-14 NYSE Audit Letter Client Notice"
+  ]
+}

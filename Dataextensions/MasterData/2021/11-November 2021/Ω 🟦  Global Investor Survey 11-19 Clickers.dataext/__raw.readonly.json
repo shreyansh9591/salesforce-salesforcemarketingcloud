@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BB023B4D-7046-4FC6-BEBC-AAEBCEB1B05C"
+  ],
+  "Name": [
+    "Global Investor Survey 11-19 Clickers"
+  ]
+}

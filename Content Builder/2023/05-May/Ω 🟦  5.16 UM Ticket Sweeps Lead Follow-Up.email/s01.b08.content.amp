@@ -1,0 +1,485 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+
+  * {box-sizing: border-box !important;}
+  a {text-decoration: none;}
+  a:visited {color: inherit!important;}
+  span.text-color-inherit a {color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: rgb(0,137,207);
+    background: -moz-linear-gradient(0deg, rgba(0,137,207,1) 18%, rgba(96,195,173,1) 100%);
+    background: -webkit-linear-gradient(0deg, rgba(0,137,207,1) 18%, rgba(96,195,173,1) 100%);
+    background: linear-gradient(0deg, rgba(0,137,207,1) 18%, rgba(96,195,173,1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#0089cf",endColorstr="#60c3ad",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+
+    .wrapper {width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88% !important;}
+
+    #outlookContainer {width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+
+    .hide_on_mobile {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .main-banner-title {font-size: 29px!important; mso-line-height-rule: exactly; line-height: 34px!important;}
+
+    .main-title {font-size: 25px!important; mso-line-height-rule: exactly; line-height: 31px!important;}
+
+    .secondary-title {font-size: 23px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-spacer {height: 40px!important;}
+
+    .button-table-cont {width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .col-3 {width: 100%!important; display: block!important;}
+
+    .table-cont-internal {width: 100% !important;}
+
+  }
+
+  @media (max-width: 460px) {
+
+    .main-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .mainSection-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" role="presentation" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/f654cb18-4222-4156-af5d-9652270a7eea.jpg" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF; background-image: url('https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/f654cb18-4222-4156-af5d-9652270a7eea.jpg'); background-size: cover; background-position: center center;">
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="main-banner-spacer" width="100%" height="500" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 500px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-banner-title" style="color: #ffffff; font-size: 44px; mso-line-height-rule: exactly; line-height: 52px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px; text-align: center;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Unlock Your Trading Potential with TradeStation
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-title" style="color: #ffffff; font-size: 30px; mso-line-height-rule: exactly; line-height: 37px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px; text-align: center;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Explore products and services designed to help you claim your financial edge.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+          <!-- CTA BLOCK: BEGIN -->
+          <tr>
+            <td bgcolor="#ffffff" style="background-color: #ffffff;">
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" class="secondary-title" style="color: #0089CF; font-size: 24px; mso-line-height-rule: exactly; line-height: 29px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        No matter what you’re interested in trading, we’ve got you covered. 
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td valign="top">
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="col-3" align="center" style="width: 25%;" width="25%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" style="text-align: center;">
+                                <a href="https://www.tradestation.com/trading-products/stocks/" target="_blank" style="color: #58595b; text-decoration: underline;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/9c9b1d74-c75e-4add-8d03-395fdf14bd1a.png" alt="Stocks" width="82" height="85" border="none" style="width: 82px; height: auto!important; display: block; margin: 0 auto;">
+                                </a>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/trading-products/stocks/" target="_blank" style="color: #58595b; text-decoration: underline;">Stocks</a> 
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="col-3" align="center" style="width: 25%;" width="25%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" style="text-align: center;">
+                                <a href="https://www.tradestation.com/crypto/" target="_blank" style="color: #58595b; text-decoration: underline;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/36d25fd9-e0a1-40ad-a0e5-4ecb03c6359d.png" alt="Crypto" width="82" height="85" style="width: 82px; height: auto!important; display: block; margin: 0 auto;">
+                                </a>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/crypto/" target="_blank" style="color: #58595b; text-decoration: underline;">Crypto</a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="col-3" align="center" style="width: 25%;" width="25%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" style="text-align: center;">
+                                <a href="https://www.tradestation.com/trading-products/options/" target="_blank" style="color: #58595b; text-decoration: underline;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/91f9a383-ce3a-4169-b5ef-678598efcb6a.png" alt="Options" width="85" height="85" style="width: 85px; height: auto!important; display: block; margin: 0 auto;">
+                                </a>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/trading-products/options/" target="_blank" style="color: #58595b; text-decoration: underline;">Options</a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="col-3" align="center" style="width: 25%;" width="25%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" style="text-align: center;">
+                                <a href="https://www.tradestation.com/trading-products/futures/" target="_blank" style="color: #58595b; text-decoration: underline;">
+                                  <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/6de3794c-4e4b-478f-92c3-02b3e6f2fccc.png" alt="Futures" width="84" height="85" style="width: 84px; height: auto!important; display: block; margin: 0 auto;">
+                                </a>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td align="left" valign="middle" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 700;">
+                                <div style="padding: 0!important; margin:0!important;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    <a href="https://www.tradestation.com/trading-products/futures/" target="_blank" style="color: #58595b; text-decoration: underline;">Futures</a>
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr class="hide_on_mobile">
+                  <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" class="secondary-title" style="color: #0089CF; font-size: 24px; mso-line-height-rule: exactly; line-height: 29px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Explore these and more today. 
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                </tr>
+
+                <!-- CTA BLUE: BEGIN -->
+                <tr class="cta">
+                  <td align="center">
+                    <table class="button-table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                      <tr>
+                        <td valign="middle" class="button-cont" bgcolor="#0089cf" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px; min-width: 200px;">
+                          <a class="button-generic" href="https://www.tradestation.com/trading-products/" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;" target="_blank">Get Started</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- CTA BLUE: END -->
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- CTA BLOCK: END -->
+
+          <!-- WHITE BUTTON BLOCK: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF; background-image: url('https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/2e580b48-f0cc-47cb-afe8-70c620a7c8c2.jpg'); background-size: cover; background-position: center center;">
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                  <tr>
+                    <td>
+                      <table class="table-cont-internal" role="presentation" align="left" border="0" cellpadding="0" cellspacing="0" width="65%" style="border-collapse: collapse; width: 65%;">
+                        <tr>
+                          <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                        </tr>
+
+                        <tr>
+                          <td align="left" class="secondary-title" style="color: #ffffff; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                            <div style="padding: 0!important; margin:0!important;">
+                              <p style="padding: 0!important; margin:0!important;">
+                                Discover What Makes Us Different: Our Technology
+                              </p>
+                            </div>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                        </tr>
+        
+                        <tr>
+                          <td align="left" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                            <div style="padding: 0!important; margin:0!important;">
+                              <p style="padding: 0!important; margin:0!important;">
+                                TradeStation offers a broad range of trading tools, including our award-winning* platform, to help you research and  analyze the markets, place trades, and manage your account, at home or on the go.
+                              </p>
+                            </div>
+                          </td>
+                        </tr>
+
+                        <tr>
+                          <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                        </tr>
+
+                        <!-- CTA WHITE: BEGIN -->
+                        <tr class="cta">
+                          <td align="left">
+                            <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                              <tr>
+                                <td valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;">
+                                  <a class="button-generic" href="https://www.tradestation.com/platforms-and-tools/" target="_blank" style="text-decoration:none !important; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 17px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Learn More</a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <!-- CTA WHITE: END -->
+
+                        <tr>
+                          <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- WHITE BUTTON BLOCK: END -->
+
+          <!-- WHITE BG BLOCK: BEGIN -->
+          <tr>
+            <td>
+              <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="600" style="border-collapse: collapse; width: 600px;">
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" valign="top" style="text-align: center;">
+                    <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/f9d11d25-1682-4770-b206-873a5d7c0bea.png" alt="" role="presentation" width="98" height="88" style="width: 98px; height: auto!important; display: block; margin: 0 auto;">
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" class="secondary-title" style="color: #0089CF; font-size: 24px; mso-line-height-rule: exactly; line-height: 30px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important;">
+                      <p style="padding: 0!important; margin:0!important;">
+                        We’re Here to Help
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" style="color: #58595b; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important;">
+                      <p style="padding: 0!important; margin:0!important;">
+                        TradeStation provides free educational resources and timely market insights to help support your trading goals and  style.
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <!-- CTA BLUE: BEGIN -->
+                <tr class="cta">
+                  <td align="center">
+                    <table class="button-table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                      <tr>
+                        <td valign="middle" class="button-cont" bgcolor="#0089cf" style="background-color: #0089cf; color: #ffffff; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 16px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px; min-width: 200px;">
+                          <a class="button-generic" href="https://www.tradestation.com/learn/" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 16px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;" target="_blank">Learn More</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- CTA BLUE: END -->
+
+                <tr>
+                  <td class="mainSection-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- WHITE BG BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table>

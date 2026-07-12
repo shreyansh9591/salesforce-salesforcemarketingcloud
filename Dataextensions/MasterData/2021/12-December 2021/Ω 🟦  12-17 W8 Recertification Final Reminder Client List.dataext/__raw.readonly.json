@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "407CD75D-8F82-45C5-AB7F-7D9E1A83E5F4"
+  ],
+  "Name": [
+    "12-17 W8 Recertification Final Reminder Client List"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B737943F-02AB-48A6-8A06-A3B622ADD731"
+  ],
+  "Name": [
+    "6-3 Leads Who Attended Spring Summit 2022"
+  ]
+}

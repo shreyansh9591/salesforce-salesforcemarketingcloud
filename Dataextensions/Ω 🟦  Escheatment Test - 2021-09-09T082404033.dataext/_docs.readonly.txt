@@ -1,0 +1,23 @@
+Dataextension name: Escheatment Test - 2021-09-09T082404033
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:ContactId | Text(18)        | false    | false    |                 |
+| CampaignMember:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:FirstName | Text(40)        | false    | false    |                 |
+| CampaignMember:LastName | Text(80)        | false    | false    |                 |
+| CampaignMember:Name  | Text(255)       | false    | false    |                 |
+| CampaignMember:Title | Text(128)       | false    | false    |                 |
+| CampaignMember:Status | Text(40)        | false    | false    |                 |
+| CampaignMember:HasResponded | Boolean         | false    | false    | False           |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| CampaignMember:Campaign:Name | Text(80)        | false    | false    |                 |
+| CampaignMember:Campaign:Id | Text(18)        | false    | false    |                 |
+| CampaignMember:Contact:Customer_ID__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Contact:AccountId | Text(18)        | false    | false    |                 |
+| CampaignMember:Contact:FinServ__CountryOfResidence__c | Text(50)        | false    | false    |                 |
+| CampaignMember:Contact:Contact_Created_on__c | Date            | false    | false    |                 |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

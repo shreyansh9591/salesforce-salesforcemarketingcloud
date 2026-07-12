@@ -1,0 +1,57 @@
+Dataextension name: Bitcoin 2021 Event Leads - Refresh
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| _ContactKey          | Text(254)       | true     | false    |                 |
+| Business_Line_TS_International__c | Boolean         | false    | false    |                 |
+| Business_Line_TS_Securities__c | Boolean         | false    | false    |                 |
+| Business_Line_YCT__c | Boolean         | false    | false    |                 |
+| City                 | Text(40)        | false    | false    |                 |
+| Company              | Text(255)       | false    | false    |                 |
+| ConvertedAccountId   | Text(18)        | false    | false    |                 |
+| ConvertedContactId   | Text(18)        | false    | false    |                 |
+| ConvertedDate        | Date            | false    | false    |                 |
+| ConvertedOpportunityId | Text(18)        | false    | false    |                 |
+| Country              | Text(80)        | false    | false    |                 |
+| CreatedBy__c         | Text(255)       | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Description          | Text(4000)      | false    | false    |                 |
+| DoNotCall            | Boolean         | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| EmailBouncedDate     | Date            | false    | false    |                 |
+| EmailBouncedReason   | Text(255)       | false    | false    |                 |
+| FinServ__ConversionDateTime__c | Date            | false    | false    |                 |
+| FinServ__CreatedByMe__c | Boolean         | false    | false    |                 |
+| FinServ__CreatedFromLead__c | Boolean         | false    | false    |                 |
+| FinServ__Employer__c | Text(255)       | false    | false    |                 |
+| FinServ__ExpressedInterest__c | Text(255)       | false    | false    |                 |
+| FinServ__Household__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByContact__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(18)        | false    | false    |                 |
+| FinServ__RelatedAccount__c | Text(18)        | false    | false    |                 |
+| FirstName            | Text(40)        | false    | false    |                 |
+| HasOptedOutOfEmail   | Boolean         | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| IndividualId         | Text(18)        | false    | false    |                 |
+| IsConverted          | Boolean         | false    | false    |                 |
+| IsDeleted            | Boolean         | false    | false    |                 |
+| LastActivityDate     | Date            | false    | false    |                 |
+| LastModifiedBy__c    | Text(255)       | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| LastModifiedDate     | Date            | false    | false    |                 |
+| LastName             | Text(80)        | false    | false    |                 |
+| LastTransferDate     | Date            | false    | false    |                 |
+| LeadSource           | Text(40)        | false    | false    |                 |
+| MasterRecordId       | Text(18)        | false    | false    |                 |
+| Name                 | Text(121)       | false    | false    |                 |
+| NumberOfEmployees    | Number          | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| PostalCode           | Text(20)        | false    | false    |                 |
+| Rating               | Text(40)        | false    | false    |                 |
+| RecordTypeId         | Text(18)        | false    | false    |                 |
+| Salutation           | Text(40)        | false    | false    |                 |
+| State                | Text(80)        | false    | false    |                 |
+| Status               | Text(40)        | false    | false    |                 |
+| Title                | Text(128)       | false    | false    |                 |
+| Website              | Text(255)       | false    | false    |                 |

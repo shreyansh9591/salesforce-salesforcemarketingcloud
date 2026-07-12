@@ -1,0 +1,515 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<title>TradeStation</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+<style type="text/css">
+* {
+ box-sizing: border-box !important;
+}
+a {
+ text-decoration: none;
+}
+a:visited {
+ color: inherit!important;
+}
+span.text-color-inherit a {
+ color: inherit!important;
+}
+img {
+ display: block;
+}
+div {
+ padding: 0!important;
+ margin: 0!important;
+}
+div p {
+ padding: 0!important;
+ margin: 0!important;
+}
+*[class=hideAll] {
+ display: none!important;
+ max-height: 0px!important;
+ max-width: 0px!important;
+ width: 0px!important;
+ height: 0px!important;
+ font-size: 0px!important;
+ overflow-y: hidden!important;
+ overflow-x: hidden!important;
+ visibility: hidden!important;
+ mso-hide: all;
+}
+.hideAll {
+ display: none!important;
+ max-height: 0px!important;
+ max-width: 0px!important;
+ width: 0px!important;
+ height: 0px!important;
+ font-size: 0px!important;
+ overflow-y: hidden!important;
+ overflow-x: hidden!important;
+ visibility: hidden!important;
+ mso-hide: all;
+}
+u + .body .glist {
+ margin-left: 0 !important;
+}
+.bgGradientColor {
+ background: rgb(98,229,194);
+ background: -moz-linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+ background: -webkit-linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+ background: linear-gradient(180deg, rgba(98,229,194,1) 0%, rgba(3,107,226,1) 44%);
+ filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#62e5c2",endColorstr="#036be2",GradientType=1);
+}
+@media (max-width: 799px) {
+.wrapper {
+ width: 100%!important;
+ max-width: 100%!important;
+ min-width: 100%!important;
+}
+img#spacer-image {
+ display: none!important;
+ overflow-x: hidden!important;
+ overflow-y: hidden!important;
+ width: 0px!important;
+ height: 0px!important;
+ min-width: 0px!important;
+ max-width: 0px!important;
+ min-height: 0px!important;
+ max-height: 0px!important;
+ visibility: hidden!important;
+ font-size: 0px!important;
+}
+.table-cont {
+ width: 88%!important;
+}
+.logo-header {
+ width: 220px!important;
+ height: auto!important;
+}
+.header-margin-top {
+ height: 35px!important;
+}
+.header-margin-bottom {
+ height: 25px!important;
+}
+#outlookContainer {
+ width: 100%;
+}
+}
+@media (max-width: 640px){
+.hide_on_mobile2 {
+ display: none!important;
+ overflow-x: hidden!important;
+ overflow-y: hidden!important;
+ width: 0px!important;
+ height: 0px!important;
+ min-width: 0px!important;
+ max-width: 0px!important;
+ min-height: 0px!important;
+ max-height: 0px!important;
+ visibility: hidden!important;
+ font-size: 0px!important;
+}
+.show_on_mobile2 {
+ display: block!important;
+ width: 100%!important;
+ height: auto!important;
+ min-width: 100%!important;
+ max-width: none!important;
+ max-height: none!important;
+ overflow: auto!important;
+ visibility: visible!important;
+ float: none!important;
+}
+.show_on_mobile2 img {
+ width: 100%!important;
+ height: auto!important;
+ display: block!important;
+}
+.hide_on_mobile2 img {
+ width: 0!important;
+ height: 0!important;
+ display: none!important;
+}
+.header-top-margin {
+ height: 30px!important;
+}
+.header-bottom-margin {
+ height: 25px!important;
+}
+.main-title {
+ font-size: 22px!important;
+ mso-line-height-rule: exactly;
+ line-height: 29px!important;
+}
+.main-description {
+ font-size: 17px!important;
+ mso-line-height-rule: exactly;
+ line-height: 23px!important;
+}
+.secondary-description {
+ font-size: 16px!important;
+ mso-line-height-rule: exactly;
+ line-height: 22px!important;
+}
+.mainSection-top-spacer {
+ height: 40px!important;
+}
+.mainSection-bottom-spacer {
+ height: 40px!important;
+}
+.textList-items {
+ width: 100%!important;
+ display: block!important;
+ float: left!important;
+}
+.textList-name {
+ font-size: 18px!important;
+ mso-line-height-rule: exactly;
+ line-height: 24px!important;
+}
+.textList-hide-spacer {
+ display: block!important;
+ width: 100%!important;
+ height: auto!important;
+ min-width: 100%!important;
+ max-width: none!important;
+ max-height: none!important;
+ visibility: visible!important;
+ float: none!important;
+}
+.textList-hide-spacer td {
+ display: block!important;
+ width: 100%!important;
+ height: 15px!important;
+ min-width: 100%!important;
+ max-width: none!important;
+ max-height: none!important;
+ visibility: visible!important;
+ float: none!important;
+}
+.textList-internal-spacer {
+ height: 15px!important;
+}
+.textList-middle-spacer {
+ height: 35px!important;
+}
+.button-table-cont {
+ width: 100%!important;
+}
+.button-cont {
+ width: 100%!important;
+ font-size: 17px!important;
+}
+.button-generic {
+ display: block!important;
+ width: 100%!important;
+ font-size: 17px!important;
+ letter-spacing: 0!important;
+}
+.icon-block {
+ width: 100%!important;
+}
+.icon-block tr > td {
+ width: 100% !important;
+ display: block !important;
+ float: none !important;
+ border: 0 !important;
+ background-color: transparent !important;
+}
+.mobile-center {
+ margin: 0 auto !important;
+ text-align: center !important;
+}
+.img-mobile {
+ margin: 0 auto 20px !important;
+}
+u + .body .glist {
+ margin-left: 25px !important;
+}
+}
+@media (max-width: 460px){
+.logo-header {
+ width: 220px!important;
+ height: auto!important;
+}
+.main-title {
+ font-size: 20px!important;
+ mso-line-height-rule: exactly;
+ line-height: 27px!important;
+}
+.mainSection-top-spacer {
+ height: 35px!important;
+}
+.mainSection-bottom-spacer {
+ height: 35px!important;
+}
+.footer-top-spacer {
+ height: 30px!important;
+}
+.footer-bottom-spacer {
+ height: 40px!important;
+}
+}
+</style>
+<!--Repara Bug en Outlook 2013--><!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%;" width="100%">
+ <tr>
+  <td align="center">
+  <table align="center" border="0" cellpadding="0" cellspacing="0" class="wrapper" style="border-collapse: collapse; width: 800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+   <tr id="spacer">
+    <td>
+    <img id="spacer-image" alt="" border="none" height="1" src="images/template_D_spacer.png" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" width="800">
+    </td>
+   </tr>
+  </table>
+  </td>
+ </tr>
+ <tr>
+  <td align="center"><!--[if gte mso 9]>
+  <table id="outlookContainer" border="0" cellpadding="0" width="800">
+   <tr>
+    <td align="center" valign="top"><![endif]-->
+    <table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" class="wrapper" style="background-color: #ffffff; border-collapse: collapse; width: 800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+     <!-- EVENT BLOCK: BEGIN -->
+     <tr class="textList">
+      <td>
+      <table align="center" border="0" cellpadding="0" cellspacing="0" class="table-cont" style="border-collapse: collapse; width: 720px; margin: 0 auto;" width="720">
+       <tr>
+        <td>
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="table-internal-cont" style="border-collapse: collapse; width: 100%; margin: 0 auto;" width="100%">
+         <tr>
+          <td align="center" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;" valign="middle">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%; margin: 0 auto;" width="100%">
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            We are delighted to introduce the 
+            TradeStation iOS beta for a limited 
+            number of TradeStation clients to 
+            initiate testing. You've been handpicked 
+            to participate in this exciting 
+            first round of testing and your 
+            feedback will directly contribute 
+            to the final vision of the future 
+            TradeStation Mobile app. </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            As an official TradeStation iOS 
+            beta tester, we hope you'll enjoy 
+            a more streamlined and informative 
+            mobile trading experience, which 
+            includes: </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            <ul class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+             <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+             <span style="color: #58595b">
+             A new "Markets" section with 
+             features such as pre-built hotlists, 
+             "Why Is It Moving?" insights, 
+             News, Analyst Ratings, and an 
+             Earnings Calendar to keep you 
+             informed on market conditions.</span>
+             </li>
+            </ul>
+            </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            <ul class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+             <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+             <span style="color: #58595b">
+             Optimized charting for a quicker, 
+             lag-free experience.</span>
+             </li>
+            </ul>
+            </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            <ul class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+             <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+             <span style="color: #58595b">
+             A new, more intuitive user interface 
+             and navigation.</span> </li>
+            </ul>
+            </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            <ul class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+             <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+             <span style="color: #58595b">
+             An improved Orders, Balances, 
+             and Positions section to seamlessly 
+             organize all your essential 
+             account information.</span>
+             </li>
+            </ul>
+            </td>
+           </tr>
+           <tr>
+            <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;" width="100%">&nbsp;
+            </td>
+           </tr>
+           <tr>
+            <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+            <ul class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+             <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+             <span style="color: #58595b">
+             A fresh, user-friendly list 
+             view designed to complement 
+             the more detailed grid view 
+             for your Watchlists and Positions.</span>
+             </li>
+            </ul>
+            </td>
+           </tr>
+          </table>
+          </td>
+         </tr>
+        </table>
+        </td>
+       </tr>
+       <tr>
+        <td class="mainSection-top-spacer" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+        <span style="font-weight: 900">What to Expect</span>
+        </td>
+       </tr>
+       <tr>
+        <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+        As this is an early stage beta release, it's natural 
+        that you may encounter occasional glitches and user 
+        interface issues. We kindly request that you take 
+        note of any issues that you encounter so that we 
+        can address them before the final release. For those 
+        who prefer a smoother experience, we recommend continuing 
+        to use the existing TradeStation mobile app for 
+        now. </td>
+       </tr>
+       <tr>
+        <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+        Rest assured, the regular TradeStation Mobile app 
+        you're familiar with will remain accessible. You 
+        can continue using it throughout the beta testing 
+        period. The TradeStation iOS beta will be available 
+        as a separate downloadable app. </td>
+       </tr>
+       <tr>
+        <td class="mainSection-top-spacer" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px; height: 22px;" valign="middle">
+        <span style="font-weight: 900">How to Get Started</span>
+        </td>
+       </tr>
+       <tr>
+        <td style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #0089cf; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+        <ol class="glist" style="margin: 0 0 0 25px; padding: 0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color: #0089cf; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;" type="disc">
+         <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left; padding-bottom: 0.5em;">
+         <span style="color: #58595b">Keep an eye on 
+         your inbox for an email from TestFlight (Apple's 
+         beta program).</span> </li>
+         <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left; padding-bottom: 0.5em;">
+         <span style="color: #58595b">Follow the instructions 
+         provided by TestFlight to download TestFlight 
+         and TradeStation iOS Beta on your mobile device.</span>
+         </li>
+         <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 16px; line-height: 22px; font-weight: 300; letter-spacing: 0.1px; text-align: left;">
+         <span style="color: #58595b">Enjoy your exclusive 
+         access and leave thoughts, questions, and feedback 
+         through TestFlight feedback program or email 
+         us directly at
+         <a href="mailto:iOS-betafeedback@tradestation.com" style="text-decoration: none; color: #0089cf;" target="_blank">
+         <span style="font-weight: 700; color: #0089cf;">
+         iOS-betafeedback@tradestation.com</span></a>.</span>
+         </li>
+        </ol>
+        </td>
+       </tr>
+       <tr>
+        <td style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px; height: 22px;" valign="middle">
+        <span style="font-weight: 900">It’s Not Too Late 
+        to Join</span> </td>
+       </tr>
+       <tr>
+        <td style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 9px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <td align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300; letter-spacing: 0.1px;" valign="middle">
+        If you have not yet read and completed the 
+        TradeStation iOS Beta Program Agreement form, it’s 
+        not too late. Opt in and you’ll receive 
+        an email from TestFlight shortly thereafter.</td>
+       </tr>
+       <tr>
+        <td height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;" width="100%">&nbsp;
+        </td>
+       </tr>
+       <tr>
+        <!-- EVENT BLOCK: END -->
+       </tr>
+      </table>
+      <!--[if gte mso 9]></td>
+     </tr>
+    </table>
+    <![endif]--></td>
+   </tr>
+  </table>
+  </td>
+ </tr>
+</table></td></tr></table>

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e72422c8-7ad4-4d28-84da-b04491987cd4",
+  "name": "Master Prospect Preference Refresh",
+  "key": "b89e47c4-c866-4d66-8adf-6a477140dbf4",
+  "description": "",
+  "queryText": "SELECT \nFirstName, \nLastName, \nMasterRecordId,\nOwnerId, \nParentId, \nPersonEmail, \nPersonIndividualId, \nRecordTypeId, \nName, \n[Type], \nCustomer_ID__pc, \nDomestic_or_International__pc, \nFinServ__IndividualId__pc, \nFinServ__IndividualType__pc, \nIndustry__pc, LastModifiedBy__pc,\nNo_More_Business__pc, Region__pc,\nRelationship_Manager__c, Relationship_Manager__pc,\nSecurities_and_International_Opt_Out__pc, \nTS_Customer_Segment__pc, \nTS_Customer_Type__pc, \nTS_Sec_Business_Line__pc, VIP_Level__pc, \nYCT_Courses__pc, YCT_Customer_Segment__pc, \nYCT_Opt_Out__pc, Account_Closed_Date__c, \nAccount_Fund_Date__c, Account_Type__c,\nApplication__c, \nApplication_Approval_Date__c, \nAsset_Class__c, Asset_Class_Type__c, \nBrokerage_Account__c, \nCreated_By__c, CreatedBy__c,\nCrypto_Account_Enabled__c,\nEQ__c, FinServ__AssetRebalance__c,\nFinServ__Household__c, \nFinServ__JointOwner__c, \nFinServ__PrimaryOwner__c,\nLast_Modified_By__c, \nLinking_Rep_ID__c, \nFinServ__Name, \nOpportunity__c, \nFinServ__Id, \nOption_Trades__c, \nOptions_Enabled__c, \nOptions_Level__c, \nOwner_Email__c,\nFinServ__OwnerId, \nFinServ__CreatedByID, \nFinServ__CreatedDate, \nFinServ__RecordTypeId,\nFinServ__LastModifiedById, \nPersonContactId, \nRegion_Id__pc,\nAccount_ID,\nFinServ__Status__c,\nRun_Rate_Status__c, \nPersonHasOptedOutOfEmail, \nPersonMailingCountry, \nIs_MiFID__C, AllowCrypto__C,\nCountryRestrictions__c,\nRegionRestriction__c,\nContact_Created_on__pc, \nIsPersonAccount, \nPC_IdeasAndEducation, \nPC_OffersAndAnnouncements,\nPC_NewsAndAffiliates,\nPC_Events, \nPC_MarketInsights, \nPC_Newsletter,\nPC_OptionsNewsAndResources,\nPersonMailingState,\nEmail_Validation_Status__c,\nEmail_Validation_Date__c,\nDivision__c,\nBusiness_Line_TS_Securities__c,\nBusiness_Line_TS_Europe__c\n\nFROM Master_Prospect_DE_Staging",
+  "targetName": "Master_Prospect_DE",
+  "targetKey": "E5F9AA82-A11F-4BE7-9422-5A0FF21BEA56",
+  "targetId": "45897a67-ea29-eb11-a2f4-48df370ef735",
+  "targetDescription": "Includes all Accounts - no optouts",
+  "createdDate": "2021-06-25T13:28:04.393",
+  "modifiedDate": "2026-06-12T15:34:46.933",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

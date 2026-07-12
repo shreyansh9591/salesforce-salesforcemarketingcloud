@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0E514575-4BA3-4F30-A9D5-1D8F6B30B45B"
+  ],
+  "Name": [
+    "Brand Survey Invite Openers - Holders"
+  ]
+}

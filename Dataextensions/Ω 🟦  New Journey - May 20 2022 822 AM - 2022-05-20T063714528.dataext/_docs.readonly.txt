@@ -1,0 +1,33 @@
+Dataextension name: New Journey - May 20 2022 822 AM - 2022-05-20T063714528
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:DynamicsId__c | Text(36)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Name | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__ApplicationDate__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Owner_Email__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Primary_owner_email__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingPostalCode | Text(20)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:DynamicsId__c | Text(36)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:DynamicsId__pc | Text(36)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Asset_Classes_for_Accounts__pc | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingState | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonOtherCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonOtherState | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Customer_email__c | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Promo_Code__c | Text(100)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:OtherSource__c | Text(200)       | false    | false    |                 |

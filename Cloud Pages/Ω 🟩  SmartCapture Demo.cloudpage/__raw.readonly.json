@@ -1,0 +1,644 @@
+{
+  "id": 5925,
+  "customerKey": "41d56403-25f7-44ce-984b-d5d05c892863",
+  "objectID": "aca9d3fb-8426-4e7b-af42-8ac5c815d758",
+  "contentType": "text/html",
+  "assetType": {
+    "id": 205,
+    "name": "webpage",
+    "displayName": "Web Page"
+  },
+  "version": 1,
+  "name": "SmartCapture Demo",
+  "owner": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "createdDate": "2020-07-08T10:55:45.67-06:00",
+  "createdBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "modifiedDate": "2020-07-08T17:08:17.433-06:00",
+  "modifiedBy": {
+    "id": 713194904,
+    "email": "jdavis@levdigital.com",
+    "name": "Jake Davis",
+    "userId": "713194904"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/5925/thumbnail"
+  },
+  "category": {
+    "id": 16348,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "meta": {
+    "globalStyles": {
+      "isLocked": false,
+      "body": {
+        "max-width": "1280px",
+        "color": "#000000",
+        "font-family": "Arial",
+        "font-size": "12px",
+        "margin": "0px auto"
+      },
+      "styling": {
+        "buttonstyling": {
+          "border": {
+            "allowUnlinking": true
+          }
+        }
+      },
+      "template": {
+        "background-color": "#FFFFFF",
+        "border": "none",
+        "box-sizing": "border-box",
+        "padding": "0px",
+        "width": "100%"
+      },
+      "buttons": {},
+      "h1": {},
+      "h2": {},
+      "h3": {},
+      "links": {}
+    },
+    "central": {
+      "scModel": null,
+      "socialshareblock": {
+        "shareBlocks": 1
+      }
+    }
+  },
+  "views": {
+    "html": {
+      "thumbnail": {},
+      "content": "<!DOCTYPE html>\n<html><!--RegionStart[socialslot:\"allcontent\"]-->\n <head>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\" />\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n  <style class=\"main_style\">\n.layout-canvas-a { background-color: #FFFFFF; border: none; box-sizing: border-box; padding: 0px; width: 100%; }\n.layout-canvas-a > .header, .layout-canvas-a > .section, .layout-canvas-a > .footer { position: relative; overflow: hidden; width: 100%; overflow-wrap: break-word; }\n.layout-canvas-a > .section { margin: 10px 0px; }\n.layout-canvas-a > .section > .columns { box-sizing: border-box; overflow-wrap: break-word; }\nbody { color: #000000; font-family: Arial; font-size: 12px; margin: 0px auto; max-width: 1280px; }\n@media only screen and (max-width: 480px) {\n  .mobile-hidden { display: none !important; }\n  .responsive-td { width: 100% !important; display: block !important; padding: 0px !important; }\n}\n.layout-canvas-a > .section > .columns { width: 100%; }\n</style>\n\n </head>\n <body>\n  <div class=\"layout layout-canvas-a\">\n   <div class=\"header\">\n    <div data-type=\"slot\" data-key=\"header\"></div>\n   </div>\n   <div class=\"section\">\n    <div class=\"columns col1\">\n     <div data-type=\"slot\" data-key=\"col1\"></div>\n    </div>\n   </div>\n   <div class=\"footer\">\n    <div data-type=\"slot\" data-key=\"footer\"></div>\n   </div>\n  </div>\n </body>\n<!--RegionEnd[socialslot:\"allcontent\"]--></html>\n",
+      "meta": {},
+      "slots": {
+        "header": {
+          "content": "<div data-type=\"block\" data-key=\"41lwhiap5qc\"></div>",
+          "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+          "blocks": {
+            "41lwhiap5qc": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table width=\"100%\" cellspacing=\"0\" cellpadding=\"0\"><tr><td align=\"center\"><img data-assetid=\"3688\" src=\"https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/f78e0747-9763-4785-87f6-15b0b56b9626.png\" width=\"2803\" style=\"display: block; padding: 50px 25px 25px; text-align: center; height: auto; width: 60%; border: 0px;\"></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "maxBlocks": 0,
+          "allowedBlocks": [],
+          "modelVersion": 2
+        },
+        "footer": {
+          "content": "<div data-type=\"block\" data-key=\"tkmo78zqye\"></div><div data-type=\"block\" data-key=\"xvz5ep5nai8\"></div>",
+          "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+          "blocks": {
+            "xvz5ep5nai8": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: #C9C9C9; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 5px 0px 50px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"text-align: center;\">\n\t<span style=\"font-size: 12px;\">&copy; 2020 TradeStation. All rights reserved.</span></div></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: #C9C9C9; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 5px 0px 50px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "#C9C9C9",
+                    "margin": "0px",
+                    "padding": "5px 0px 50px"
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "tkmo78zqye": {
+              "assetType": {
+                "id": 210,
+                "name": "socialshareblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: #C9C9C9; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 50px 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table cellpadding=\"0\" cellspacing=\"0\" class=\"socialshare-wrapper\" width=\"100%\"><tr><td align=\"center\"><table cellpadding=\"0\" cellspacing=\"0\" align=\"center\"><tr><td align=\"center\"><!--[if mso]><table border=\"0\" cellspacing=\"0\" cellpadding=\"0\"><tr><td style=\"padding-right:10px;\"><![endif]--><table class=\"socialshare-innertable\" style=\"display: inline-block\"><tr><td style=\"padding:5px 10px\"><a href=\"%%=GetSocialPublishUrlByName('Facebook', 'US', 'allcontent')=%%\" alias=\"facebook share\"><img src=\"https://image.s4.exct.net/lib/fe911573736c007d7d/m/2/1a560d12-c8d7-40cb-9e90-9df36933fdfa.png\" alt=\"Share\" width=\"24\" height=\"24\" style=\"display: block;; width: 24px !important; height: 24px !important\"></a></td><td style=\"padding-right: 10px;\"><a href=\"%%=GetSocialPublishUrlByName('Facebook', 'US', 'allcontent')=%%\" alias=\"facebook share\" style=\"text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: rgb(51, 51, 51);\">Share</a></td></tr></table><!--[if mso]></td><td style=\"padding-right:10px;\"><![endif]--><table class=\"socialshare-innertable\" style=\"display: inline-block\"><tr><td style=\"padding:5px 10px\"><a href=\"%%=GetSocialPublishUrlByName('Twitter', 'US', 'allcontent')=%%\" alias=\"twitter share\"><img src=\"https://image.s4.exct.net/lib/fe911573736c007d7d/m/2/a3b47106-a80a-401f-8435-6b6398001c4f.png\" alt=\"Tweet\" width=\"24\" height=\"24\" style=\"display: block;; width: 24px !important; height: 24px !important\"></a></td><td style=\"padding-right: 10px;\"><a href=\"%%=GetSocialPublishUrlByName('Twitter', 'US', 'allcontent')=%%\" alias=\"twitter share\" style=\"text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: rgb(51, 51, 51);\">Tweet</a></td></tr></table><!--[if mso]></td><td><![endif]--><table class=\"socialshare-innertable\" style=\"display: inline-block\"><tr><td style=\"padding:5px 10px\"><a href=\"%%ftaf_url%%\" alias=\"ftaf\"><img src=\"https://image.s4.exct.net/lib/fe911573736c007d7d/m/2/016c5fd0-49a9-4c46-916e-eeaed1db9d47.png\" alt=\"Forward\" width=\"24\" height=\"24\" style=\"display: block;; width: 24px !important; height: 24px !important\"></a></td><td style=\"padding-right: 10px;\"><a href=\"%%ftaf_url%%\" alias=\"ftaf\" style=\"text-decoration: none; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: rgb(51, 51, 51);\">Forward</a></td></tr></table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: #C9C9C9; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 50px 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"margin:15px auto; width:60px;height:60px;\"><img src=\"icon.png\"></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "#C9C9C9",
+                    "margin": "0px",
+                    "padding": "50px 0px"
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "maxBlocks": 0,
+          "allowedBlocks": [],
+          "modelVersion": 2
+        },
+        "col1": {
+          "content": "<div data-type=\"block\" data-key=\"wofxxsz0w6s\"></div><div data-type=\"block\" data-key=\"8gk6y80ny1c\"></div>",
+          "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+          "blocks": {
+            "8gk6y80ny1c": {
+              "assetType": {
+                "id": 215,
+                "name": "smartcaptureblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" class=\"stylingblock-content-wrapper\" style=\"min-width: 100%; \"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">\n<form id=\"smartcapture-block-zhg9vm5w198\" class=\"smartcapture-content-wrapper fuelux\" novalidate=\"novalidate\">\n \n<style id=\"smartcapture-styles-zhg9vm5w198\">\n\t#smartcapture-block-zhg9vm5w198 {\n\t\tbackground-color:transparent;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;text-align:left;margin:0px;padding:0px 50px;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .smartcapture-controls {\n\t\tpadding-bottom: 10px;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-label,\n\t#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-label label,\n\t#smartcapture-block-zhg9vm5w198 .smartcapture-controls .sc-formfield-input label {\n\t\tcolor:#000000;font-family:Arial, Helvetica, sans-serif;font-size:18px;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 input[type=\"radio\"],\n\t#smartcapture-block-zhg9vm5w198 input[type=\"checkbox\"] {\n\t\tmargin: 0 0.4em 3px 0;\n\t\tvertical-align: middle;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 input[type=\"text\"],\n\t#smartcapture-block-zhg9vm5w198 input[type=\"email\"],\n\t#smartcapture-block-zhg9vm5w198 input[type=\"number\"] {\n\t\twidth:200px;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .sc-button {\n\t\tbackground-color:#009DDC;border-color:#009DDC;border-radius:3px;border-style:solid;-webkit-border-radius:3px;-moz-border-radius:3px;color:#FFFFFF;font-family:Arial, Helvetica, sans-serif;font-size:16px;line-height:normal;padding:10px;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .smartcapture-submit-button-wrapper {\n\t\tpadding-bottom:10px;text-align:center;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .date-dropdown-select-boxes input {\n\t\tdisplay: none;\n\t}\n\n\t#smartcapture-block-zhg9vm5w198 .date-dropdown-select-boxes .select {\n\t\tmax-height: 28em;\n\t\tmax-width: 6em;\n\t\toverflow: auto;\n\t}\n</style>\n\n <div data-type=\"slot\" data-key=\"v6bc6jn9ade\"></div>\n <div class=\"smartcapture-submit-button-wrapper\">\n  <button type=\"submit\" class=\"sc-button\">Submit</button>\n </div>\n \n \n \n \n \n \n \n \n \n \n<script id=\"smartcapture-script-zhg9vm5w198\">\n\tvar scFormLoaded = function () {\n\t\twindow.ScForm.init({\"gearID\":\"zhg9vm5w198\",\"smartCaptureFormID\":0,\"sourceKey\":\"1EC2905B-12FF-4349-9586-C9E1F07E492C\",\"source\":\"dataExtension\",\"triggeredSend\":\"\",\"confirmationMessage\":\"Thank you for your submission.\",\"buttonText\":\"Submit\",\"formStyling\":{\"background-color\":\"transparent\",\"margin-top\":\"0px\",\"margin-right\":\"0px\",\"margin-bottom\":\"0px\",\"margin-left\":\"0px\",\"padding-top\":\"0px\",\"padding-right\":\"0px\",\"padding-bottom\":\"0px\",\"padding-left\":\"0px\",\"text-align\":\"left\",\"margin\":\"0px\",\"padding\":\"0px 50px\"},\"fieldStyling\":{\"width\":\"200px\"},\"buttonStyling\":{\"background-color\":\"#009DDC\",\"border-color\":\"#009DDC\",\"border-radius\":\"3px\",\"border-style\":\"solid\",\"-webkit-border-radius\":\"3px\",\"-moz-border-radius\":\"3px\",\"color\":\"#FFFFFF\",\"font-family\":\"Arial, Helvetica, sans-serif\",\"font-size\":\"16px\",\"line-height\":\"normal\",\"padding\":\"10px\"},\"onSubmitGotoUrlType\":2});\n\t};\n\twindow.appDomain = window.appDomain || '<ctrl:eval>Platform.Variable.GetValue(\"@appDomain\")||\"\"</ctrl:eval>';\n\twindow.contentDetail = window.contentDetail || <ctrl:eval>Platform.Variable.GetValue('@contentDetail')||{}</ctrl:eval>;\n\tif (!window.ScForm || !window.ScForm.init) {\n\t\tvar head = document.getElementsByTagName('head')[0];\n\t\tvar id = 'smartcapture-formjs-script';\n\t\tvar script = document.getElementById(id);\n\t\tvar domain = window.appDomain;\n\t\tvar el;\n\t\tif (!script) {\n\t\t\tif (domain) {\n\t\t\t\tdomain = '//' + domain;\n\t\t\t}\n\t\t\tel = document.createElement('script');\n\t\t\tel.async = true;\n\t\t\tel.id = id;\n\t\t\tel.src = domain + '/CloudPages/lib/smartcapture-formjs.js';\n\t\t\tel.onload = scFormLoaded;\n\t\t\thead.appendChild(el);\n\t\t} else {\n\t\t\tif (script.addEventListener) {\n\t\t\t\tscript.addEventListener('load', scFormLoaded);\n\t\t\t} else if (script.attachEvent) {\n\t\t\t\tscript.attachEvent('onload', scFormLoaded);\n\t\t\t}\n\t\t}\n\t} else {\n\t\tscFormLoaded();\n\t}\n</script>\n\n</form>\n</td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"background-color: #f3f2f2; border-radius: 8px; margin: 20px auto; height: 58px; width: 58px;\"><img src=\"data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNS4zNSAyNi4xNCI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiM3MDZlNmF9LmNscy0ye2ZpbGw6bm9uZTtzdHJva2U6IzcwNmU2YTtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MS41cHh9PC9zdHlsZT48L2RlZnM+PGNpcmNsZSBjbGFzcz0iY2xzLTEiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iMy4wOCIvPjxjaXJjbGUgY2xhc3M9ImNscy0yIiBjeD0iNi4wNyIgY3k9IjIwLjA3IiByPSI1LjMyIi8+PGNpcmNsZSBjbGFzcz0iY2xzLTIiIGN4PSI2LjA3IiBjeT0iNi4wNyIgcj0iNS4zMiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTE1Ljk5IDYuMzZ2MTQuNjFsMy41My0xLjMgMS43NCA0LjcyIDEuMjEtLjQ0IDEuMjEtLjQ1LTEuNzMtNC43MiAzLjQtMS4yNS05LjM2LTExLjE3eiIvPjwvc3ZnPg==\" style=\"display: block;  height: 24px; padding: 17px; width: 24px;\"></div></td></tr></table>",
+              "meta": {
+                "options": {
+                  "attributesSlotKey": "v6bc6jn9ade",
+                  "smartCaptureGearID": "zhg9vm5w198",
+                  "buttonText": "Submit",
+                  "buttonStyling": {
+                    "background-color": "#009DDC",
+                    "border-color": "#009DDC",
+                    "border-radius": "3px",
+                    "border-style": "solid",
+                    "-webkit-border-radius": "3px",
+                    "-moz-border-radius": "3px",
+                    "color": "#FFFFFF",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16px",
+                    "line-height": "normal",
+                    "padding": "10px"
+                  },
+                  "buttonWrapperStyling": {
+                    "padding-bottom": "10px",
+                    "text-align": "center"
+                  },
+                  "confirmationMessage": "Thank you for your submission.",
+                  "fieldFontStyling": {
+                    "color": "#000000",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "18px"
+                  },
+                  "fieldStyling": {
+                    "width": "200px"
+                  },
+                  "formStyling": {
+                    "background-color": "transparent",
+                    "margin-top": "0px",
+                    "margin-right": "0px",
+                    "margin-bottom": "0px",
+                    "margin-left": "0px",
+                    "padding-top": "0px",
+                    "padding-right": "0px",
+                    "padding-bottom": "0px",
+                    "padding-left": "0px",
+                    "text-align": "left",
+                    "margin": "0px",
+                    "padding": "0px 50px"
+                  },
+                  "name": "",
+                  "useInJourney": false,
+                  "customObjectFields": [
+                    {
+                      "name": "FirstName",
+                      "id": "7fb9dfe9-c9ad-4577-8fa4-abc77c97fd0b",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 250,
+                      "description": "",
+                      "ordinal": 3,
+                      "isNullable": false,
+                      "isPrimaryKey": false,
+                      "isTemplateField": false,
+                      "isInheritable": false,
+                      "isOverridable": false,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "7fb9dfe9-c9ad-4577-8fa4-abc77c97fd0b",
+                      "label": "FirstName",
+                      "isRequired": true,
+                      "isFormRequired": true,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "sagm64how7d"
+                    },
+                    {
+                      "name": "LastName",
+                      "id": "8c8536e7-0096-40ef-8577-78ed63a81ea5",
+                      "type": "Text",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 250,
+                      "description": "",
+                      "ordinal": 4,
+                      "isNullable": false,
+                      "isPrimaryKey": false,
+                      "isTemplateField": false,
+                      "isInheritable": false,
+                      "isOverridable": false,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "8c8536e7-0096-40ef-8577-78ed63a81ea5",
+                      "label": "LastName",
+                      "isRequired": true,
+                      "isFormRequired": true,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "6xnrjlqkl0a"
+                    },
+                    {
+                      "name": "EmailAddress",
+                      "id": "6e34aa18-131a-44e9-9da2-4532d0629e46",
+                      "type": "EmailAddress",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 254,
+                      "description": "",
+                      "ordinal": 1,
+                      "isNullable": false,
+                      "isPrimaryKey": false,
+                      "isTemplateField": true,
+                      "isInheritable": true,
+                      "isOverridable": true,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "6e34aa18-131a-44e9-9da2-4532d0629e46",
+                      "label": "EmailAddress",
+                      "isRequired": true,
+                      "isFormRequired": true,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "6v33kptfjg3"
+                    },
+                    {
+                      "name": "Phone",
+                      "id": "50b6b4e9-361e-43ae-bbb8-d62801b9e8c3",
+                      "type": "Phone",
+                      "masktype": "None",
+                      "storagetype": "Plain",
+                      "length": 50,
+                      "description": "",
+                      "ordinal": 5,
+                      "isNullable": false,
+                      "isPrimaryKey": false,
+                      "isTemplateField": false,
+                      "isInheritable": false,
+                      "isOverridable": false,
+                      "isHidden": false,
+                      "isReadOnly": false,
+                      "mustOverride": false,
+                      "fieldId": "50b6b4e9-361e-43ae-bbb8-d62801b9e8c3",
+                      "label": "Phone",
+                      "isRequired": true,
+                      "isFormRequired": true,
+                      "restrictedValues": null,
+                      "isSystemHidden": false,
+                      "_active": true,
+                      "_visible": true,
+                      "_hiddenAttribute": false,
+                      "validationMessage": "Please fill out this field.",
+                      "_key": "yj6zegkh8z8"
+                    }
+                  ],
+                  "dataTarget": "dataExtension",
+                  "listid": "8723fa34-6bc1-ea11-a2e7-1402ec8528c1",
+                  "listName": "SmartCapture - Contacts Template Extension - 20200708_063229",
+                  "listKey": "1EC2905B-12FF-4349-9586-C9E1F07E492C",
+                  "noAddingFields": false,
+                  "hasSendableDataExtension": false,
+                  "onSubmitGotoUrlScheme": "http://",
+                  "onSubmitGotoUrlType": 2,
+                  "onSubmitShouldGotoUrl": false
+                },
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  }
+                }
+              },
+              "slots": {
+                "v6bc6jn9ade": {
+                  "content": "<div data-type=\"block\" data-key=\"sagm64how7d\"></div><div data-type=\"block\" data-key=\"6xnrjlqkl0a\"></div><div data-type=\"block\" data-key=\"6v33kptfjg3\"></div><div data-type=\"block\" data-key=\"yj6zegkh8z8\"></div>",
+                  "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+                  "blocks": {
+                    "sagm64how7d": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"FirstName\">First Name *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"FirstName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"FirstName\">FirstName *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"FirstName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "FirstName",
+                          "id": "7fb9dfe9-c9ad-4577-8fa4-abc77c97fd0b",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 250,
+                          "description": "",
+                          "ordinal": 3,
+                          "isNullable": false,
+                          "isPrimaryKey": false,
+                          "isTemplateField": false,
+                          "isInheritable": false,
+                          "isOverridable": false,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "7fb9dfe9-c9ad-4577-8fa4-abc77c97fd0b",
+                          "label": "First Name",
+                          "isRequired": true,
+                          "isFormRequired": true,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": false,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "6xnrjlqkl0a": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"LastName\">Last Name *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"LastName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"LastName\">LastName *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"LastName\" data-field-type=\"Text\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "LastName",
+                          "id": "8c8536e7-0096-40ef-8577-78ed63a81ea5",
+                          "type": "Text",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 250,
+                          "description": "",
+                          "ordinal": 4,
+                          "isNullable": false,
+                          "isPrimaryKey": false,
+                          "isTemplateField": false,
+                          "isInheritable": false,
+                          "isOverridable": false,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "8c8536e7-0096-40ef-8577-78ed63a81ea5",
+                          "label": "Last Name",
+                          "isRequired": true,
+                          "isFormRequired": true,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "BASIC_WITH_LENGTH",
+                            "CHECKBOX",
+                            "COMBOBOX",
+                            "CONFIRM_BASIC",
+                            "DATE_TIME",
+                            "DROPDOWN",
+                            "LABEL",
+                            "NUMBER_SPINNER",
+                            "RADIO",
+                            "TIME_SELECTOR",
+                            "TERMS_CONDITIONS"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": false,
+                          "options": [],
+                          "defaultText": "",
+                          "dateDropdowns": [],
+                          "validateAs": false
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "6v33kptfjg3": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"EmailAddress\">Email Address *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"email\" name=\"EmailAddress\" data-field-type=\"EmailAddress\" data-validation=\"email\" required=\"required\" data-validation-message=\"Please enter an email address.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"EmailAddress\">EmailAddress *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"email\" name=\"EmailAddress\" data-field-type=\"EmailAddress\" data-validation=\"email\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "EmailAddress",
+                          "id": "6e34aa18-131a-44e9-9da2-4532d0629e46",
+                          "type": "EmailAddress",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 254,
+                          "description": "",
+                          "ordinal": 1,
+                          "isNullable": false,
+                          "isPrimaryKey": false,
+                          "isTemplateField": true,
+                          "isInheritable": true,
+                          "isOverridable": true,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "6e34aa18-131a-44e9-9da2-4532d0629e46",
+                          "label": "Email Address",
+                          "isRequired": true,
+                          "isFormRequired": true,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please enter an email address.",
+                          "controlType": "BASIC",
+                          "availableControls": [
+                            "BASIC",
+                            "CONFIRM_BASIC"
+                          ],
+                          "inputType": "text",
+                          "isUserRequired": false,
+                          "validateAs": {
+                            "name": "Email",
+                            "inputType": "email",
+                            "pattern": "^[a-zA-Z0-9.!#$%&’*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\\.[a-zA-Z0-9-]+)*$",
+                            "message": "Please enter an email address."
+                          }
+                        }
+                      },
+                      "modelVersion": 2
+                    },
+                    "yj6zegkh8z8": {
+                      "assetType": {
+                        "id": 216,
+                        "name": "smartcaptureformfieldblock"
+                      },
+                      "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Phone\">Phone *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Phone\" data-field-type=\"Phone\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"smartcapture-controls\"><div class=\"sc-formfield-label\"><label for=\"Phone\">Phone *</label></div>\n<div class=\"sc-formfield-input\"><input type=\"text\" name=\"Phone\" data-field-type=\"Phone\" required=\"required\" data-validation-message=\"Please fill out this field.\"></div>\n</div></td></tr></table>",
+                      "meta": {
+                        "wrapperStyles": {
+                          "mobile": {
+                            "visible": true
+                          },
+                          "styling": {}
+                        },
+                        "options": {
+                          "name": "Phone",
+                          "id": "50b6b4e9-361e-43ae-bbb8-d62801b9e8c3",
+                          "type": "Phone",
+                          "masktype": "None",
+                          "storagetype": "Plain",
+                          "length": 50,
+                          "description": "",
+                          "ordinal": 5,
+                          "isNullable": false,
+                          "isPrimaryKey": false,
+                          "isTemplateField": false,
+                          "isInheritable": false,
+                          "isOverridable": false,
+                          "isHidden": false,
+                          "isReadOnly": false,
+                          "mustOverride": false,
+                          "fieldId": "50b6b4e9-361e-43ae-bbb8-d62801b9e8c3",
+                          "label": "Phone",
+                          "isRequired": true,
+                          "isFormRequired": true,
+                          "restrictedValues": null,
+                          "isSystemHidden": false,
+                          "_active": true,
+                          "_visible": true,
+                          "_hiddenAttribute": false,
+                          "validationMessage": "Please fill out this field.",
+                          "_key": "75ppkeo88y5"
+                        }
+                      },
+                      "modelVersion": 2
+                    }
+                  },
+                  "modelVersion": 2
+                }
+              },
+              "modelVersion": 2
+            },
+            "wofxxsz0w6s": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 25px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div style=\"text-align: center;\">\n\t<span style=\"font-size:18px;\">Interested in learning more? Sign up for our upcoming webinar by providing your information below</span></div></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 25px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "25px"
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "maxBlocks": 0,
+          "allowedBlocks": [],
+          "modelVersion": 2
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "html"
+  ],
+  "modelVersion": 2
+}

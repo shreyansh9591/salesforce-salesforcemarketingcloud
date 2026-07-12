@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4EDCBFEA-B90E-46E0-8551-6351EAC43569"
+  ],
+  "Name": [
+    "10-1 V10 - International Pricing - International Prospects"
+  ]
+}

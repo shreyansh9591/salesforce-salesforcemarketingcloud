@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "87500110-EAAF-4DCD-8E60-0883636E5691"
+  ],
+  "Name": [
+    "Equities Crypto Futures Futures Plus Welcome - Archive"
+  ]
+}

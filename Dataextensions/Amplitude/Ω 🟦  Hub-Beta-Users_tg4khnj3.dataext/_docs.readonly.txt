@@ -1,0 +1,6 @@
+Dataextension name: Hub-Beta-Users_tg4khnj3
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Contact Key          | Text(100)       | true     | true     |                 |
+| Hub-Beta-Users       | Boolean         | false    | false    | true            |

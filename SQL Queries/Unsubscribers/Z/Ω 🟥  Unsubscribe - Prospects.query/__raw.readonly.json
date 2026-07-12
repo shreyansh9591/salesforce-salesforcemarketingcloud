@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c2edc28c-faa8-4fcb-95bd-0a19ebdcd783",
+  "name": "Unsubscribe - Prospects",
+  "key": "20c591f9-3f2d-451e-a8f5-a1187bc3fa46",
+  "description": "",
+  "queryText": "SELECT Distinct subscriberkey, PersonContactId,FirstName, LastName, PersonEmail, PC_IdeasAndEducation, PC_OffersAndAnnouncements, PC_NewsAndAffiliates, PC_Events, PC_MarketInsights, PC_Newsletter, Account_ID, Customer_ID__pc\nFROM _Unsubscribe A\nINNER JOIN\nMaster_Prospect_DE B\nON A.SubscriberKey = B.PersonContactId\n\nWhere EventDate > 'Aug 11 2021 0:00AM' ",
+  "targetName": "Unsubscribe - Prospect",
+  "targetKey": "2A704E59-9758-4F8B-9F54-75EBAB175B6A",
+  "targetId": "8fbb661e-a678-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes all Accounts - no optouts",
+  "createdDate": "2022-01-18T15:37:14.163",
+  "modifiedDate": "2022-01-18T15:37:14.163",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50582,
+  "isFrozen": false
+}

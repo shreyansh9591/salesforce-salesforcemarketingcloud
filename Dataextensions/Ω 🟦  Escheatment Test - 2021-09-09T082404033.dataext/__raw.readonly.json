@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9155DA59-14D1-4C31-9D72-7C45D7B41DA1"
+  ],
+  "Name": [
+    "Escheatment Test - 2021-09-09T082404033"
+  ]
+}

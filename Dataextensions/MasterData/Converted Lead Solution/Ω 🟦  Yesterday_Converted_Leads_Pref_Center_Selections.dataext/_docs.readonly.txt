@@ -1,0 +1,14 @@
+Dataextension name: Yesterday_Converted_Leads_Pref_Center_Selections
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| leadpersoncontactid  | Text(50)        | true     | true     |                 |
+| newpersoncontactid   | Text(50)        | false    | false    |                 |
+| pref_unsubscribe     | Boolean         | false    | false    |                 |
+| IdeasAndEducation    | Boolean         | false    | false    |                 |
+| OffersAndAnnouncements | Boolean         | false    | false    |                 |
+| NewsAndAffiliates    | Boolean         | false    | false    |                 |
+| Events               | Boolean         | false    | false    |                 |
+| MarketInsights       | Boolean         | false    | false    |                 |
+| Newsletter           | Boolean         | false    | false    |                 |
+| OptionsNewsAndResources | Boolean         | false    | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F756B4B1-42F4-4637-A6E0-2D5DB862EE83"
+  ],
+  "Name": [
+    "6-16 iOS Mobile App Launch Announcement Beta Tester List"
+  ]
+}

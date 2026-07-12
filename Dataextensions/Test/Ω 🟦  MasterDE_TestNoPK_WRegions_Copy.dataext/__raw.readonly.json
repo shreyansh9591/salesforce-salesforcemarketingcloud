@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8FEEC807-AA88-49C4-96A0-516B8CE60D7D"
+  ],
+  "Name": [
+    "MasterDE_TestNoPK_WRegions_Copy"
+  ]
+}

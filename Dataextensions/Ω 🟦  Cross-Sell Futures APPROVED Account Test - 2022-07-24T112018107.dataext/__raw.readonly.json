@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4E9F746E-8AD4-491A-BE00-70F3EE4C05C6"
+  ],
+  "Name": [
+    "Cross-Sell Futures APPROVED Account Test - 2022-07-24T112018107"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a64fa7fa-3cb1-4f0e-a0d8-2cf1f5300601",
+  "name": "Equities Aggregate Financial Account Data",
+  "key": "fac822f7-6610-4a27-9d36-93ca27ae1a9e",
+  "description": "Combines all FA data for a contact and presents summary info",
+  "queryText": "SELECT\n    c.id as ContactID,\n    MAX(c.Email) as ContactEmail,\n    MAX(fs.Account_Fund_Date__c) as MAX_Account_Fund_Date__c,\n    MAX(fs.FinServ__ApplicationDate__c) as MAX_FinServ__ApplicationDate__c,\n    MAX(fs.FinServ__OpenDate__c) as MAX_FinServ__OpenDate__c,\n    MAX(fs.FinServ__LastTransactionDate__c) AS MAX_FinServ__LastTransactionDate__c,\n    MIN(fs.First_Trade_Date__c) AS MIN_First_Trade_Date__c,\n    MIN(fs.Linking_RepID_Type__c) AS MIN_Linking_RepID_Type__c,\n    MAX(fs.CreatedDate) AS CreatedDate\nFROM\n    ENT.[Contact_Salesforce_4] c\n    JOIN ENT.[Account_Salesforce_4] a ON c.[AccountId] = a.[id]\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\nWHERE fs.Asset_Class__c = 'Equities'\nGROUP BY c.id, fs.Asset_Class__c",
+  "targetName": "Equities Aggregate Financial Account Data - Exit Criteria",
+  "targetKey": "C0189F45-BF8B-4F63-92A7-A7DD42012280",
+  "targetId": "901e7bc4-9177-eb11-a2f9-48df370ef774",
+  "targetDescription": "",
+  "createdDate": "2021-02-25T14:10:24.07",
+  "modifiedDate": "2021-09-15T17:33:36.253",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 33595,
+  "isFrozen": false
+}

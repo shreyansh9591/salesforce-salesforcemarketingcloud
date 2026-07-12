@@ -1,0 +1,20 @@
+Dataextension name: Sales-Opportunity Lead Assignment - 2021-07-31T115948888
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Account:FinServ__CustomerID__c | Text(80)        | false    | false    |                 |
+| Opportunity:Account:PersonEmail | EmailAddress    | false    | false    |                 |
+| Opportunity:Account:FirstName | Text(40)        | false    | false    |                 |
+| Opportunity:Account:LastName | Text(80)        | false    | false    |                 |
+| Opportunity:Account:Name | Text(255)       | false    | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:OwnerId  | Text(18)        | false    | false    |                 |
+| Opportunity:Application__r:Sales_Representative__c | Text(255)       | false    | false    |                 |
+| Opportunity:Application__r:Promo_Code__c | Text(100)       | false    | false    |                 |
+| Opportunity:Application__r:Created_On__c | Date            | false    | false    |                 |
+| Opportunity:Application__r:Submitted_On__c | Date            | false    | false    |                 |
+| Opportunity:Owner:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Owner:Name | Text(121)       | false    | false    |                 |
+| Opportunity:Promo_Code__c | Text(1300)      | false    | false    |                 |

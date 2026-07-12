@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B453E53A-1768-4F11-B125-0643E4968FA0"
+  ],
+  "Name": [
+    "9-22 Rule Change OTC 15c2-11 Client Notice"
+  ]
+}

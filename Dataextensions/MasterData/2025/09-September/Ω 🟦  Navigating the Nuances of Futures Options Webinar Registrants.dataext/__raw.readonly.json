@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "1C09E080-79D2-4746-BB63-78FC95C9E931"
+  ],
+  "Name": [
+    "Navigating the Nuances of Futures Options Webinar Registrants"
+  ]
+}
