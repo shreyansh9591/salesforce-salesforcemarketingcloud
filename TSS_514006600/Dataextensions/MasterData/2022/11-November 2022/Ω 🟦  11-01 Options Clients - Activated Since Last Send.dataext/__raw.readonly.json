@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "43DCB38F-A071-40FD-ABF4-D28632546F94"
+  ],
+  "Name": [
+    "11-01 Options Clients - Activated Since Last Send"
+  ]
+}

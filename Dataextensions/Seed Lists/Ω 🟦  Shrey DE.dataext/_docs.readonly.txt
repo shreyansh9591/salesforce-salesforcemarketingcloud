@@ -1,8 +1,0 @@
-Dataextension name: Shrey DE
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactId      | Text(50)        | true     | true     |                 |
-| PersonEmail          | EmailAddress    | false    | false    |                 |
-| FirstName            | Text(50)        | false    | false    |                 |
-| LastName             | Text(50)        | false    | false    |                 |

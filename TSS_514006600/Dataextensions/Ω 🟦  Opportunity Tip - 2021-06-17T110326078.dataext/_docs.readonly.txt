@@ -1,0 +1,22 @@
+Dataextension name: Opportunity Tip - 2021-06-17T110326078
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Opportunity:Account:Id | Text(18)        | false    | false    |                 |
+| Opportunity:Account:PersonContactId | Text(18)        | true     | false    |                 |
+| Opportunity:Account:FirstName | Text(40)        | false    | false    |                 |
+| Opportunity:Account:LastName | Text(80)        | false    | false    |                 |
+| Opportunity:Account:PersonEmail | EmailAddress    | false    | false    |                 |
+| Opportunity:Account:FinServ__CountryOfResidence__pc | Text(50)        | false    | false    |                 |
+| Opportunity:Account:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| Opportunity:Account:PersonOtherCountry | Text(80)        | false    | false    |                 |
+| Opportunity:Account:BillingCountry | Text(80)        | false    | false    |                 |
+| Opportunity:Account:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| Opportunity:Id       | Text(18)        | true     | false    |                 |
+| Opportunity:CampaignId | Text(18)        | false    | false    |                 |
+| Opportunity:Description | Text(4000)      | false    | false    |                 |
+| Opportunity:Name     | Text(120)       | false    | false    |                 |
+| Opportunity:Type     | Text(40)        | false    | false    |                 |
+| Opportunity:Source_Campaign__c | Text(100)       | false    | false    |                 |
+| Opportunity:Source_Campaign_Id__c | Text(100)       | false    | false    |                 |
+| Opportunity:OwnerId  | Text(18)        | false    | false    |                 |

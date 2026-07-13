@@ -1,0 +1,226 @@
+{
+  "id": 268899,
+  "customerKey": "96f4e687-7e2c-4e0b-a776-0aa789215409",
+  "objectID": "5dacafac-526a-4e5a-978e-070ca65e5e6c",
+  "contentType": "application/vnd.etmc.email.Message; kind=paste",
+  "assetType": {
+    "id": 208,
+    "name": "htmlemail",
+    "displayName": "HTML Email"
+  },
+  "name": "Test - TS Europe2",
+  "description": "",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2025-10-09T12:26:03.9-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2025-10-09T12:31:08.05-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/268899/thumbnail"
+  },
+  "category": {
+    "id": 195385,
+    "name": "Content Builder",
+    "parentId": 0
+  },
+  "views": {
+    "subjectline": {
+      "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+      "content": "TSEU",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "Hello,\n\nTest email\n\n<table cellpadding=\"2\" cellspacing=\"0\" width=\"600\" ID=\"Table5\" Border=0><tr><td><font face=\"verdana\" size=\"1\" color=\"#444444\">This email was sent by: <b>%%Member_Busname%%</b><br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%<br><br></font></td></tr></table>",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "amp": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "text": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": "html"
+          }
+        }
+      },
+      "generateFrom": "html",
+      "modelVersion": 2
+    },
+    "viewAsAWebPage": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subscriptioncenter": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardHTML": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardText": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "subjectline",
+    "preheader",
+    "html",
+    "amp",
+    "text",
+    "viewAsAWebPage",
+    "subscriptioncenter",
+    "forwardHTML",
+    "forwardText"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 76998,
+        "legacyKey": "96f4e687-7e2c-4e0b-a776-0aa789215409",
+        "legacyType": "email",
+        "legacyCategoryId": 195388
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 76998,
+    "legacyKey": "96f4e687-7e2c-4e0b-a776-0aa789215409",
+    "legacyType": "email",
+    "legacyCategoryId": 195388
+  },
+  "modelVersion": 2
+}

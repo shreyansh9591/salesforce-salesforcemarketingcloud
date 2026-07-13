@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E3064E63-8F68-438E-A6A1-8740A106AA3A"
+  ],
+  "Name": [
+    "4-19 Unclaimed Funds Client Notice List"
+  ]
+}

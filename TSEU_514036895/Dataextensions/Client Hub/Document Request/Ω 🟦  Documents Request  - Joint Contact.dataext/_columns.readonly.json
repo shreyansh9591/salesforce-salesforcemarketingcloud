@@ -1,0 +1,123 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "a2328994-fb67-47bf-b32c-a25c32e1635f",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "62ca3960-c3fe-40af-b43f-ce6482013110",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CID",
+    "FieldType": "Text",
+    "ObjectID": "ecba4d05-a6c5-48b6-a852-04f03405126f",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "PrimaryFirstname",
+    "FieldType": "Text",
+    "ObjectID": "6a300996-2b4d-4ca9-9677-8792f52b4f34",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  },
+  {
+    "Name": "PrimaryLastName",
+    "FieldType": "Text",
+    "ObjectID": "dc9ff34e-9c62-4567-91fb-d26310dc4e92",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "JointFirstName",
+    "FieldType": "Text",
+    "ObjectID": "79ee01b7-6024-42cb-a1e2-1188be9a7829",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "JointLastName",
+    "FieldType": "Text",
+    "ObjectID": "d9f3f18e-132a-4a77-8d3b-9da590b99eaa",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 21
+  },
+  {
+    "Name": "PrimaryDocuments",
+    "FieldType": "Text",
+    "ObjectID": "c5cd5321-61f7-475b-831b-2a9b34276e93",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 22
+  },
+  {
+    "Name": "JointDocuments",
+    "FieldType": "Text",
+    "ObjectID": "591df439-ec4f-426a-9099-919096be120d",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 23
+  },
+  {
+    "Name": "enum",
+    "FieldType": "Text",
+    "ObjectID": "51f91f2d-a7fe-4970-be93-962e95ec9d42",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 24
+  },
+  {
+    "Name": "LoggedDate",
+    "FieldType": "Date",
+    "ObjectID": "89037a78-0ae0-40d1-a2f8-0800c1f92e49",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GetDate()",
+    "Ordinal": 25
+  }
+]

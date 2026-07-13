@@ -1,5 +1,0 @@
-Dataextension name: 10-2 Additional Info Letter Client Notice
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

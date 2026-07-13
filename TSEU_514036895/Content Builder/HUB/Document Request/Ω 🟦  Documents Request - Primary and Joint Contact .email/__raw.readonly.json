@@ -1,0 +1,230 @@
+{
+  "id": 307463,
+  "customerKey": "FFiLacjbGEO0zyjs",
+  "objectID": "9bd17e7d-5313-4fb6-a7bc-431352ef97c1",
+  "contentType": "application/vnd.etmc.email.Message; kind=paste",
+  "assetType": {
+    "id": 208,
+    "name": "htmlemail",
+    "displayName": "HTML Email"
+  },
+  "fileProperties": {
+    "fileName": "Documents Request - Primary and Joint Contact "
+  },
+  "name": "Documents Request - Primary and Joint Contact ",
+  "description": "",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-04-16T15:46:50.61-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-05-12T11:41:54.907-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/307463/thumbnail"
+  },
+  "category": {
+    "id": 217373,
+    "name": "Document Request",
+    "parentId": 217370
+  },
+  "views": {
+    "subjectline": {
+      "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+      "content": "Action Needed: Upload Documents to TradeStation",
+      "meta": {},
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<custom name=\"opencounter\" type=\"tracking\"/>\n<!doctype html>\n<html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head>\n<title>Document Request</title>\n<!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]-->\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style type=\"text/css\">\n#outlook a {\n padding: 0;\n}\nbody, .body {\n margin: 0;\n padding: 0;\n -webkit-text-size-adjust: 100%;\n -ms-text-size-adjust: 100%;\n}\ntable {\n border-spacing: 0;\n}\nimg {\n border: 0;\n height: auto;\n line-height: 100%;\n outline: none;\n text-decoration: none;\n -ms-interpolation-mode: bicubic;\n}\np {\n display: block;\n margin: 13px 0;\n}\n</style>\n<!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings>                          <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                    </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]--><!--[if !mso]><!-->\n<link href=\"https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i\" rel=\"stylesheet\" type=\"text/css\">\n<style type=\"text/css\">\n@import url(https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i);\n</style>\n<!--<![endif]-->\n<style type=\"text/css\">\n@media only screen and (min-width:820px) {\n.mj-column-per-100 {\n width: 100% !important;\n max-width: 100%;\n}\n}\n</style>\n<style type=\"text/css\">\n.links-0089FF a {\n color: #0089FF;\n text-decoration: none;\n}\n#body #main [x-apple-data-detectors-type] {\n color: inherit !important;\n -webkit-text-decoration-color: inherit !important;\n text-decoration: inherit !important;\n font-weight: inherit !important;\n}\nu ~ div .img-container img + div {\n display: none\n}\n.links-363D58 a {\n color: #363D58;\n text-decoration: none;\n}\n@media only screen and (min-width:820px) {\n.padding-10px-50px-10px-50px {\n padding: 10px 50px 10px 50px !important\n}\n.padding-50px-0px-40px-0px {\n padding: 50px 0px 40px 0px !important\n}\n.max-width-320px {\n max-width: 320px !important\n}\n.padding-0px-0px-25px-0px {\n padding: 0px 0px 25px 0px !important\n}\n.padding-25px-50px-50px-50px {\n padding: 25px 50px 50px 50px !important\n}\n.font-size-22px {\n font-size: 22px !important\n}\n.padding-0px-0px-15px-0px {\n padding: 0px 0px 15px 0px !important\n}\n.font-size-16px {\n font-size: 16px !important\n}\n.padding-50px-50px-10px-50px {\n padding: 50px 50px 10px 50px !important\n}\n}\n</style>\n<style type=\"text/css\">\np {\n margin: 0 0;\n}\nul {\n display: block;\n}\nsup, sub {\n line-height: 0;\n}\nbody a {\n text-decoration: none;\n color: #0089FF;\n}\n.image-highlight {\n transition: 0.3s;\n}\n.image-highlight:hover {\n filter: brightness(1.2);\n}\n.button-highlight {\n transition: 0.3s;\n}\n.button-highlight:hover {\n filter: brightness(1.5);\n}\n@media only screen and (min-width: 820px) {\n.hide-on-mobile {\n display: block !important;\n}\n.hide-on-desktop {\n display: none !important;\n}\n}\n.hide-on-desktop {\n display: block;\n}\n.hide-on-mobile {\n display: none;\n}\n</style>\n<!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-22px { font-size: 22px !important; } .mso-font-size-16px { font-size: 16px !important; }                 </style>             <![endif]-->\n<style>\n[class~=\"x_body\"] {\n width: 99.9%\n}\n</style>\n</head>\n<body style=\"word-spacing:normal;background-color:#FFFFFF;\" class=\"body\" id=\"body\">\n<!--[if !mso 9]><!-->\n<div id=\"emailPreHeader\" style=\"display: none;\">If you did not initiate this change,&#65279; please reach out to support&#65279;.</div>\n<!--<![endif]-->\n<div id=\"main\">\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n    <tr>\n      <td align=\"center\" style=\"mso-padding-left-alt:0;\">\n        <div role=\"header\">\n          <div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0px auto;max-width:800px;\">\n            <div style=\"line-height:0;font-size:0;\">\n              <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\">\n                <tr>\n                  <td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;\" class=\"block-grid padding-50px-0px-40px-0px\">\n                    <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                        <tr>\n                          <td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/0e225e5f-d83d-4557-9914-129db75e302a.png\" style=\"border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;\" width=\"320\"></a></div></td>\n                        </tr>\n                      </table>\n                    </div>\n                  </td>\n                </tr>\n              </table>\n            </div>\n          </div>\n</div>\n</td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:0px 0px 15px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 25px 0px;\" class=\"block-grid padding-0px-0px-25px-0px\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div style=\"margin:0 auto;\"><img alt height=\"auto\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg\" style=\"border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;\" width=\"800\"></div></td>\n                    </tr>\n                  </table>\n                </div>\n            </td>\n            </tr>\n          </table>\n        </div>\n</td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%; max-width: 800px\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:15px 25px 25px 25px;text-align:center;vertical-align:top;mso-padding-alt:25px 50px 50px 50px;\" class=\"block-grid padding-25px-50px-50px-50px\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td class=\"padding-0px-0px-15px-0px text-container\" style=\"font-size:0px;padding:0px 0px 10px 0px;word-break:break-word;mso-padding-alt:0px 0px 15px 0px;text-align:center;\"><div class=\"links-363D58\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:18px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:center;mso-line-height-alt:1.625em;color:#363D58;\" class=\"mso-font-size-22px font-size-22px\">\n                            <p style=\"margin: 0 0;\">Document Request</p>\n                          </div>\n                        </div></td>\n                    </tr>\n                    <tr>\n                      <td class=\"text-container\" style=\"font-size:0px;padding:10px 0px 10px 0px;word-break:break-word;mso-padding-alt:10px 0px 10px 0px;text-align:left;\"><div class=\"links-0089FF\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:14px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px\">\n                            <p style=\"margin: 0 0;\">Dear %%PrimaryFirstname%%,</p>\n                            <p style=\"margin: 0 0;\">&nbsp;</p>\n                            <p style=\"margin: 0 0;\">To process your recent account request, please provide the remaining required documents:</p>\n           <p style=\"margin: 0 0;\">&nbsp;</p>                  \n                           \n         <p style=\"margin: 0 0;display:none;\"><strong>%%JointFirstName%% %%JointLastName%%</strong></p>\n                            \n                            \n     <Strong> %%PrimaryFirstName%%&nbsp%%PrimaryLastName%%</Strong>\n       <ul style=\"padding-left: 20px;\"> <!-- Added padding-left for indentation -->                      \n          %%[\n    /* Retrieve the value from the Data Extension */\n    SET @ItemList = AttributeValue(\"PrimaryDocuments\")\n\n    /* Split the items by comma */\n    SET @ItemArray = BuildRowSetFromString(@ItemList, \"%\")\n\n    /* Check if the list is not empty */\n    IF RowCount(@ItemArray) > 0 THEN\n\n        /* Loop through each item in the array */\n        FOR @i = 1 TO RowCount(@ItemArray) DO\n            /* Get the individual item */\n            SET @Item = Trim(Field(Row(@ItemArray, @i), 1))\n\n            /* Output each item as a bullet point */\n            ]%%\n                            \n          <b>•</b> %%=v(@Item)=%%<br>\n            %%[\n        NEXT @i\n    ELSE\n        /* If no items are available, output a fallback message */\n        ]%%\n        <b>•</b> No items available.\n    %%[ \n    ENDIF\n    \n]%%    </ul>                                                     \n      <p style=\"margin: 0 0;\">&nbsp;</p>\n     <Strong> %%JointFirstName%%&nbsp%%JointLastName%%</Strong>\n       <ul style=\"padding-left: 20px;\"> <!-- Added padding-left for indentation -->                      \n          %%[\n    /* Retrieve the value from the Data Extension */\n    SET @ItemList = AttributeValue(\"JointDocuments\")\n\n    /* Split the items by comma */\n    SET @ItemArray = BuildRowSetFromString(@ItemList, \"%\")\n\n    /* Check if the list is not empty */\n    IF RowCount(@ItemArray) > 0 THEN\n\n        /* Loop through each item in the array */\n        FOR @i = 1 TO RowCount(@ItemArray) DO\n            /* Get the individual item */\n            SET @Item = Trim(Field(Row(@ItemArray, @i), 1))\n\n            /* Output each item as a bullet point */\n            ]%%\n                            \n          <b>•</b> %%=v(@Item)=%%<br>\n            %%[\n        NEXT @i\n    ELSE\n        /* If no items are available, output a fallback message */\n        ]%%\n        <b>•</b> No items available.\n    %%[ \n    ENDIF\n    \n]%%    </ul>                              \n <p style=\"margin: 0 0;\">&nbsp;</p>                            \n\n             <p style=\"margin: 0 0;\">To proceed, please <a href=\"https://my.tradestation.com/\">log in to HUB</a></p>\n            <p style=\"margin: 0 0;\">A banner at the top of the page will guide you into the document submission process.&nbsp; &nbsp;</p>\n<p style=\"margin: 0 0;\">&nbsp;</p>\n         <p style=\"margin: 0 0;\">For additional assistance, contact our <a title=\"contact us\" href=\"https://www.tradestation.eu/contact-us/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Client Experience team</a>.</p>\n                          </div>\n                        </div></td>\n                    </tr>\n                  </table>\n                </div>\n                </td>\n            </tr>\n          </table>\n        </div>\n</td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%; max-width: 800px\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;\"><img alt height=\"auto\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg\" style=\"border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;\" width=\"800\"></div></td>\n                    </tr>\n                  </table>\n                </div>\n                </td>\n            </tr>\n          </table>\n        </div>\n        </td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;max-width: 800px\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:25px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 10px 50px;\" class=\"block-grid padding-50px-50px-10px-50px\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\">\n                            <p style=\"margin: 0 0;\">IMPORTANT INFORMATION&nbsp;</p>\n                          </div>\n                        </div></td>\n                    </tr>\n                  </table>\n                </div>\n                </td>\n            </tr>\n          </table>\n        </div>\n        </td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;max-width: 800px\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                            <p style=\"margin: 0 0;\">For US and non-European residents, securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a United States broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges. For European residents, securities, options, and futures trading is offered by TradeStation Europe B.V., which is registered with the Dutch Chamber of Commerce (no. 89426657) and regulated by the Dutch Authority for the Financial Markets in the Netherlands.&nbsp;<br>\n                              &nbsp;<br>\n                              TradeStation Securities, Inc., TradeStation Europe B.V., TradeStation International Ltd, and TradeStation Technologies, Inc. are wholly owned subsidiaries of TradeStation Group, Inc., operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products, and services, it is important that you know which company you will be dealing with. Visit <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.&nbsp;</p>\n                          </div>\n                        </div></td>\n                    </tr>\n                           <tr>\n                      <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                                                        <p style=\"margin: 0 0;\">@ TradeStation. All rights reserved.&nbsp;</p>\n                            <p style=\"margin: 0 0;\">&nbsp;</p>\n                            <p style=\"margin: 0 0;\">We respect your right to privacy <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p>\n                          </div>\n                        </div></td>\n                    </tr>\n                                  <tr>\n                      <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\">\n                          <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n                            <table cellpadding=\"2\" cellspacing=\"0\" width=\"600\" ID=\"Table5\" Border=0><tr><td><font face=\"verdana\" size=\"1\" color=\"#444444\">This email was sent by: <b>%%Member_Busname%%</b><br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%<br><br></font></td></tr></table>\n                            \n                          </div>\n                        </div></td>\n                    </tr>\n                  </table>\n                </div>\n                </td>\n            </tr>\n          </table>\n        </div>\n       </td>\n    </tr>\n  </table>\n  <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;max-width: 800px\" class=\"section\">\n    <tr>\n      <td align=\"center\">\n        <div style=\"background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;\">\n          <table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\">\n            <tr>\n              <td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\">\n                <div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\">\n                  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\">\n                    <tr>\n                      <td style=\"font-size:0px;padding:0 0 0 0;word-break:break-word;\"><div style=\"line-height:40px;height:40px;mso-line-height-alt:40px;\">&nbsp;</div></td>\n                    </tr>\n                  </table>\n                </div>\n               </td>\n            </tr>\n          </table>\n        </div>\n        </td>\n    </tr>\n  </table>\n</div>\n</body>\n</html>",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "amp": {
+      "content": "",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "text": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": "html"
+          }
+        }
+      },
+      "generateFrom": "html",
+      "modelVersion": 2
+    },
+    "viewAsAWebPage": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subscriptioncenter": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardHTML": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "forwardText": {
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "subjectline",
+    "preheader",
+    "html",
+    "amp",
+    "text",
+    "viewAsAWebPage",
+    "subscriptioncenter",
+    "forwardHTML",
+    "forwardText"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 85756,
+        "legacyKey": "FFiLacjbGEO0zyjs",
+        "legacyType": "email",
+        "legacyCategoryId": 195388
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 85756,
+    "legacyKey": "FFiLacjbGEO0zyjs",
+    "legacyType": "email",
+    "legacyCategoryId": 195388
+  },
+  "modelVersion": 2
+}

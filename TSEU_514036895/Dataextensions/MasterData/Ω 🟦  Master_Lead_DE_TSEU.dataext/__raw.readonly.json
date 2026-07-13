@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BE592F9D-4CE0-42E6-B2FC-D1C9F55F2A16"
+  ],
+  "Name": [
+    "Master_Lead_DE_TSEU"
+  ]
+}

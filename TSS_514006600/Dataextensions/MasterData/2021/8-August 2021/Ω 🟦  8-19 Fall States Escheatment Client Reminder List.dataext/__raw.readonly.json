@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8ADCDA30-C08D-4A6A-94D9-B455DF3E7140"
+  ],
+  "Name": [
+    "8-19 Fall States Escheatment Client Reminder List"
+  ]
+}

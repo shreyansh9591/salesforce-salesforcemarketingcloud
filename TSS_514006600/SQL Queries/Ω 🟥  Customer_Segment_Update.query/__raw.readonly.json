@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "e249070e-0a62-491f-9e2d-512df2035d63",
+  "name": "Customer_Segment_Update",
+  "key": "E249070E-0A62-491F-9E2D-512DF2035D63",
+  "description": "to update contact details",
+  "queryText": "Select  \n  Contact_ID\n, Customer_ID\n, a.PersonContactId\n, a.PersonEmail\nFrom\nCustomer_Segments cs\nLeft Join ENT.[Account_Salesforce_4] a ON a.Customer_ID__pc = cs.Customer_ID\n",
+  "targetName": "Customer_Segments",
+  "targetKey": "3C6AAE0B-4122-40DF-9E8C-9643AEB19A98",
+  "targetId": "90fea307-37a8-ef11-a5d5-d4f5ef66b067",
+  "targetDescription": "",
+  "createdDate": "2024-11-27T08:40:34.513",
+  "modifiedDate": "2024-11-27T08:40:34.513",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

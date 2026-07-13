@@ -1,0 +1,15 @@
+Dataextension name: Documents Request  - Joint Contact
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| CID                  | Text(50)        | false    | false    |                 |
+| PrimaryFirstname     | Text(100)       | false    | false    |                 |
+| PrimaryLastName      | Text(100)       | false    | false    |                 |
+| JointFirstName       | Text(100)       | false    | false    |                 |
+| JointLastName        | Text(100)       | false    | false    |                 |
+| PrimaryDocuments     | Text(4000)      | false    | false    |                 |
+| JointDocuments       | Text(4000)      | false    | false    |                 |
+| enum                 | Text(50)        | false    | false    |                 |
+| LoggedDate           | Date            | false    | false    | GetDate()       |

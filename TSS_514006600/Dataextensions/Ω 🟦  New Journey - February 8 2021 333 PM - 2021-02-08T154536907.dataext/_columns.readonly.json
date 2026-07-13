@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "FinServ__FinancialAccount__c:Owner_Email__c",
+    "FieldType": "Text",
+    "ObjectID": "c01b0dfa-3a89-4dcf-ba89-b6b863fccfb6",
+    "MaxLength": "1300",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Primary_owner_email__c",
+    "FieldType": "Text",
+    "ObjectID": "d08e2d1b-32d2-4536-92ca-52e682151019",
+    "MaxLength": "1300",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "56d1e5e0-eaff-49cc-8b38-0c69c2ce0d58",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Household__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "eff3ee84-2bd6-42e1-b155-2b0b6a721f99",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Household__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "a7da8937-9037-4f0b-8b8d-d9ef049d9492",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

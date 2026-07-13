@@ -1,0 +1,1807 @@
+{
+  "id": 322971,
+  "customerKey": "ad0e66d3-e4cb-4d97-b2aa-43aaca16e034",
+  "objectID": "776a614a-7037-4353-8e75-21cd2dd919a4",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "AOP - Approved Not Funded - Email 4 - International Funding [Phase 1]",
+  "owner": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "createdDate": "2026-07-10T23:10:07.783-06:00",
+  "createdBy": {
+    "id": 714148071,
+    "email": "",
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "modifiedDate": "2026-07-10T23:17:22.317-06:00",
+  "modifiedBy": {
+    "id": 714148071,
+    "name": "Knak Integration app user",
+    "userId": "714148071"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/322971/thumbnail"
+  },
+  "category": {
+    "id": 219559,
+    "name": "AOP Approved Not Funded Journey [Phase 1]",
+    "parentId": 146571
+  },
+  "views": {
+    "text": {
+      "content": "[View online](%%view_email_url%%)\n\n[TradeStation Logo](https://www.tradestation.com/)\n\nSmart transfer\n\nAccount transfer\n\nWire transfer\n\nSmart transfer\n\nAccount transfer\n\nWire transfer\n\nWe also support the following transfer services:\n\n[Transfer funds](https://my.tradestation.com/dashboard)\n\n[Facebook](https://www.facebook.com/tradeStation)\n[Twitter](https://x.com/tradestation)\n[Instagram](https://www.instagram.com/tradestation)\n[YouTube](https://www.youtube.com/tradestation)\n[Linkedin](https://linkedin.com/company/tradestation)\n\nIMPORTANT INFORMATION\n\n%%=ContentBlockbyID(\"141495\")=%%\n\nID3741006 D1124 P5795649097\n\n© TradeStation. All rights reserved.\n\nWe respect your right to privacy – [click here](https://www.tradestation.com/important-information/privacy-notice/) to view our Privacy Notice.\n\nThis email was sent by: %%Member_Busname%%\n%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n\n[Click here](%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%) to unsubscribe.\n\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "content": "Reminder: Your Account is Ready to Fund",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "content": "Get started on your trading journey today.",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title>Reminder: Your Account is Ready to Fund</title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block; }           :root { color-scheme: light dark; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings xmlns:o=\"urn:schemas-microsoft-com:office:office\">                    <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                   <w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\">               <w:DontUseAdvancedTypographyReadingMail/>             </w:WordDocument>                  </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }           </style>                  <![endif]--><!--[if !mso]><!--><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css); @import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css);</style><!--<![endif]--><style type=\"text/css\">@media only screen and (min-width:480px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; } .mj-column-per-33-333333333333336 { width:33.333333333333336% !important; max-width: 33.333333333333336%; }       }</style><style type=\"text/css\">body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; } .links-0089FF a { color: #0089FF; text-decoration: none; } #body #main [x-apple-data-detectors-type] {            color: inherit !important;            -webkit-text-decoration-color: inherit !important;            text-decoration: inherit !important;           font-weight: inherit !important;          } [data-ogsc] .img-container img:hover, [data-ogsb] .img-container img:hover { background-color: transparent !important } u ~ div .img-container img + div { display: none } .links-0089FF-underline a { color: #0089FF; text-decoration: underline; } .no-stack-equal-height-table { display: flex !important; }        .no-stack-equal-height-td { display: inline-block !important; }       .no-stack-equal-height-content { display: table !important; vertical-align: initial !important; }        .mso-button-dark-mode a {background: transparent !important;} [data-ogsc] .social-container img:hover, [data-ogsb] .social-container img:hover { background-color: transparent !important }                                         @media only screen and (min-width:480px) {                         .padding-10px-50px-10px-50px { padding: 10px 50px 10px 50px !important} .padding-50px-0px-40px-0px { padding: 50px 0px 40px 0px !important} .max-width-320px { max-width: 320px !important} .border-bottom-0-solid-363D58 { border-bottom: 0 solid #363D58 !important} .border-right-1px-solid-363D58 { border-right: 1px solid #363D58 !important} .padding-0px-0px-20px-0px { padding: 0px 0px 20px 0px !important} .font-size-16px { font-size: 16px !important} .padding-0px-25px-0px-25px { padding: 0px 25px 0px 25px !important} .border-bottom-0px-solid-363D58 { border-bottom: 0px solid #363D58 !important}        .equal-height-column {         display: flex;       } .padding-0px-50px-0px-50px { padding: 0px 50px 0px 50px !important} .line-height-1-50 { line-height: 1.50 !important} .padding-0px-0px-25px-0px { padding: 0px 0px 25px 0px !important} .padding-50px-50px-50px-50px { padding: 50px 50px 50px 50px !important} .padding-50px { padding: 50px !important} .padding-20px-50px-10px-50px { padding: 20px 50px 10px 50px !important} .padding-10px-50px-50px-50px { padding: 10px 50px 50px 50px !important}             }                               @media screen and (prefers-color-scheme: dark) {                         .dark-mode-background-color-000000:not([class^=\"x_\"]) { background-color: #000000 !important} .dark-mode-link-color-FFFFFF:not([class^=\"x_\"]) a { color: #FFFFFF !important} .light-mode-image:not([class^=\"x_\"]) { display: none !important } .dark-mode-image:not([class^=\"x_\"]) { display: block !important } .dark-mode-color-FFFFFF:not([class^=\"x_\"]) { color: #FFFFFF !important}             }</style><style type=\"text/css\">ul{display: block;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}@media only screen and (min-width: 480px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-16px { font-size: 16px !important; } .font-size-16px { font-size: 16px !important}                 </style>             <![endif]--><!--[if gte mso 16]>                 <style>                     .mso-text-white a { mso-style-textfill-type: gradient; mso-style-textfill-fill-gradientfill-stoplist: \"0 \\#FFFFFF 0 100000\\,100000 \\#FFFFFF 0 100000\"; color: #000000 !important; }                  </style>             <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }               @supports(--css:variables) {                         td[style*=\"border-radius\"] { -webkit-filter: drop-shadow(0 0 1px transparent); }             }</style></head><body style=\"word-spacing:normal;background-color:#F9FAFC;\" class=\"body dark-mode-background-color-000000\" id=\"body\"><!--[if !mso]><!--><div style=\"display: none;\">&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &nbsp;</div><!--<![endif]--><img             id=\"k_trk\"             src=\"https://production.k-trk.com/ktrack/?k=69ccf23496881\"             style=\"height:1px !important;                 width:1px !important;                 border-width:0 !important;                 margin-top:0 !important;                 margin-bottom:0 !important;                 margin-right:0 !important;                 margin-left:0 !important;                 padding-top:0 !important;                 padding-bottom:0 !important;                 padding-right:0 !important;                 padding-left:0 !important;                 display:block;\"             alt=\"\"             title=\"\"             border=\"0\"             width=\"1\"             height=\"1\"         /><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div class=\"dark-mode-background-color-000000\" style=\"background-color:#F9FAFC;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"512594\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\"><tr><td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:99px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"header\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:99px;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url('https://www.tradestation.com/');background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"456227\"></div></td></tr></table><!--[if !mso]><!--><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"618185\"></div></td></tr></table><!--<![endif]--></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: none; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"693148\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\"><tr><td style=\"display: block; font-size: 0px; padding: 0px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:550px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"639955\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--<![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 50px 50px 50px 50px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:233.33333333333337px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-bottom:1px solid #363D58;border-radius:0px;vertical-align:top;mso-border-right-alt:1px solid #363D58;mso-border-bottom-alt:none;\" width=\"100%\" class=\"border-bottom-0-solid-363D58 border-right-1px-solid-363D58\"><tr><td class=\"padding-0px-0px-20px-0px img-container\" style=\"font-size:0px;padding:25px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 20px 0px;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"689174\"></div></td></tr></table></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"898216\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:233.33333333333337px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-bottom:1px solid #363D58;border-radius:0px;vertical-align:top;mso-border-right-alt:1px solid #363D58;mso-border-bottom-alt:none;\" width=\"100%\" class=\"border-bottom-0px-solid-363D58 border-right-1px-solid-363D58\"><tr><td class=\"padding-0px-0px-20px-0px img-container\" style=\"font-size:0px;padding:25px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 20px 0px;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"740640\"></div></td></tr></table></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"988041\"></div></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:top;width:233.33333333333337px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"padding-0px-0px-20px-0px img-container\" style=\"font-size:0px;padding:20px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 20px 0px;text-align:center;\"><div style=\"margin:0 auto;max-width:64px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"885562\"></div></td></tr></table></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"154228\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 20px 25px 0px 25px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-desktop block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:62px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"491756\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:62px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"169630\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:62px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"798989\"></div></td></tr></table></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;height:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 10px 25px 25px 25px; text-align: center; vertical-align: top; height: 100%;\" class=\"hide-on-desktop block-grid\" height=\"100%\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:750px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix no-stack-equal-height-table\" style=\"font-size:0;line-height:0;text-align:left;display:table;width:100%;direction:ltr;vertical-align:top;height:100%;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"791356\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"982622\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td style=\"vertical-align:middle;width:250px;\" ><![endif]--><div class=\"mj-column-per-33-333333333333336 mj-outlook-group-fix no-stack-equal-height-td\" style=\"font-size:0px;text-align:left;direction:ltr;display:table-cell;width:33.333333333333336%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\" class=\"no-stack-equal-height-content\" style=\"display:inline-table;vertical-align:top;height:100%;\"><tr><td style=\"border-radius:0px;vertical-align:middle;mso-border-alt:none;padding:0px 0px 0px 0px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"691855\"></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px 25px 0px 25px;text-align:center;vertical-align:top;mso-padding-alt:0px 50px 0px 50px;\" class=\"block-grid padding-0px-50px-0px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;border-radius:8px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"356892\"></div></td></tr><tr><td class=\"hide-on-mobile img-container\" style=\"display: none; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"434499\"></div></td></tr></table><!--[if !mso]><!--><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"106589\"></div></td></tr></table><!--<![endif]--></div></td></tr><!--[if !mso]><!--><tr><td class=\"hide-on-desktop img-container\" style=\"display: block; font-size: 0px; padding: 0px 0px 0px 0px; word-break: break-word; text-align: center;\" align=\"center\"><div style=\"margin:0 auto;max-width:378px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"168661\"></div></td></tr></table><!--[if !mso]><!--><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"925089\"></div></td></tr></table><!--<![endif]--></div></td></tr><!--<![endif]--></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:25px 10px 25px 10px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 50px 50px;\" class=\"block-grid padding-50px-50px-50px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;border-radius:8px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"219899\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:25px;text-align:center;vertical-align:top;mso-padding-alt:50px;\" class=\"block-grid padding-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"social-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" ><tr><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.facebook.com/tradeStation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Facebook\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/OlFEN0cdgSCCpHzgHDhUxkXoVK44CCMOfX1RkpWK.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://x.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Twitter\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/wlYXXUXqBTd2PVhKXTcy9433AGfD3h0Yqwyqe4Tx.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.instagram.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Instagram\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/dTZ5unyitcA3zbMcMt73TXt1AhkHXYGeBTwEnyOM.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://www.youtube.com/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"YouTube\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/jFSOzDonXE8JZBRWSzLE452PsJ3gz9ujqWxmCtYn.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td><td><![endif]--><div style=\"display:inline-block;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"float:none;display:inline-table;\"><tr><td style=\"padding:4px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:transparent;border-radius:50%;width:40px;\"><tr><td style=\"padding:0px;font-size:0;height:40px;vertical-align:middle;width:40px;\"><a href=\"https://linkedin.com/company/tradestation\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"Linkedin\" height=\"40\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/yznJgRnTGJjaMJrFg6KaSJOm4FptECXJH7HyYgFp.png\" style=\"border-radius:50%;display:block;\" width=\"40\"></a></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:15px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:20px 50px 10px 50px;\" class=\"block-grid padding-20px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"753887\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"200786\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"896994\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"288419\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"954723\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "106589": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"700\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/LDNrTy7102JEsqsf3hBYr4klNjUGqvZJ0UnqUQIh.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "154228": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Wire transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "168661": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"378\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/9OhXibj7OXsTdwqaGACViqeL641BGDkbcX582KWw.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "169630": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"62\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/kDRhkK7yXKrQas1mlNDIp0ZFEs6Bv0Kknv3WV6Q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "183360": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Wire transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "200786": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">%%=ContentBlockbyID(\"141495\")=%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "219899": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"17%\" style=\"v-text-anchor:middle;width:116.25pt;height:35.25pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; width: auto; background: #0089FF; color: #FFFFFF; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"156\" class=\"font-size-16px\">Transfer funds</a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "223626": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/mtwPIyXspyuaDha1oCnB9X9yhxevHoMq669Sx1q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "288419": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">This email was sent by: %%Member_Busname%%<br>&nbsp;%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "299022": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Zlc7ImEG42E4u3sh5T8YseVuqZ3RWzrd1JgVToxZ.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "309745": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">This email was sent by: %%Member_Busname%%<br>&nbsp;%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "356343": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"378\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/9OhXibj7OXsTdwqaGACViqeL641BGDkbcX582KWw.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "356892": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-25px-0px text-container\" style=\"font-size:0px;padding:0px 0px 10px 0px;word-break:break-word;mso-padding-alt:0px 0px 25px 0px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">We also support the following transfer services:</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "381928": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"16%\" style=\"v-text-anchor:middle;width:127.5pt;height:37.5pt;\" strokecolor=\"#0089FF\" strokeweight=\"0.75pt\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; width: auto; background: #0089FF; color: #FFFFFF; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; border-left: 1px solid #0089FF; border-right: 1px solid #0089FF; border-top: 1px solid #0089FF; border-bottom: 1px solid #0089FF; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"171\" class=\"font-size-16px\">Transfer funds</a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "394746": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "434499": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"700\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WPnv0gf9WEqZswSWuD0cnFNjWNw88oBPRwgXSwdq.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "456227": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "491756": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"62\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/mtwPIyXspyuaDha1oCnB9X9yhxevHoMq669Sx1q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "512594": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:right;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:right;mso-line-height-alt:0.875em;color:#0089FF;\" class=\"dark-mode-link-color-FFFFFF\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "520223": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Q32UodG7Pp6C0Mnr8hEIiWVkRsGbWWdyrcCTwEVB.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "522883": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"700\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/LDNrTy7102JEsqsf3hBYr4klNjUGqvZJ0UnqUQIh.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "569116": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">%%=ContentBlockbyID(\"141495\")=%%</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "573896": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-25px-0px-25px text-container\" style=\"font-size:0px;padding:20px 25px 20px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Account transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "585415": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"112\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/mtwPIyXspyuaDha1oCnB9X9yhxevHoMq669Sx1q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "600770": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"112\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/kDRhkK7yXKrQas1mlNDIp0ZFEs6Bv0Kknv3WV6Q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "602742": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:right;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:right;mso-line-height-alt:0.875em;color:#0089FF;\" class=\"dark-mode-link-color-FFFFFF\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "610184": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "614333": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Wire transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "618185": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"TradeStation Logo\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Zlc7ImEG42E4u3sh5T8YseVuqZ3RWzrd1JgVToxZ.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></a></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "639955": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/Q32UodG7Pp6C0Mnr8hEIiWVkRsGbWWdyrcCTwEVB.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "652705": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/uC19arG8jrRGT3JdkV3SfNVZ9cKgayfC5vtdigzs.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "659655": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">ID3741006 D1124 P5795649097</p><p style=\"margin: 0 0 0px 0;\">&nbsp;</p><p style=\"margin: 0 0 0px 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0 0 0px 0;\">&nbsp;</p><p style=\"margin: 0 0 0px 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a href=\"https://www.tradestation.com/important-information/privacy-notice/\" title=\"click here\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "672844": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-25px-0px-25px text-container\" style=\"font-size:0px;padding:20px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Smart transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "675124": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "686012": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-0px-25px-0px text-container\" style=\"font-size:0px;padding:0px 0px 10px 0px;word-break:break-word;mso-padding-alt:0px 0px 25px 0px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px line-height-1-50 dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">We also support the following transfer services:</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "689174": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/mtwPIyXspyuaDha1oCnB9X9yhxevHoMq669Sx1q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "691855": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Wire transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "693148": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WPSvqE0HWJqERzEdQmjlFzAi2aksiMuYqppnwP75.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "711698": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/kDRhkK7yXKrQas1mlNDIp0ZFEs6Bv0Kknv3WV6Q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "732278": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"700\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WPnv0gf9WEqZswSWuD0cnFNjWNw88oBPRwgXSwdq.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\" class=\"light-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "740640": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/kDRhkK7yXKrQas1mlNDIp0ZFEs6Bv0Kknv3WV6Q7.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "753887": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "754156": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"112\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/uC19arG8jrRGT3JdkV3SfNVZ9cKgayfC5vtdigzs.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "791356": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Smart transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "798989": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"62\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/uC19arG8jrRGT3JdkV3SfNVZ9cKgayfC5vtdigzs.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "844543": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Account transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "851762": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"378\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/63Vs5xUt8DtD7oGzJCkNlA7wL30lY7hyhDUBZe3m.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "885562": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"64\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/uC19arG8jrRGT3JdkV3SfNVZ9cKgayfC5vtdigzs.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "896994": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\">ID3741006 D1124 P5795649097</p><p style=\"margin: 0 0 0px 0;\">&nbsp;</p><p style=\"margin: 0 0 0px 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0 0 0px 0;\">&nbsp;</p><p style=\"margin: 0 0 0px 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a href=\"https://www.tradestation.com/important-information/privacy-notice/\" title=\"click here\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "898216": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-25px-0px-25px text-container\" style=\"font-size:0px;padding:20px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Smart transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "902071": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Smart transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "925089": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"378\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/63Vs5xUt8DtD7oGzJCkNlA7wL30lY7hyhDUBZe3m.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:none;\" class=\"dark-mode-image\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "938612": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/WPSvqE0HWJqERzEdQmjlFzAi2aksiMuYqppnwP75.png?utm_source=email:69ccf23496881\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "954723": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0 0 0px 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "982622": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:center;mso-line-height-alt:1.125em;color:#363D58;\" class=\"dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Account transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "988041": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table class='stylingblock-content-wrapper' border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class='stylingblock-content-wrapper camarker-inner'><table border='0' cellpadding='0' cellspacing='0' role='presentation' width='100%'><tr><td class=\"padding-0px-25px-0px-25px text-container\" style=\"font-size:0px;padding:20px 25px 20px 25px;word-break:break-word;mso-padding-alt:0px 25px 0px 25px;text-align:center;\"><div class=\"links-0089FF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0 0 0px 0;\">Account transfer</p></div></div></td></tr></table></td></tr></table>",
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": null
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": null
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": null
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "channels": {
+    "email": true,
+    "web": false
+  },
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "legacy": {
+        "legacyId": 89660,
+        "legacyKey": "ad0e66d3-e4cb-4d97-b2aa-43aaca16e034",
+        "legacyType": "email",
+        "legacyCategoryId": 16350
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 89660,
+    "legacyKey": "ad0e66d3-e4cb-4d97-b2aa-43aaca16e034",
+    "legacyType": "email",
+    "legacyCategoryId": 16350
+  },
+  "modelVersion": 2
+}

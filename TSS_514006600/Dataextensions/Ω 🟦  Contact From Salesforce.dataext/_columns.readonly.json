@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "775116c5-12ae-4a8e-a712-7f687c3283db",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "ContactKey",
+    "FieldType": "Text",
+    "ObjectID": "88ba91e2-d7d9-4867-bd7b-950e85aa909c",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "AccountId",
+    "FieldType": "Text",
+    "ObjectID": "ea1627c6-dcba-4dd8-94d9-8f2ff3a0ba39",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CreatedById",
+    "FieldType": "Text",
+    "ObjectID": "5a78884d-74a4-42fc-a633-43effd73e487",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "09d65e51-e9b0-417f-869b-78c737287faa",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__CurrentEmployer__c",
+    "FieldType": "Text",
+    "ObjectID": "93e80a07-535b-4a8d-aea8-86ae840b5956",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FinServ__CreatedFromLead__c",
+    "FieldType": "Boolean",
+    "ObjectID": "ee90d899-ce6a-4721-94cc-f79702bb3714",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FinServ__ReferredByUser__c",
+    "FieldType": "Text",
+    "ObjectID": "c0c616f1-c1ec-422f-9e33-c0b8ceb542af",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FinServ__IndividualId__c",
+    "FieldType": "Text",
+    "ObjectID": "b5331672-6d00-4861-b468-c29f7d2bf79b",
+    "MaxLength": "1300",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "Lead:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "fcd67d19-e6a0-45c0-94a5-16a143bd27c2",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Lead:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "5983ea42-3b40-4f88-8292-9a749ec2417f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Lead:Id",
+    "FieldType": "Text",
+    "ObjectID": "b9f15f6c-12cb-4fcf-8d2c-5800e5e454d5",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Lead:Country",
+    "FieldType": "Text",
+    "ObjectID": "6eb4c7ca-b078-41d4-b1bc-f54beb721afe",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Lead:Website",
+    "FieldType": "Text",
+    "ObjectID": "1c96eae0-93bb-4456-a5ef-29f6b8746612",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Lead:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "1a34edf7-cb47-412f-9b1e-26d9fef098ed",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Lead:LastName",
+    "FieldType": "Text",
+    "ObjectID": "6d71aeab-11f4-4039-8870-f2386a658521",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Lead:IndividualId",
+    "FieldType": "Text",
+    "ObjectID": "ae21e96a-0bab-42a0-96db-c5278582298a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Lead:CreatedBy__c",
+    "FieldType": "Text",
+    "ObjectID": "d6449b2e-be9b-4f8c-a657-51acdff8462a",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

@@ -1,5 +1,0 @@
-Dataextension name: TransactionalSendsVerificationKey
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| VerificationKey      | Text(150)       | true     | false    |                 |

@@ -1,0 +1,189 @@
+[
+  {
+    "Name": "EventCategoryType",
+    "FieldType": "Text",
+    "ObjectID": "b4fb6f57-525a-400f-bf84-542d99a4de16",
+    "MaxLength": "150",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "TimestampUTC",
+    "FieldType": "Text",
+    "ObjectID": "66966ea2-cd6b-44c5-b585-50e6adb4c23c",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CompositeId",
+    "FieldType": "Text",
+    "ObjectID": "1b3324cf-d7b0-43df-ae7c-19996c050943",
+    "MaxLength": "150",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "DefinitionKey",
+    "FieldType": "Text",
+    "ObjectID": "0276856d-6839-4498-b493-10ad9aaa3760",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "Text",
+    "ObjectID": "9aaa53c5-f2f9-4404-8de5-aad7be50b59c",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "39dae781-395d-4c03-8581-c9398a924b20",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "MessageKey",
+    "FieldType": "Text",
+    "ObjectID": "51261782-80e7-449e-bd83-1d3bfcea6645",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Reason",
+    "FieldType": "Text",
+    "ObjectID": "46a70f4c-79e2-4973-be5b-f10698fb3c7d",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "StatusCode",
+    "FieldType": "Text",
+    "ObjectID": "70e94565-b78c-4bb2-9d81-c517ea456cb5",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "StatusMessage",
+    "FieldType": "Text",
+    "ObjectID": "161e506a-3552-4234-b527-de65f71aa254",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "DefinitionId",
+    "FieldType": "Text",
+    "ObjectID": "868dde40-5420-4938-96f8-808f8339f7ec",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "JobID",
+    "FieldType": "Text",
+    "ObjectID": "ff94bbeb-6916-4f00-bf8a-691a51807de8",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "BatchID",
+    "FieldType": "Text",
+    "ObjectID": "b52c73a8-e6ce-447b-b007-01dded9983ca",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "ListID",
+    "FieldType": "Text",
+    "ObjectID": "18fdb76c-2097-4b2e-86f8-6c4c6459d8ae",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "SubscriberID",
+    "FieldType": "Text",
+    "ObjectID": "ec34ffe9-ae2f-4c08-9d35-7d8c2d54ed38",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "EmailID",
+    "FieldType": "Text",
+    "ObjectID": "7b747020-f4e6-4f2b-ab85-8899923f178d",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "InsertedDate",
+    "FieldType": "Date",
+    "ObjectID": "2faa4f75-b3d7-4d44-bc1f-ebddba77cb76",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GETDATE()",
+    "Ordinal": 17
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "dd7e6ce5-fe88-4bc7-a250-6d684cf729c8",
+  "name": "Sendable Countries",
+  "key": "DD7E6CE5-FE88-4BC7-A250-6D684CF729C8",
+  "description": "",
+  "queryText": "SELECT \ndistinct Country__c,\nCountryRestrictions__c,\nCountry_in_EU__c\nFROM ENT.[Region__c_Salesforce_3]\n\nWHERE  Country_in_EU__c = 'True'",
+  "targetName": "Sendable Countries",
+  "targetKey": "F181A9BE-B3C4-4DBD-B2FF-A530069620EC",
+  "targetId": "69a7bcf5-1138-f111-a605-48df37d1ddfb",
+  "targetDescription": "",
+  "createdDate": "2026-04-14T09:12:20.917",
+  "modifiedDate": "2026-04-14T09:12:20.917",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

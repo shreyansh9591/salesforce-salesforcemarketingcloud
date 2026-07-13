@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "3f398b3b-abfd-472b-a68f-223bd6ce4099",
+  "name": "Latest Application Data",
+  "key": "3F398B3B-ABFD-472B-A68F-223BD6CE4099",
+  "description": "",
+  "queryText": "SELECT  a.personcontactid as ContactID, \n        a.PersonEmail as ContactEmail,\n        outerap.Submitted_On__c,\n        outerap.CreatedDate,\n        outerap.Annual_Income__c,\n        outerap.Country_Of_Residence__c,\n        outerap.Liquid_Net_Worth__c,\n        outerap.Lead_Source__c,\n        outerap.Net_Worth__c,\n        outerap.Promo_Code__c,\n        outerap.OtherSource__c,\n        outerap.Years_Trading_Futures__c,\n        outerap.Years_Trading_Options__c,\n        outerap.Years_Trading_Stocks__c,\n        outerap.Asset_Class__c\n\n    FROM ENT.[Account_Salesforce_7] a \n    \n    \n    JOIN ENT.[Application__c_Salesforce_2] outerap ON outerap.[Account__c] = a.[id]\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_3] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\n    JOIN  (SELECT ap.Account__c, MAX(ap.Submitted_On__c) as submitteddate\n        FROM ENT.[Application__c_Salesforce_2] ap\n        group by ap.Account__c)  i ON i.Account__c = outerap.[Account__c] AND i.submitteddate = outerap.Submitted_On__c\n        \n    where a.ispersonaccount = 'true'",
+  "targetName": "Last Application Submitted- Exit Criteria",
+  "targetKey": "3A8CC44D-D6E4-4020-8B26-51DA24604FC3",
+  "targetId": "a81e95e1-05f7-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2026-01-21T14:15:19.487",
+  "modifiedDate": "2026-01-21T14:15:19.487",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 207383,
+  "isFrozen": false
+}

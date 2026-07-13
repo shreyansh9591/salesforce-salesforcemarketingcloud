@@ -1,0 +1,68 @@
+[
+  {
+    "Name": "name",
+    "FieldType": "Text",
+    "ObjectID": "c0e3f9d4-6959-49b2-9cf9-051c6c10b802",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "regPrice",
+    "FieldType": "Decimal",
+    "ObjectID": "e7dc70b3-d524-4785-863c-45e930ea29b6",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "salePrice",
+    "FieldType": "Decimal",
+    "ObjectID": "5f446ec6-4105-46ec-a11c-dfa215b22de6",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Uuid",
+    "FieldType": "Text",
+    "ObjectID": "379b5e53-8e5e-41b6-bc38-a3b350570538",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "sku",
+    "FieldType": "Text",
+    "ObjectID": "4ff95fa4-4b44-40d5-8726-4072184bdcb2",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "type",
+    "FieldType": "Text",
+    "ObjectID": "3bdce19f-954d-48ef-bbf0-aae09936d79d",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

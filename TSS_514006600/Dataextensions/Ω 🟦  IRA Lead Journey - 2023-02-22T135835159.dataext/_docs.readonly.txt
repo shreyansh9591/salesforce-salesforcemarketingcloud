@@ -1,0 +1,14 @@
+Dataextension name: IRA Lead Journey - 2023-02-22T135835159
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:Country         | Text(80)        | false    | false    |                 |
+| Lead:CreatedById     | Text(18)        | false    | false    |                 |
+| Lead:Name            | Text(121)       | false    | false    |                 |
+| Lead:IndividualId    | Text(18)        | false    | false    |                 |
+| Lead:State           | Text(80)        | false    | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |
+| Lead:CreatedDate     | Date            | false    | false    |                 |

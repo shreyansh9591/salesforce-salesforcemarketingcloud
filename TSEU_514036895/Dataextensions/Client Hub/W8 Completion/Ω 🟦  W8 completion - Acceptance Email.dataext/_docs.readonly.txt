@@ -1,0 +1,13 @@
+Dataextension name: W8 completion - Acceptance Email
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| CID                  | Text(50)        | false    | false    |                 |
+| CustomerName         | Text(100)       | false    | false    |                 |
+| TreatyCountry        | Text(50)        | false    | false    |                 |
+| DividendRate         | Decimal(18,2)   | false    | false    |                 |
+| ExpirationDate       | Date            | false    | false    |                 |
+| enum                 | Text(50)        | false    | false    |                 |
+| LoggedDate           | Date            | false    | false    | GetDate()       |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "77484654-D2A6-48D3-BA8B-C69EF9B7EC5E"
+  ],
+  "Name": [
+    "Master_Client_DE_Tmp"
+  ]
+}

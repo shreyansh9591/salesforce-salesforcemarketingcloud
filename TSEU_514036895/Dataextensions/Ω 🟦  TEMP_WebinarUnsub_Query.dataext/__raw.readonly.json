@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9EB4658A-1C7F-4206-9580-E89CE31F50B9"
+  ],
+  "Name": [
+    "TEMP_WebinarUnsub_Query"
+  ]
+}

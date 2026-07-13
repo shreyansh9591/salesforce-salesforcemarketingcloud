@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "4fd3905b-148d-4eff-9e43-e23b4ec4b7ee",
+  "name": "CATCHUP - Equities Futures Crypto Entry",
+  "key": "dc83a283-d8a4-4e5e-b75d-7400731f372f",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Equities Futures Crypto Entry - HELD]",
+  "targetName": "Equities Futures Crypto Entry",
+  "targetKey": "1AB7E80E-5EC3-4388-96DB-8DF552CAAB37",
+  "targetId": "c048a01c-f51e-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-17T07:47:49.697",
+  "modifiedDate": "2020-11-17T07:47:49.697",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "Code",
+    "FieldType": "Text",
+    "ObjectID": "4e76ebdf-339e-44af-a56d-0bf35999d819",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Status",
+    "FieldType": "Text",
+    "ObjectID": "1e72b632-b612-4cab-919c-a4614ce71558",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "AssignedSubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "69f958f6-1b96-44f0-94ed-b3efec0bb17b",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "AssignedDate",
+    "FieldType": "Date",
+    "ObjectID": "c5cbae21-e231-47d3-8aa8-1180e55b908a",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "RedeemedDate",
+    "FieldType": "Date",
+    "ObjectID": "ec9adce5-2fe4-4dbd-b46f-0160589bd075",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "BatchUploadID",
+    "FieldType": "Text",
+    "ObjectID": "e0baa361-7049-44b4-85d2-94e71e4dd4b7",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CampaignID",
+    "FieldType": "Text",
+    "ObjectID": "5de8c4ce-074c-455a-b76c-64280a6dad04",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "SourceFileName",
+    "FieldType": "Text",
+    "ObjectID": "fbe34111-0fac-4f10-a331-b85d51718ed0",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

@@ -1,0 +1,2 @@
+select top 30 rtrim(left(coalesce(CAST(de.contactemail as char(255)),'<null>'), 255)) as contactemail, rtrim(left(coalesce(CAST(de.MAX_FinServ__ApplicationDate__c as char(255)),'<null>'), 255)) as MAX_FinServ__ApplicationDate__c from [Aggregate by Email FA Data - Exit Criteria] de 
+where de.contactemail = 'lpoptions20@mail.com'

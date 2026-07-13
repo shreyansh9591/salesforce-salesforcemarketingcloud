@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D6F0FF65-F3A0-41CD-A23C-2043F8DDC772"
+  ],
+  "Name": [
+    "ACAT Journey - 2026-05-21T101528545"
+  ]
+}

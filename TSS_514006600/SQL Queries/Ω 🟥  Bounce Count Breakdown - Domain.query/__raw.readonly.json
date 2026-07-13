@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8d47e6e8-a7bc-4364-9ef0-b3fc8f3cf006",
+  "name": "Bounce Count Breakdown - Domain",
+  "key": "44f89f97-f568-463f-849c-6e35622b0f50",
+  "description": "",
+  "queryText": "SELECT BounceCategory as BounceCategory,\nBounceSubCategory as BounceSubCategory,\ncount(BounceSubCategory) as Count,\nDomain\nFROM [Soft Bounce Investigation - Client Count v2]\nGROUP BY BounceCategory, BounceSubCategory, Domain\n\n\nUNION \n\nSELECT BounceCategory as BounceCategory,\nBounceSubCategory as BounceSubCategory,\ncount(BounceSubCategory) as Count,\nDomain\nFROM [Soft Bounce Investigation - Lead Count v2]\nGROUP BY BounceCategory, BounceSubCategory, Domain\n\nUNION \n\nSELECT BounceCategory as BounceCategory,\nBounceSubCategory as BounceSubCategory,\ncount(BounceSubCategory) as Count,\nDomain\nFROM [Soft Bounce Investigation - Prospect Count v2]\nGROUP BY BounceCategory, BounceSubCategory, Domain\n\n",
+  "targetName": "Bounce Count Breakdown - Domain",
+  "targetKey": "2EF514C7-975F-44D7-8E1F-62BBE0DD5C4A",
+  "targetId": "5b7a11d6-6e36-ec11-a30a-48df370ef775",
+  "targetDescription": "",
+  "createdDate": "2021-10-26T09:14:43.9",
+  "modifiedDate": "2021-10-26T09:14:43.9",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

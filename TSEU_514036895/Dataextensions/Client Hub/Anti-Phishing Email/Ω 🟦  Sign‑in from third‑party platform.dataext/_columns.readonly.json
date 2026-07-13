@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "d7323587-602a-4a3c-b778-c5bfeab0c7e8",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "ed7d6ac6-b34f-46c0-8034-0df270c8911e",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CID",
+    "FieldType": "Text",
+    "ObjectID": "26d4260e-f654-4104-8cb1-4d256919890b",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "DateandTime",
+    "FieldType": "Date",
+    "ObjectID": "eecf33c7-f6af-4e99-8d87-fd46b6d79116",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "Location",
+    "FieldType": "Text",
+    "ObjectID": "d12e09b6-28cf-4843-95e0-8e15e043002b",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "DeviceORBrowser",
+    "FieldType": "Text",
+    "ObjectID": "06e759b7-2913-4e25-bbf1-eb4260bd6373",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "Application",
+    "FieldType": "Text",
+    "ObjectID": "8920042f-fc2e-4e0f-a216-ed7048c60284",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "enum",
+    "FieldType": "Text",
+    "ObjectID": "5cb4b58f-8f05-4f5b-b9c0-87582710559a",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "LoggedDate",
+    "FieldType": "Date",
+    "ObjectID": "4ed01b5d-0f8d-42fa-b946-f29ad95f8993",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GetDate()",
+    "Ordinal": 21
+  }
+]

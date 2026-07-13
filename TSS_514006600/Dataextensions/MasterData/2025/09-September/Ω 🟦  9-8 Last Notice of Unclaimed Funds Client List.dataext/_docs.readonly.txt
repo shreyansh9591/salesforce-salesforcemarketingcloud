@@ -1,0 +1,5 @@
+Dataextension name: 9-8 Last Notice of Unclaimed Funds Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

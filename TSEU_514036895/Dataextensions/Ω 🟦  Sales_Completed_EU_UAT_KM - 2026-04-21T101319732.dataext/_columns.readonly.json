@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "FinServ__FinancialAccount__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "8e45cc64-9b10-4e1c-8723-9596c6d63449",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Application__c",
+    "FieldType": "Text",
+    "ObjectID": "ee6e928d-9cb9-4549-b1b0-32fe52300754",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__Country__c",
+    "FieldType": "Text",
+    "ObjectID": "64c90e88-a5f3-4f4d-890a-e9cfca0387d7",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Owner_Email__c",
+    "FieldType": "Text",
+    "ObjectID": "1f6d034e-4a62-4f85-ad3b-fbee3870ea16",
+    "MaxLength": "1300",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:Primary_owner_email__c",
+    "FieldType": "Text",
+    "ObjectID": "4d77bb6f-7d7e-4184-add2-4e09ed80470b",
+    "MaxLength": "1300",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "62a3b6e3-dc9b-47e0-8d7b-28a5cbf1fcc9",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "49b5e4eb-10d9-4bfb-9d4f-52678d263d82",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

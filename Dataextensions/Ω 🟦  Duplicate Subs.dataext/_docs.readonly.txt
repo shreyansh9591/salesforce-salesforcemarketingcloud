@@ -1,8 +1,0 @@
-Dataextension name: Duplicate Subs
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| SubscriberKey        | Text(254)       | true     | false    |                 |
-| EmailAddress         | EmailAddress    | true     | false    |                 |
-| Created Date         | Date            | false    | false    |                 |
-| Status               | Text(50)        | false    | false    |                 |

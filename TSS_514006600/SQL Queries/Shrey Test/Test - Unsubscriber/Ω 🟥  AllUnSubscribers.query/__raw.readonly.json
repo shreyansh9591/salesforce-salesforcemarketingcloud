@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "b0f96cfb-c208-4709-9bdd-a296e1877cce",
+  "name": "AllUnSubscribers",
+  "key": "8326c716-54dd-4743-a945-07d80712c12c",
+  "description": "",
+  "queryText": "SELECT \nSubscriberKey,\nUnsubDateUTC,\nBusinessUnitID,\nUnsubReason\n\nFROM\nEnt._BusinessUnitUnsubscribes ",
+  "targetName": "AllUnSubscribers",
+  "targetKey": "BD2D30C0-2A8A-4BAF-87FC-2879A037B335",
+  "targetId": "57d55cb2-cf70-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-11-30T11:00:07.8",
+  "modifiedDate": "2023-10-11T14:00:15.003",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 98796,
+  "isFrozen": false
+}

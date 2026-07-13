@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "23ec200f-bda1-41b0-9270-22574132e281",
+  "name": "Master Prospect Preference Update",
+  "key": "0f20e5da-2e7c-4204-9000-ce83d0d38328",
+  "description": "",
+  "queryText": "SELECT \n M.FirstName\n, M.LastName\n, M.MasterRecordId\n, M.OwnerId\n, M.ParentId\n, M.PersonEmail\n, M.PersonIndividualId\n, M.RecordTypeId\n, M.Name\n, M.[Type]\n, M.Customer_ID__pc\n, M.Domestic_or_International__pc\n, M.FinServ__IndividualId__pc\n, M.FinServ__IndividualType__pc\n, M.Industry__pc\n, M.LastModifiedBy__pc\n, M.No_More_Business__pc\n, M.Region__pc\n, M.Relationship_Manager__c\n, M.Relationship_Manager__pc\n, M.Securities_and_International_Opt_Out__pc\n, M.TS_Customer_Segment__pc\n, M.TS_Customer_Type__pc\n, M.TS_Sec_Business_Line__pc\n, M.VIP_Level__pc\n, M.YCT_Courses__pc\n, M.YCT_Customer_Segment__pc\n, M.YCT_Opt_Out__pc\n, M.Account_Closed_Date__c\n, M.Account_Fund_Date__c\n, M.Account_Type__c\n, M.Application__c\n, M.Application_Approval_Date__c\n, M.Asset_Class__c\n, M.Asset_Class_Type__c\n, M.Brokerage_Account__c\n, M.Created_By__c\n, M.CreatedBy__c\n, M.Crypto_Account_Enabled__c\n, M.EQ__c\n, M.FinServ__AssetRebalance__c\n, M.FinServ__Household__c\n, M.FinServ__JointOwner__c\n, M.FinServ__PrimaryOwner__c\n, M.Last_Modified_By__c\n, M.Linking_Rep_ID__c\n, M.FinServ__Name\n, M.Opportunity__c\n, M.FinServ__Id\n, M.Option_Trades__c\n, M.Options_Enabled__c\n, M.Options_Level__c\n, M.Owner_Email__c\n, M.FinServ__OwnerId\n, M.FinServ__CreatedByID\n, M.FinServ__CreatedDate\n, M.FinServ__RecordTypeId\n, M.FinServ__LastModifiedById\n, M.PersonContactId\n, M.Region_Id__pc\n, M.Account_ID\n, M.FinServ__Status__c\n, M.Run_Rate_Status__c\n, M.PersonHasOptedOutOfEmail\n, M.PersonMailingCountry\n, M.Is_MiFID__C\n, M.AllowCrypto__C\n, M.CountryRestrictions__c\n, M.RegionRestriction__c\n, M.Contact_Created_on__pc\n, M.IsPersonAccount\n, M.PersonMailingState\n, M.Email_Validation_Status__c\n, M.Email_Validation_Date__c\n, S.IdeasAndEducation as PC_IdeasAndEducation\n, S.OffersAndAnnouncements as PC_OffersAndAnnouncements\n, S.NewsAndAffiliates as PC_NewsAndAffiliates\n, S.Events as PC_Events\n, S.MarketInsights as PC_MarketInsights\n, S.Newsletter as PC_Newsletter\n, S.OptionsNewsAndResources as PC_OptionsNewsAndResources\n\n\nFROM [Master_Prospect_DE_TSEU] M\nLEFT JOIN [pref_center_selections] S\non M.PersonContactId = S.subscriber_key\n\n",
+  "targetName": "Master_Prospect_DE_Staging",
+  "targetKey": "66665943-CD67-4253-B894-47A71C4DD4C7",
+  "targetId": "336f1447-1938-f111-a605-48df37d1ddfb",
+  "targetDescription": "Includes all Accounts - no optouts",
+  "createdDate": "2026-04-14T09:47:50.01",
+  "modifiedDate": "2026-04-16T11:56:33.85",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

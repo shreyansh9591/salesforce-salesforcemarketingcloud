@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "a3781912-f655-4d78-98dd-dcde7cf7c731",
+  "name": "Unsubscribe - PC",
+  "key": "0b52ed47-462b-4e41-b924-dc848760ce63",
+  "description": "Subscriber key (from Unsubscribe data table) that match with Preference Centre's subscriber key - Unsubscribe occured after 8,11",
+  "queryText": "SELECT Distinct subscriberkey, subscriber_key, pref_unsubscribe\r\nFROM _Unsubscribe A\r\nINNER JOIN\r\npref_center_selections B\r\nON A.SubscriberKey = B.subscriber_key\r\n\r\nWhere EventDate > 'Aug 11 2021 0:00AM' and pref_unsubscribe = 'true'",
+  "targetName": "Unsubscribe - PC",
+  "targetKey": "05605928-1692-4297-8434-7B4B53603225",
+  "targetId": "b133fe6e-1178-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2022-01-17T21:49:53.49",
+  "modifiedDate": "2022-01-17T22:00:08.163",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50582,
+  "isFrozen": false
+}

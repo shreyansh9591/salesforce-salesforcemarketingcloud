@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8B653FB7-46A7-400F-8FDD-D9D130C13A78"
+  ],
+  "Name": [
+    "NotSent_Bounced -- W8 completion - Rejection Email"
+  ]
+}

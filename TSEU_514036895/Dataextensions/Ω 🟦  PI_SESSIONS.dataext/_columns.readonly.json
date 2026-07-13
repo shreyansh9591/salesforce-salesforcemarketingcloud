@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "session_id",
+    "FieldType": "Text",
+    "ObjectID": "51bfd1df-9976-4aa2-baff-b746b4190a2e",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "user_id",
+    "FieldType": "Text",
+    "ObjectID": "421ca328-8890-49fc-b4a4-1d2de17f650e",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Batch_ID",
+    "FieldType": "Text",
+    "ObjectID": "d0102d3b-ff3b-4cf1-bf53-1ebb82a8ffe2",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "List_ID",
+    "FieldType": "Text",
+    "ObjectID": "680eda23-908a-44bd-833b-69e7c6f2258e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Job_ID",
+    "FieldType": "Text",
+    "ObjectID": "8aaa786b-d2c6-4eb6-83e7-47c2627ac565",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Landing_URL_ID",
+    "FieldType": "Text",
+    "ObjectID": "8af565c0-095e-4476-bace-1ef8c6d1fd1e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Subscriber_ID",
+    "FieldType": "Text",
+    "ObjectID": "5c435e40-798a-4df4-b777-2d27fb41399d",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

@@ -1,6 +1,0 @@
-Dataextension name: Employees_fxas7v69
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Contact Key          | Text(100)       | true     | true     |                 |
-| Employees            | Boolean         | false    | false    | true            |

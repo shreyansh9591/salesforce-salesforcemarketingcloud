@@ -1,0 +1,5 @@
+Dataextension name: AOP - Email 1 - Questionnaire Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

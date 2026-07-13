@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "210CF903-118E-425E-B1C6-A10410E1E4DC"
+  ],
+  "Name": [
+    "Active Options-Enabled Clients EM - Blurb"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "fd979ff0-8cc4-443b-9256-73914ec275c2",
+  "name": "TransactionalSendsMonitor-Update",
+  "key": "FD979FF0-8CC4-443B-9256-73914EC275C2",
+  "description": "",
+  "queryText": "SELECT\n    a.EventCategoryType,\n    a.TimestampUTC,\n    a.CompositeId,\n    COALESCE(NULLIF(a.DefinitionKey,  ''), b.DefinitionKey)  AS DefinitionKey,\n    COALESCE(NULLIF(a.EmailAddress,   ''), b.EmailAddress)   AS EmailAddress,\n    COALESCE(NULLIF(a.SubscriberKey,  ''), b.SubscriberKey)  AS SubscriberKey,\n    COALESCE(NULLIF(a.DefinitionId,   ''),  b.DefinitionId)  AS DefinitionId,\n    a.MessageKey,\n    a.Reason,\n    a.StatusCode,\n    a.StatusMessage,\n    a.JobID,\n    a.BatchID,\n    a.ListID,\n    a.SubscriberID,\n    a.EmailID,\n    a.InsertedDate,\n    a.EventType,\n    a.EventUniqueId\nFROM [TransactionalSendsMonitorTSEU] a\nLEFT JOIN [TransactionalSendsMonitorTSEU] b\n    ON  a.JobID = b.JobID\n    AND a.SubscriberID = b.SubscriberID\n    AND b.EventCategoryType = 'TransactionalSendEvents.EmailSent'\n    AND a.EventCategoryType <> 'TransactionalSendEvents.EmailSent'",
+  "targetName": "TransactionalSendsMonitorTSEU",
+  "targetKey": "66A2153C-E865-4D89-93C8-DA8ADF1FA353",
+  "targetId": "dadef79f-de39-f111-a605-48df37d1ddfb",
+  "targetDescription": "",
+  "createdDate": "2026-05-06T15:23:37.113",
+  "modifiedDate": "2026-05-15T06:17:55.96",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 195374,
+  "isFrozen": false
+}

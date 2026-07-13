@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B729F7FC-EBC0-4D2A-978A-1699750F1B2B"
+  ],
+  "Name": [
+    "NotSent_Bounced -- Suspicious sign-in"
+  ]
+}

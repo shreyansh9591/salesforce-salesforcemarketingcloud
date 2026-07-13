@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "ContactEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "d8676ba6-ba38-4518-a78f-726f357a92bf",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "MAX_Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "cbacba5a-9899-459e-a1dd-b891def0c4a8",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "ContactID",
+    "FieldType": "Text",
+    "ObjectID": "cd03281f-6a6b-431a-a8ac-303131b539d9",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "MAX_FinServ__ApplicationDate__c",
+    "FieldType": "Date",
+    "ObjectID": "b67b1dea-26fe-4122-8548-c943e2f22cb5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "MAX_FinServ__OpenDate__c",
+    "FieldType": "Date",
+    "ObjectID": "4fe85c2a-457b-4795-add9-5f5f9d4184de",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "MAX_FinServ__LastTransactionDate__c",
+    "FieldType": "Date",
+    "ObjectID": "508952cf-58ec-4299-8a6e-9696ce6546b8",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "MIN_First_Trade_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "7b2ead91-d28e-48af-9020-6164750f860f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "MIN_Linking_RepID_Type__c",
+    "FieldType": "Text",
+    "ObjectID": "53174f83-d09e-473c-beaf-64f8c363761e",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "b544103e-fd0b-44ef-94f1-bbbd94b21b4f",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 25
+  }
+]

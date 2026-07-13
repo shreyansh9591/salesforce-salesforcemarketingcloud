@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "407CC72E-9ED4-4E81-AFDE-86D04ED03C61"
+  ],
+  "Name": [
+    "Domestic Retail Clients Who Have Placed a Trade"
+  ]
+}

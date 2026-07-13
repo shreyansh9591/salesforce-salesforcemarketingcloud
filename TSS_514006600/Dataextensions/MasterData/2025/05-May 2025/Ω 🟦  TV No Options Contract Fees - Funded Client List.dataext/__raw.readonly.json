@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D189F6AC-66E8-4897-808A-6318E74DCD1C"
+  ],
+  "Name": [
+    "TV No Options Contract Fees - Funded Client List"
+  ]
+}

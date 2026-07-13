@@ -1,0 +1,156 @@
+[
+  {
+    "Name": "CampaignMember:CampaignId",
+    "FieldType": "Text",
+    "ObjectID": "ed8cddaa-c5e2-40bb-84cf-7b31d98953cb",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CampaignMember:Id",
+    "FieldType": "Text",
+    "ObjectID": "14bfea49-ff99-4193-b824-8f56aff335b3",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "CampaignMember:ContactId",
+    "FieldType": "Text",
+    "ObjectID": "e841de3d-a41f-4ad1-92e6-43b732a09957",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CampaignMember:Country",
+    "FieldType": "Text",
+    "ObjectID": "57f338db-7acb-4596-b05e-05632f83dc63",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "CampaignMember:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "be8ad582-0983-4890-bfa9-3315fd69352b",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CampaignMember:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "f9f19012-3362-4312-9e6e-47da72171896",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CampaignMember:LastName",
+    "FieldType": "Text",
+    "ObjectID": "262a2740-869f-4605-bcaf-49f0fbb7a6b0",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "CampaignMember:Name",
+    "FieldType": "Text",
+    "ObjectID": "ea7d8082-6e54-4318-8d33-17a6a2ed647d",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "CampaignMember:Common:Id",
+    "FieldType": "Text",
+    "ObjectID": "e01558c5-5d80-49ed-a2e0-2372eea5f4d1",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "CampaignMember:Common:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "c087a3fd-c146-44a3-b5fb-c6fa4b2732c3",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "CampaignMember:Common:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "d9f6afbb-6818-41f8-826b-3ce49de43a91",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 10
+  },
+  {
+    "Name": "CampaignMember:Campaign:Name",
+    "FieldType": "Text",
+    "ObjectID": "4ab77c01-277f-4ee0-ba0f-195fb1d71ca1",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "CampaignMember:Campaign:Id",
+    "FieldType": "Text",
+    "ObjectID": "5bbaf0cc-6d0a-4288-9102-d88234dd7e71",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "MemberRecordType",
+    "FieldType": "Text",
+    "ObjectID": "97187c28-3e16-4249-8c59-c79f170ba147",
+    "MaxLength": "20",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  }
+]

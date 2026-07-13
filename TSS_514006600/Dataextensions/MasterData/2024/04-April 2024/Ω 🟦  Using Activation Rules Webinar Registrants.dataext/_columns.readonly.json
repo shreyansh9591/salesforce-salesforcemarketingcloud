@@ -1,0 +1,200 @@
+[
+  {
+    "Name": "zoom_app__Webinar_Topic__c",
+    "FieldType": "Text",
+    "ObjectID": "3a75cfaf-e5f8-4ead-8768-5c42410fd1ba",
+    "MaxLength": "200",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "zoom_app__is_Attendeed__c",
+    "FieldType": "Boolean",
+    "ObjectID": "66930a09-2fdc-4fd7-a4b8-d7faba32ccc9",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "zoom_app__Start_Time__c",
+    "FieldType": "Date",
+    "ObjectID": "823c0d3f-f787-4816-854d-a87786b863f1",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "zoom_app__End_Time__c",
+    "FieldType": "Date",
+    "ObjectID": "61c5034d-67d3-47d3-a9ba-33bdf6177a8c",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "zoom_app__Agenda__c",
+    "FieldType": "Text",
+    "ObjectID": "ea73d65d-4528-4d9f-9ce8-a5d4dced5d92",
+    "MaxLength": "4000",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "zoom_app__Status__c",
+    "FieldType": "Text",
+    "ObjectID": "1afc03a3-152c-4e99-bb73-a124621df05a",
+    "MaxLength": "255",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "zoom_app__Webinar_Id__c",
+    "FieldType": "Text",
+    "ObjectID": "2094dec4-ca1e-4d2c-91ab-65a7aaa7afed",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Id",
+    "FieldType": "Text",
+    "ObjectID": "0de6b523-6fa4-49d4-b359-4c21f793d4fc",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "zoom_app__Contact__c",
+    "FieldType": "Text",
+    "ObjectID": "f42224e7-e425-4560-9e0d-ff364aa60863",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "zoom_app__Lead__c",
+    "FieldType": "Text",
+    "ObjectID": "204b32c5-a660-428b-9f2e-5ddc28a0e769",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "zoom_app__First_Name__c",
+    "FieldType": "Text",
+    "ObjectID": "0770be48-5104-44fc-8314-e9ac386bf1e8",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "zoom_app__Last_Name__c",
+    "FieldType": "Text",
+    "ObjectID": "4185a0fa-94ad-454a-9666-e1455a8a30aa",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "zoom_app__Email__c",
+    "FieldType": "EmailAddress",
+    "ObjectID": "9c99b624-db8c-4a5f-8bd2-6ef7897b2ec0",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "zoom_app__State__c",
+    "FieldType": "Text",
+    "ObjectID": "fdf57c12-bf50-4d56-910e-29fc01805579",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "zoom_app__Country__c",
+    "FieldType": "Text",
+    "ObjectID": "794033a1-11f3-46d2-8aa4-3a9b3e9568e0",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "FinServ__Id",
+    "FieldType": "Text",
+    "ObjectID": "c941cd4a-a72d-48ac-81f7-950aa25e99d3",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "zoom_app__Zoom_Webinar_Attendee__c",
+    "FieldType": "Text",
+    "ObjectID": "fde24588-11f5-4101-bfd0-bd85fcf2c1ad",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "Registrant ID",
+    "FieldType": "Text",
+    "ObjectID": "d0fecbae-3a71-47b1-a2af-d662ab74dee9",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  }
+]

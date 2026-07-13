@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Country__c",
+    "FieldType": "Text",
+    "ObjectID": "a8be2b85-fcfd-413f-be1f-d4f2cd8fc03c",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CountryRestrictions__c",
+    "FieldType": "Text",
+    "ObjectID": "229d01c9-eba8-4279-acb0-81aae17b75be",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Country_in_EU__c",
+    "FieldType": "Boolean",
+    "ObjectID": "2eb1d678-bf95-466b-bfc5-ea560219c995",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 2
+  }
+]

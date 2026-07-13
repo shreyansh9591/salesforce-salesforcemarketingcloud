@@ -1,0 +1,72 @@
+{
+  "id": 292414,
+  "customerKey": "b5291423-89c4-456c-bad7-1805b5996e19",
+  "objectID": "41448f60-03d9-47cd-9a05-c3fd430878b2",
+  "assetType": {
+    "id": 196,
+    "name": "textblock",
+    "displayName": "Text Block"
+  },
+  "fileProperties": {
+    "fileName": "NEW Standard Disclosure - 2023"
+  },
+  "name": "Standard Disclosure - 2025",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-29T08:14:06.8-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-29T08:14:06.8-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292414/thumbnail"
+  },
+  "category": {
+    "id": 208610,
+    "name": "5-Disclosures",
+    "parentId": 208608
+  },
+  "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n      Securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges. <br><br>\n       TradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.</p></div></div></td></tr></table></td></tr></table>",
+  "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+  "meta": {
+    "wrapperStyles": {
+      "mobile": {
+        "visible": true,
+        "columnOrder": "ltr"
+      },
+      "styling": {
+        "background-color": "transparent",
+        "margin": "0px",
+        "padding": "0px"
+      }
+    },
+    "sharingProperties": {
+      "sharingType": "view",
+      "sharedWith": [
+        0
+      ]
+    }
+  },
+  "availableViews": [],
+  "slots": {},
+  "modelVersion": 2
+}

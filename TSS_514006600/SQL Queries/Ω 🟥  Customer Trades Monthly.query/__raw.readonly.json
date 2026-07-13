@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "ee7a5b7f-2f1b-4b26-a9b0-d7390d4cfcf8",
+  "name": "Customer Trades Monthly",
+  "key": "EE7A5B7F-2F1B-4B26-A9B0-D7390D4CFCF8",
+  "description": "",
+  "queryText": "SELECT \nb.[FinServ__PrimaryOwner__c] as AccountId,\nmax(a.month) as month,\nmax(a.contact_id) as contact_id,\nmax(d.PersonContactId) as PersoncontactId,\nmax(d.FinServ__PrimaryContact__c ) as primarycontact,\nmax(d.PersonEmail) as Email,\nSUM(isnull(a.total_trades,0)) as total_trades_previous_month,\nSUM(isnull(c.total_trades,0)) as total_trades_preprevious_month,\nCase \nwhen SUM(isnull(c.total_trades,0)) = 0 and SUM(isnull(a.total_trades,0)) = 0  \n  then '0'\nwhen SUM(isnull(c.total_trades,0)) = 0 and SUM(isnull(a.total_trades,0)) <> 0\n  then '100'\nwhen SUM(isnull(c.total_trades,0)) <> 0 and SUM(isnull(a.total_trades,0)) = 0\n  then '-100'\nwhen SUM(isnull(c.total_trades,0)) > 0 and SUM(isnull(a.total_trades,0)) > 0\n  then (CAST((SUM(isnull(a.total_trades,0)) - SUM(isnull(c.total_trades,0)) ) as decimal(10,0)) / SUM(isnull(c.total_trades,0)) ) *100 \n\nEND as total_trades_percentage_change\n\nFROM PreviousMonthRevenueTradeDataForFinancialAccount a\n    LEFT JOIN  ENT.[FinServ__FinancialAccount__c_Salesforce_1] b ON a.account_number = b.[Name]\n    LEFT JOIN [PreviousOfPreviousMonthRevenueTradeDataForFinancialAccount] c on a.contact_id = c.contact_id\n    LEFT JOIN ENT.[Account_Salesforce_4] d on a.contact_id = d.DynamicsId__c\n    \nGROUP BY [FinServ__PrimaryOwner__c]",
+  "targetName": "Customers Trades Monthly",
+  "targetKey": "34458203-53DB-4F0C-B22C-7796291D8049",
+  "targetId": "421ca882-13ab-ee11-ba47-d4f5ef3de38f",
+  "targetDescription": "",
+  "createdDate": "2024-01-03T19:24:09.79",
+  "modifiedDate": "2024-01-04T17:21:01.277",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

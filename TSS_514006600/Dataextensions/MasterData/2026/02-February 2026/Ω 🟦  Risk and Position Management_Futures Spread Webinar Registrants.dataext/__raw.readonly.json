@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "7AA213E2-26EA-4D9E-A444-6BB9CB630FA9"
+  ],
+  "Name": [
+    "Risk and Position Management_Futures Spread Webinar Registrants"
+  ]
+}

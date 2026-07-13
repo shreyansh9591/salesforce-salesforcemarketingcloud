@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "af86281c-f603-4cb1-8509-98e53517e3e0",
+  "name": "TSEU_ANF_MiFID_Disqualified",
+  "key": "AF86281C-F603-4CB1-8509-98E53517E3E0",
+  "description": "",
+  "queryText": "SELECT \n    e.[FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId] AS SubscriberKey,\n    e.[FinServ__FinancialAccount__c:Application__r:Customer_email__c] AS EmailAddress\nFROM [Sales Approved Not Funded V1 - 2026-04-10T133709434] e\nWHERE e.[FinServ__FinancialAccount__c:FinServ__OpenDate__c] >= '2026-05-13'\n  AND e.[FinServ__FinancialAccount__c:FinServ__OpenDate__c] <= '2026-06-02'\n  AND e.[FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId] NOT IN (\n      SELECT s.SubscriberKey\n      FROM _Sent s\n      WHERE s.JobID IN (\n          SELECT JobID FROM _Job\n          WHERE EmailName = 'TSEU AOP - Approved Not Funded - Email 1 - What to Expect'\n            AND DeliveredTime >= '2026-05-13'\n      )\n  )\n",
+  "targetName": "TSEU_ANF_MiFID_Disqualified",
+  "targetKey": "4C5E9F22-497A-4752-8B4A-2ABA0EFD1170",
+  "targetId": "d41b0a50-a65f-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-06-03T17:52:34.607",
+  "modifiedDate": "2026-06-04T11:43:12.37",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

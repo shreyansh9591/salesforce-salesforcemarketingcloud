@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CB2EDF8C-2893-4A9C-932D-FD1BF75C0B57"
+  ],
+  "Name": [
+    "NVDA Split Announcement Client List"
+  ]
+}

@@ -1,0 +1,16 @@
+Dataextension name: domaintest
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactId      | Text(18)        | true     | true     |                 |
+| PersonEmail          | EmailAddress    | false    | false    |                 |
+| PersonHasOptedOutOfEmail | Boolean         | false    | false    |                 |
+| FirstName            | Text(80)        | false    | false    |                 |
+| IsPersonAccount      | Boolean         | false    | false    |                 |
+| LastName             | Text(80)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Securities_and_International_Opt_Out__c | Boolean         | false    | false    |                 |
+| YCT_Opt_Out__c       | Boolean         | false    | false    |                 |
+| DoNotCall            | Boolean         | false    | false    |                 |
+| Business_Line_TS_Securities__c | Boolean         | false    | false    |                 |
+| Dynamics_ID__c       | Text(36)        | false    | false    |                 |

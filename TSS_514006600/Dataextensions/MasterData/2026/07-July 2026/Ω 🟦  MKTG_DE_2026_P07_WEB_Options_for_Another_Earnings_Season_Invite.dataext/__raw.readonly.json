@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2E23BD31-DFDF-4DD1-8F93-F1521BFC90FD"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_WEB_Options_for_Another_Earnings_Season_Invite"
+  ]
+}

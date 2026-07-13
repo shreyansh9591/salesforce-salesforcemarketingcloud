@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B1FC0727-5755-47DE-85B7-2A96D6EE157E"
+  ],
+  "Name": [
+    "Domestic Retail Prospects - 3-6 Years Back"
+  ]
+}

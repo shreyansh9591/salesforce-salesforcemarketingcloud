@@ -1,0 +1,90 @@
+[
+  {
+    "_CustomObjectKey": "15",
+    "SubscriberKey": "003Vz00000t2vlhIAA",
+    "EmailAddress": "juliagigomartinalupe@gmail.com",
+    "CID": "5153599",
+    "CustomerName": "JULIAN GIRALDO GONZALEZ",
+    "RejectionReason": "Invalid Country of Citizenship%%The Country of Citizenship provided does not match our records. Please update your Country of Citizenship in Hub or submit a new Form W-8BEN with the correct information.%%",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "5/26/2026 12:47:59 PM"
+  },
+  {
+    "_CustomObjectKey": "16",
+    "SubscriberKey": "003Vz00000tHIXAIA4",
+    "EmailAddress": "trading@ru-invest.de",
+    "CID": "5157235",
+    "CustomerName": "Rico Unger",
+    "RejectionReason": "Incorrect Form Received (Form W-8BEN Required)%%The form submitted does not match the account type on file. %%%%Name in Line 1 does not match books and records data.%%",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "5/26/2026 1:11:58 PM"
+  },
+  {
+    "_CustomObjectKey": "17",
+    "SubscriberKey": "003Vz00000t2vlhIAA",
+    "EmailAddress": "juliagigomartinalupe@gmail.com",
+    "CID": "5153599",
+    "CustomerName": "JULIAN GIRALDO GONZALEZ",
+    "RejectionReason": "The Country of Citizenship provided (Columbia) does not match our records (Spain). Please contact our Client Experience team via live chat at www.tradestation.com by clicking the Chat icon on the right side of the homepage or email ClientExperience@TradeStation.com and they will be happy to assist you with updating your Country of Citizenship in Hub or submit a new Form W-8BEN with the correct information.",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "5/27/2026 9:38:10 AM"
+  },
+  {
+    "_CustomObjectKey": "18",
+    "SubscriberKey": "0035w00003EXJ0OAAX",
+    "EmailAddress": "mi_vaughan@hotmail.com",
+    "CID": "2541537",
+    "CustomerName": "Michael Vaughan",
+    "RejectionReason": "A valid Foreign Tax Identification Number (FTIN) was not provided. Please enter a valid FTIN or select “Not Legally Required” under More TIN Options if your country does not issue FTINs. For country-specific FTIN guidance, see the OECD Tax Identification Numbers site: https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/sweden-tin.pdf",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "5/28/2026 4:11:10 PM"
+  },
+  {
+    "_CustomObjectKey": "19",
+    "SubscriberKey": "003Vz00000w3C6UIAU",
+    "EmailAddress": "minhkhongthanh@gmail.com",
+    "CID": "5207785",
+    "CustomerName": "Thanh Minh Khong",
+    "RejectionReason": "The Country of Citizenship provided (Germany) does not match our records (Vietnam). Please update your Country of Citizenship in Hub or submit a new Form W-8BEN with the correct information.%%For further assistance, please contact our Client Experience team via live chat at www.tradestation.com by clicking the Chat icon on the right side of the homepage or email ClientExperience@TradeStation.com and they will be happy to assist you.",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "6/22/2026 3:55:32 PM"
+  },
+  {
+    "_CustomObjectKey": "20",
+    "SubscriberKey": "0035w00003ot9BvAAI",
+    "EmailAddress": "djelane76@live.fr",
+    "CID": "4056291",
+    "CustomerName": "Djelane Aboubacar",
+    "RejectionReason": "Name on Line 1 provided on does not match our records. Please update your name in Hub or submit a new W-8BEN with the correct information.",
+    "CcEmail": "",
+    "enum": "5",
+    "LoggedDate": "7/8/2026 3:58:45 PM"
+  },
+  {
+    "_CustomObjectKey": "21",
+    "SubscriberKey": "003Vz00000sSgd7IAC",
+    "EmailAddress": "dk@sintro.eu",
+    "CID": "5143252",
+    "CustomerName": "SINTRO Asset Management GmbH",
+    "RejectionReason": "The form submitted does not match the account type on file. Form W-8BEN is typically used by individuals. Form W-8BEN-E is generally intended for entities (e.g., corporations, partnerships, trusts, or other legal organizations).",
+    "CcEmail": "contact@sintro.eu",
+    "enum": "5",
+    "LoggedDate": "7/10/2026 9:03:22 AM"
+  },
+  {
+    "_CustomObjectKey": "22",
+    "SubscriberKey": "003Vz00000sSgd7IAC",
+    "EmailAddress": "dk@sintro.eu",
+    "CID": "5143252",
+    "CustomerName": "SINTRO Asset Management GmbH",
+    "RejectionReason": "The form submitted does not match the account type on file. Form W-8BEN is typically used by individuals. Form W-8BEN-E is generally intended for entities (e.g., corporations, partnerships, trusts, or other legal organizations).%%Name on Line 1 provided on does not match our records. Please update your name in Hub or submit a new W-8BEN with the correct information.%%Permanent Residence Address (LinienstraBe 215) does not match our Physical Address on file (Kettenhofweg 26). Update your Physical Address in Hub or submit a new W-8BEN with the correct Permanent Residence Address.%%For further assistance, please contact our Client Experience team via live chat at www.tradestation.com by clicking the Chat icon on the right side of the homepage or email ClientExperience@TradeStation.com and they will be happy to assist you.%%",
+    "CcEmail": "contact@sintro.eu",
+    "enum": "5",
+    "LoggedDate": "7/10/2026 9:06:21 AM"
+  }
+]

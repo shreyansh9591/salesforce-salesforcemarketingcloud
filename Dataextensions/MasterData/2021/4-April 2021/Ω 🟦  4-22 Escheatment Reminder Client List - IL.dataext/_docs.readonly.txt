@@ -1,5 +1,0 @@
-Dataextension name: 4-22 Escheatment Reminder Client List - IL
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Email Address        | EmailAddress    | true     | true     |                 |

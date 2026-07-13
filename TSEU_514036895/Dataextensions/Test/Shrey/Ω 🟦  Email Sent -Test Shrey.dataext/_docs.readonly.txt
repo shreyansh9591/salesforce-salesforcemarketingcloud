@@ -1,0 +1,12 @@
+Dataextension name: Email Sent -Test Shrey
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EventDate            | Date            | false    | false    |                 |
+| TriggeredSendExternalKey | Text(50)        | false    | false    |                 |
+| EmailAddress         | EmailAddress    | false    | false    |                 |
+| EventType            | Text(50)        | false    | false    |                 |
+| ClientID             | Number          | false    | false    |                 |
+| SendID               | Number          | false    | false    |                 |
+| SubscriberID         | Number          | false    | false    |                 |
+| SubscriberKey        | Text(250)       | false    | false    |                 |

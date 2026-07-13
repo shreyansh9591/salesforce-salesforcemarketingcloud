@@ -1,0 +1,7 @@
+Dataextension name: 2024 End of Year Recap Survey List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| PersonContactId      | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | false    | false    |                 |

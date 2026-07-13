@@ -1,0 +1,6 @@
+Dataextension name: V6 - International Pricing Heres Whats Changing - 1B International Clients
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

@@ -1,0 +1,79 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "efd187c7-faa2-4ed0-8513-f1f870839fd1",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "c3bc494a-8aa8-43bb-bb51-b3299a35e267",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "FDCN ID",
+    "FieldType": "Text",
+    "ObjectID": "d4c2545c-af58-4184-888c-f1fe34f15b51",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Name",
+    "FieldType": "Text",
+    "ObjectID": "f88616b5-75d5-43f5-a3c8-c4c427cd470f",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Account Id",
+    "FieldType": "Text",
+    "ObjectID": "b1bab07a-d9a1-4800-9840-1b2f9c01f395",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "LoggedDate",
+    "FieldType": "Date",
+    "ObjectID": "ae932548-6429-4911-bc19-b8f6f0a9697e",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GetDate()",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Property",
+    "FieldType": "Text",
+    "ObjectID": "00cb32bf-a17f-4e37-a1b4-8c011d9aa563",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  }
+]

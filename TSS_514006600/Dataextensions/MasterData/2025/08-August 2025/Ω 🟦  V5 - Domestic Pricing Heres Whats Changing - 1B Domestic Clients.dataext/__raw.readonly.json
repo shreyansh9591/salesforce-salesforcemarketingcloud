@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "30E8B0EA-3E5F-43CA-BD92-B7B7A6E2D2A9"
+  ],
+  "Name": [
+    "V5 - Domestic Pricing Heres Whats Changing - 1B Domestic Clients"
+  ]
+}

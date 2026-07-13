@@ -1,0 +1,9 @@
+Dataextension name: TEMP_WebinarUnsub_Query
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailName            | Text(500)       | false    | false    |                 |
+| SendDate             | Date            | false    | false    |                 |
+| TotalSent            | Number          | false    | false    |                 |
+| Unsubscribes         | Number          | false    | false    |                 |
+| UnsubRate_Pct        | Decimal(18,4)   | false    | false    |                 |

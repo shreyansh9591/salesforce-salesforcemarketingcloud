@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "75383C05-F0D3-4F36-A43D-7B83E37EB4CC"
+  ],
+  "Name": [
+    "Bull Call Spread Webinar Registrants"
+  ]
+}

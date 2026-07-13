@@ -1,0 +1,51 @@
+{
+  "id": 38434,
+  "customerKey": "4fdfabfd-ebf4-43c2-bb4e-5983eff1b445",
+  "objectID": "54b4b7ca-e91d-4464-b52d-c87cf87bd384",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "Sales Daily Emails_Personalization_Block "
+  },
+  "name": "Sales Daily Emails_Personalization_Block ",
+  "owner": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "createdDate": "2021-05-28T09:25:40.723-06:00",
+  "createdBy": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "modifiedDate": "2021-05-28T09:25:40.723-06:00",
+  "modifiedBy": {
+    "id": 713325085,
+    "email": "kmyslinski@tradestation.com",
+    "name": "Kevin Myslinski",
+    "userId": "713325085"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514006600,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/38434/thumbnail"
+  },
+  "category": {
+    "id": 28349,
+    "name": "Personalized Signatures",
+    "parentId": 19153
+  },
+  "content": "%%[\n\n\n/*PROVIDE THE NAME OF THE FIELD FROM WHICH TO RETURN THE RELATIONSHIP MANAGER OR SALES REP ID*/\nset @rmID = AttributeValue('OwnerID')\n\n/*GET THE USER INFO ABOUT RELATIONSHIP MANAGER OR SALES REP*/\nif not empty(@rmID) then\n  set @rmLookup = LookupRows('ENT.User_Salesforce_Local', 'id', @rmID)\n    if RowCount(@rmLookup) > 0 then\n      set @rmRows = Row(@rmLookup, 1)\n      set @rmName = Field(@rmRows, 'Name')\n      set @rmEmail = Field(@rmRows, 'Email')\n      set @rmMobile = Field(@rmRows, 'MobilePhone')\n      set @rmPhone = Field(@rmRows, 'Phone')\n      set @rmStreet = Field(@rmRows, 'Street')\n      set @rmCity = Field(@rmRows, 'City')\n      set @rmState = Field(@rmRows, 'State')\n      set @rmZip = Field(@rmRows, 'PostalCode')\n      set @rmTitle = Field(@rmRows, 'Title')\n      set @rmDepartment = Field(@rmRows, 'Department')\n      set @rmUKPhone = Field(@rmRows, 'UK_toll_free__c')\n  endif\nendif\n\n]%%\n\n<!--OUTPUT INFO - THIS SECTION SHOULD NOT NEED TO BE CHANGED-->\n\n<div style=\"color:#000000; padding:0px 30px 30px 30px;\">\n  <span style=\"font-family: Arial, Helvetica, sans-serif;\">\n    %%[if not empty(@rmID) AND @rmDepartment == \"Sales\" then]%%\n    \n    <b>%%=v(@rmName)=%%</b><br>\n    %%=v(@rmTitle)=%% | TradeStation<br>\n    %%[if not empty(@rmMobile) then]%% Direct: %%=v(@rmMobile)=%%<br>\n    %%[endif]%% Local: %%=v(@rmPhone)=%%<br>\n    %%[if not empty(@rmUKPhone) then]%%UK Phone: %%=v(@rmUKPhone)=%%<br>\n    %%[endif]%% Email: %%=v(@rmEmail)=%%\n    \n    %%[else]%%\n    \n    <!--FALLBACK-->\n    \n    <b>New Account Services</b><br>\n    Direct: 800.770.4049<br>\n    Local: 954.652.7677<br>\n    UK Phone: 00800.777.76543<br>\n    Email: NewAccountServices@TradeStation.com\n    \n    %%[endif]%%\n    \n  </span>\n</div>",
+  "availableViews": [],
+  "modelVersion": 2
+}

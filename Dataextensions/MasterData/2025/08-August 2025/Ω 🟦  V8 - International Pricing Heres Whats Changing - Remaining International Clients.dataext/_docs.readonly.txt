@@ -1,6 +1,0 @@
-Dataextension name: V8 - International Pricing Heres Whats Changing - Remaining International Clients
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| EmailAddress         | EmailAddress    | true     | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A73A9498-7E7C-4221-B73C-DBAE06E1D3AA"
+  ],
+  "Name": [
+    "Sales Started Not Completed V5 Entity Accounts - 2026-04-10T135802453"
+  ]
+}

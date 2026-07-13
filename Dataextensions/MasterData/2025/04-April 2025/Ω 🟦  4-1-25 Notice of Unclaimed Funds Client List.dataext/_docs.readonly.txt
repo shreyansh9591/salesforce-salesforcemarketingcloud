@@ -1,5 +1,0 @@
-Dataextension name: 4-1-25 Notice of Unclaimed Funds Client List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

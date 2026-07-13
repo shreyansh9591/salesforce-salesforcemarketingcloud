@@ -1,0 +1,13 @@
+Dataextension name: Sign‑in from third‑party platform
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| CID                  | Text(50)        | false    | false    |                 |
+| DateandTime          | Date            | false    | false    |                 |
+| Location             | Text(254)       | false    | false    |                 |
+| DeviceORBrowser      | Text(254)       | false    | false    |                 |
+| Application          | Text(254)       | false    | false    |                 |
+| enum                 | Text(50)        | false    | false    |                 |
+| LoggedDate           | Date            | false    | false    | GetDate()       |

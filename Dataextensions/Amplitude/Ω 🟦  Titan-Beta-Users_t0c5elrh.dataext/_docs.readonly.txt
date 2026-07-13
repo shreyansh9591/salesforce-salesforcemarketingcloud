@@ -1,6 +1,0 @@
-Dataextension name: Titan-Beta-Users_t0c5elrh
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Contact Key          | Text(100)       | true     | true     |                 |
-| Titan-Beta-Users     | Boolean         | false    | false    | true            |

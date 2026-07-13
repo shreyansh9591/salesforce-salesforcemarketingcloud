@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "529FB270-C2CA-47F0-8DA9-B2F22FE6605F"
+  ],
+  "Name": [
+    "Crypto Lead Journey - Crypto Trading LP - 2022-06-06T094330533"
+  ]
+}

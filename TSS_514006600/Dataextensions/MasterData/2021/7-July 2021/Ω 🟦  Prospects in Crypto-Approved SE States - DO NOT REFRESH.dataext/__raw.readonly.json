@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D1B9409B-2341-41EA-9C68-0624760657D4"
+  ],
+  "Name": [
+    "Prospects in Crypto-Approved SE States - DO NOT REFRESH"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "08E8F762-9974-4380-BA9F-BFC0A525479D"
+  ],
+  "Name": [
+    "Equities Aggregate Financial Account Data - Exit Criteria"
+  ]
+}

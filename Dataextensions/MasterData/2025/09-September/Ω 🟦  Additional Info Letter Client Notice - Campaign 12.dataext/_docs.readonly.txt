@@ -1,6 +1,0 @@
-Dataextension name: Additional Info Letter Client Notice - Campaign 12
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |
-| CID                  | Text(50)        | true     | false    |                 |

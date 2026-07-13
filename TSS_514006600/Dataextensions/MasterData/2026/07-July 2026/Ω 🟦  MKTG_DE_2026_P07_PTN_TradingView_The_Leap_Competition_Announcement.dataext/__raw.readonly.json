@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AA3DBA61-B515-4FB6-BE41-1991F78CBA65"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_PTN_TradingView_The_Leap_Competition_Announcement"
+  ]
+}

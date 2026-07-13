@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "281C5F90-8F5F-44C0-9752-61B0FDD70C1A"
+  ],
+  "Name": [
+    "Sales Approved Not Funded Monthly Email Send"
+  ]
+}

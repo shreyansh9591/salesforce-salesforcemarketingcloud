@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E4E6FDE3-BCAC-4FC4-BC0D-71A553A10B90"
+  ],
+  "Name": [
+    "Canadian Account Closure Client List"
+  ]
+}

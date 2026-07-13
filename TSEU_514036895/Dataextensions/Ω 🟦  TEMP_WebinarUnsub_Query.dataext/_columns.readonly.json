@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "EmailName",
+    "FieldType": "Text",
+    "ObjectID": "757676c0-bb6b-42c7-a30f-1ea42c5e9c16",
+    "MaxLength": "500",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "SendDate",
+    "FieldType": "Date",
+    "ObjectID": "09b7de32-a4f5-44a0-89ca-1ae5de375004",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "TotalSent",
+    "FieldType": "Number",
+    "ObjectID": "52836713-5189-4702-9c4b-501e30f0cac3",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Unsubscribes",
+    "FieldType": "Number",
+    "ObjectID": "bf5fc978-b84d-49b5-a496-b935d11dc577",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "UnsubRate_Pct",
+    "FieldType": "Decimal",
+    "ObjectID": "772c0c3e-cb95-4437-9c33-159c9b024b2d",
+    "MaxLength": "18",
+    "Scale": "4",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

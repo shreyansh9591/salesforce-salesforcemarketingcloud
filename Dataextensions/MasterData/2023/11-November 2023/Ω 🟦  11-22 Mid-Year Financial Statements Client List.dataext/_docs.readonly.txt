@@ -1,5 +1,0 @@
-Dataextension name: 11-22 Mid-Year Financial Statements Client List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

@@ -1,0 +1,408 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  u + .body .glist { margin-left: 0 !important; }
+
+  .bgGradientColor {
+    background: rgb(96,195,173);
+    background: -moz-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: -webkit-linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    background: linear-gradient(90deg, rgba(96,195,173,1) 0%, rgba(0,137,207,1) 36%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#60c3ad",endColorstr="#0089cf",GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88%!important;}
+
+    .header-margin-top {height: 35px!important;}
+
+    .header-margin-bottom {height: 25px!important;}
+
+    #outlookContainer {width: 100%;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2 {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img {width: 0!important; height: 0!important; display: none!important;}
+
+    .main-title {font-size: 25px!important; mso-line-height-rule: exactly; line-height: 32px!important;}
+
+    .secondary-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 24px!important;}
+
+    .mainSection-top-spacer {height: 40px!important;}
+
+    .button-table-cont{width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .text-mobile-center * {text-align: center !important;}
+
+    .show_on_mobile2 img.img-mobile {margin-bottom: 20px !important;width: 180px!important;}
+
+    u + .body .glist { margin-left: 25px !important; }
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-title{font-size: 23px!important; mso-line-height-rule: exactly; line-height: 29px!important;}
+
+    .secondary-title{font-size: 19px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/bcb45f94-a23c-4039-8580-8bcd2f1065aa.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr>
+            <td bgcolor="#ffffff" style="background-color: #ffffff">
+              <table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #ffffff; border-collapse: collapse; width: 100%; margin: 0 auto;">
+                <tr>
+                  <td class="hide_on_mobile2">
+                    <img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/fc409455-3d07-4bfc-a09a-442d8a92eddc.jpg" width="100%" height="auto" border="none">
+                  </td>
+                  <!--[if !mso]><!-->
+                  <td class="show_on_mobile2" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                    <img style="width: 100%; height: auto!important; display: none;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/d3e6c4f3-77ee-4a2c-aacb-b811db598e6e.jpg" width="100%" border="none">
+                  </td>
+                  <!--<![endif]-->
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+          <!-- CTA BLOCK: BEGIN -->
+          <tr>
+            <td bgcolor="#f6f6f6" style="background-color: #f6f6f6">
+              <table bgcolor="#f6f6f6" class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="background-color: #f6f6f6; border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="45" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 45px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: center;">
+                      <p style="padding: 0!important; margin:0!important; text-align: center;">
+                        Traders often expect a stock will move higher or lower. But they might not be sure which strategy to use. Should they buy calls looking for a rally, or puts looking for a drop? Should they buy single options, or spread one contract against another? <span style="font-weight: 700; color: #0089cf;">Explore some of those possibilities.</span>
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                </tr>
+
+                <!-- CTA SMALL BLUE: BEGIN -->
+                <tr class="cta">
+                  <td align="center">
+                    <table class="button-table-cont" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                      <tr>
+                        <td valign="middle" class="button-cont" bgcolor="#0188cf" style="background-color: #0188cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; border-radius: 20px; border: 2px solid #0089cf; display: block; padding: 10px 30px;">
+                          <a class="button-generic-small" href="https://www.tradestation.com/insights/2020/01/14/options-trading-education-vertical-spreads/" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Learn More</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- CTA SMALL BLUE: END -->
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- CTA BLOCK: BEGIN -->
+
+          <!-- LEVERAGE FOR OPTIONS TRADERS BLOCK: BEGIN -->
+          <tr>
+            <td bgcolor="#ffffff" style="background-color: #ffffff;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+                        
+                        <!--[if !mso]><!-->
+                        <td class="show_on_mobile2" align="center" style="display:none; overflow-x:hidden; overflow-y:hidden; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                            <img class="img-mobile" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/b64df30c-1a12-4c2e-adf4-d9decca83f14.png" alt="Leverage for Options Traders" width="180" height="180" border="none" style="width: 180px; height: auto!important; display: none; max-width: 100%;">
+                        </td>
+                        <!--<![endif]-->
+
+                        <td class="textList-items" style="width: 515px;" width="515" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td class="secondary-title text-mobile-center" style="color: #0089cf; font-size: 24px; mso-line-height-rule: exactly; line-height: 28px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                    LEVERAGE FOR OPTIONS TRADERS
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" align="left" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                    Spreads are designed to reduce expense upfront. Their lower cost basis can generate even bigger gains on a percentage basis from a move in the underlying stock.
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA SMALL BLUE: BEGIN -->
+                            <tr class="cta">
+                              <td align="left">
+                                <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                                  <tr>
+                                    <td valign="middle" class="button-cont" bgcolor="#0188cf" style="background-color: #0188cf; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; border-radius: 20px; border: 2px solid #0089cf; display: block; padding: 10px 30px;">
+                                      <a class="button-generic-small" href="https://www.tradestation.com/insights/2020/01/14/options-trading-education-vertical-spreads/" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Learn More</a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA SMALL BLUE: END -->
+
+                            <tr>
+                              <td class="mainSection-top-spacer" width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                            </tr>
+
+                          </table>
+                        </td>
+
+                        <td class="hide_on_mobile2" style="width: 25px;" width="25" valign="top">&nbsp;</td>
+
+                        <td class="textList-items hide_on_mobile2" style="width: 180px;" width="180" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/b64df30c-1a12-4c2e-adf4-d9decca83f14.png" alt="Leverage for Options Traders" width="180" height="180" border="none" style="width: 180px; height: auto!important; display: block; max-width: 100%;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- LEVERAGE FOR OPTIONS TRADERS BLOCK: END -->
+
+          <!-- GREEK OF THE WEEK BLOCK: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089cf" style="background-color: #0089cf;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-internal-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                      <tr>
+
+                        <td class="textList-items" style="width: 180px;" width="180" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td align="center">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/7cd53198-e746-4d47-8d6d-d02cb89b7a78.png" alt="Icon" width="180" height="180" border="none" style="width: 180px; height: auto!important; display: block; max-width: 100%;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="hide_on_mobile2" style="width: 25px;" width="25" valign="top">&nbsp;</td>
+
+                        <td class="textList-items" style="width: 515px;" width="515" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                            <tr>
+                              <td class="secondary-title text-mobile-center" style="color: #ffffff; font-size: 24px; mso-line-height-rule: exactly; line-height: 28px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                    GREEK OF THE WEEK: THETA - T IS FOR TIME DECAY
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" align="left" style="color: #ffffff; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400; letter-spacing: 0.1px;">
+
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+                                  <tr>
+                                    <td>
+                                      <ul class="glist" style="margin:0; margin-left: 25px; padding:0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color:#ffffff; font-size:16px; line-height:22px;" align="left" type="disc">
+                                          <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size:16px; line-height:22px; text-align: left;">
+                                              Theta measures how much time value an option loses each day. Therefore, it’s always a negative number. Theta is expressed outright in cents.
+                                          </li>
+                                      </ul>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td width="100%" height="8" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 8px;">&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      <ul class="glist" style="margin:0; margin-left: 25px; padding:0; font-family: 'Montserrat',Arial,Helvetica,sans-serif; color:#ffffff; font-size:16px; line-height:22px;" align="left" type="disc">
+                                          <li style="font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size:16px; line-height:22px; text-align: left;">
+                                              Beware of buying options with higher thetas because they give you less time to be right about the direction a stock will move.
+                                          </li>
+                                      </ul>
+                                    </td>
+                                  </tr>
+                                </table>
+
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA SMALL WHITE: BEGIN -->
+                            <tr class="cta">
+                              <td align="left">
+                                <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                                  <tr>
+                                    <td valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; border-radius: 20px; border: 2px solid #ffffff; display: block; padding: 10px 30px;">
+                                      <a class="button-generic-small" href="https://www.youtube.com/watch?v=8gv6v-0PzRE" target="_blank" style="text-decoration:none !important; color: #0089cf; font-family: 'Montserrat',Arial,Helvetica,sans-serif; font-size: 14px; text-align: center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Learn More</a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA SMALL WHITE: END -->
+
+                            <tr>
+                              <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                            </tr>
+
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- GREEK OF THE WEEK BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+</td></tr></table>

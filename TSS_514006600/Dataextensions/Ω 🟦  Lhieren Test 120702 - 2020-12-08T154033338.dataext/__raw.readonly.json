@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "72E6A926-C8BC-4459-A60B-3AA9D541EC53"
+  ],
+  "Name": [
+    "Lhieren Test 120702 - 2020-12-08T154033338"
+  ]
+}

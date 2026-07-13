@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "d0c2337e-a887-4684-ad57-a5637a269c44",
+  "name": "Sent Email test",
+  "key": "D0C2337E-A887-4684-AD57-A5637A269C44",
+  "description": "",
+  "queryText": "Select Top 6000 SubscriberKey as SubscriberKey ,\nEventDate as EventDate,\nDomain as Domain,\nTriggererSendDefinitionObjectID as TriggererSendDefinitionObjectID,\nTriggeredSendCustomerKey as TriggeredSendCustomerKey,\nJobID as JobID,\nBatchID as BatchID\n\n\nFrom ent._sent\nOrder by EventDate desc",
+  "targetName": "Sent Email test",
+  "targetKey": "E9DE32BE-6E2F-40EB-B696-78ADA3701927",
+  "targetId": "9f5f0f21-59ef-ed11-ba41-d4f5ef3de38e",
+  "targetDescription": "",
+  "createdDate": "2024-02-01T08:41:29.603",
+  "modifiedDate": "2024-06-17T13:19:12.537",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

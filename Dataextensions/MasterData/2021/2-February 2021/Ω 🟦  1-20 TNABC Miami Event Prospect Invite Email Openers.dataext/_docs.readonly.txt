@@ -1,6 +1,0 @@
-Dataextension name: 1-20 TNABC Miami Event Prospect Invite Email Openers
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Subscriber Key       | Text(50)        | true     | true     |                 |
-| Email Address        | EmailAddress    | true     | false    |                 |

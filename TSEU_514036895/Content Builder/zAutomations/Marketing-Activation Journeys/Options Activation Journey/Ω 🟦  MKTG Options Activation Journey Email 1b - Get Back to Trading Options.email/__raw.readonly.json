@@ -1,0 +1,2369 @@
+{
+  "id": 305967,
+  "customerKey": "d45eTCxhsh2Bycfy",
+  "objectID": "98644b17-44aa-4a47-9615-752d014e956c",
+  "contentType": "application/vnd.etmc.email.Message; kind=template",
+  "assetType": {
+    "id": 207,
+    "name": "templatebasedemail",
+    "displayName": "Template-Based Email"
+  },
+  "name": "MKTG Options Activation Journey Email 1b - Get Back to Trading Options",
+  "description": "",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-04-08T08:06:07.77-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-04-08T08:06:07.77-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/305967/thumbnail"
+  },
+  "category": {
+    "id": 216482,
+    "name": "Options Activation Journey",
+    "parentId": 216478
+  },
+  "views": {
+    "text": {
+      "content": "[View online](%%view_email_url%%)\n\n%%=v(@GreetName)=%%,\n\nYou already know how fast markets move — and what happens when you’re a step behind. Whether you’re trading momentum, value, or macro trends, this is a moment that rewards smart strategies and confident execution.\n\nIt’s time to step back into the arena.\n\n[Reenter the market](https://my.tradestation.com/dashboard)\n\nScalable pricing crafted for active options traders.\n\n[Learn more](https://www.tradestation.com/pricing/)\nVisit [www.TradeStation.com/Pricing](https://www.tradestation.com/pricing/) to learn more about all the fees and charges that may apply.\n\nIMPORTANT INFORMATION\n\nOptions trading is not suitable for all investors. Your TradeStation Securities’ account application to trade options will be considered and approved or disapproved based on all relevant factors, including your trading experience. See [www.TradeStation.com/DisclosureOptions](https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document). Visit www.TradeStation.com/pricing for full details on the costs and fees associated with options. \n\nSecurities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges.\n\nTradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit [www.TradeStation.com/DisclosureTSCompanies](http://www.tradestation.com/DisclosureTSCompanies) for further important information explaining what this means.\n\nID4942181 D1125 P9056107998\n\n© TradeStation. All rights reserved.\n\nWe respect your right to privacy – [click here](https://www.tradestation.com/important-information/privacy-notice/) to view our Privacy Notice.\n\nThis email was sent by: %%Member_Busname%%\n%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%\n\n[Click here](%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%) to unsubscribe.\n\n",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "subjectline": {
+      "content": "The market moves. Are you in position?",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "preheader": {
+      "content": "Get back to trading. You were born for it.",
+      "availableViews": [],
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    },
+    "html": {
+      "content": "<!doctype html><html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\"><head><title>The market moves. Are you in position?</title><!--[if !mso]><!-- --><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><!--<![endif]--><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style type=\"text/css\">#outlook a { padding:0; }           table { border-spacing:0;}           img { border:0;height:auto;line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }           p { display:block; }           :root { color-scheme: light dark; }</style><!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings xmlns:o=\"urn:schemas-microsoft-com:office:office\">                    <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                   <w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\">               <w:DontUseAdvancedTypographyReadingMail/>             </w:WordDocument>                  </xml>                        <style type=\"text/css\">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }           </style>                  <![endif]--><!--[if !mso]><!--><link href=\"https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@import url(https://client-data.knak.io/production/company_data/64e79b9bca90c/custom-fonts/662a7670cce21/fonts.css);</style><!--<![endif]--><style type=\"text/css\">@media only screen and (min-width:480px) {         .mj-column-per-100 { width:100% !important; max-width: 100%; }       }</style><style type=\"text/css\">body, .body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; } .links-0089FF a { color: #0089FF; text-decoration: none; } #body #main [x-apple-data-detectors-type] {            color: inherit !important;            -webkit-text-decoration-color: inherit !important;            text-decoration: inherit !important;           font-weight: inherit !important;          } u ~ div .img-container img + div { display: none } .links-363D58 a { color: #363D58; text-decoration: none; } .mso-button-dark-mode a {background: transparent !important;} .links-FFFFFF-underline a { color: #FFFFFF; text-decoration: underline; }                                         @media only screen and (min-width:480px) {                         .padding-10px-50px-10px-50px { padding: 10px 50px 10px 50px !important} .padding-50px-0px-40px-0px { padding: 50px 0px 40px 0px !important} .max-width-320px { max-width: 320px !important} .font-size-16px { font-size: 16px !important} .padding-50px-50px-25px-50px { padding: 50px 50px 25px 50px !important} .padding-0px-50px-0px-50px { padding: 0px 50px 0px 50px !important} .padding-50px-0px-50px-0px { padding: 50px 0px 50px 0px !important} .padding-30px-50px-0px-50px { padding: 30px 50px 0px 50px !important} .font-size-22px { font-size: 22px !important} .padding-10px-25px-10px-25px { padding: 10px 25px 10px 25px !important} .padding-25px-25px-40px-25px { padding: 25px 25px 40px 25px !important} .font-size-12px { font-size: 12px !important} .padding-0px-10px-15px-10px { padding: 0px 10px 15px 10px !important} .padding-50px-50px-10px-50px { padding: 50px 50px 10px 50px !important} .padding-10px-50px-50px-50px { padding: 10px 50px 50px 50px !important}             }                               @media screen and (prefers-color-scheme: dark) {                         .dark-mode-background-color-000000:not([class^=\"x_\"]) { background-color: #000000 !important} .dark-mode-color-FFFFFF:not([class^=\"x_\"]) { color: #FFFFFF !important}             }</style><style type=\"text/css\">h1{font-size: 40px; margin: 0;}h1.header-customization{font-size: inherit}h2{font-size: 32px; margin: 0;}h2.header-customization{font-size: inherit}h3{font-size: 28px; margin: 0;}h3.header-customization{font-size: inherit}h4{font-size: 24px; margin: 0;}h4.header-customization{font-size: inherit}h5{font-size: 18px; margin: 0;}h5.header-customization{font-size: inherit}h6{font-size: 16px; margin: 0;}h6.header-customization{font-size: inherit}ul{display: block;}sup, sub{line-height:0;}body a{text-decoration: none; color: #0089FF;}.image-highlight{transition: 0.3s;}.image-highlight:hover{filter: brightness(1.2);}@media only screen and (min-width: 480px) { .hide-on-mobile{display:block !important;}.hide-on-desktop{display:none !important;} }.hide-on-desktop{display:block;}.hide-on-mobile{display:none;}</style><!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-16px { font-size: 16px !important; } .font-size-16px { font-size: 16px !important} .mso-font-size-22px { font-size: 22px !important; } .mso-font-size-12px { font-size: 12px !important; }                 </style>             <![endif]--><!--[if gte mso 16]>                 <style>                     .mso-text-white a { mso-style-textfill-type: gradient; mso-style-textfill-fill-gradientfill-stoplist: \"0 \\#FFFFFF 0 100000\\,100000 \\#FFFFFF 0 100000\"; color: #000000 !important; }                  </style>             <![endif]--><style>[class~=\"x_body\"] { width: 99.9% }</style></head><body style=\"word-spacing:normal;background-color:#F9FAFC;\" class=\"body\" id=\"body\"><!--[if !mso]><!--><div style=\"display: none;\">&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#8199;&#8205;&#847; &#8199;&#847; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &#847;&zwnj; &shy; &shy; &shy; &shy; &nbsp;</div><!--<![endif]--><img             id=\"k_trk\"             src=\"https://production.k-trk.com/ktrack/?k=690222cd9be80\"             style=\"height:1px !important;                 width:1px !important;                 border-width:0 !important;                 margin-top:0 !important;                 margin-bottom:0 !important;                 margin-right:0 !important;                 margin-left:0 !important;                 padding-top:0 !important;                 padding-bottom:0 !important;                 padding-right:0 !important;                 padding-left:0 !important;                 display:block;\"             alt=\"\"             title=\"\"             border=\"0\"             width=\"1\"             height=\"1\"         /><div style=\"font-size:0; line-height:0;\"><custom name=\"opencounter\" type=\"tracking\"><custom name=\"usermatch\" type=\"tracking\"></div><div style=\"background-color:#F9FAFC;background-position:center center;background-size:auto;background-repeat:repeat;\" id=\"main\"><!--[if mso]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><![endif]--><!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px;text-align:center;vertical-align:top;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"458379\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:800px;\"><tr><td bgcolor=\"#FFFFFF\"><v:rect style=\"width:800px;height:167px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill size=\"null,null\" origin=\"0,0\" position=\"0,0\" src=\"https://www.tradestation.com/\" color=\"#FFFFFF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"header\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:167px;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://www.tradestation.com/\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / auto no-repeat;background-image:url('https://www.tradestation.com/');background-position:center center;background-size:auto;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 40px 0px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-50px-0px-40px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><div style=\"margin:0 auto;max-width:60%;\" class=\"max-width-320px\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"971396\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-mobile-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: none; font-size: 0px; padding: 0px 0px 0px 0px; text-align: center; vertical-align: top;\" class=\"hide-on-mobile block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"130794\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if !mso]><!--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"hide-on-desktop-outlook block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"display: block; font-size: 0px; padding: 0px 0px 25px 0px; text-align: center; vertical-align: top;\" class=\"hide-on-desktop block-grid\" align=\"center\" valign=\"top\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td class=\"img-container\" style=\"font-size:0px;padding:0px;word-break:break-word;text-align:center;\"><div style=\"margin:0 auto;max-width:550px;\"><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\"><tr><td><div data-type=\"slot\" data-key=\"692379\"></div></td></tr></table></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--<![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"141463\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"656744\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#FFFFFF;background-color:#FFFFFF;margin:0 auto;max-width:800px;\" class=\"dark-mode-background-color-000000\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#FFFFFF;width:100%;\" class=\"dark-mode-background-color-000000\"><tr><td style=\"font-size:0px;padding:25px 0px 25px 0px;text-align:center;vertical-align:top;mso-padding-alt:50px 0px 50px 0px;\" class=\"block-grid padding-50px-0px-50px-0px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"549085\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"mso-padding-left-alt:0;\"><!--[if mso | IE]><v:rect style=\"width:800px;height:225px;\" xmlns:v=\"urn:schemas-microsoft-com:vml\" fill=\"true\" stroke=\"false\"><v:fill origin=\"0,0\" position=\"0,0\" aspect=\"atleast\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/BYa6r0ekO3699DzCxgsQJ2qmF2X7EmzASU0i4xgs.png\" color=\"#0089FF\" type=\"frame\" /><v:textbox style=\"mso-fit-shape-to-text:true\" inset=\"0,0,0,0\"><![endif]--><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;height:225px;\"><![endif]--><div style=\"background:#0089FF;background-color:#0089FF;margin:0 auto;max-width:800px;\"><div style=\"line-height:0;font-size:0;\"><table align=\"center\" background=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/BYa6r0ekO3699DzCxgsQJ2qmF2X7EmzASU0i4xgs.png\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:center center / cover no-repeat;background-image:url('https://client-data.knak.io/production/email_assets/64e79b9bca90c/BYa6r0ekO3699DzCxgsQJ2qmF2X7EmzASU0i4xgs.png');background-position:center center;background-size:cover;background-repeat:no-repeat;width:100%;\"><tr><td style=\"font-size:0px;padding:15px 25px 0px 25px;text-align:center;vertical-align:top;mso-padding-alt:30px 50px 0px 50px;mso-padding-left-alt:0;mso-padding-right-alt:0;\" class=\"block-grid padding-30px-50px-0px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"font-size:0;line-height:0;width:50px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:50px;\">&nbsp;</td></tr></table></td><td><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"font-size:0px;text-align:center;vertical-align:top;padding:0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;\"><div role=\"[object Object]\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td style=\"line-height:0;font-size:0;direction:rtl;\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"191638\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table></td></tr><tr><td><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" class=\"section\"><tr><td align=\"center\" style=\"font-size:0px;text-align:center;vertical-align:top;padding:0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;\"><div role=\"[object Object]\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"464827\"></div></td></tr><tr><td><div data-type=\"slot\" data-key=\"827201\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table></td></tr></table><![endif]--></div></td></tr></table></td></tr></table></div><!--[if mso | IE]></td></tr></table></td><td style=\"font-size:0;line-height:0;width:50px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:50px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></div></div><!--[if mso | IE]></td></tr></table><![endif]--></div><!--[if mso | IE]><p style=\"mso-line-height-rule:exactly;margin:0;mso-hide:all;font-size:0;line-height:0;\"><o:p xmlns:o=\"urn:schemas-microsoft-com:office:office\">&nbsp;</o:p></p></v:textbox></v:rect><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:25px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 10px 50px;\" class=\"block-grid padding-50px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"256353\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:10px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:10px 50px 10px 50px;\" class=\"block-grid padding-10px-50px-10px-50px\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:700px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"224562\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"595490\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"351518\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"199982\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#F9FAFC;width:100%;\" class=\"section\"><tr><td align=\"center\"><div role=\"none\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"316164\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></div></td></tr></table><!--[if mso]></td></tr><![endif]--> <!--[if mso]><tr><td><![endif]--><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:transparent;width:100%;\" class=\"section\"><tr><td align=\"center\"><!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"block-grid-outlook\" style=\"width:800px;\" width=\"800\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]--><div style=\"background:#E6E7EA;background-color:#E6E7EA;margin:0 auto;max-width:800px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background-color:#E6E7EA;width:100%;\"><tr><td style=\"font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;\" class=\"block-grid\"><!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"vertical-align:top;width:800px;\" ><![endif]--><div class=\"mj-column-per-100 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-radius:0px;vertical-align:top;\" width=\"100%\"><tr><td><div data-type=\"slot\" data-key=\"446839\"></div></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></table><!--[if mso]></td></tr><![endif]--><!--[if mso]></table><![endif]--></div><custom type=\"footer\"/></body></html>",
+      "availableViews": [],
+      "slots": {
+        "120790": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "122127": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "130794": {
+          "content": "<div data-type=\"block\" data-key=\"zks4ha6hfl\"></div><div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/i4AO03TLj0IPvBfxdLJRVSh46bcrZu2O0K00WoUW.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "zks4ha6hfl": {
+              "id": 292410,
+              "customerKey": "dec81282-70c2-489e-b96f-4101b9bbba06",
+              "objectID": "602250b6-2e66-4e52-8829-8c99b6eacd4a",
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock",
+                "displayName": "HTML Block"
+              },
+              "fileProperties": {
+                "fileName": "First Name Personalization AMPscript"
+              },
+              "name": "First Name Personalization AMPscript",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2020-08-31T21:26:29Z",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2022-05-24T19:12:11Z",
+              "modifiedBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/11792/thumbnail"
+              },
+              "category": {
+                "id": 59336,
+                "name": "Ampscript",
+                "parentId": 19153
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">%%[\nVAR @FirstName, @GreetName\n/* Change FirstName to the column name of the sending Data Extension */\nSET @FirstName = FirstName\n\nIf Not Empty(@FirstName) then\n    SET @GreetName = @FirstName\nELSE\n    SET @GreetName = \"Hello\"\nENDIF\n]%%</td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "141463": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-50px-50px-25px-50px text-container\" style=\"font-size:0px;padding:10px 25px 20px 25px;word-break:break-word;mso-padding-alt:50px 50px 25px 50px;text-align:left;\"><div class=\"links-363D58\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:left;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">%%=v(@GreetName)=%%,</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "164375": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "191638": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-25px-10px-25px text-container\" style=\"font-size:0px;padding:25px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 25px 10px 25px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><!--[if mso]><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td><td align=\"center\"><![endif]--><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:18px;font-weight:700;letter-spacing:none;line-height:1.40;text-align:center;mso-line-height-alt:1.938em;color:#FFFFFF;\" class=\"mso-font-size-22px font-size-22px\"><p style=\"margin: 0;\">Scalable pricing crafted for active options traders.</p></div></div><!--[if mso]></td><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "199982": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "214910": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/i4AO03TLj0IPvBfxdLJRVSh46bcrZu2O0K00WoUW.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "224562": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\"><span style=\"font-family: Montserrat, Helvetica, sans-serif;\">Options trading is not suitable for all investors. Your TradeStation Securities’ account application to trade options will be considered and approved or disapproved based on all relevant factors, including your trading experience. See <a href=\"https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">www.TradeStation.com/DisclosureOptions</a>. Visit <a href=\"http://www.TradeStation.com/pricing\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">www.TradeStation.com/pricing</a> for full details on the costs and fees associated with options. &nbsp;</span></p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "233616": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "250084": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/7lS7O65gFWE0aEFGItPyDPM0TEArRGEVHZwuyPjC.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "256353": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"text-container\" style=\"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;\"><p style=\"margin: 0;\">IMPORTANT INFORMATION&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "316164": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">This email was sent by: %%Member_Busname%%<br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "351518": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">ID4942181 D1125 P9056107998</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "358417": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/7lS7O65gFWE0aEFGItPyDPM0TEArRGEVHZwuyPjC.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "382277": {
+          "content": "<div data-type=\"block\" data-key=\"l4gc2yditce\"></div><div data-type=\"block\" data-key=\"v7fvas2mu6m\"></div><div data-type=\"block\" data-key=\"sigvnunv7t8\"></div><div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "sigvnunv7t8": {
+              "id": 292412,
+              "customerKey": "2743af47-657d-4f49-9321-5ef805a15d4a",
+              "objectID": "a7ee5b32-c9b4-4a32-8e7f-9ae9088366e3",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "Red Oak Tracking ID"
+              },
+              "name": "Red Oak Tracking ID - 2025",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2024-10-18T07:13:42Z",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2025-11-05T22:36:45Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/207788/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclosures",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n\t\n\t\t<tr>\n\t\t\t<td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n\t\t\t\t<div class=\"links-0089FF\">\n\t\t\t\t\t<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n\t\t\t\t\t\t<p style=\"margin: 0 0;\">\n\t\t\t\t\t\t\tID4942181 D1125 P9056107998</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "v7fvas2mu6m": {
+              "id": 305956,
+              "customerKey": "21d7b1aa-82e8-4fea-be55-a96e748e7415",
+              "objectID": "ef01bccc-a402-42d6-be1b-af05cd3bcbe6",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "NEW Standard Disclosure - 2023"
+              },
+              "name": "Standard Disclosure - 2025",
+              "owner": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "createdDate": "2023-09-27T04:57:00Z",
+              "createdBy": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "modifiedDate": "2025-11-05T21:37:05Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/141495/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclaimers",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n      Securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges. <br><br>\n       TradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "l4gc2yditce": {
+              "id": 305955,
+              "customerKey": "a7d09462-0c3a-4774-b049-d2701ca9dcd3",
+              "objectID": "fffc7f7a-637e-4ca4-bbe8-88359f614bf3",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "Options Disclosure (TSS Only) - 2024"
+              },
+              "name": "Options Disclosure - 2025",
+              "owner": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "createdDate": "2024-01-30T02:31:50Z",
+              "createdBy": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "modifiedDate": "2025-11-05T21:36:17Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/161101/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclaimers",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n       Options trading is not suitable for all investors. Your TradeStation Securities’ account application to trade options will be considered and approved or disapproved based on all relevant factors, including your trading experience. See <a href=\"https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/DisclosureOptions</a>. Visit <a href=\"http://www.TradeStation.com/Pricing\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/Pricing</a> for full details on the costs and fees associated with options.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "432658": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">This email was sent by: %%Member_Busname%%<br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "446839": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "458379": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "464827": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"padding-25px-25px-40px-25px button-container\" style=\"font-size:0px;padding:0px 25px 25px 25px;word-break:break-word;mso-padding-alt:25px 25px 40px 25px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><!--[if mso]><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td><td align=\"center\"><![endif]--><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;margin:0 auto;\"><tr><td align=\"center\" bgcolor=\"#FFFFFF\" role=\"presentation\" style=\"border:none;border-bottom:1px solid #0089FF;border-left:1px solid #0089FF;border-radius:8px;border-right:1px solid #0089FF;border-top:1px solid #0089FF;cursor:auto;mso-padding-alt:12px 24px 12px 24px;text-align:center;background:#FFFFFF;\" valign=\"middle\"><a href=\"https://www.tradestation.com/pricing/\" style=\"display: inline-block; background: #FFFFFF; color: #0089FF; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0px; line-height: 1.50; margin: 0; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px;\" target=\"_blank\" class=\"font-size-16px\"><span style=\"font-family: Montserrat, Helvetica, sans-serif;\">Learn more</span></a></td></tr></table><!--[if mso]></td><td style=\"font-size:0;line-height:0;width:25px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:25px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "503827": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "527903": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-0px-50px-0px-50px text-container\" style=\"font-size:0px;padding:0px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 50px 0px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">You already know how fast markets move — and what happens when you’re a step behind. Whether you’re trading momentum, value, or macro trends, this is a moment that rewards smart strategies and confident execution.</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">It’s time to step back into the arena.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "549085": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 50px 0px 50px;word-break:break-word;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"17%\" style=\"v-text-anchor:middle;width:159.75pt;height:36pt;\" stroke=\"f\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; width: auto; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"213\" class=\"font-size-16px\">Reenter the market </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "571531": {
+          "content": "<div data-type=\"block\" data-key=\"7txgcgxbflm\"></div><div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-25px-50px-25px-50px text-container\" style=\"font-size:0px;padding:10px 25px 20px 25px;word-break:break-word;mso-padding-alt:25px 50px 25px 50px;text-align:left;\"><div class=\"links-363D58\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:left;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">%%=v(@GreetName)=%%,</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "7txgcgxbflm": {
+              "id": 292410,
+              "customerKey": "dec81282-70c2-489e-b96f-4101b9bbba06",
+              "objectID": "602250b6-2e66-4e52-8829-8c99b6eacd4a",
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock",
+                "displayName": "HTML Block"
+              },
+              "fileProperties": {
+                "fileName": "First Name Personalization AMPscript"
+              },
+              "name": "First Name Personalization AMPscript",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2020-09-01T15:26:29Z",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2022-05-25T13:12:11Z",
+              "modifiedBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/11792/thumbnail"
+              },
+              "category": {
+                "id": 59336,
+                "name": "Ampscript",
+                "parentId": 19153
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">%%[\nVAR @FirstName, @GreetName\n/* Change FirstName to the column name of the sending Data Extension */\nSET @FirstName = FirstName\n\nIf Not Empty(@FirstName) then\n    SET @GreetName = @FirstName\nELSE\n    SET @GreetName = \"Hello\"\nENDIF\n]%%</td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "595490": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">Securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges.&nbsp;<br>&nbsp;<br>TradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.&nbsp;</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "656307": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">This email was sent by: %%Member_Busname%%<br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "656744": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-0px-50px-0px-50px text-container\" style=\"font-size:0px;padding:0px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 50px 0px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">You already know how fast markets move — and what happens when you’re a step behind. Whether you’re trading momentum, value, or macro trends, this is a moment that rewards smart strategies and confident execution.</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">It’s time to step back into the arena.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "670225": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 50px 0px 50px;word-break:break-word;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"17%\" style=\"v-text-anchor:middle;width:159.75pt;height:36pt;\" stroke=\"f\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"213\" class=\"font-size-16px\">Reenter the market </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "692379": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"550\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/7lS7O65gFWE0aEFGItPyDPM0TEArRGEVHZwuyPjC.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "745038": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><img alt=\"\" height=\"auto\" width=\"800\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/i4AO03TLj0IPvBfxdLJRVSh46bcrZu2O0K00WoUW.jpg?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "778468": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-0px-50px-0px-50px text-container\" style=\"font-size:0px;padding:0px 25px 0px 25px;word-break:break-word;mso-padding-alt:0px 50px 0px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">You already know how fast markets move — and what happens when you’re a step behind. Whether you’re trading momentum, value, or macro trends, this is a moment that rewards smart strategies and confident execution.</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">It’s time to step back into the arena.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "808809": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "818830": {
+          "content": "<div data-type=\"block\" data-key=\"buttonblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "buttonblock": {
+              "assetType": {
+                "id": 212,
+                "name": "buttonblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td valign=\"middle\" class=\"button-container\" style=\"font-size:0px;padding:0px 50px 0px 50px;word-break:break-word;text-align:center;\"><div><!--[if mso]><table width=\"100%\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-spacing:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;\" class=\"font-size-16px\"><tr><td align=\"center\" class=\"mso-button-dark-mode\"><a:roundrect xmlns:a=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://my.tradestation.com/dashboard\" fillcolor=\"#0089FF\" arcsize=\"17%\" style=\"v-text-anchor:middle;width:159.75pt;height:36pt;\" stroke=\"f\" ><w:anchorlock/><a:textbox inset=\"0,0,0,0\"><center style=\"color:#ffffff; font-family:sans-serif, Arial; font-size:16px\" class=\"mso-text-white\"><![endif]--> <a href=\"https://my.tradestation.com/dashboard\" style=\"display: inline-block; background: #0089FF; color: #ffffff; font-family: Montserrat, Helvetica, sans-serif; font-size: 14px; font-weight: 700; line-height: 1.50; margin: 0; text-align: center; text-decoration: none; text-transform: none; padding: 12px 24px 12px 24px; mso-padding-alt: 0px; border-radius: 8px; mso-border-alt: none; box-sizing: border-box;\" target=\"_blank\" width=\"213\" class=\"font-size-16px\">Reenter the market </a><!--[if mso]></center></a:textbox></a:roundrect></td></tr></table><![endif]--></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "827201": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-0px-10px-15px-10px text-container\" style=\"font-size:0px;padding:0px 10px 10px 10px;word-break:break-word;mso-padding-alt:0px 10px 15px 10px;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;\"><!--[if mso]><table width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:10px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:10px;\">&nbsp;</td></tr></table></td><td align=\"center\"><![endif]--><div class=\"links-FFFFFF-underline\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:10px;font-weight:normal;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#FFFFFF;\" class=\"mso-font-size-12px font-size-12px\"><p style=\"margin: 0;\">Visit <a href=\"https://www.tradestation.com/pricing/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(255, 255, 255); text-decoration: underline;\">www.TradeStation.com/Pricing</a> to learn more about all the fees and charges that may apply.</p></div></div><!--[if mso]></td><td style=\"font-size:0;line-height:0;width:10px;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:collapse;border-spacing:0px;\"><tr><td style=\"font-size:0;line-height:0;width:10px;\">&nbsp;</td></tr></table></td></tr></table><![endif]--></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "932281": {
+          "content": "<div data-type=\"block\" data-key=\"hg9qmda887b\"></div><div data-type=\"block\" data-key=\"mp20kv2ayh\"></div><div data-type=\"block\" data-key=\"njlb6dostc\"></div><div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\">© TradeStation. All rights reserved.&nbsp;</p><p style=\"margin: 0;\">&nbsp;</p><p style=\"margin: 0;\">We respect your right to privacy&nbsp;<strong>–</strong> <a title=\"click here\" href=\"https://www.tradestation.com/important-information/privacy-notice/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">click here</a> to view our Privacy Notice.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "njlb6dostc": {
+              "id": 292412,
+              "customerKey": "2743af47-657d-4f49-9321-5ef805a15d4a",
+              "objectID": "a7ee5b32-c9b4-4a32-8e7f-9ae9088366e3",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "Red Oak Tracking ID"
+              },
+              "name": "Red Oak Tracking ID - 2025",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2024-10-18T17:13:42Z",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2025-11-06T03:36:45Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/207788/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclosures",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n\t\n\t\t<tr>\n\t\t\t<td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n\t\t\t\t<div class=\"links-0089FF\">\n\t\t\t\t\t<div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n\t\t\t\t\t\t<p style=\"margin: 0 0;\">\n\t\t\t\t\t\t\tID4942181 D1125 P9056107998</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "mp20kv2ayh": {
+              "id": 305956,
+              "customerKey": "21d7b1aa-82e8-4fea-be55-a96e748e7415",
+              "objectID": "ef01bccc-a402-42d6-be1b-af05cd3bcbe6",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "NEW Standard Disclosure - 2023"
+              },
+              "name": "Standard Disclosure - 2025",
+              "owner": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "createdDate": "2023-09-27T12:57:00Z",
+              "createdBy": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "modifiedDate": "2025-11-06T01:37:05Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/141495/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclaimers",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n      Securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges. <br><br>\n       TradeStation Securities, Inc. and TradeStation Technologies, Inc. are each wholly owned subsidiaries of TradeStation Group, Inc., both operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products and services, it is important that you know which company you will be dealing with. Visit <a href=\"http://www.tradestation.com/DisclosureTSCompanies\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "hg9qmda887b": {
+              "id": 305955,
+              "customerKey": "a7d09462-0c3a-4774-b049-d2701ca9dcd3",
+              "objectID": "fffc7f7a-637e-4ca4-bbe8-88359f614bf3",
+              "assetType": {
+                "id": 196,
+                "name": "textblock",
+                "displayName": "Text Block"
+              },
+              "fileProperties": {
+                "fileName": "Options Disclosure (TSS Only) - 2024"
+              },
+              "name": "Options Disclosure - 2025",
+              "owner": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "createdDate": "2024-01-30T06:31:50Z",
+              "createdBy": {
+                "id": 713509329,
+                "email": "roarce@tradestation.com",
+                "name": "Rosaura Arce",
+                "userId": "713509329"
+              },
+              "modifiedDate": "2025-11-06T01:36:17Z",
+              "modifiedBy": {
+                "id": 713509346,
+                "email": "rloria@tradestation.com",
+                "name": "Rebeca Loria",
+                "userId": "713509346"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/161101/thumbnail"
+              },
+              "category": {
+                "id": 35718,
+                "name": "5-Disclaimers",
+                "parentId": 68528
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n       Options trading is not suitable for all investors. Your TradeStation Securities’ account application to trade options will be considered and approved or disapproved based on all relevant factors, including your trading experience. See <a href=\"https://www.theocc.com/Company-Information/Documents-and-Archives/Options-Disclosure-Document\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/DisclosureOptions</a>. Visit <a href=\"http://www.TradeStation.com/Pricing\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/Pricing</a> for full details on the costs and fees associated with options.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true,
+                    "columnOrder": "ltr"
+                  },
+                  "styling": {
+                    "background-color": "transparent",
+                    "margin": "0px",
+                    "padding": "0px"
+                  }
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "955299": {
+          "content": "<div data-type=\"block\" data-key=\"k5a0uptzxam\"></div><div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-50px-50px-25px-50px text-container\" style=\"font-size:0px;padding:10px 25px 20px 25px;word-break:break-word;mso-padding-alt:50px 50px 25px 50px;text-align:left;\"><div class=\"links-363D58\"><div style=\"font-family:'Montserrat', Arial, sans-serif;font-size:14px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:left;mso-line-height-alt:1.188em;color:#363D58;\" class=\"mso-font-size-16px font-size-16px dark-mode-color-FFFFFF\"><p style=\"margin: 0;\">%%=v(@GreetName)=%%,</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            },
+            "k5a0uptzxam": {
+              "id": 292410,
+              "customerKey": "dec81282-70c2-489e-b96f-4101b9bbba06",
+              "objectID": "602250b6-2e66-4e52-8829-8c99b6eacd4a",
+              "assetType": {
+                "id": 197,
+                "name": "htmlblock",
+                "displayName": "HTML Block"
+              },
+              "fileProperties": {
+                "fileName": "First Name Personalization AMPscript"
+              },
+              "name": "First Name Personalization AMPscript",
+              "owner": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "createdDate": "2020-09-01T05:26:29Z",
+              "createdBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "modifiedDate": "2022-05-25T03:12:11Z",
+              "modifiedBy": {
+                "id": 713224536,
+                "email": "cwalsh@tradestation.com",
+                "name": "Colin Walsh",
+                "userId": "713224536"
+              },
+              "enterpriseId": 514005266,
+              "memberId": 514006600,
+              "status": {
+                "id": 1,
+                "name": "Draft"
+              },
+              "thumbnail": {
+                "thumbnailUrl": "/v1/assets/11792/thumbnail"
+              },
+              "category": {
+                "id": 59336,
+                "name": "Ampscript",
+                "parentId": 19153
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">%%[\nVAR @FirstName, @GreetName\n/* Change FirstName to the column name of the sending Data Extension */\nSET @FirstName = FirstName\n\nIf Not Empty(@FirstName) then\n    SET @GreetName = @FirstName\nELSE\n    SET @GreetName = \"Hello\"\nENDIF\n]%%</td></tr></table>",
+              "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\"><div style=\"width:100%;height:150px;background: url(data:image/png;base64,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) repeat-x 0 0\"></div></div></td></tr></table>",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "slots": {},
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "971396": {
+          "content": "<div data-type=\"block\" data-key=\"imageblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "imageblock": {
+              "assetType": {
+                "id": 199,
+                "name": "imageblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"sfmc-img-container\" align=\"center\"><a href=\"https://www.tradestation.com/\" target=\"_blank\" style=\"text-decoration: none; color: #0089FF;\"><img alt=\"\" height=\"auto\" width=\"320\" src=\"https://client-data.knak.io/production/email_assets/64e79b9bca90c/IOQa9sPeSvThD5SDcSlqI4f58PPucgVpY32Dx1il.png?utm_source=email:690222cd9be80\" style=\"border:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;display:block;\"></a></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "991078": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-50px-50px text-container\" style=\"font-size:0px;padding:10px 25px 25px 25px;word-break:break-word;mso-padding-alt:10px 50px 50px 50px;text-align:left;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:normal;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\"><p style=\"margin: 0;\"><a title=\"Click here\" href=\"%%=RedirectTo(CONCAT(CloudPagesURL(771,'oyb',memberid)))=%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">Click here</a> to unsubscribe.</p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        },
+        "997768": {
+          "content": "<div data-type=\"block\" data-key=\"textblock\"></div>",
+          "design": "<p style=\"font-family: arial; color: #CCCCCC; font-size: 12px; font-weight: bold; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 150px; padding: 10px; margin: 0; border: 1px dashed #CCCCCC;\">Drop blocks or content here</p>",
+          "availableViews": [],
+          "blocks": {
+            "textblock": {
+              "assetType": {
+                "id": 196,
+                "name": "textblock"
+              },
+              "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\"><tr><td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:center;\"><div class=\"links-0089FF\"><div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:12px;font-weight:500;letter-spacing:none;line-height:1.2;text-align:center;mso-line-height-alt:0.875em;color:#0089FF;\"><p style=\"margin: 0;\"><a title=\"View online\" href=\"%%view_email_url%%\" target=\"_blank\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\">View online</a></p></div></div></td></tr></table></td></tr></table>",
+              "design": "",
+              "meta": {
+                "wrapperStyles": {
+                  "mobile": {
+                    "visible": true
+                  },
+                  "styling": {}
+                }
+              },
+              "availableViews": [],
+              "data": {
+                "email": {
+                  "options": {
+                    "generateFrom": ""
+                  }
+                }
+              },
+              "modelVersion": 2
+            }
+          },
+          "data": {
+            "email": {
+              "options": {
+                "generateFrom": ""
+              }
+            }
+          },
+          "modelVersion": 2
+        }
+      },
+      "data": {
+        "email": {
+          "options": {
+            "generateFrom": ""
+          }
+        }
+      },
+      "modelVersion": 2
+    }
+  },
+  "availableViews": [
+    "text",
+    "subjectline",
+    "preheader",
+    "html"
+  ],
+  "data": {
+    "email": {
+      "options": {
+        "characterEncoding": "utf-8"
+      },
+      "attributes": [
+        {
+          "displayName": "utm_content",
+          "name": "__AdditionalEmailAttribute1",
+          "value": "ideas",
+          "order": 1,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute2",
+          "name": "__AdditionalEmailAttribute2",
+          "value": "",
+          "order": 2,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute3",
+          "name": "__AdditionalEmailAttribute3",
+          "value": "",
+          "order": 3,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute4",
+          "name": "__AdditionalEmailAttribute4",
+          "value": "",
+          "order": 4,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        },
+        {
+          "displayName": "__AdditionalEmailAttribute5",
+          "name": "__AdditionalEmailAttribute5",
+          "value": "",
+          "order": 5,
+          "channel": "email",
+          "attributeType": "AdditionalEmailAttribute"
+        }
+      ],
+      "legacy": {
+        "legacyId": 85291,
+        "legacyKey": "d45eTCxhsh2Bycfy",
+        "legacyType": "email",
+        "legacyCategoryId": 195388
+      }
+    }
+  },
+  "legacyData": {
+    "legacyId": 85291,
+    "legacyKey": "d45eTCxhsh2Bycfy",
+    "legacyType": "email",
+    "legacyCategoryId": 195388
+  },
+  "modelVersion": 2
+}

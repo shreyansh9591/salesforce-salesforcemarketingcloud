@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "VerificationKey",
+    "FieldType": "Text",
+    "ObjectID": "f6a67285-007c-4498-8fc0-e81651f53257",
+    "MaxLength": "150",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  }
+]

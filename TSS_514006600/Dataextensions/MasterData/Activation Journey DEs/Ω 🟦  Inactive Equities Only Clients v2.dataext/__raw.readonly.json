@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "88EABAC9-C4EE-40A2-8B3D-A3B85D9396C7"
+  ],
+  "Name": [
+    "Inactive Equities Only Clients v2"
+  ]
+}

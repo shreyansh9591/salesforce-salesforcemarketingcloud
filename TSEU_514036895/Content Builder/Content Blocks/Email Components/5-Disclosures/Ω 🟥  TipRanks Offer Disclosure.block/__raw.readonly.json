@@ -1,0 +1,72 @@
+{
+  "id": 292413,
+  "customerKey": "256ed3fa-51ae-4ecb-94dd-6d3f42e2cd19",
+  "objectID": "5fed23a3-28d3-4944-9173-f160ceed54ef",
+  "assetType": {
+    "id": 196,
+    "name": "textblock",
+    "displayName": "Text Block"
+  },
+  "fileProperties": {
+    "fileName": "TipRanks Offer Disclosure"
+  },
+  "name": "TipRanks Offer Disclosure",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-29T08:14:06.793-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-29T08:14:06.793-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292413/thumbnail"
+  },
+  "category": {
+    "id": 208610,
+    "name": "5-Disclosures",
+    "parentId": 208608
+  },
+  "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n  <tr>\n    <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n      <div class=\"links-0089FF\">\n        <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n          <p style=\"margin: 0 0;\">\n            *Only Entity (non-Institutional), Individual or Joint equities and futures accounts with the correct promotional code entered and funded with New Assets (as defined below) greater than $499.99 are eligible for this cash offer. Individual Retirement (IRA) and other tax-qualified accounts are not eligible for this offer. To qualify, you must enroll your new account (the “Account”) either by entering the promotional code on your new account application or by requesting to enroll, via telephone, with a TradeStation Representative. You must fund the Account with New Assets within 45 calendar days of Account enrollment. New Assets is defined as cash or securities held at a financial institution other than TradeStation (assets transferred from an existing TradeStation account do not qualify). Your Account will not qualify for the cash offer if you withdraw or transfer assets from your Account, then redeposit them into the Account. New Assets will be aggregated during the 45-calendar day period following the enrollment date to determine the amount of your cash offer. TradeStation will calculate your eligibility to receive a cash offer by adding all New Assets deposited or transferred into the Account during the Promotional Period, reduced by any withdrawals or transfers from the Account during the 270-calendar day holding period following the last day upon which you funded your Account with New Assets during the Promotional Period (“Qualifying Assets”). Asset fluctuations (up or down) do not affect the calculation of Qualifying Assets. The cash offer will be determined based on Qualifying Assets in the Account as follows: Less than $500 – cash reward of $0; $500 – $24,999 – cash reward of $50; $25,000 – $99,999 – cash reward of $250; $100,000 – $199,999 – cash reward of $400; $200,000 – $499,999 – cash reward of $800; $1,000,000 – 1,999,999 – cash reward of $3,000; $2,000,000 or more– cash reward of $5,000.\n            <br><br>\n            Your one-time cash reward will be deposited into the Account the month following the end of the 270-calendar day holding period. Customers who receive promotional offers from any TradeStation affiliate may be subject to IRS Form 1099-MISC reporting requirements should the total value of those items exceed $599 in a calendar year. Please consult a tax professional.<br><br>\n            This promotional offer does not apply to charges associated with overnight fees, regulatory fees or other account fees and charges, including margin interest, if any. Your account will be considered and approved or disapproved based on all relevant factors, including your financial situation and trading experience. Prices, fees, costs and terms are subject to change. This offer cannot be combined with any other offers. Only one offer per client on one qualifying account. Clients who received previous cash offers from TradeStation are ineligible. Additional restrictions apply. TradeStation reserves the right to terminate this offer or change the terms and conditions at any time. The offer will not be paid if TradeStation terminates the account agreement.<br><br>\n            TipRanks is not affiliated with TradeStation Securities, Inc. (\"TradeStation\"). TradeStation does not endorse any third-party content, and any views or opinions expressed by TipRanks do not necessarily represent the views and opinions of TradeStation. Any goods or services offered by TipRanks are not sponsored, endorsed, sold or promoted by TradeStation, and TradeStation makes no representation regarding any such goods or services.\n          </p>\n        </div>\n      </div>\n    </td>\n  </tr>\n</table></td></tr></table>",
+  "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+  "meta": {
+    "wrapperStyles": {
+      "mobile": {
+        "visible": true,
+        "columnOrder": "ltr"
+      },
+      "styling": {
+        "background-color": "transparent",
+        "margin": "0px",
+        "padding": "0px"
+      }
+    },
+    "sharingProperties": {
+      "sharingType": "view",
+      "sharedWith": [
+        0
+      ]
+    }
+  },
+  "availableViews": [],
+  "slots": {},
+  "modelVersion": 2
+}

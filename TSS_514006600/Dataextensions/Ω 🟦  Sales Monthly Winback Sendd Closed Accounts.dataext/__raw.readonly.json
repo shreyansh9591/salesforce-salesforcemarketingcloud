@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0A909EA5-9816-4324-B2D3-B56517D3B539"
+  ],
+  "Name": [
+    "Sales Monthly Winback Sendd Closed Accounts"
+  ]
+}

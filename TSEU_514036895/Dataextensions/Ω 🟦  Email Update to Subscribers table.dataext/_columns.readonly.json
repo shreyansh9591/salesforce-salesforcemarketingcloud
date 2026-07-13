@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "4ac4a602-1a91-4fd4-98e2-ab7ce784422d",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "AllSubscribers_Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "0b39bd2d-171f-405f-b5f5-249102da9b5b",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Contact_Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "226846b5-9f1a-4847-8bbc-57ce3f988c63",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "SubscriberStatus",
+    "FieldType": "Text",
+    "ObjectID": "63691f24-8b34-4a71-9d4f-41b068f2a5f6",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A99ABCC3-373D-445B-BAF0-42313431CDE0"
+  ],
+  "Name": [
+    "V12 - International Pricing Heres Whats Changing - Remaining Israel Clients"
+  ]
+}

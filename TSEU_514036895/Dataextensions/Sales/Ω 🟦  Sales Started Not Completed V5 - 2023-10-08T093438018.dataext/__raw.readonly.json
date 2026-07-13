@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "80C06AF6-B82E-4F26-96DB-FAA9612783F1"
+  ],
+  "Name": [
+    "Sales Started Not Completed V5 - 2023-10-08T093438018"
+  ]
+}

@@ -1,0 +1,8 @@
+Dataextension name: API Cancel Order Response Change Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "8ba277b1-d8ee-46b7-a661-47fafff2be57",
+  "name": "Webinar Unsub Rate Query",
+  "key": "8BA277B1-D8EE-46B7-A661-47FAFFF2BE57",
+  "description": "",
+  "queryText": "SELECT\r\n    j.EmailName,\r\n    CAST(j.DeliveredTime AS DATE)        AS SendDate,\r\n    COUNT(DISTINCT s.SubscriberKey)      AS TotalSent,\r\n    COUNT(DISTINCT u.SubscriberKey)      AS Unsubscribes,\r\n    CAST(\r\n      COUNT(DISTINCT u.SubscriberKey) * 100.0\r\n      / NULLIF(COUNT(DISTINCT s.SubscriberKey), 0)\r\n    AS DECIMAL(6,4))                     AS UnsubRate_Pct\r\nFROM _Job j\r\nLEFT JOIN _Sent s\r\n    ON j.JobID = s.JobID\r\nLEFT JOIN _Unsubscribe u\r\n    ON j.JobID = u.JobID\r\n    AND u.EventDate >= j.DeliveredTime\r\nWHERE j.DeliveredTime >= DATEADD(MONTH, -12, GETDATE())\r\n  AND (\r\n       j.EmailName LIKE '%Webinar%'\r\n    OR j.EmailName LIKE '%Replay%'\r\n    OR j.EmailName LIKE '%Master Class%'\r\n    OR j.EmailName LIKE '%Getting Started%'\r\n    OR j.EmailName LIKE '%Invite%'\r\n    OR j.EmailName LIKE '%Follow%Up%'\r\n  )\r\nGROUP BY j.EmailName, j.DeliveredTime",
+  "targetName": "TEMP_WebinarUnsub_Query",
+  "targetKey": "9EB4658A-1C7F-4206-9580-E89CE31F50B9",
+  "targetId": "24290c09-b35e-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-06-02T12:47:18.01",
+  "modifiedDate": "2026-06-02T12:47:18.01",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

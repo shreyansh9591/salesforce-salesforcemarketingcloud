@@ -1,0 +1,10 @@
+Dataextension name: pref_center_options
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| field_name           | Text(50)        | true     | true     |                 |
+| field_label          | Text(254)       | true     | false    |                 |
+| default_value        | Boolean         | true     | false    |                 |
+| is_option_unsubscribe | Boolean         | true     | false    | False           |
+| order                | Number          | true     | false    |                 |
+| active               | Boolean         | true     | false    | True            |

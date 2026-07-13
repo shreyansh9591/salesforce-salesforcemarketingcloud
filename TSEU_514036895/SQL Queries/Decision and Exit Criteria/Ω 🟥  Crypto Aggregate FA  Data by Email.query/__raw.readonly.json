@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "878b9010-5271-4ee3-9291-73a230653705",
+  "name": "Crypto Aggregate FA  Data by Email",
+  "key": "878B9010-5271-4EE3-9291-73A230653705",
+  "description": "Combines all FA data for a contact and presents summary info",
+  "queryText": "SELECT\n    c.Email as ContactEmail,\n    MAX(fs.Account_Fund_Date__c) as MAX_Account_Fund_Date__c,\n    MAX(fs.FinServ__ApplicationDate__c) as MAX_FinServ__ApplicationDate__c,\n    MAX(fs.FinServ__OpenDate__c) as MAX_FinServ__OpenDate__c,\n    MAX(fs.FinServ__LastTransactionDate__c) AS MAX_FinServ__LastTransactionDate__c,\n    MIN(fs.First_Trade_Date__c) AS MIN_First_Trade_Date__c,\n    MIN(fs.Linking_RepID_Type__c) AS MIN_Linking_RepID_Type__c,\n    MAX(fs.CreatedDate) AS CreatedDate\nFROM\n    ENT.[Contact_Salesforce_7] c\n    JOIN ENT.[Account_Salesforce_7] a ON c.[AccountId] = a.[id]\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_3] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\nWHERE fs.Asset_Class__c = 'Equities'\nAND Crypto_Account_Enabled__c = 1\nGROUP BY c.Email",
+  "targetName": "Crypto Aggregate by Email - Exit Criteria",
+  "targetKey": "51C6E5F3-5559-40F8-86B9-B750B956B670",
+  "targetId": "9c1e95e1-05f7-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "Aggregate Crypto Financial Account Data by Email",
+  "createdDate": "2026-01-21T14:15:19.487",
+  "modifiedDate": "2026-01-21T14:15:19.487",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 207383,
+  "isFrozen": false
+}

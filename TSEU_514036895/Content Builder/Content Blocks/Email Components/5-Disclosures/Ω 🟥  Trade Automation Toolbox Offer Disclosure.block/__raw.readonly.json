@@ -1,0 +1,72 @@
+{
+  "id": 292656,
+  "customerKey": "7ae71119-78eb-44fc-b565-2c2a3533b0b4",
+  "objectID": "0ad988f4-4ae1-470c-93c0-f49901273eca",
+  "assetType": {
+    "id": 196,
+    "name": "textblock",
+    "displayName": "Text Block"
+  },
+  "fileProperties": {
+    "fileName": "Trade Automation Toolbox Offer Disclosure"
+  },
+  "name": "Trade Automation Toolbox Offer Disclosure",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-30T08:07:11.897-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-30T08:07:11.897-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292656/thumbnail"
+  },
+  "category": {
+    "id": 208610,
+    "name": "5-Disclosures",
+    "parentId": 208608
+  },
+  "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n       *To receive the promotional commission rates, the customer must open their account with promo code TATBAGLP. Zero commission pricing for stocks, and options contracts will then apply only to orders sent to TradeStation through third-party Trade Automation’s Toolbox platform. No commission is charged for the first 10,000 shares of an exchange-traded equities\norder executed at or above $1.00 per share. For exchange-traded equities orders that exceed 10,000 shares, and which are executed at or above $1.00 per share, a commission charge of $0.005 per share, with no maximum, will be charged. Index options orders will be subject to a fee of $1.00 per executed contract, and direct-routed option orders, regardless of the\nunderlying security, will be subject to a fee of $1.00 per contract per execution. Promotional rates are subject to change without notice. Additional fees and charges may apply. Visit <a href=\"https://www.tradestation.com/pricing/\" rel=\"noopener\" style=\"color: rgb(0, 137, 255); text-decoration: none;\" target=\"_blank\">www.TradeStation.com/Pricing</a> to learn more about all the fees and charges that may apply.<br>\n       <br>\n       TradeStation Securities (“TradeStation”) does not endorse any third-party content, and any views or opinions expressed by Trade Automation do not necessarily represent the views and opinions of TradeStation. Any goods or services offered by Trade Automation are not sponsored, endorsed, sold or promoted by TradeStation, and TradeStation makes no representation regarding any such goods or services. Response times and account access may vary due to several factors, including trading volumes, market conditions, and system performance.<br>\n       <br>\n       Trade Automation Toolbox is not affiliated with TradeStation Securities, Inc. (&quot;TradeStation&quot;). TradeStation does not endorse any third-party content, and any views or opinions expressed by Trade Automation Toolbox do not necessarily represent the views and opinions of TradeStation. Any goods or services offered by Trade Automation Toolbox are not sponsored, endorsed, sold or promoted by TradeStation, and TradeStation makes no representation regarding any such goods or services.</p></div></div></td></tr></table></td></tr></table>",
+  "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+  "meta": {
+    "wrapperStyles": {
+      "mobile": {
+        "visible": true,
+        "columnOrder": "ltr"
+      },
+      "styling": {
+        "background-color": "transparent",
+        "margin": "0px",
+        "padding": "0px"
+      }
+    },
+    "sharingProperties": {
+      "sharingType": "view",
+      "sharedWith": [
+        0
+      ]
+    }
+  },
+  "availableViews": [],
+  "slots": {},
+  "modelVersion": 2
+}

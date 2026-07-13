@@ -1,0 +1,253 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 0px 0px 40px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+  *{box-sizing: border-box !important;}
+  a{text-decoration: none;}
+  a:visited{color: inherit!important;}
+  span.text-color-inherit a{color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  @media (max-width: 799px) {
+    .wrapper {width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88%!important;}
+
+    .table-cont-full {width: 100%!important;}
+
+    #outlookContainer {width: 100%;}
+
+    .items-middle-spacer {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .items-middle-spacer td {display: block!important; width: 100%!important; height: 25px!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile2 {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .show_on_mobile2 {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile2 img {width: 100%!important; height: auto!important; display: block!important;}
+
+    .hide_on_mobile2 img {width: 0!important; height: 0!important; display: none!important;}
+
+    .show_on_mobile3 {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .show_on_mobile3 td {display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; visibility: visible!important; float: none!important;}
+
+    .hide_on_mobile3 {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .main-banner-title {font-size: 24px!important; mso-line-height-rule: exactly; line-height: 30px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .mainSection-top-spacer {height: 40px!important;}
+
+    .mainText-bottom-spacer {height: 30px!important;}
+
+    .button-table-cont {width: 100%!important;}
+
+    .button-cont {width: 100%!important; font-size: 17px!important;}
+
+    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}
+
+    .img-mobile {margin: 0 auto !important; height: auto !important;}
+
+    .br-mobile {display: none !important;}
+
+  }
+
+  @media (max-width: 460px){
+
+    .main-banner-title {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 28px!important;}
+
+    .mainSection-top-spacer {height: 35px!important;}
+
+    .mainText-bottom-spacer {height: 1px!important;}
+
+  }
+</style>
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/1048f925-4c8b-432a-8b6a-cdce747d3200.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr class="mainSection">
+            <td bgcolor="#662d91" style="background-color: #662d91;">
+              <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td class="main-banner-title" style="color: #ffffff; font-size: 36px; mso-line-height-rule: exactly; line-height: 42px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: 0.1px;">
+                    <div style="padding: 0!important; margin:0!important; text-align: left;">
+                      <p style="padding: 0!important; margin:0!important; text-align: left;">
+                        LEARN TRADESTATION <br><span style="font-weight: 700;">ON YOUR TIME</span>
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td width="100%">
+                    <table border="0" width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+                      <tr>
+
+                        <td class="textList-items" width="48%" align="center" valign="top" style="width: 48%;">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                            <tr>
+                              <td style="color: #ffffff; font-size: 16px; mso-line-height-rule: exactly; line-height: 22px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 400; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: left;">
+                                  <p style="padding: 0!important; margin:0!important; text-align: left;">
+                                    Interested in learning about crypto? The "Getting Started with Crypto" playlist on our YouTube channel has you covered.
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td class="mainText-bottom-spacer" width="100%" height="110" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 110px;">&nbsp;</td>
+                            </tr>
+
+                            <!-- CTA WHITE: BEGIN -->
+                            <tr class="cta hide_on_mobile3">
+                              <td align="left">
+                                <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                                  <tr>
+                                    <td valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #662d91; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;">
+                                      <a class="button-generic" href="https://www.youtube.com/playlist?list=PLC5ivqitsDCOngNtvr7jG3SzUwqPS2QLd" target="_blank" style="text-decoration:none !important; color: #662d91; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 17px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Check It Out</a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!-- CTA WHITE: END -->
+
+                          </table>
+                        </td>
+
+                        <td class="textList-items hide_on_mobile2" width="2%" align="center" valign="top" style="width: 2%;">&nbsp;</td>
+
+                        <td class="textList-items" width="50%" align="center" valign="top" style="width: 50%;">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                            <!-- GIF BLOCK: BEGIN -->
+                            <tr>
+                              <td align="center" width="100%" cellpadding="0" valign="top" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+                                <!--Animated Version for everywhere else-->
+                                <!--[if (gte mso 9)|(IE)]><!-->
+                                  <img class="img-mobile" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/7084de37-6e4b-42cc-95e1-1e3feb544dae.gif" width="300" height="260" alt="Learn TradeStation on your time" style="width: 300px; height: auto !important; display: block; max-width: 100%;">
+                                <!--<![endif]-->
+
+                                <!--Static Version for Outlook-->
+                                <!--[if (gte mso 9)|(IE)]>
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/1/66a09d47-a4b1-4de5-9a8f-dcdb5ec1c9af.png" width="300" height="260" alt="Learn TradeStation on your time" style="width: 300px; height: auto !important; display: block; max-width: 100%;" />
+                                <![endif]-->
+                              </td>
+                            </tr>
+                            <!-- GIF BLOCK: END -->
+
+                            <!-- CTA WHITE: BEGIN -->
+                            <!--[if !mso]><!-->
+                            <tr class="cta show_on_mobile3" style="display:none; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                              <td align="left" style="display:none; width:0; height:0; min-width:0; max-width:0;min-height:0; max-height:0; visibility:hidden;">
+                                <table class="button-table-cont" align="left" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
+                                  <tr>
+                                    <td valign="middle" class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #662d91; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: 0.5px; font-weight: 700; border-radius: 30px; text-align: center; padding: 15px 30px;">
+                                      <a class="button-generic" href="https://www.youtube.com/playlist?list=PLC5ivqitsDCOngNtvr7jG3SzUwqPS2QLd" target="_blank" style="text-decoration:none !important; color: #662d91; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; font-size: 17px; text-align:center; mso-line-height-rule: exactly; letter-spacing: 0.5px; display:block; font-weight: 700;">Check It Out</a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            <!--<![endif]-->
+                            <!-- CTA WHITE: END -->
+
+                          </table>
+                        </td>
+
+                    </tr>
+
+                  </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="mainSection-top-spacer" width="100%" height="60" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 60px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+</td></tr></table></td></tr></table>

@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "CampaignMember:Id",
+    "FieldType": "Text",
+    "ObjectID": "913ef613-8e4c-4c86-ba2d-4e4a6f709bca",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CampaignMember:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "16251288-e3fb-45c1-aca2-5f0cccad3da0",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "CampaignMember:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "672b4a43-f911-4ba3-8b56-7f484c9af35a",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CampaignMember:Name",
+    "FieldType": "Text",
+    "ObjectID": "c347d9e7-56ac-4949-9de1-1a19f15a6ab1",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "CampaignMember:Common:Id",
+    "FieldType": "Text",
+    "ObjectID": "2f84c350-b1a2-4b44-8c4a-ad9f26a132bc",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CampaignMember:Common:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "0bdba961-faee-49f8-8fc1-068c765eaf19",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CampaignMember:Common:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "fd74c413-ebfe-4032-98d9-e8a9f6b001cc",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 6
+  },
+  {
+    "Name": "MemberRecordType",
+    "FieldType": "Text",
+    "ObjectID": "61c7edae-46f2-47cf-bfb3-ba3803554244",
+    "MaxLength": "20",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "75D2594C-90AD-4B21-99F9-FB8B5DEA4B67"
+  ],
+  "Name": [
+    "Sign-in from unrecognized device_AllEvents"
+  ]
+}

@@ -1,6 +1,0 @@
-Dataextension name: 10-1 V7 - Domestic Pricing Heres Whats Changing - Remaining Domestic Clients
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| EmailAddress         | EmailAddress    | true     | false    |                 |

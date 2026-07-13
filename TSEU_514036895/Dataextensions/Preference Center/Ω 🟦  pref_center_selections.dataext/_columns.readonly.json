@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "subscriber_key",
+    "FieldType": "Text",
+    "ObjectID": "bff0bfbe-d624-42a4-b2ad-ddc9a29062e7",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "pref_unsubscribe",
+    "FieldType": "Boolean",
+    "ObjectID": "2d8d8a13-2e3c-4977-ae4a-805886f5a833",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 1
+  },
+  {
+    "Name": "IdeasAndEducation",
+    "FieldType": "Boolean",
+    "ObjectID": "a15e0d2d-d783-4fd3-bce2-595c4b5a2778",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 2
+  },
+  {
+    "Name": "OffersAndAnnouncements",
+    "FieldType": "Boolean",
+    "ObjectID": "c4243e85-162f-46a6-b81b-ee5c34182026",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 3
+  },
+  {
+    "Name": "NewsAndAffiliates",
+    "FieldType": "Boolean",
+    "ObjectID": "b438e3c7-96cd-4e3d-8888-e7b917384cd7",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Events",
+    "FieldType": "Boolean",
+    "ObjectID": "65b8a310-ffb2-423b-8a5a-fd7ec4a1af12",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 5
+  },
+  {
+    "Name": "MarketInsights",
+    "FieldType": "Boolean",
+    "ObjectID": "8af7bf3a-f7de-49e9-9f81-3d08b8828988",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Newsletter",
+    "FieldType": "Boolean",
+    "ObjectID": "c78679fc-258e-4ebb-ab5d-da30262722d2",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 7
+  },
+  {
+    "Name": "OptionsNewsAndResources",
+    "FieldType": "Boolean",
+    "ObjectID": "7225484f-5290-49b3-9cbb-db59c06163bd",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "false",
+    "Ordinal": 8
+  }
+]

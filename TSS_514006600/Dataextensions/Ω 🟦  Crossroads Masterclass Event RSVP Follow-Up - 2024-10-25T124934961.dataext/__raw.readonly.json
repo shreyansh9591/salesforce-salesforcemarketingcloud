@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2AC2F187-D87E-470F-89EE-040108706A4A"
+  ],
+  "Name": [
+    "Crossroads Masterclass Event RSVP Follow-Up - 2024-10-25T124934961"
+  ]
+}

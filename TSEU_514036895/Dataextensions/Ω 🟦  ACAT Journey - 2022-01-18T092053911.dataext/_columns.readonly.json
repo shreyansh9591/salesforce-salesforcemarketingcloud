@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "CampaignMember:Id",
+    "FieldType": "Text",
+    "ObjectID": "cb83f832-68ad-4726-82f2-9e54e1f2c090",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "CampaignMember:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "7fc42002-6cff-4307-ac42-c5eebcb045ec",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "CampaignMember:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "a7857483-c329-4d70-a375-4e04e403538b",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CampaignMember:Name",
+    "FieldType": "Text",
+    "ObjectID": "b46a121d-e86e-4721-9a1d-782bb6b6b89c",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "CampaignMember:Common:Id",
+    "FieldType": "Text",
+    "ObjectID": "cf0843d7-ac14-47e7-a509-6354af74deda",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CampaignMember:Common:Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "28927733-83c3-412d-9d9a-e184531d197a",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CampaignMember:Common:HasOptedOutOfEmail",
+    "FieldType": "Boolean",
+    "ObjectID": "86dd1a68-caf9-4c9a-848d-a3195950ad46",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "False",
+    "Ordinal": 6
+  },
+  {
+    "Name": "MemberRecordType",
+    "FieldType": "Text",
+    "ObjectID": "dae2feb6-f2c7-4d07-b2f3-ebb01188f3bc",
+    "MaxLength": "20",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "CampaignMember:CampaignId",
+    "FieldType": "Text",
+    "ObjectID": "6eadf276-7113-46e4-8738-eb3eb270226b",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

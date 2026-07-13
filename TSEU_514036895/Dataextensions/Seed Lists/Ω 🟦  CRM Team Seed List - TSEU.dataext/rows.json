@@ -1,0 +1,23 @@
+[
+  {
+    "_CustomObjectKey": "1",
+    "SubscriberKey": "0035w00003EXMEXAA5",
+    "EmailAddress": "cwalsh@tradestation.com",
+    "FirstName": "Colin",
+    "LastName": "Walsh"
+  },
+  {
+    "_CustomObjectKey": "2",
+    "SubscriberKey": "plee@tradestation.com1",
+    "EmailAddress": "plee@tradestation.com",
+    "FirstName": "Paola",
+    "LastName": "Lee"
+  },
+  {
+    "_CustomObjectKey": "3",
+    "SubscriberKey": "0035w00003q33iKAAQ",
+    "EmailAddress": "rloria@tradestation.com",
+    "FirstName": "Rebeca",
+    "LastName": "Loria"
+  }
+]

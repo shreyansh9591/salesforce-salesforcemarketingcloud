@@ -1,0 +1,11 @@
+Dataextension name: Profile Management - Security Questions Notification
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| FDCN ID              | Text(50)        | false    | false    |                 |
+| Name                 | Text(50)        | false    | false    |                 |
+| Account Id           | Text(50)        | false    | false    |                 |
+| LoggedDate           | Date            | false    | false    | GetDate()       |
+| Property             | Text(100)       | false    | false    |                 |

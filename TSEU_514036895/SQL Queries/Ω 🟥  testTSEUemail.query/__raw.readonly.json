@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "6dc24e94-4b79-45f3-9283-9e173e0ca754",
+  "name": "testTSEUemail",
+  "key": "6DC24E94-4B79-45F3-9283-9E173E0CA754",
+  "description": "",
+  "queryText": "select SubscriberKey, b.personEmail as EmailAddress,\nb.Securities_and_International_Opt_Out__c as EmailOpt \n\nfrom   ent.[All subs test TSS] A\n\nJoin ENT.[Account_Salesforce_7]  B\n\non A.SubscriberKey = B.PersoncontactId\nwhere (B.Division__c = 'TSS'\nOR B.Division__c = 'TSEU'\nOR B.Division__c = 'TSS/TSEU')",
+  "targetName": "All subs test TSS",
+  "targetKey": "95EE7097-BAA7-40B8-9A5F-DA68848156BD",
+  "targetId": "27beabc4-ca5a-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-06-02T14:15:29.487",
+  "modifiedDate": "2026-06-02T14:15:29.487",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 195374,
+  "isFrozen": false
+}

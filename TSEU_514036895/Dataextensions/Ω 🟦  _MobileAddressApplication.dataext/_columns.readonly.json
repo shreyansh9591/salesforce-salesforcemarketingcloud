@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "_ContactID",
+    "FieldType": "Text",
+    "ObjectID": "9f1a1e29-d237-47aa-a6aa-e25f9349b786",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "_MobileNumber",
+    "FieldType": "Text",
+    "ObjectID": "6f8acce0-f585-4611-847d-63e117aa375a",
+    "MaxLength": "15",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "_MobileApplicationID",
+    "FieldType": "Text",
+    "ObjectID": "97d2385a-19a2-46b0-953c-29ee3ab57472",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "_CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "53126331-c57c-4568-a6d2-2f150f698054",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "GETDATE()",
+    "Ordinal": 4
+  },
+  {
+    "Name": "_CreatedBy",
+    "FieldType": "Text",
+    "ObjectID": "c135bbae-3f24-4515-aa5c-468ae56721f5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

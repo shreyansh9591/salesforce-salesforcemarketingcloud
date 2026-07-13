@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BD89E2D0-251F-4A94-B8B9-8DCD1AF0840A"
+  ],
+  "Name": [
+    "Sent_Account ProStatus Notice"
+  ]
+}

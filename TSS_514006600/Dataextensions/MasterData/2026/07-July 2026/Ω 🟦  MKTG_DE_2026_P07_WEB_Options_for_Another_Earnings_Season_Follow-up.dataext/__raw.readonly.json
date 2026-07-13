@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "37B8E79A-B1DB-470D-AA90-10DB43BA4EC6"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P07_WEB_Options_for_Another_Earnings_Season_Follow-up"
+  ]
+}

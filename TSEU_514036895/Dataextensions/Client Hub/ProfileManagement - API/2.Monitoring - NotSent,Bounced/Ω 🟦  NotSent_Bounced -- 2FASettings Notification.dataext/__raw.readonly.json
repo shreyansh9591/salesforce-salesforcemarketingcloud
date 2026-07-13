@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "68F85F24-4936-41FA-A697-7F5156FB50FD"
+  ],
+  "Name": [
+    "NotSent_Bounced -- 2FASettings Notification"
+  ]
+}

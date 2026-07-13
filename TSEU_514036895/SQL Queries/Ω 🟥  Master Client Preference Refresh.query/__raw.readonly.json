@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "7e4cc281-2bd1-4529-b3f6-6425bcff323f",
+  "name": "Master Client Preference Refresh",
+  "key": "916c8bda-b29b-40e1-b0af-89f5b73f4193",
+  "description": "",
+  "queryText": "SELECT FirstName, \nLastName, \nMasterRecordId, \nOwnerId, \nParentId, \nPersonEmail, \nPersonIndividualId, \nRecordTypeId, Name, \n[Type], \nCustomer_ID__pc,    \nDomestic_or_International__pc, \nFinServ__IndividualId__pc, \nFinServ__IndividualType__pc, \nIndustry__pc, LastModifiedBy__pc, \nNo_More_Business__pc, Region__pc, \nRelationship_Manager__c,\nRelationship_Manager__pc, \nSecurities_and_International_Opt_Out__pc, \nTS_Customer_Segment__pc, TS_Customer_Type__pc, \nTS_Sec_Business_Line__pc, \nVIP_Level__pc, YCT_Courses__pc, \nYCT_Customer_Segment__pc, \nYCT_Opt_Out__pc, \nAccount_Closed_Date__c, \nAccount_Fund_Date__c, \nAccount_Type__c, \nApplication__c, \nApplication_Approval_Date__c, \nAsset_Class__c, \nAsset_Class_Type__c, \nBrokerage_Account__c, \nCreated_By__c, \nCreatedBy__c, \nCrypto_Account_Enabled__c, \nEQ__c, \nFinServ__AssetRebalance__c, \nFinServ__Household__c, \nFinServ__JointOwner__c, \nFinServ__PrimaryOwner__c, \nLast_Modified_By__c, \nLinking_Rep_ID__c, \nFinServ__Name, \nOpportunity__c, \nFinServ__Id, \nOption_Trades__c, \nOptions_Enabled__c, \nOptions_Level__c, \nOwner_Email__c, \nFinServ__OwnerId, \nFinServ__CreatedByID, \nFinServ__CreatedDate, \nFinServ__RecordTypeId, \nFinServ__LastModifiedById, \nPersonContactId, \nRegion_Id__pc, \nAccount_ID, \nFinServ__Status__c, \nRun_Rate_Status__c, \nPersonHasOptedOutOfEmail, \nPersonMailingCountry, \nIs_MiFID__C, \nAllowCrypto__C, \nCountryRestrictions__c, \nRegionRestriction__c, \nBalance, \nPC_IdeasAndEducation, \nPC_OffersAndAnnouncements, \nPC_NewsAndAffiliates, \nPC_Events, \nPC_MarketInsights,\nPC_Newsletter, \nPC_OptionsNewsAndResources,\nFully_Paid_Lending__c, \nPersonMailingState\n, Last_Equities_Trade_Date\n, Last_Futures_Trade_Date\n, Last_Futures_Options_Trade_Date\n, Last_Equities_Options_Trade_Date\n, Last_Trade_Date\n, Options_Approved__c\n, Options_Enabled_Client\n, Email_Validation_Status__c\n, Email_Validation_Date__c\n\n\nFROM [Master_Client_DE_Staging]",
+  "targetName": "Master_Client_DE_TSEU",
+  "targetKey": "CAD26B19-4180-4DE5-A6C7-150838E059AC",
+  "targetId": "49d70a47-1cc6-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2026-04-14T09:47:49.773",
+  "modifiedDate": "2026-04-16T11:55:50.733",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

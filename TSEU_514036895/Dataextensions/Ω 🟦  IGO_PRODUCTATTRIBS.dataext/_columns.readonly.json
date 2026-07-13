@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "attribName",
+    "FieldType": "Text",
+    "ObjectID": "f3e45db0-e4e7-4a21-a769-68e6b36f36f7",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "attribValue",
+    "FieldType": "Text",
+    "ObjectID": "f8d031e8-835c-40a8-b0be-b2896dc27778",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "sku",
+    "FieldType": "Text",
+    "ObjectID": "7f6ba263-0119-4286-b2eb-1a7c63959b3e",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "updated_at",
+    "FieldType": "Date",
+    "ObjectID": "61144ea0-1c71-4cc0-915e-ef20596763e6",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "attributeValueIndex",
+    "FieldType": "Number",
+    "ObjectID": "a0bf2220-f9c1-412d-a6f8-550b91be137b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

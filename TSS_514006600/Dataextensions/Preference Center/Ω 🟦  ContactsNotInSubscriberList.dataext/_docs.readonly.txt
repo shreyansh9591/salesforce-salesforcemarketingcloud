@@ -1,0 +1,6 @@
+Dataextension name: ContactsNotInSubscriberList
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(256)       | true     | true     |                 |
+| EmailAddress         | EmailAddress    | false    | false    |                 |

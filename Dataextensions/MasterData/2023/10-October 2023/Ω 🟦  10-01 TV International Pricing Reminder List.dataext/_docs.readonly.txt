@@ -1,8 +1,0 @@
-Dataextension name: 10-01 TV International Pricing Reminder List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |
-| PersonContactID      | Text(50)        | true     | false    |                 |
-| FirstName            | Text(50)        | true     | false    |                 |
-| LastName             | Text(50)        | true     | false    |                 |

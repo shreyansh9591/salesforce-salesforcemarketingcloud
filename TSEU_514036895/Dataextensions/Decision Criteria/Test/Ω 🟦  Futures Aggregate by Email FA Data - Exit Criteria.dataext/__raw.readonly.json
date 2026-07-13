@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "75599E5E-E179-417B-A122-2867B8B19112"
+  ],
+  "Name": [
+    "Futures Aggregate by Email FA Data - Exit Criteria"
+  ]
+}

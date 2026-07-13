@@ -1,6 +1,0 @@
-Dataextension name: 10-1 V11 - International Pricing Changes Optional - 1A Israel Clients
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| EmailAddress         | EmailAddress    | true     | false    |                 |

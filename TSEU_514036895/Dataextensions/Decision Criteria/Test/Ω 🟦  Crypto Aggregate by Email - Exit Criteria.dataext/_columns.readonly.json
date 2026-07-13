@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "ContactEmail",
+    "FieldType": "EmailAddress",
+    "ObjectID": "d044d35b-07de-4394-9d62-8bdbff9e372d",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "MAX_Account_Fund_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "9eac193c-2248-4896-8efd-f2a809595172",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "MAX_FinServ__ApplicationDate__c",
+    "FieldType": "Date",
+    "ObjectID": "8130bd94-e9a2-470c-bfb9-c5f234da3616",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "MAX_FinServ__OpenDate__c",
+    "FieldType": "Date",
+    "ObjectID": "01c78719-0aea-4692-948b-82a8cfbf6561",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "MAX_FinServ__LastTransactionDate__c",
+    "FieldType": "Date",
+    "ObjectID": "06a1f2fe-5049-4b7d-9d0f-8c4bfd87c4ea",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "MIN_First_Trade_Date__c",
+    "FieldType": "Date",
+    "ObjectID": "45987df5-b339-43bd-b021-e74f13c63571",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "MIN_Linking_RepID_Type__c",
+    "FieldType": "Text",
+    "ObjectID": "98647a18-53b1-492e-8598-e77d254f2e56",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "CreatedDate",
+    "FieldType": "Date",
+    "ObjectID": "62bb0690-28ab-461c-8d22-ed26d7d8d614",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 25
+  }
+]

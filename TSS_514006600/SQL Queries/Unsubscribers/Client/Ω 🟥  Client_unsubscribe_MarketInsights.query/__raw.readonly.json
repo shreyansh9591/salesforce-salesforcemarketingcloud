@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "360f1c4f-33e8-4000-940f-b52a9cb25d9f",
+  "name": "Client_unsubscribe_MarketInsights",
+  "key": "a2ff65b1-6ef2-4aed-b03c-1276257b8d53",
+  "description": "",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, ParentId, PersonEmail, Name , Account_ID\n\nFrom Master_Client_DE\n\nWhere PC_MarketInsights = 'False'",
+  "targetName": "Client_unsubscribe_MarketInsights",
+  "targetKey": "D1D30824-CBAA-42CC-927B-FABFA7E10FC2",
+  "targetId": "8a02d275-d777-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2022-01-17T15:26:41.563",
+  "modifiedDate": "2022-01-17T17:18:08.657",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50571,
+  "isFrozen": false
+}

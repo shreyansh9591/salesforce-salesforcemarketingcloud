@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4DD377FE-6AF9-4110-81A8-C251DD18D5D1"
+  ],
+  "Name": [
+    "4-24 IRA Over Contribution 2023 Client Notice Client Notice"
+  ]
+}

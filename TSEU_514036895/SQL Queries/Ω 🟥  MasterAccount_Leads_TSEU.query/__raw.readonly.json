@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "67c9789b-07f1-4b54-b99e-f45a2b590aa0",
+  "name": "MasterAccount_Leads_TSEU",
+  "key": "67C9789B-07F1-4B54-B99E-F45A2B590AA0",
+  "description": "",
+  "queryText": "SELECT \nBusiness_Line_TS_International__c,\nBusiness_Line_TS_Securities__c,\nCity,\nCompany,\nConvertedAccountId,\nConvertedContactId,\nConvertedDate,\nConvertedOpportunityId,\nCountry,\nCreatedBy__c,\nl.CreatedById,\nl.CreatedDate,\nDescription,\nDoNotCall,\nEmail,\nl.Phone as Phone,\nEmailBouncedDate,\nEmailBouncedReason,\nFinServ__ConversionDateTime__c,\nFinServ__CreatedByMe__c,\nFinServ__CreatedFromLead__c,\nFinServ__Employer__c,\nFinServ__ExpressedInterest__c,\nFinServ__Household__c,\nFinServ__ReferredByContact__c,\nFinServ__ReferredByUser__c,\nFinServ__RelatedAccount__c,\nFirstName,\nHasOptedOutOfEmail,\nl.Id, l.Id as LeadID,\nIndividualId,\nIsConverted,\nl.IsDeleted,\nl.LastActivityDate,\nLastModifiedBy__c,\nl.LastModifiedById,\nl.LastModifiedDate,\nLastName,\nLastTransferDate,\nLeadSource,\nMasterRecordId,\nl.Name,\nNumberOfEmployees,\nl.OwnerId,\nPostalCode,\nRating,\nRecordTypeId,\nSalutation,\nState,\nStatus,\nTitle,\nWebsite,\n[_ContactKey] as PersonContactId\n/*,\nl.zoom_app__IsCreatedByZoomApp__c*/\n\nFROM ENT.[Lead_Salesforce_5] l\nLEFT JOIN [Sendable Countries] r\n    on ( r.[Country__c] = l.[Country])\n\n\nWHERE \nHasOptedOutOfEmail = 'False'\nAND [Email] IS NOT NULL\nAND Country_in_EU__c ='True'\n",
+  "targetName": "Master_Lead_DE_TSEU",
+  "targetKey": "BE592F9D-4CE0-42E6-B2FC-D1C9F55F2A16",
+  "targetId": "4ad70a47-1cc6-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "Contains Opt-ins from Leads synchronized DE - both leads non-converted and converted",
+  "createdDate": "2025-11-24T09:20:28.443",
+  "modifiedDate": "2026-04-14T09:36:14.93",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

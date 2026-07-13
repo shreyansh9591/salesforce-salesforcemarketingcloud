@@ -1,8 +1,0 @@
-Dataextension name: Options Promo Send 2
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| ID                   | Text(50)        | false    | false    |                 |
-| LastName             | Text(100)       | false    | false    |                 |
-| FirstName            | Text(100)       | false    | false    |                 |
-| Email                | EmailAddress    | false    | false    |                 |

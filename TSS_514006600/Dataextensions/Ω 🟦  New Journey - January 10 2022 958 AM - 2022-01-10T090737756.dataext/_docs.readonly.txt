@@ -1,0 +1,10 @@
+Dataextension name: New Journey - January 10 2022 958 AM - 2022-01-10T090737756
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Formstack_Survey_Invite__c:Contact__r:Id | Text(18)        | true     | false    |                 |
+| Formstack_Survey_Invite__c:Contact__r:Email | EmailAddress    | false    | false    |                 |
+| Formstack_Survey_Invite__c:Contact__r:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Formstack_Survey_Invite__c:Id | Text(18)        | true     | false    |                 |
+| Formstack_Survey_Invite__c:FormStack_Survey__c | Text(18)        | false    | false    |                 |
+| Formstack_Survey_Invite__c:Invitation_Link__c | Text(255)       | false    | false    |                 |

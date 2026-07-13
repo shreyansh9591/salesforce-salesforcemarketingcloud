@@ -1,5 +1,0 @@
-Dataextension name: Linking Letter Client Notice - Batch 48 List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

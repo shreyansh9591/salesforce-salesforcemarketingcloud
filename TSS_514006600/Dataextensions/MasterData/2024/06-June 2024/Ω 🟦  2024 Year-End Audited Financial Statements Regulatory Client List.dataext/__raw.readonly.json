@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "92F848EF-DCBD-4A76-9A32-95795CE6F3AD"
+  ],
+  "Name": [
+    "2024 Year-End Audited Financial Statements Regulatory Client List"
+  ]
+}

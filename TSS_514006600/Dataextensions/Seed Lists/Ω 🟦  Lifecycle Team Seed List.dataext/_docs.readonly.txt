@@ -1,0 +1,9 @@
+Dataextension name: Lifecycle Team Seed List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| FirstName            | Text(250)       | true     | false    |                 |
+| LastName             | Text(250)       | true     | false    |                 |
+| Date                 | Text(50)        | true     | false    | 7/31/2026       |

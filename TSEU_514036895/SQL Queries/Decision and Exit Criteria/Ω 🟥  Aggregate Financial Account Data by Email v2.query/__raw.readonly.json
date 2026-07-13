@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "808c617f-74d3-4b48-a505-42ab246077e1",
+  "name": "Aggregate Financial Account Data by Email v2",
+  "key": "808C617F-74D3-4B48-A505-42AB246077E1",
+  "description": "Combines all FA data for a contact and presents summary info",
+  "queryText": "SELECT \n    c.Email as ContactEmail,\n    MAX(fs.Account_Fund_Date__c) as MAX_Account_Fund_Date__c,\n    MAX(fs.FinServ__ApplicationDate__c) as MAX_FinServ__ApplicationDate__c,\n    MAX(fs.FinServ__OpenDate__c) as MAX_FinServ__OpenDate__c,\n    MAX(fs.FinServ__LastTransactionDate__c) AS MAX_FinServ__LastTransactionDate__c,\n    MIN(fs.First_Trade_Date__c) AS MIN_First_Trade_Date__c,\n    MIN(fs.Linking_RepID_Type__c) AS MIN_Linking_RepID_Type__c,\n    MAX(fs.CreatedDate) AS CreatedDate,\n    MAX(outerap.Created_On__c) AS Application_Createdon\n    \nFROM\n    ENT.[Contact_Salesforce_7] c\n    JOIN ENT.[Account_Salesforce_7] a ON c.[AccountId] = a.[id]\n    LEFT JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_3] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\n    LEFT JOIN ENT.[Application__c_Salesforce_2] outerap ON outerap.[Account__c] = a.[id]\nWHERE ISNULL(c.Email, '') <> '' and (fs.CreatedDate!='' OR outerap.Created_On__c!='')\nGROUP BY c.Email",
+  "targetName": "Aggregate by Email FA Data - Exit Criteria v2",
+  "targetKey": "717FA715-3B2B-46D4-A5CC-F83CEA2739C1",
+  "targetId": "991e95e1-05f7-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "Agrregates Financial Account Data by Email address",
+  "createdDate": "2026-01-21T14:15:19.487",
+  "modifiedDate": "2026-01-21T14:15:19.487",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 207383,
+  "isFrozen": false
+}

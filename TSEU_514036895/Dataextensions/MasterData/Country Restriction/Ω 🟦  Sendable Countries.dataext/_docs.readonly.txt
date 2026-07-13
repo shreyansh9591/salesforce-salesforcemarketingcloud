@@ -1,0 +1,7 @@
+Dataextension name: Sendable Countries
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Country__c           | Text(255)       | false    | false    |                 |
+| CountryRestrictions__c | Text(255)       | false    | false    |                 |
+| Country_in_EU__c     | Boolean         | false    | false    | False           |

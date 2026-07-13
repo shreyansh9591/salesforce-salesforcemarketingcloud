@@ -1,0 +1,50 @@
+Dataextension name: New Journey - March 26 2022 207 PM - 2022-03-26T121348323
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Owner_Email__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Primary_owner_email__c | Text(1300)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Total_Trades__c | Decimal(18,4)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Description | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Name | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__Age__pc | Decimal(18,1)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingState | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonBirthdate | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingState | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Relationship_Manager__pc | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__TotalAUMPrimaryOwner__c | Decimal(16,0)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__TotalRevenue__c | Decimal(18,2)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Date_of_birth__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Net_Worth__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Net_Worth_currency__c | Decimal(18,2)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:OtherSource__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Promo_Code__c | Text(100)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Futures__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Options__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Stocks__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Household__r:Relationship_Manager__pc | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Opportunity__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__r:Contact:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__r:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Owner:Contact:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Owner:Contact:Relationship_Manager__c | Text(18)        | false    | false    |                 |

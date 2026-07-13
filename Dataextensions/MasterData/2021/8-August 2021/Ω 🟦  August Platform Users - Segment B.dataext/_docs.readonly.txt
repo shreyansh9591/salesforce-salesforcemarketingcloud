@@ -1,6 +1,0 @@
-Dataextension name: August Platform Users - Segment B
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| Email Address        | EmailAddress    | true     | false    |                 |

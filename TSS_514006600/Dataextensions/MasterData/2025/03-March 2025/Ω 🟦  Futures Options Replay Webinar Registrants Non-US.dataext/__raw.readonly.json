@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FCE85972-E0F1-40EB-961B-FE3AB0436003"
+  ],
+  "Name": [
+    "Futures Options Replay Webinar Registrants Non-US"
+  ]
+}

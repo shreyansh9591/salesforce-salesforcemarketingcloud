@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "EE4BD720-2CD0-45BA-86F1-DD49AC1D9855"
+  ],
+  "Name": [
+    "Futures Pricing Via FuturesPlus Update Client List"
+  ]
+}

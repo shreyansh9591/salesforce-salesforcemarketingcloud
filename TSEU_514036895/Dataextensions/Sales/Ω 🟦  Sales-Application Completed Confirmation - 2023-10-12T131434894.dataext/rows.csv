@@ -1,0 +1,740 @@
+_CustomObjectKey,Application__c:Account__r:Id,Application__c:Account__r:PersonContactId,Application__c:Account__r:FirstName,Application__c:Account__r:Type,Application__c:Account__r:Asset_Classes_for_Accounts__pc,Application__c:Account__r:LastName,Application__c:Id,Application__c:Country_Of_Residence__c,Application__c:Customer_email__c,Application__c:Asset_Class__c,Application__c:Account_Type__c,Application__c:Application_type__c,Application__c:Promo_Code__c,Application__c:Submitted_On__c
+1,001Vz00000gbmFDIAY,003Vz00000rCJdDIAW,Alfredo,,,Tramontano,a0wVz000007DUNdIAO,Italy,rodran92+test1@gmail.com,Equities;Futures Options;Futures,Individual,,,4/27/2026 10:16:27 PM
+2,001Vz00000gc0lCIAQ,003Vz00000rCZDCIA4,Rodrigo,,,Mora,a0wVz000007DVl7IAG,Spain,rodran92+test2@gmail.com,Equities;Futures Options;Futures,Individual,,,4/27/2026 10:35:09 PM
+3,001Vz00000gc1HSIAY,003Vz00000rChnRIAS,Aleksei,,,Semerikov,a0wVz000007DWpFIAW,Spain,rodran92+test3@gmail.com,Equities;Futures Options;Futures,Individual,,,4/27/2026 10:52:58 PM
+4,001Vz00000gkb9dIAA,003Vz00000rKyvyIAC,Anna,,,Van Eeten,a0wVz000007FScfIAG,Netherlands,asuarez@tradestation.com,Equities;Futures Options;Futures,Individual,,,4/29/2026 1:19:38 PM
+5,001Vz00000gl3gzIAA,003Vz00000rLC01IAG,Roberto,,,Fernandes,a0wVz000007FSw1IAG,Netherlands,rpfernandes@tradestation.com,Equities;Futures,Individual,,,4/29/2026 1:23:33 PM
+6,001Vz00000h8kRYIAY,003Vz00000rk4zmIAA,Edwin Henery Junior,,,Mansell,a0wVz000007KtHFIA0,Netherlands,officetseu@gmail.com,Equities;Futures Options;Futures,Individual,,,5/4/2026 3:20:07 PM
+7,001Vz00000hMGgTIAW,003Vz00000rxN0UIAU,Pete,,,Commstock,a0wVz000007NhUrIAK,Netherlands,petercomstock2004@yahoo.co.uk,Equities;Futures Options;Futures,Individual,,,5/6/2026 3:28:25 PM
+8,001Vz00000hYpc1IAC,003Vz00000sAzO5IAK,Will,,,Skulltety,a0wVz000007QWUrIAO,Netherlands,wskultety@gmail.com,Equities;Futures Options;Futures,Individual,,,5/8/2026 4:21:56 PM
+9,001Vz00000hYpc1IAC,003Vz00000sAzO5IAK,Will,,,Skulltety,a0wVz000007QWBXIA4,Netherlands,wskultety@gmail.com,Equities;Futures Options;Futures,Individual,,,5/8/2026 5:07:55 PM
+10,001Vz00000hqt9JIAQ,003Vz00000sTqnJIAS,Rodrigo,,,Mora,a0wVz000007UJnZIAW,Spain,rodran92+test3@gmail.com,Equities;Futures,Individual,,,5/12/2026 5:01:33 PM
+11,001Vz00000hqwrxIAA,003Vz00000sTuNtIAK,Alfredo,,,Tramontano,a0wVz000007UKYLIA4,Italy,rodran92+test5@gmail.com,Equities;Futures Options;Futures,Individual,,,5/12/2026 5:09:54 PM
+12,001Vz00000hvn9hIAA,003Vz00000sYczpIAC,Roy TSEU Test,,,Morales,a0wVz000007VUFVIA4,Spain,tsermorales@ts.com,Equities;Futures,Individual,,,5/13/2026 2:14:48 PM
+13,001Vz00000JxfH7IAJ,003Vz00000VO3xNIAT,Jan,,,Heinol,a0wVz000007VbwvIAC,Germany,jhtrade101@gmail.com,Equities;Futures Options;Futures,Individual,,,5/13/2026 3:38:33 PM
+14,001Vz00000hxjrZIAQ,003Vz00000saYdZIAU,ali,,,Ahmed,a0wVz000007W0P3IAK,Sweden,al.ahme60@gmail.com,Equities;Futures,Individual,,,5/13/2026 7:04:17 PM
+15,001Vz00000hxsy6IAA,003Vz00000saguYIAQ,Javier,,,Prats Quintana,a0wVz000007W3jVIAS,Spain,javier.prats.quintana@gmail.com,Equities;Futures Options;Futures,Individual,,,5/13/2026 7:35:26 PM
+16,001Vz00000C1nO0IAJ,003Vz00000IjarOIAR,Elvis,,,Lazar,a0wVz000007WKM9IAO,Romania,lazarelvis15@gmail.com,Equities;Futures,Individual,,,5/13/2026 11:26:08 PM
+17,001Vz00000ayjf3IAA,003Vz00000lcKyjIAE,Rodrigo,,,Mora,a0wVz000007WORNIA4,Netherlands,rodrinetherlandstest@gmail.com,Equities;Futures,Individual,,,5/14/2026 12:15:58 AM
+18,001Vz00000hzQpeIAE,003Vz00000scmJ3IAI,Rodrigo,,,Mora,a0wVz000007WQ09IAG,Spain,rodscidtsstotseutest@tradestation.com,Equities;Futures,Individual,,,5/14/2026 12:57:58 AM
+19,001Vz00000i0GbJIAU,003Vz00000sdLv8IAE,Djamal,,,Lassissi,a0wVz000007WYP7IAO,France,djamal.lassissi@live.fr,Equities;Futures,Individual,,0035AETY,5/14/2026 5:58:26 AM
+20,001Vz00000hvWbvIAE,003Vz00000sYLqyIAG,Paul,,,Halalai,a0wVz000007VbKDIA0,Romania,paul.halalai@gmail.com,Equities;Futures,Individual,,BDEVAGFG,5/14/2026 6:44:08 AM
+21,001Vz00000i0DTtIAM,003Vz00000sdMq7IAE,Alberto,,,Achig,a0wVz000007Wb5FIAS,Spain,albertoalexanderachig@gmail.com,Equities;Futures,Individual,,0035AETY,5/14/2026 8:48:25 AM
+22,001Vz00000d3FllIAE,003Vz00000nk4cMIAQ,Reda,,,Akhazzan,a0wVz000006R5xpIAC,Spain,reeda.akh@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/14/2026 8:49:34 AM
+23,001Vz00000i0DTtIAM,003Vz00000sdMq7IAE,Alberto,,,Achig,a0wVz000007WbV3IAK,Spain,albertoalexanderachig@gmail.com,Equities;Futures,Individual,,,5/14/2026 8:50:28 AM
+24,001Vz00000fhtrFIAQ,003Vz00000qE6Z3IAK,Alexandru,,,Savin,a0wVz000007V8N3IAK,Romania,alexsavin89@yahoo.com,Futures,Individual,,,5/14/2026 10:51:06 AM
+25,001Vz00000hwxgfIAA,003Vz00000sZPUMIA4,Abdul Aziz,,,AL SWEILEH,a0wVz000007VqsjIAC,France,abdulaziz.alsweilh@gmail.com,Futures,Individual,,TSTVAFES,5/14/2026 11:09:39 AM
+26,001Vz00000i12ZVIAY,003Vz00000se137IAA,Ariel,,,Dujka,a0wVz000007WhCHIA0,Poland,arieldujka.ad@gmail.com,Equities;Futures Options;Futures,Individual,,,5/14/2026 12:18:02 PM
+27,001Vz00000i0zBqIAI,003Vz00000sfNw1IAE,Emre,,,Karademir,a0wVz000007WkrhIAC,Germany,1997.karademir@gmail.com,Equities;Futures,Individual,,MULTAGMD,5/14/2026 12:50:29 PM
+28,001Vz00000i2dvFIAQ,003Vz00000sfkW2IAI,Emanuele,,,Grassi,a0wVz000007WqInIAK,Italy,emanuele.grassi@live.com,Equities;Futures Options;Futures,Individual,,,5/14/2026 2:01:08 PM
+29,0015w00002cPrsUAAS,0035w00003ZDumzAAD,Gabriel,,,Lukuvka,a0wVz000007X2S9IAK,Slovakia,gabriel100.lukuvka@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/14/2026 4:48:32 PM
+30,001Vz000007JrnlIAC,003Vz00000AqDWfIAN,Henk,,,Meluccio,a0wVz000007X6aTIAS,Italy,henk1990@hotmail.it,Equities;Futures,Individual,,,5/14/2026 4:50:51 PM
+31,001Vz00000i4N7zIAE,003Vz00000sh4XXIAY,Michal,,,Svacho,a0wVz000007XCj7IAG,Slovakia,michal.svacho@gmail.com,Equities;Futures Options;Futures,Individual,,,5/14/2026 6:06:29 PM
+32,001Vz00000i6PqTIAU,003Vz00000sjCY9IAM,JAVIER,,,PERAL,a0wVz000007Xk6TIAS,Spain,ppjavi227@gmail.com,Equities;Futures,Individual,,3071AEGY,5/15/2026 12:16:08 AM
+33,001Vz00000i7zrsIAA,003Vz00000ska6EIAQ,Nerea,,,Lopez Picos,a0wVz000007Y5ndIAC,Spain,lopezpicosnerea@icloud.com,Equities;Futures Options;Futures,Individual,,TORIAGMB,5/15/2026 1:20:34 PM
+34,001Vz00000i8nn2IAA,003Vz00000sltTOIAY,Jan,,,Barnet,a0wVz000007YHATIA4,Czech Republic,jan.barnet.post@gmail.com,Equities;Futures,Individual,,TSTVAFES,5/15/2026 3:51:26 PM
+35,001Vz00000i9xQvIAI,003Vz00000smRMzIAM,Joan,,,Pedro,a0wVz000007YPxdIAG,Spain,xloc.pedro.joan@gmail.com,Futures,Individual,,,5/15/2026 4:53:53 PM
+36,001Vz00000i9whnIAA,003Vz00000smQSZIA2,VARDA MOHAMMED,,,EYAD,a0wVz000007YU7hIAG,Spain,vyzenfx1@gmail.com,Equities;Futures,Individual,,WAPIAFSG,5/15/2026 5:32:35 PM
+37,001Vz00000iAILhIAO,003Vz00000smldRIAQ,coquenet,,,germain,a0wVz000007YVADIA4,France,samlepirate@protonmail.com,Futures Options;Futures,Individual,,,5/15/2026 5:53:16 PM
+38,001Vz00000iAGlKIAW,003Vz00000smkJCIAY,wesley,,,woortman,a0wVz000007YZc1IAG,Netherlands,wesleywoortman9@hotmail.com,Equities;Futures Options;Futures,Individual,,,5/15/2026 6:41:37 PM
+39,001Vz00000hM5czIAC,003Vz00000rxL3VIAU,andrea,,,angrisano,a0wVz000007YgYfIAK,Italy,angrisano.andrea@gmail.com,Equities;Futures Options;Futures,Individual,,,5/15/2026 8:05:40 PM
+40,001Vz00000C1nO0IAJ,003Vz00000IjarOIAR,Elvis,,,Lazar,a0wVz000007XdwDIAS,Romania,lazarelvis15@gmail.com,Equities;Futures,Individual,,,5/15/2026 8:33:03 PM
+41,001Vz00000iDLN3IAO,003Vz00000spmptIAA,Salitha,,,Madusanka,a0wVz000007Z4eDIAS,Romania,salithamadusanka221@gmail.com,Equities;Futures,Individual,,3071AEGY,5/16/2026 9:15:23 AM
+42,001Vz00000iD95qIAC,003Vz00000spYa4IAE,adrian,,,otico,a0wVz000007Z3exIAC,Italy,adrian.oticoit@gmail.com,Equities,Individual,,TSTVAGLL,5/16/2026 11:44:29 AM
+43,001Vz00000iDpUoIAK,003Vz00000sqMDSIA2,Giacomo,,,Mortara,a0wVz000007Z9XRIA0,Italy,myforexfundmortara@gmail.com,Equities;Futures,Individual,,,5/16/2026 1:48:27 PM
+44,001Vz00000iDwRUIA0,003Vz00000sqRprIAE,Abdullah,,,Iftikhar,a0wVz000007ZAZzIAO,Italy,abdullahiftikhar088@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/16/2026 3:08:25 PM
+45,001Vz00000iDypsIAC,003Vz00000sqUEGIA2,Megan,,,Graham,a0wVz000007ZDSzIAO,Spain,mgraham454@yahoo.com,Equities;Futures Options;Futures,Individual,,TORIAGMB,5/16/2026 3:23:50 PM
+46,001Vz00000iEGupIAG,003Vz00000sqpgtIAA,Duia,,,Darie,a0wVz000007ZKe9IAG,Germany,fernandoduia354@gmail.com,Equities;Futures,Individual,,3071AEGY,5/16/2026 7:20:03 PM
+47,001Vz00000iEN8UIAW,003Vz00000squv9IAA,Yassine,,,Hatim,a0wVz000007ZLbpIAG,France,hatim.tradingandco@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/16/2026 7:43:26 PM
+48,001Vz00000iDrbVIAS,003Vz00000sqNCmIAM,Tomas,,,Irlvek,a0wVz000007ZMknIAG,Czech Republic,tomas.thanatos@seznam.cz,Equities;Futures,Individual,,,5/16/2026 8:41:36 PM
+49,0015w00002mxx6SAAQ,0035w00003kzGTlAAM,Alessandro,,,Stoppato,a0wVz000007YvsfIAC,Italy,alexrah@gmail.com,Equities,Individual,,,5/16/2026 9:43:54 PM
+50,001Vz00000iEKTwIAO,003Vz00000sqru4IAA,Raik,,,Strassas,a0wVz000007ZPtxIAG,Austria,rstrassas@outlook.de,Equities;Futures,Individual,,,5/16/2026 10:21:34 PM
+51,001Vz00000iEED5IAO,003Vz00000sr0NmIAI,Lynda,,,Hamrani,a0wVz000007ZPp7IAG,France,i.d.d.privee@gmail.com,Equities;Futures,Individual,,ALPHAGOF,5/16/2026 10:42:38 PM
+52,001Vz00000iF5KeIAK,003Vz00000srlxqIAA,Catalin,,,Waack,a0wVz000007ZY1BIAW,Germany,cata.waack@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/17/2026 3:50:35 AM
+53,001Vz00000hi1CYIAY,003Vz00000sKUSfIAO,Vanessa Victoria,,,Jablonski,a0wVz000007SIkLIAW,France,victoriajablonski@outlook.fr,Equities;Futures,Individual,,,5/17/2026 5:50:24 AM
+54,001Vz00000iGUaKIAW,003Vz00000ssx5eIAA,Igor,,,Cojocaru,a0wVz000007ZjvtIAC,Italy,igorcojocaru27@gmail.com,Equities;Futures,Individual,,AIVTAGKD,5/17/2026 2:15:28 PM
+55,001Vz00000iG88SIAS,003Vz00000stK5XIAU,Jordy,,,Pietens,a0wVz000007Zqu9IAC,Netherlands,jordypietens8@gmail.com,Equities;Futures Options;Futures,Individual,,,5/17/2026 5:48:24 PM
+56,001Vz00000iG88SIAS,003Vz00000stK5XIAU,Jordy,,,Pietens,a0wVz000007ZrgXIAS,Netherlands,jordypietens8@gmail.com,Equities;Futures Options;Futures,Individual,,WAPIAFSG,5/17/2026 6:03:17 PM
+57,001Vz00000iGhquIAC,003Vz00000stPMuIAM,VASYLYSA,,,ILIASH,a0wVz000007ZsW9IAK,Spain,travelgreentoad@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/17/2026 6:31:14 PM
+58,001Vz00000gePh3IAE,003Vz00000rEy7RIAS,Roberto,,,Rossi Carreno,a0wVz000007Du8PIAS,Spain,zudakas@hotmail.com,Equities;Futures Options;Futures,Individual,,,5/18/2026 9:36:54 AM
+59,0015w00002t7HD4AAM,0035w00003wNRuCAAW,Jaime,,,Garcia,a0wVz000007aK93IAE,Spain,jaimegh73@gmail.com,Equities,Individual,,,5/18/2026 12:20:43 PM
+60,001Vz00000iJBZYIA4,003Vz00000svp0IIAQ,Mohri,,,Merouane,a0wVz000007aK7RIAU,France,merouane.mohri@yahoo.com,Futures,Individual,,TSTVAFES,5/18/2026 12:32:35 PM
+61,001Vz00000iFfUYIA0,003Vz00000ssg1ZIAQ,Enmanuel Jose,,,Amenta,a0wVz000007ZfYvIAK,Italy,enmanuelfx2021@gmail.com,Futures Options;Futures,Individual,,,5/18/2026 12:36:37 PM
+62,001Vz00000g0aMqIAI,003Vz00000qYdPDIA0,Kacper,,,Jasiurka,a0wVz0000074ruXIAQ,Poland,kacper.jasiurka@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/18/2026 12:44:04 PM
+63,001Vz00000g0aMqIAI,003Vz00000qYdPDIA0,Kacper,,,Jasiurka,a0wVz000007aMFhIAM,Poland,kacper.jasiurka@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/18/2026 12:52:26 PM
+64,001Vz00000ga2uNIAQ,003Vz00000rAYLKIA4,Luis Orlando,,,Lopez Palacio,a0wVz000007D8oXIAS,Spain,llopezp8911@gmail.com,Equities;Futures Options;Futures,Individual,,,5/18/2026 1:02:09 PM
+65,001Vz00000iJfHRIA0,003Vz00000swBwrIAE,Diego,,,Dazzan,a0wVz000007aMh7IAE,Italy,dazzandiego@gmail.com,Equities;Futures,Individual,,,5/18/2026 1:03:20 PM
+66,001Vz00000iJPXfIAO,003Vz00000svzVvIAI,Budyoni,,,Damyanov,a0wVz000007aMArIAM,Bulgaria,budiony@gmail.com,Equities;Futures Options;Futures,Individual,,,5/18/2026 1:11:42 PM
+67,0015w00002KDvriAAD,0035w00003FB11YAAT,bryan,,Futures,o'driscoll,a0wVz000007aPS5IAM,Ireland,b1954.od@gmail.com,Equities;Futures,Individual,,,5/18/2026 1:49:11 PM
+68,001Vz00000iKAOTIA4,003Vz00000swUQ2IAM,Yinqi,,,ZHU,a0wVz000007aSBSIA2,France,zhuyinqi0712@gmail.com,Equities;Futures Options;Futures,Individual,,0148AGGL,5/18/2026 2:11:35 PM
+69,001Vz00000iJinCIAS,003Vz00000swV4MIAU,Mika,,,Tattalainen,a0wVz000007aP3vIAE,Finland,ddspeaks@gmail.com,Equities,Individual,,,5/18/2026 2:16:54 PM
+70,001Vz00000iKrV7IAK,003Vz00000sxPTAIA2,Vito,,,Perniola,a0wVz000007aoK1IAI,Germany,perniolavito2@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/18/2026 5:13:04 PM
+71,001Vz00000iAQHdIAO,003Vz00000smu0nIAA,Plesa,,,Andrei Nicolae,a0wVz000007YWXhIAO,Romania,deiuandrey10@yahoo.com,Futures,Individual,,,5/18/2026 7:28:52 PM
+72,001Vz00000iLfI9IAK,003Vz00000sy96DIAQ,Alexandre,,,Romo,a0wVz000007aoiDIAQ,Portugal,avrrealestatept@gmail.com,Equities;Futures Options;Futures,Individual,,5036AEYD,5/18/2026 8:12:18 PM
+73,001Vz00000iLfI9IAK,003Vz00000sy96DIAQ,Alexandre,,,Romo,a0wVz000007b85pIAA,Portugal,avrrealestatept@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/18/2026 8:18:54 PM
+74,001Vz00000iLfI9IAK,003Vz00000sy96DIAQ,Alexandre,,,Romo,a0wVz000007b8iXIAQ,Portugal,avrrealestatept@gmail.com,Equities;Futures Options;Futures,Individual,,,5/18/2026 8:38:59 PM
+75,001Vz00000C1nO0IAJ,003Vz00000IjarOIAR,Elvis,,,Lazar,a0wVz000007ZdTtIAK,Romania,lazarelvis15@gmail.com,Equities;Futures,Individual,,5010AENO,5/18/2026 9:36:03 PM
+76,001Vz00000ga2uNIAQ,003Vz00000rAYLKIA4,Luis Orlando,,,Lopez Palacio,a0wVz000007bTNBIA2,Spain,llopezp8911@gmail.com,Equities,Individual,,5010AENO,5/19/2026 3:43:33 AM
+77,001Vz00000iBJCUIA4,003Vz00000snWB1IAM,Florina Ioana,,,Mecheres,a0wVz000007YmPZIA0,Spain,ioanaf13@yahoo.es,Equities;Futures Options;Futures,Individual,,0035AETY,5/19/2026 5:11:33 AM
+78,001Vz00000iBJCUIA4,003Vz00000snWB1IAM,Florina Ioana,,,Mecheres,a0wVz000007bQ4MIAU,Spain,ioanaf13@yahoo.es,Equities;Futures Options;Futures,Individual,,,5/19/2026 5:17:19 AM
+79,001Vz00000iO5AAIA0,003Vz00000t0hi7IAA,Feher,,,Bendeguz,a0wVz000007bTOnIAM,Hungary,predatorbemdeguz@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/19/2026 5:57:50 AM
+80,001Vz00000iPQsRIAW,003Vz00000t2apJIAQ,Jakub,,,Pogonowski,a0wVz000007bY1tIAE,Poland,jakub.pogonowski@gmail.com,Equities;Futures Options;Futures,Individual,,,5/19/2026 7:43:20 AM
+81,001Vz00000iPjYhIAK,003Vz00000t2jNxIAI,ERNANNDO,,,Villarreal,a0wVz000007bZHKIA2,Spain,fernandovp06@gmail.com,Equities;Futures Options;Futures,Individual,,,5/19/2026 9:06:41 AM
+82,001Vz00000iPFqYIAW,003Vz00000t2nL7IAI,Matteo,,,Sbisa,a0wVz000007baZxIAI,Italy,sbs.investimenti@gmail.com,Futures,Individual,,,5/19/2026 10:00:41 AM
+84,001Vz00000iPjYhIAK,003Vz00000t2jNxIAI,Fernando,,,Villarreal Portilla,a0wVz000007boufIAA,Spain,fernandovp06@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,5/19/2026 1:40:01 PM
+85,001Vz00000JsNXmIAN,003Vz00000VInYHIA1,Maarten,,,Ekkelkamp,a0wVz000007br69IAA,Netherlands,maartenekkel@gmail.com,Futures,Individual,,,5/19/2026 1:58:35 PM
+86,001Vz00000iPFqYIAW,003Vz00000t2nL7IAI,Matteo,,,Sbisa,a0wVz000007bsYTIAY,Italy,sbs.investimenti@gmail.com,Futures,Individual,,,5/19/2026 2:15:37 PM
+87,001Vz00000iRTPbIAO,003Vz00000t4PkwIAE,Samuel David,,,Coppin Cantero,a0wVz000007bzIDIAY,Spain,samcoppincantero@gmail.com,Equities;Futures,Individual,,0035AETY,5/19/2026 3:20:38 PM
+88,001Vz00000DbCdpIAF,003Vz00000LIy05IAD,Maria Guadalupe,,,Arias,a0wVz000007c43OIAQ,Spain,untita72@gmail.com,Equities,Individual,,,5/19/2026 4:04:09 PM
+89,001Vz00000iSM2fIAG,003Vz00000t5IvtIAE,Diego,,,Correa Marruecos,a0wVz000007c7xJIAQ,Spain,diegocorreabc3@gmail.com,Equities;Futures,Individual,,,5/19/2026 4:41:26 PM
+90,001Vz00000iRE0xIAG,003Vz00000t4mWEIAY,Manfred,,,Sever,a0wVz000007c96HIAQ,Germany,manfredsever@gmail.com,Futures,Individual,,,5/19/2026 5:25:13 PM
+91,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007cDGLIA2,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,5/19/2026 5:46:22 PM
+92,001Vz00000YrqD0IAJ,003Vz00000jOcJxIAK,Rodrigo,,,Mora,a0wVz000007DWajIAG,Germany,rmoragermanytest@tradestation.com,Equities;Futures Options;Futures,Individual,,,5/19/2026 8:36:50 PM
+93,001Vz00000htEyPIAU,003Vz00000sWMNFIA4,Roy Morales,,,TSEU PROD,a0wVz000007Uqd3IAC,Spain,testtseu@gmail.com,Equities;Futures,Individual,,,5/19/2026 8:37:49 PM
+94,0015w00002J7A7MAAV,0035w00003EXc7RAAT,Andrej,,,Keppert,a0wVz000007VBWDIA4,Slovakia,19bus76@gmail.com,Equities;Futures Options;Futures,Individual,,,5/19/2026 9:23:43 PM
+95,001Vz00000iV4KZIA0,003Vz00000t87uIIAQ,Mohamad,,,Ahmadi ahmad,a0wVz000007cw29IAA,Spain,m.ahmadi.121995@gmail.com,Equities;Futures,Individual,,3071AEGY,5/20/2026 7:58:43 AM
+96,001Vz00000iWbfqIAC,003Vz00000tA78bIAC,Anne,,,Kerleo Richmond,a0wVz000007cwwbIAA,France,akerleo313@gmail.com,Equities,Individual,,TSEUAGSA,5/20/2026 8:54:48 AM
+97,001Vz00000Ry7jpIAB,003Vz00000coiKwIAI,antonio,,,strangio,a0wVz000007cytZIAQ,Italy,tokigno_2018@libero.it,Equities;Futures,Individual,,,5/20/2026 10:17:01 AM
+100,001Vz00000iTJ9KIAW,003Vz00000t6Ku5IAE,Davide,,,Domenichini,a0wVz000007cZjtIAE,Italy,doke788@gmail.com,Futures,Individual,,,5/20/2026 11:42:29 AM
+101,001Vz00000iOekXIAS,003Vz00000t1JH3IAM,Alin,,,Capra,a0wVz000007bSNtIAM,Italy,dragonbeppe05@gmail.com,Equities;Futures Options;Futures,Individual,,,5/20/2026 12:36:43 PM
+102,001Vz00000iXsJdIAK,003Vz00000tAfAHIA0,ali,,,bourenine,a0wVz000007d5QPIAY,France,bourelec@yahoo.fr,Futures,Individual,,,5/20/2026 1:11:43 PM
+103,001Vz0000031Hd0IAE,003Vz000003TbtiIAC,CARLO,,,DONADI,a0wVz000007d9qbIAA,Italy,antisocial84@libero.it,Equities;Futures Options;Futures,Individual,,,5/20/2026 2:23:48 PM
+104,001Vz0000034GhCIAU,003Vz000003YufbIAC,Carlos Javier,,,Jimenez Fernandez,a0wVz000007dTyzIAE,Spain,carlos-blank@hotmail.com,Futures,Individual,,,5/20/2026 5:12:05 PM
+105,001Vz00000ia2MwIAI,003Vz00000tCL5uIAG,Thida,,,Mok,a0wVz000007dbIDIAY,France,champlan.mok@gmail.com,Equities;Futures Options;Futures,Entity Corporation,,TSTVAGLL,5/20/2026 5:23:34 PM
+106,001Vz00000ibeLJIAY,003Vz00000tDwOUIA0,Raghuveer,,,Konda,a0wVz000007drq1IAA,Portugal,rkonda.ai@gmail.com,Futures,Individual,,,5/20/2026 8:06:27 PM
+107,001Vz00000iavcoIAA,003Vz00000tDH8JIAW,Andy,,,Brandorff,a0wVz000007dpQ1IAI,Denmark,andybrandorff00@gmail.com,Futures,Individual,,5010AENO,5/20/2026 8:07:26 PM
+108,001Vz00000P3cIXIAZ,003Vz00000aII6fIAG,Jorge,,,Reinoso,a0wVz000007N8KDIA0,Spain,jorgereinosog@gmail.com,Equities;Futures,Individual,,,5/20/2026 10:44:27 PM
+109,001Vz00000Ry7jpIAB,003Vz00000coiKwIAI,antonio,,,strangio,a0wVz000007cytZIAQ,Italy,tokigno_2018@libero.it,Equities;Futures,Individual,,,5/21/2026 8:41:00 AM
+110,001Vz00000Ry7jpIAB,003Vz00000coiKwIAI,antonio,,,strangio,a0wVz000007f3nVIAQ,Italy,tokigno_2018@libero.it,Equities;Futures,Individual,,,5/21/2026 9:13:20 AM
+111,001Vz00000iOekXIAS,003Vz00000t1JH3IAM,Alin,,,Capra,a0wVz000007f4GXIAY,Italy,dragonbeppe05@gmail.com,Equities;Futures,Individual,,,5/21/2026 9:33:21 AM
+112,001Vz00000iewjuIAA,003Vz00000tHIXAIA4,Rico,,,Unger,a0wVz000007fBLFIA2,Germany,trading@ru-invest.de,Equities;Futures,Individual,,,5/21/2026 12:19:18 PM
+113,001Vz00000if6ZZIAY,003Vz00000tHQw5IAG,Jaap,,,Copier,a0wVz000007fBebIAE,Netherlands,jaap.copier@gmail.com,Futures,Individual,,,5/21/2026 12:28:11 PM
+114,001Vz00000iQo6HIAS,003Vz00000t3fjhIAA,Sindy Janeth,,,Morales Gonzalez,a0wVz000007boQ1IAI,Italy,sindymorales1234@gmail.com,Equities;Futures,Individual,,3071AEGY,5/21/2026 1:02:08 PM
+115,001Vz00000ig6E9IAI,003Vz00000tIaGfIAK,Dominic,,,Shambamuto,a0wVz000007fKGTIA2,Poland,domshamba@gmail.com,Equities;Futures,Individual,,,5/21/2026 1:43:41 PM
+116,001Vz00000ig6E9IAI,003Vz00000tIaGfIAK,Dominic,,,Shambamuto,a0wVz000007fKErIAM,Poland,domshamba@gmail.com,Equities;Futures,Individual,,,5/21/2026 1:48:48 PM
+117,001Vz00000igCufIAE,003Vz00000tIfQ1IAK,Ana,,,Tena Aguinaga,a0wVz000007fMjhIAE,Spain,anika7@hotmail.com,Equities;Futures,Individual,,0035AETY,5/21/2026 2:00:30 PM
+118,001Vz00000igQhVIAU,003Vz00000tItXpIAK,Nikolay,,,Dimitrov,a0wVz000007fP6UIAU,Bulgaria,maxizori@gmail.com,Equities;Futures,Individual,,3071AEGY,5/21/2026 3:25:55 PM
+119,0015w00002OLNDKAA5,0035w00003JQr6DAAT,Atle,,,Blekastad,a0wVz000007fZFVIA2,Norway,atleblekastad@gmail.com,Equities;Futures,Individual,,,5/21/2026 3:26:59 PM
+120,001Vz00000hoMKkIAM,003Vz00000sRQAcIAO,Roman,,,Medvedev,a0wVz000007VVujIAG,Cyprus,msterku@gmail.com,Equities;Futures,Individual,,,5/21/2026 4:14:28 PM
+121,001Vz00000ihOowIAE,003Vz00000tKES9IAO,Gustavo,,,Rota Rago,a0wVz000007fgX9IAI,Netherlands,gusrota66@hotmail.com,Equities;Futures Options;Futures,Individual,,ABCXAFWT,5/21/2026 5:27:56 PM
+122,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007ftSkIAI,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,5/21/2026 5:55:59 PM
+123,001Vz00000iS6xCIAS,003Vz00000t4x44IAA,Samuele,,,Manservigi,a0wVz000007cAAPIA2,Italy,samuelemanservigi@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/21/2026 6:19:29 PM
+124,001Vz00000iig40IAA,003Vz00000tLjtpIAC,Marian,,,Raileanu,a0wVz000007gFTFIA2,Romania,marianraileanu86@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/21/2026 9:10:43 PM
+125,001Vz00000htEyPIAU,003Vz00000sWMNFIA4,Roy Morales,,,TSEU PROD,a0wVz000007gGHFIA2,Spain,testtseu@gmail.com,Equities;Futures,Individual,,,5/21/2026 9:14:12 PM
+126,001Vz00000ijQgBIAU,003Vz00000tMjzhIAC,Ilaria,,,Basso,a0wVz000007gJVSIA2,Italy,ilariabasso77@outlook.com,Futures,Individual,,,5/21/2026 10:45:09 PM
+127,001Vz00000Xy9jpIAB,003Vz00000iRYIoIAO,Rodrigo,,,Italytest,a0wVz000007EufpIAC,Italy,rodsitalytest@gmail.com,Equities;Futures Options;Futures,Individual,,,5/21/2026 10:58:24 PM
+128,001Vz00000ijrN2IAI,003Vz00000tN5U0IAK,Mohammed,,,Al-Sabahi,a0wVz000007gUC9IAM,Romania,tr1sabahitr@hotmail.com,Equities;Futures Options;Futures,Individual,,,5/22/2026 1:43:51 AM
+129,001Vz00000iGlWKIA0,003Vz00000stEeNIAU,Chris,,,Aigbokhan,a0wVz000007cD6fIAE,Ireland,chrisaigbokhan@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,5/22/2026 10:49:51 AM
+130,001Vz00000ikC6TIAU,003Vz00000tNHq5IAG,Karl Anders,,,Clarberg,a0wVz000007gR9XIAU,Sweden,k.anders.clarberg@gmail.com,Equities;Futures,Individual,,TSEUAGSA,5/22/2026 12:43:14 PM
+131,001Vz00000ilZgyIAE,003Vz00000tOnmJIAS,Mbarka,,,el hachchade,a0wVz000007gtX7IAI,Italy,zakarino0912@gmail.com,Equities;Futures,Individual,,,5/22/2026 1:02:23 PM
+132,001Vz00000hMGgTIAW,003Vz00000rxN0UIAU,Pete,,,Commstock,a0wVz000007h1zJIAQ,Netherlands,petercomstock2004@yahoo.co.uk,Equities;Futures,Individual,,TSEUAGSA,5/22/2026 2:41:27 PM
+133,001Vz00000imUKIIA2,003Vz00000tPbG4IAK,Petar,,,Mikus,a0wVz000007h9iLIAQ,Croatia,psycheeys@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/22/2026 3:36:33 PM
+134,001Vz00000inIIbIAM,003Vz00000tQRGDIA4,Massimo,,,Buso,a0wVz000007h8ntIAA,Spain,n4uxone@gmail.com,Futures,Individual,,,5/22/2026 3:37:15 PM
+135,001Vz00000iiD8HIAU,003Vz00000tL8kTIAS,Alejandro Daniel,,,Blasina,a0wVz000007hGyLIAU,Spain,alejandrodanielblasina@gmail.com,Equities;Futures,Individual,,,5/22/2026 4:33:50 PM
+136,001Vz00000ipJP3IAM,003Vz00000tSbplIAC,Mohamed,,,Gaye,a0wVz000007he4bIAA,Italy,momogaye24@gmail.com,Equities;Futures,Individual,,,5/22/2026 8:40:03 PM
+137,0015w00002K8p2fAAB,0035w00003EYKfMAAX,Koch,,Futures,Juraj,a0wVz000006DoWbIAK,Slovakia,forestprogress@forestprogress.com,Equities;Futures,Individual,,0035AETY,5/23/2026 8:01:21 AM
+138,001Vz00000irjP3IAI,003Vz00000tUuQ5IAK,Freddie,,,Delia,a0wVz000007i51ZIAQ,Malta,djn.delia@gmail.com,Equities;Futures Options;Futures,Individual,,,5/23/2026 9:56:26 AM
+141,001Vz00000iS6xCIAS,003Vz00000t4x44IAA,Samuele,,,Manservigi,a0wVz000007cAAPIA2,Italy,samuelemanservigi@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/23/2026 10:22:59 AM
+143,001Vz00000irV9DIAU,003Vz00000tUiMSIA0,GRIGORIOS,,,KAZANTZIS,a0wVz000007iE85IAE,Greece,grigorios.kazantzis@protonmail.com,Equities;Futures,Individual,,TSTVAGLL,5/23/2026 1:12:18 PM
+144,001Vz00000ircYuIAI,003Vz00000tVQg5IAG,Fadi,,,Alamassi,a0wVz000007iGt3IAE,Romania,mijisid483@nuitx.com,Futures,Individual,,TSTVAFES,5/23/2026 2:01:52 PM
+145,0015w00002KBlOjAAL,0035w00003F8qTqAAJ,Mirko,,,Teuber,a0wVz000007iExiIAE,Germany,mirko.teuber@web.de,Equities;Futures Options;Futures,Individual,,,5/23/2026 3:17:26 PM
+146,001Vz00000isqF7IAI,003Vz00000tVemLIAS,Sven,,,Grosse,a0wVz000007iWL7IAM,Germany,info@cubemediadesign.de,Equities;Futures,Individual,,,5/23/2026 7:24:42 PM
+147,001Vz00000irxAdIAI,003Vz00000tVbrdIAC,Agris,,,Zakis,a0wVz000007iKLZIA2,Iceland,agriszakis30@gmail.com,Equities;Futures,Individual,,0035AETY,5/23/2026 8:19:49 PM
+148,001Vz00000itoxOIAQ,003Vz00000tXLpBIAW,King,,,Rulion,a0wVz000007iliLIAQ,Austria,rulionredlionkingofanimals@gmail.com,Equities;Futures,Individual,,TSTVAGLL,5/24/2026 3:06:06 AM
+149,001Vz00000iuJeZIAU,003Vz00000tXfpWIAS,Rajka,,,Persson,a0wVz000007iqoTIAQ,Sweden,rajper@hotmail.se,Equities;Futures,Individual,,3071AEGY,5/24/2026 7:18:38 AM
+150,001Vz00000iuXPlIAM,003Vz00000tXp45IAC,Eric,,,Petersen,a0wVz000007isALIAY,Germany,autocenter-petersen@t-online.de,Equities,Individual,,,5/24/2026 8:13:02 AM
+151,0015w00002VFkAlAAL,0035w00003RK0mTAAT,Merlin Joerg,,,Schaefer,a0wVz000007j2HlIAI,Germany,merlinschaefer1@gmx.de,Equities;Futures Options;Futures,Individual,,3071AEGY,5/24/2026 2:10:07 PM
+152,001Vz00000ivDvFIAU,003Vz00000tYPifIAG,Grace Gloria,,,Namatovu,a0wVz000007j3k5IAA,Denmark,glorialubega@hotmail.com,Equities;Futures Options;Futures,Individual,,,5/24/2026 5:46:57 PM
+153,001Vz00000iuJeZIAU,003Vz00000tXfpWIAS,Rajka,,,Persson,a0wVz000007jEpBIAU,Sweden,rajper@hotmail.se,Equities;Futures,Individual,,,5/24/2026 7:27:20 PM
+154,001Vz00000iviZNIAY,003Vz00000tZ0WyIAK,Usman,,,Ali,a0wVz000007jISzIAM,Italy,usman.jutt009@icloud.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/24/2026 9:55:47 PM
+155,0015w00002J7NQ5AAN,0035w00003EXpE8AAL,Vasile,,,Nasui urdas,a0wVz000007iYDFIA2,Spain,basinasu71@gmail.com,Equities;Futures,Individual,,0035AETY,5/25/2026 3:52:50 AM
+156,001Vz00000YqK77IAF,003Vz00000jMox7IAC,Jozsef,,,Koteles,a0wVz000007irpNIAQ,Hungary,joszterster@gmail.com,Equities;Futures,Individual,,,5/25/2026 8:10:12 AM
+157,001Vz00000ixXY6IAM,003Vz00000tb4xqIAA,Casper,,,van Acht,a0wVz000007jZNNIA2,Netherlands,caspervanacht@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,5/25/2026 8:53:08 AM
+158,001Vz00000iPFqYIAW,003Vz00000t2nL7IAI,Matteo,,,Sbisa,a0wVz000007isyLIAQ,Italy,sbs.investimenti@gmail.com,Futures,Individual,,,5/25/2026 12:27:41 PM
+159,001Vz00000iyhDdIAI,003Vz00000tbzsrIAA,Elizabetg,,,Baryoh,a0wVz000007jkInIAI,France,jessiedeen007@gmail.com,Equities;Futures Options;Futures,Individual,,,5/25/2026 2:12:37 PM
+160,001Vz00000izFlZIAU,003Vz00000tcdiDIAQ,Alvaro Felix,,,Beltran Albarran,a0wVz000007jmneIAA,Spain,alvarobeltran1@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/25/2026 4:31:49 PM
+161,001Vz00000ize41IAA,003Vz00000td08ZIAQ,Michele,,,Scalzotto,a0wVz000007jfPbIAI,Italy,scalzottomichele@gmail.com,Equities;Futures,Individual,,RULEAGKS,5/25/2026 5:46:36 PM
+162,001Vz00000irciaIAA,003Vz00000tUrAUIA0,Antonello,,,alzari,a0wVz000007jxntIAA,Italy,m4n1.13.420@proton.me,Equities;Futures Options;Futures,Individual,,0035AETY,5/25/2026 6:48:52 PM
+163,001Vz00000j0cg6IAA,003Vz00000tdsLsIAI,Joel,,,Andrade,a0wVz000007k6BFIAY,Portugal,joel.p.andrade@hotmail.com,Equities;Futures Options;Futures,Individual,,,5/25/2026 10:01:32 PM
+164,001Vz00000i673tIAA,003Vz00000sirBBIAY,Valmir,,,Salihu,a0wVz000007jjbFIAQ,France,salihuvalmir98@gmail.com,Equities;Futures Options;Futures,Individual,,,5/25/2026 10:26:02 PM
+165,001Vz00000j03FWIAY,003Vz00000tdMqmIAE,Luigi,,,Russo,a0wVz000007k8eTIAQ,Italy,luigiy@gmail.com,Equities;Futures Options;Futures,Individual,,,5/25/2026 11:27:32 PM
+166,001Vz00000j1WNJIA2,003Vz00000tf5X7IAI,Mohamad Dib,,,Skhni,a0wVz000007kBpGIAU,Germany,mohammadsakhni@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/26/2026 3:25:52 AM
+167,001Vz00000j1weLIAQ,003Vz00000tfjBBIAY,Dimitris,,,Nikolaidis,a0wVz000007kNlZIAU,Cyprus,dnikolaidis02@gmail.com,Equities;Futures Options;Futures,Individual,,,5/26/2026 6:44:03 AM
+168,001Vz00000j20ZuIAI,003Vz00000tfn6kIAA,Mateo,,,Sabuz Garcia,a0wVz000007kO6XIAU,Spain,mateo.sabuz.garcia@gmail.com,Futures,Individual,,,5/26/2026 6:51:42 AM
+169,001Vz00000irV9DIAU,003Vz00000tUiMSIA0,GRIGORIOS,,,KAZANTZIS,a0wVz000007iFs9IAE,Greece,grigorios.kazantzis@protonmail.com,Equities;Futures,Individual,,,5/26/2026 12:15:47 PM
+170,001Vz00000j2zFHIAY,003Vz00000thHqjIAE,ich,,,bin,a0wVz000007kfYnIAI,Germany,hsanb628@gmail.com,Equities;Futures,Individual,,TSTVAFES,5/26/2026 1:46:32 PM
+171,001Vz00000j2zFHIAY,003Vz00000thHqjIAE,ich,,,bin,a0wVz000007kg0DIAQ,Germany,hsanb628@gmail.com,Equities;Futures,Individual,,,5/26/2026 1:50:47 PM
+172,001Vz00000j2hyEIAQ,003Vz00000tgPK5IAM,Aiman,,,Akhazzan,a0wVz000007kYaXIAU,Spain,aahkazzan@gmail.com,Equities;Futures Options;Futures,Individual,,,5/26/2026 2:46:14 PM
+173,001Vz00000j2hyEIAQ,003Vz00000tgPK5IAM,Aiman,,,Akhazzan,a0wVz000007klmHIAQ,Spain,aahkazzan@gmail.com,Equities;Futures Options;Futures,Individual,,,5/26/2026 2:58:24 PM
+174,001Vz00000j3YssIAE,003Vz00000thmeRIAQ,Tiziana,,,Garzonio,a0wVz000007knzNIAQ,Italy,garzoniot@gmail.com,Equities,Individual,,,5/26/2026 3:53:17 PM
+175,001Vz00000j2hyEIAQ,003Vz00000tgPK5IAM,Aiman,,,Akhazzan,a0wVz000007kqM9IAI,Spain,aahkazzan@gmail.com,Equities;Futures Options;Futures,Individual,,,5/26/2026 4:00:18 PM
+176,001Vz00000j4Qd7IAE,003Vz00000tiJyZIAU,Toby,,,Jacobs,a0wVz000007kvFNIAY,Norway,jakobsentobiashelgesen@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,5/26/2026 4:13:29 PM
+177,001Vz00000j3X0mIAE,003Vz00000thvPyIAI,Fabian,,,Wuest,a0wVz000007kwmXIAQ,Germany,fabz.wuest@gmail.com,Equities;Futures,Individual,,0035AETY,5/26/2026 4:34:17 PM
+178,001Vz00000j60l0IAA,003Vz00000tkPGiIAM,Nicolas,,,Lagerman,a0wVz000007lNbRIAU,Germany,nlager7@gmail.com,Equities;Futures,Individual,,,5/26/2026 8:46:29 PM
+179,001Vz00000jAcRvIAK,003Vz00000tol7KIAQ,Osaretin,,,IGIEBOR,a0wVz000007mPjFIAU,France,osaretin.igiebor@yahoo.com,Equities;Futures Options;Futures,Individual,,,5/27/2026 4:49:09 PM
+180,001Vz00000jBpEzIAK,003Vz00000tq0yjIAA,nageswarao,,,uddavolu,a0wVz000007mcGgIAI,Italy,nageswararao0011@gmail.com,Equities;Futures,Individual,,,5/27/2026 6:16:27 PM
+181,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007hky1IAA,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,5/27/2026 7:20:01 PM
+182,001Vz00000jCcE5IAK,003Vz00000tqkjxIAA,Hctor,,,Garca Borrego,a0wVz000007msV7IAI,Spain,hgarcia1794@gmail.com,Equities;Futures,Individual,,,5/27/2026 8:22:40 PM
+183,001Vz00000jD1qnIAC,003Vz00000tqxsPIAQ,Falk,,,Wolsky,a0wVz000007myibIAA,Spain,falk@silver-surfer.cloud,Equities,Individual,,0165AGRJ,5/27/2026 9:06:00 PM
+184,001Vz00000j1weLIAQ,003Vz00000tfjBBIAY,Dimitris,,,Nikolaidis,a0wVz000007kNlZIAU,Cyprus,dnikolaidis02@gmail.com,Equities;Futures Options;Futures,Individual,,,5/27/2026 9:58:44 PM
+185,001Vz00000iyhDdIAI,003Vz00000tbzsrIAA,Elizabeth,,,Baryoh,a0wVz000007nODFIA2,France,jessiedeen007@gmail.com,Equities;Futures,Individual,,,5/28/2026 7:38:26 AM
+186,001Vz00000jF0KMIA0,003Vz00000tto2wIAA,Eugenio,,,Demelio,a0wVz000007nPinIAE,Italy,ecdemelio@gmail.com,Equities;Futures,Individual,,,5/28/2026 9:21:36 AM
+187,001Vz00000jFmwrIAC,003Vz00000tuB2jIAE,Liviu Alexandru,,,Ionescu,a0wVz000007nU49IAE,Romania,ionescu.liviu@gmail.com,Equities;Futures Options;Futures,Individual,,0148AGGL,5/28/2026 10:26:45 AM
+188,001Vz00000iWfxxIAC,003Vz00000tA8KnIAK,Vlastimil,,,Feiner,a0wVz000007cxKnIAI,Slovakia,vlasto100@gmail.com,Equities;Futures,Individual,,,5/28/2026 11:13:26 AM
+191,001Vz00000j9E4FIAU,003Vz00000tnLqpIAE,Tobias,,,Reichert,a0wVz000007m03JIAQ,Germany,wuselmann@hotmail.de,Equities;Futures,Individual,,,5/28/2026 12:42:13 PM
+192,001Vz00000jI13lIAC,003Vz00000twJU1IAM,Anmol,,,Gupta,a0wVz000007nxsXIAQ,France,anmolg2906@gmail.com,Equities;Futures Options;Futures,Individual,,,5/28/2026 3:32:03 PM
+193,001Vz00000jHzGVIA0,003Vz00000twHlaIAE,Matija,,,Reskovic,a0wVz000007nxkTIAQ,Croatia,alistrhd@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,5/28/2026 3:37:28 PM
+194,001Vz00000jJBfNIAW,003Vz00000txCdNIAU,Mohamed,,,Mahmoud Hussein,a0wVz000007oD4TIAU,Germany,mohamed.azhussein@outlook.com,Equities,Individual,,,5/28/2026 5:33:39 PM
+195,001Vz00000jJBfNIAW,003Vz00000txCdNIAU,Mohamed,,,Mahmoud Hussein,a0wVz000007oZ9pIAE,Germany,mohamed.azhussein@outlook.com,Equities,Individual,,,5/28/2026 9:16:02 PM
+196,001Vz00000jCcE5IAK,003Vz00000tqkjxIAA,Hctor,,,Garca Borrego,a0wVz000007msV7IAI,Spain,hgarcia1794@gmail.com,Equities;Futures,Individual,,,5/29/2026 12:01:06 AM
+197,001Vz00000jHzGVIA0,003Vz00000twHlaIAE,Matija,,,Reskovic,a0wVz000007o1EbIAI,Croatia,alistrhd@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/29/2026 7:46:07 AM
+198,001Vz00000jNtUvIAK,003Vz00000u0YyFIAU,Roberto,,,Matarrese,a0wVz000007p11FIAQ,Italy,matarrese.roberto@gmail.com,Equities;Futures Options;Futures,Individual,,,5/29/2026 12:08:25 PM
+199,001Vz00000jOZ4NIAW,003Vz00000u1RyoIAE,ARISTEIDIS,,,KASIMIS,a0wVz000007pGUvIAM,Greece,bigshot728@gmail.com,Equities;Futures,Individual,,0035AETY,5/29/2026 2:03:45 PM
+200,001Vz00000j3X0mIAE,003Vz00000thvPyIAI,Fabian,,,Wust,a0wVz000007kyDFIAY,Germany,fabz.wuest@gmail.com,Equities;Futures Options;Futures,Individual,,,5/29/2026 2:18:48 PM
+201,001Vz00000jOh2GIAS,003Vz00000u2TaLIAU,Philip,,,Thacker,a0wVz000007pSUUIA2,Ireland,trix101@hotmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,5/29/2026 4:08:57 PM
+202,001Vz00000jT6g5IAC,003Vz00000u6qTVIAY,Gonzalo,,,Fernandez,a0wVz000007qC97IAE,Spain,gonza.gonzother@gmail.com,Equities;Futures Options;Futures,Individual,,,5/30/2026 4:56:28 AM
+203,001Vz00000jT6g5IAC,003Vz00000u6qTVIAY,Gonzalo,,,Fernandez,a0wVz000007qCPFIA2,Spain,gonza.gonzother@gmail.com,Equities;Futures Options;Futures,Individual,,,5/30/2026 5:07:01 AM
+204,001Vz00000jSaY5IAK,003Vz00000u6BVBIA2,JAIR APARECIDO,,,GEROLIN,a0wVz000007q2g1IAA,Portugal,jagerolin@gmail.com,Equities;Futures,Individual,,0035AETY,5/30/2026 8:26:07 AM
+205,001Vz00000jUPVJIA4,003Vz00000u6xYEIAY,Thomas,,,Starrs,a0wVz000007qKzWIAU,Ireland,thomasstarrs3@hotmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,5/30/2026 1:20:29 PM
+206,001Vz00000jUGBxIAO,003Vz00000u7kXMIAY,Goetz,,,Linzenmeier,a0wVz000007qZ2TIAU,Poland,friedrichghibbelin@hotmail.com,Equities,Individual,,TSEUAGSA,5/30/2026 5:14:36 PM
+207,001Vz00000jV3SjIAK,003Vz00000u8RCTIA2,Syrus,,,Dworaczek,a0wVz000007qYmLIAU,Germany,info@numit.de,Equities;Futures Options;Futures,Individual,,TPRKAGPE,5/30/2026 5:26:10 PM
+208,001Vz00000jVzeoIAC,003Vz00000u9PQMIA2,Joyce,,,Mernin,a0wVz000007qfxWIAQ,Ireland,shopping.joyce@mernin.com,Equities;Futures,Individual,,,5/30/2026 10:21:41 PM
+209,001Vz00000jWaMfIAK,003Vz00000uA7mMIAS,Diogo,,,Leite Almeida,a0wVz000007qshpIAA,Portugal,kazumi.leite@gmail.com,Futures,Individual,,,5/31/2026 6:09:28 AM
+210,001Vz00000jWxW5IAK,003Vz00000uALirIAG,Monika Janina,,,Martyniak,a0wVz000007qu3hIAA,Germany,monisiaschulz@gmx.de,Equities;Futures,Individual,,,5/31/2026 7:55:12 AM
+211,001Vz00000jXEQUIA4,003Vz00000uAXTtIAO,Marcus,,,Pas,a0wVz000007qvpOIAQ,Germany,dpasson@posteo.de,Equities;Futures Options;Futures,Individual,,3071AEGY,5/31/2026 10:51:33 AM
+212,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000007qwDZIAY,Austria,m.schiermair@gmail.com,Equities;Futures,Individual,,,5/31/2026 10:55:29 AM
+213,001Vz00000jXGs5IAG,003Vz00000uAamjIAC,Ruben,,,Tajadura Lopez,a0wVz000007qwVJIAY,Spain,tajallo19@gmail.com,Equities,Individual,,,5/31/2026 11:18:26 AM
+214,001Vz00000jXDe9IAG,003Vz00000uAeIUIA0,Cristian,,,Mezzetti,a0wVz000007qyaLIAQ,Italy,cristian.mezzetti@outlook.com,Equities;Futures Options;Futures,Individual,,,5/31/2026 12:26:01 PM
+215,001Vz00000jXJGZIA4,003Vz00000uAidrIAC,Alexander,,,Adamczyk,a0wVz000007r2vhIAA,Poland,adamczykalex@wp.pl,Futures Options;Futures,Individual,,,5/31/2026 1:44:50 PM
+216,001Vz00000jXJGZIA4,003Vz00000uAidrIAC,Alexander,,,Adamczyk,a0wVz000007r2faIAA,Poland,adamczykalex@wp.pl,Futures Options;Futures,Individual,,,5/31/2026 2:03:49 PM
+217,001Vz00000SrWpgIAF,003Vz00000dc3hfIAA,Iliyan,,,Iliev,a0wVz000007ImgTIAS,Bulgaria,iliqn7899@abv.bg,Equities;Futures Options;Futures,Individual,,,5/31/2026 7:59:32 PM
+218,001Vz00000jY2iAIAS,003Vz00000uBMLBIA4,Lorenzo,,,Prucher,a0wVz000007rEjxIAE,Italy,l.prucher01@gmail.com,Equities;Futures Options;Futures,Individual,,,5/31/2026 7:59:44 PM
+219,001Vz00000jXzpHIAS,003Vz00000uBO5HIAW,Patrik,,,Lukso,a0wVz000007rHUvIAM,Slovakia,patricksova@gmail.com,Equities;Futures Options;Futures,Individual,,,5/31/2026 11:34:28 PM
+220,001Vz00000jZFdPIAW,003Vz00000uD4grIAC,Luka,,,Boric,a0wVz000007rYSXIA2,Croatia,luka.boric@sales-dog.com,Equities,Individual,,,6/1/2026 6:46:32 AM
+221,001Vz00000jZw5fIAC,003Vz00000uDd4vIAC,Braulio Fidel,,,Santana Suarez,a0wVz000007rew9IAA,Spain,bratrader@outlook.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/1/2026 11:07:25 AM
+222,001Vz00000jX2sRIAS,003Vz00000uAPuZIAW,Jbara,,,Wafa,a0wVz000007rC3pIAE,France,sarah.benicd@gmail.com,Equities;Futures Options;Futures,Individual,,,6/1/2026 11:23:10 AM
+223,001Vz00000jAcRvIAK,003Vz00000tol7KIAQ,Osaretin,,,IGIEBOR,a0wVz000007rkGnIAI,France,osaretin.igiebor@yahoo.com,Equities;Futures Options;Futures,Individual,,,6/1/2026 12:47:55 PM
+224,001Vz00000ja9SfIAI,003Vz00000uDlthIAC,balaradj,,,oussama,a0wVz000007ri8XIAQ,France,oussamabalaradj12@gmail.com,Equities;Futures,Individual,,3071AEGY,6/1/2026 1:01:59 PM
+225,001Vz00000ja9SfIAI,003Vz00000uDlthIAC,balaradj,,,oussama,a0wVz000007riq5IAA,France,oussamabalaradj12@gmail.com,Equities;Futures,Individual,,3071AEGY,6/1/2026 1:12:22 PM
+226,001Vz00000jaBUVIA2,003Vz00000uEIZVIA4,Abdenacer,,,Nourine,a0wVz000007rpWbIAI,France,lcncbjckfjc@gmail.com,Equities;Futures,Individual,,,6/1/2026 1:37:28 PM
+227,001Vz00000jSaY5IAK,003Vz00000u6BVBIA2,JAIR APARECIDO,,,GEROLIN,a0wVz000007q3c5IAA,Portugal,jagerolin@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/1/2026 2:16:40 PM
+228,001Vz00000jaYR4IAM,003Vz00000uE8taIAC,Milad,,,Kakar,a0wVz000007ruODIAY,Netherlands,mkakar19@hotmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/1/2026 3:33:37 PM
+229,001Vz00000jSaY5IAK,003Vz00000u6BVBIA2,JAIR APARECIDO,,,GEROLIN,a0wVz000007s9ALIAY,Portugal,jagerolin@gmail.com,Equities;Futures,Individual,,,6/1/2026 4:20:11 PM
+230,001Vz00000jc9ZpIAI,003Vz00000uFp3ZIAS,Nayely,,,Munoz,a0wVz000007sCbFIAU,Italy,munozrivasnayely60@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/1/2026 5:03:35 PM
+231,001Vz00000jc9ZpIAI,003Vz00000uFp3ZIAS,Nayely,,,Munoz,a0wVz000007sFCXIA2,Italy,munozrivasnayely60@gmail.com,Equities;Futures,Individual,,,6/1/2026 5:15:39 PM
+232,001Vz00000i9xQvIAI,003Vz00000smRMzIAM,Joan,,,Pedro,a0wVz000007sNjZIAU,Spain,xloc.pedro.joan@gmail.com,Futures,Individual,,TSEUAGSA,6/1/2026 6:27:18 PM
+233,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007sRYfIAM,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,6/1/2026 6:50:54 PM
+234,001Vz00000jcKgcIAE,003Vz00000uG1OMIA0,SEYED HOSSEIN,,,TAHAVORI,a0wVz000007sRf7IAE,Greece,hosseintahavorii@gmail.com,Equities;Futures Options;Futures,Individual,,,6/1/2026 7:06:34 PM
+235,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007sVNlIAM,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,6/1/2026 7:18:17 PM
+236,001Vz00000jaBUVIA2,003Vz00000uEIZVIA4,Abdenacer,,,Nourine,a0wVz000007sXasIAE,France,lcncbjckfjc@gmail.com,Equities;Futures,Individual,,,6/1/2026 7:38:05 PM
+237,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007sYrtIAE,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,6/1/2026 7:40:10 PM
+238,001Vz00000jc8nXIAQ,003Vz00000uFj9aIAC,Zhayron,,,Davelaar,a0wVz000007sIaDIAU,Aruba,zhayrondavelaar@gmail.com,Equities;Futures Options;Futures,Individual,,,6/1/2026 8:07:24 PM
+239,001Vz00000jfBFMIA2,003Vz00000uIzUJIA0,BASIL,,,TAAN,a0wVz000007sm0PIAQ,Germany,baseltaan1990@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,6/1/2026 9:42:48 PM
+240,001Vz00000jfBFMIA2,003Vz00000uIzUJIA0,BASIL,,,TAAN,a0wVz000007snXZIAY,Germany,baseltaan1990@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/1/2026 9:47:43 PM
+241,001Vz00000jjj2JIAQ,003Vz00000uO2RpIAK,Vincenzo,,,Misuraca,a0wVz000007tHLxIAM,Italy,misuraca77@gmail.com,Equities;Futures Options;Futures,Individual,,,6/2/2026 9:25:55 AM
+242,001Vz00000jVzeoIAC,003Vz00000u9PQMIA2,Joyce,,,Mernin,a0wVz000007sJXtIAM,Ireland,shopping.joyce@mernin.com,Equities;Futures,Individual,,,6/2/2026 9:46:58 AM
+243,001Vz00000jX2sRIAS,003Vz00000uAPuZIAW,Jbara,,,Wafa,a0wVz000007rfqbIAA,France,sarah.benicd@gmail.com,Equities;Futures Options;Futures,Individual,,,6/2/2026 10:52:36 AM
+244,001Vz00000jl6RRIAY,003Vz00000uOxoHIAS,Marco,,,Malaguti,a0wVz000007tT29IAE,Italy,m.malaguti@protonmail.ch,Equities,Individual,,,6/2/2026 1:06:26 PM
+245,001Vz00000ivSb5IAE,003Vz00000tYjL0IAK,Filip,,,Nosek,a0wVz000007jEafIAE,Czech Republic,fqwertzn@gmail.com,Equities,Individual,,,6/2/2026 2:20:15 PM
+246,001Vz00000jlnBSIAY,003Vz00000uPdsVIAS,Saad Ali,,,Shouket,a0wVz000007towDIAQ,Norway,saad.ali.shouket@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/2/2026 3:04:49 PM
+247,001Vz00000jmpfqIAA,003Vz00000uQQ1yIAG,Yehia,,,Fahmy,a0wVz000007u0vlIAA,Spain,shnidir540@gmail.com,Equities;Futures,Individual,,3071AEGY,6/2/2026 4:23:47 PM
+248,001Vz00000jmeNrIAI,003Vz00000uQXxmIAG,Ursulescu,,,Ana,a0wVz000007u4phIAA,Romania,danyursulescu@gmail.com,Equities;Futures,Individual,,,6/2/2026 4:46:59 PM
+249,001Vz00000jnC7oIAE,003Vz00000uR6Z1IAK,Rafael,,,Gonzalez gimenez,a0wVz000007uJtZIAU,Spain,rafagonzalezgimenez@gmail.com,Equities;Futures Options;Futures,Individual,,,6/2/2026 6:36:21 PM
+250,001Vz00000jrHDkIAM,003Vz00000uSKZsIAO,Eoup,,,Sechrin,a0wVz000007uXmrIAE,Greece,esechrin003@gmail.com,Equities;Futures,Individual,,0035AETY,6/2/2026 8:13:25 PM
+251,001Vz00000jhzw0IAA,003Vz00000uLuIMIA0,BADR,,,BOUKHARI,a0wVz000007ul0DIAQ,Lithuania,hcbchaimae@gmail.com,Equities;Futures,Individual,,,6/2/2026 10:45:53 PM
+252,001Vz00000jjxzhIAA,003Vz00000uNzlhIAC,Tom,,,Testu,a0wVz000007tGg1IAE,France,tomtestu13@gmail.com,Equities;Futures,Individual,,,6/3/2026 5:53:14 AM
+253,001Vz00000k988jIAA,003Vz00000uUobpIAC,Hans-Joachim,,,Kraemer,a0wVz000007v3jVIAQ,Germany,kraemer@innere.med.uni-giessen.de,Equities;Futures,Individual,,0147AFXU,6/3/2026 6:03:42 AM
+254,001Vz00000k9VOfIAM,003Vz00000uV5ZRIA0,Jens,,,Piroth,a0wVz000007v529IAA,Germany,jenspiroth@gmx.de,Equities;Futures Options;Futures,Individual,,TSTVAFES,6/3/2026 7:35:36 AM
+255,001Vz00000k8xoSIAQ,003Vz00000uVBN7IAO,Florian,,,Delamotte,a0wVz000007v69VIAQ,France,florian.delamotte@xeilos.fr,Futures,Individual,,,6/3/2026 7:49:41 AM
+256,001Vz00000JsNXmIAN,003Vz00000VInYHIA1,Maarten,,,Ekkelkamp,a0wVz000007fzQ6IAI,Netherlands,maartenekkel@gmail.com,Futures,Individual,,,6/3/2026 10:32:11 AM
+257,0015w00002rCtuPAAS,0035w00003rtTrgAAE,Salim,,,Chujfi La Roche,a0wVz000007vLYLIA2,Germany,salim@chujfi.com,Futures,Individual,,TSEUAGSA,6/3/2026 1:11:25 PM
+258,001Vz00000kArKlIAK,003Vz00000uWNyxIAG,Hansy,,,Ferguson,a0wVz000007vUwbIAE,Slovenia,think42379@gmail.com,Equities;Futures,Individual,,,6/3/2026 2:21:42 PM
+259,001Vz00000kBEErIAO,003Vz00000uWRxnIAG,Hassan,,,Abid,a0wVz000007vUzpIAE,Slovenia,t.hink42379@gmail.com,Equities;Futures,Individual,,,6/3/2026 2:22:12 PM
+260,001Vz00000kBMNhIAO,003Vz00000uWshlIAC,Johnson,,,Lilly,a0wVz000007vYQjIAM,Slovenia,thi.nk42379@gmail.com,Equities;Futures,Individual,,,6/3/2026 2:43:14 PM
+261,001Vz00000kBMp7IAG,003Vz00000uWt4LIAS,Bsha,,,Bsnsna,a0wVz000007vYiTIAU,Slovenia,u.f916112@gmail.com,Equities;Futures,Individual,,,6/3/2026 2:44:18 PM
+262,001Vz00000kAVfzIAG,003Vz00000uX0AfIAK,Stephen,,,Crowe,a0wVz000007vanVIAQ,Ireland,stephencrowe145@gmail.com,Equities;Futures,Individual,,,6/3/2026 3:01:13 PM
+263,001Vz00000kBWy9IAG,003Vz00000uX2yrIAC,Albin,,,Brnebck,a0wVz000007vbd7IAA,Sweden,signasignum@gmail.com,Equities;Futures,Individual,,,6/3/2026 3:15:55 PM
+264,001Vz00000kBfADIA0,003Vz00000uXB2rIAG,Carsten,,,Tschritter,a0wVz000007vdVFIAY,Germany,ctschritter@gmx.net,Equities;Futures Options;Futures,Individual,,,6/3/2026 3:17:27 PM
+265,001Vz00000kBHPhIAO,003Vz00000uWzpiIAC,Shoaib,,,Sahj,a0wVz000007vfLlIAI,Slovenia,shoaibhitlar4@gmail.com,Equities;Futures,Individual,,,6/3/2026 3:31:40 PM
+266,001Vz00000k988jIAA,003Vz00000uUobpIAC,Hans-Joachim,,,Kraemer,a0wVz000007vh2bIAA,Germany,kraemer@innere.med.uni-giessen.de,Equities;Futures Options;Futures,Individual,,,6/3/2026 3:41:45 PM
+267,001Vz00000kBMQvIAO,003Vz00000uWsoDIAS,Vilius,,,Valeika,a0wVz000007vYSLIA2,Lithuania,viliusv@hotmail.com,Equities;Futures,Individual,,,6/3/2026 3:50:21 PM
+268,001Vz00000kBMQvIAO,003Vz00000uWsoDIAS,Vilius,,,Valeika,a0wVz000007vlMLIAY,Lithuania,viliusv@hotmail.com,Equities;Futures,Individual,,,6/3/2026 4:10:04 PM
+269,001Vz00000kBMQvIAO,003Vz00000uWsoDIAS,Vilius,,,Valeika,a0wVz000007vqaYIAQ,Lithuania,viliusv@hotmail.com,Equities;Futures,Individual,,,6/3/2026 4:48:25 PM
+270,001Vz00000kC9MqIAK,003Vz00000uXxfOIAS,Lukas,,,Martyniak,a0wVz000007vgzOIAQ,Germany,lukasmartyniak@gmx.de,Equities;Futures,Individual,,,6/3/2026 5:05:29 PM
+271,001Vz00000kD2vyIAC,003Vz00000uYZr8IAG,Sohrab,,,Hosseini,a0wVz000007w2BtIAI,Norway,sohrabhosseini20@yahoo.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/3/2026 6:25:36 PM
+272,001Vz00000kCwaVIAS,003Vz00000uYIldIAG,Lukas,,,Veikalas,a0wVz000007w6QnIAI,Lithuania,lukasveikalas0312@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/3/2026 7:01:08 PM
+273,001Vz00000h7bmsIAA,003Vz00000rhwIMIAY,Hans-Werner,,,Goentgen,a0wVz000007wQ4XIAU,Germany,hans.goentgen@web.de,Equities;Futures,Individual,,,6/3/2026 9:23:42 PM
+274,001Vz00000kIAmQIAW,003Vz00000uePp4IAE,Edgar,,,J.,a0wVz000007wdo9IAA,Denmark,ndjelnsanga@gmail.com,Futures,Individual,,,6/4/2026 12:41:15 AM
+275,001Vz00000kJaN4IAK,003Vz00000uffYPIAY,Ion,,,Patrascu,a0wVz000007wstdIAA,Germany,patrascunelu73@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/4/2026 8:46:17 AM
+276,001Vz00000kJjN7IAK,003Vz00000ufctuIAA,Jordi Xavier,,,Fajas Vazquez,a0wVz000007wtT7IAI,Spain,jordifajas7@gmail.com,Equities,Individual,,,6/4/2026 9:09:41 AM
+277,001Vz00000kJqEwIAK,003Vz00000ufuijIAA,Salvatore,,,Di Dio,a0wVz000007wwdtIAA,Spain,sdidio@rocketmail.com,Equities;Futures Options;Futures,Individual,,0124AEKA,6/4/2026 11:52:25 AM
+278,001Vz00000kKbk5IAC,003Vz00000ugOC9IAM,Lars,,,Gustafsson,a0wVz000007x5Z7IAI,Spain,lars.aishe@gmail.com,Equities;Futures Options;Futures,Individual,,,6/4/2026 12:59:24 PM
+279,001Vz00000kL6ZNIA0,003Vz00000ugsoXIAQ,Simon,,,Slavik,a0wVz000007xFBtIAM,Czech Republic,simkon123@gmail.com,Equities,Individual,,5036AEYD,6/4/2026 2:11:31 PM
+280,001Vz00000kJZmAIAW,003Vz00000ufdLOIAY,Luigino,,,Scardigno,a0wVz000007xG4jIAE,Spain,luoctopus@gmail.com,Equities;Futures,Individual,,,6/4/2026 2:40:19 PM
+281,001Vz00000k8E3JIAU,003Vz00000uU70bIAC,XI,,,JIN,a0wVz000007ur7FIAQ,Malta,maltajxx@gmail.com,Equities,Individual,,0035AETY,6/4/2026 3:00:07 PM
+282,001Vz00000k8E3JIAU,003Vz00000uU70bIAC,XI,,,JIN,a0wVz000007xMV7IAM,Malta,maltajxx@gmail.com,Equities,Individual,,,6/4/2026 3:16:07 PM
+283,001Vz00000kKoSpIAK,003Vz00000ugZUBIA2,Karin,,,Schutz,a0wVz000007xMzlIAE,France,leaschock@gmail.com,Equities;Futures,Individual,,LWMSAGPC,6/4/2026 3:50:31 PM
+284,001Vz00000kMAMRIA4,003Vz00000uiCmoIAE,claudio,,,caoduro,a0wVz000007xifJIAQ,Italy,claudionio1953@gmail.com,Equities;Futures Options;Futures,Individual,,5010AENO,6/4/2026 5:30:18 PM
+285,001Vz00000kMyuJIAS,003Vz00000uimn4IAA,Nicolas,,,Baratto,a0wVz000007xrNdIAI,Romania,sneazzy@protonmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/4/2026 6:41:08 PM
+286,001Vz00000kOQLSIA4,003Vz00000ukB24IAE,RUBEN,,,RODRIGUEZ BUENO,a0wVz000007yE0rIAE,Spain,bebiruben@gmail.com,Equities;Futures Options;Futures,Individual,,,6/4/2026 10:21:34 PM
+287,001Vz00000kPZw9IAG,003Vz00000ulTcbIAE,Piotr,,,Kowalski,a0wVz000007yTG1IAM,Poland,piecioshka@gmail.com,Equities;Futures,Individual,,3071AEGY,6/5/2026 4:40:55 AM
+288,001Vz00000kQECvIAO,003Vz00000ulyEzIAI,QIHENG,,,WANG,a0wVz000007yZGbIAM,Hungary,wang_zoltan@foxmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/5/2026 9:25:07 AM
+289,001Vz000007h9vFIAQ,003Vz00000BVx5VIAT,El Hadji Abdoul Aziz,,,Gaye,a0wVz000007ybqHIAQ,France,azizgaye93@hotmail.com,Equities;Futures Options;Futures,Individual,,5036AEYD,6/5/2026 11:00:58 AM
+290,001Vz00000kQmxmIAC,003Vz00000umNV8IAM,Yari Enio,,,Siliani,a0wVz000007yeoAIAQ,Italy,y.siliani@gmail.com,Equities;Futures,Individual,,,6/5/2026 12:28:23 PM
+291,001Vz00000jXEQUIA4,003Vz00000uAXTtIAO,Marcus,,,Passon,a0wVz000007yxyrIAA,Germany,dpasson@posteo.de,Equities;Futures Options;Futures,Individual,,,6/5/2026 3:37:05 PM
+292,001Vz00000jmpfqIAA,003Vz00000uQQ1yIAG,Yehia,,,Fahmy,a0wVz000007u0vlIAA,Spain,shnidir540@gmail.com,Equities;Futures,Individual,,3071AEGY,6/5/2026 4:07:59 PM
+293,001Vz00000kSY7WIAW,003Vz00000uo4TFIAY,Natalia,,,Rzetelna,a0wVz000007z1G5IAI,Poland,norganska@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/5/2026 4:33:31 PM
+294,001Vz00000kSt2HIAS,003Vz00000uoUqfIAE,Mike,,,Von Wittendorff,a0wVz000007z3xpIAA,Denmark,mike.m.w@outlook.dk,Equities;Futures Options;Futures,Individual,,,6/5/2026 4:46:22 PM
+295,001Vz00000kQLRJIA4,003Vz00000um3eTIAQ,ANTONIO,,,LLORET TERCERO,a0wVz000007yaFtIAI,Cyprus,toni@tonilloret.es,Equities,Individual,,0148AGGL,6/5/2026 5:06:38 PM
+296,001Vz00000j9E4FIAU,003Vz00000tnLqpIAE,Tobias,,,Reichert,a0wVz000007sMkHIAU,Germany,wuselmann@hotmail.de,Equities;Futures Options,Individual,,,6/5/2026 7:34:07 PM
+297,001Vz00000josY0IAI,003Vz00000uRrEXIA0,Consuelo,,,Peguero Patino,a0wVz000007uYCfIAM,Spain,consuelo.peguero@hotmail.com,Equities,Individual,,ABCXAFWT,6/5/2026 7:54:49 PM
+298,001Vz00000kVFWaIAO,003Vz00000uqyUVIAY,Saeed,,,Adel,a0wVz000007zf8jIAA,Sweden,saeed.adil89@icloud.com,Futures Options;Futures,Individual,,,6/6/2026 1:05:13 AM
+299,001Vz00000jTqHVIA0,003Vz00000u7R9hIAE,Joel,,,Uzumefune,a0wVz000007qI4rIAE,France,joel.uzumefune@gmail.com,Equities;Futures,Individual,,3071AEGY,6/6/2026 6:43:33 AM
+300,001Vz00000kWOj5IAG,003Vz00000uryKMIAY,Daniel,,,Medveczky,a0wVz000007zrTBIAY,Hungary,medveczkydaniel@gmail.com,Equities;Futures,Individual,,,6/6/2026 7:48:48 AM
+301,001Vz00000kWothIAC,003Vz00000usLbvIAE,Robert Sebastien,,,Mantovan,a0wVz000007ztd3IAA,Netherlands,pudgyprodigy@proton.me,Equities;Futures Options;Futures,Individual,,,6/6/2026 11:27:08 AM
+302,001Vz00000kQmxmIAC,003Vz00000umNV8IAM,Yari Enio,,,Siliani,a0wVz000007yeoAIAQ,Italy,y.siliani@gmail.com,Equities;Futures,Individual,,,6/6/2026 12:57:57 PM
+303,001Vz00000kC9MqIAK,003Vz00000uXxfOIAS,Lukas,,,Martyniak,a0wVz000007vgzOIAQ,Germany,lukasmartyniak@gmx.de,Equities;Futures,Individual,,,6/6/2026 3:15:33 PM
+304,001Vz00000kXgEFIA0,003Vz00000uszfqIAA,Gisela Ivana,,,Lippold,a0wVz00000805ZNIAY,Spain,yara04sofia08@gmail.com,Equities;Futures,Individual,,TSEUAGSA,6/6/2026 5:34:27 PM
+305,001Vz00000kWxosIAC,003Vz00000ut6vlIAA,Alejandro Daniel,,,Blasina,a0wVz0000080221IAA,Spain,giseale2@outlook.es,Equities;Futures,Individual,,,6/6/2026 6:30:24 PM
+306,001Vz00000kWxosIAC,003Vz00000ut6vlIAA,Alejandro Daniel,,,Blasina,a0wVz00000809I1IAI,Spain,giseale2@outlook.es,Equities;Futures,Individual,,,6/6/2026 6:52:51 PM
+307,001Vz00000NY7gAIAT,003Vz00000Z6F3TIAV,Abdulnaser,,,Alkanj,a0wVz000007yqanIAA,Germany,adamrasog@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/6/2026 7:03:29 PM
+308,001Vz00000jmEErIAM,003Vz00000uQ7s1IAC,Nenad,,,Niki,a0wVz000007toWPIAY,Croatia,nenad.niksic@icloud.com,Equities;Futures Options;Futures,Individual,,,6/6/2026 7:40:17 PM
+309,001Vz00000jmEErIAM,003Vz00000uQ7s1IAC,Nenad,,,Niki,a0wVz0000080AChIAM,Croatia,nenad.niksic@icloud.com,Equities;Futures,Individual,,,6/6/2026 7:56:42 PM
+310,001Vz00000kZZ0PIAW,003Vz00000uv4mbIAA,Sarfaraz,,,Ahmed,a0wVz0000080SSjIAM,France,thesarfaraz@gmail.com,Equities;Futures,Individual,,3071AEGY,6/7/2026 9:00:41 AM
+311,001Vz00000kZkqLIAS,003Vz00000uvBhlIAE,Behzad,,,Kamali,a0wVz0000080VIXIA2,Finland,bkamaliabrd@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/7/2026 1:03:17 PM
+312,001Vz00000kZZ0PIAW,003Vz00000uv4mbIAA,Sarfaraz,,,Ahmed,a0wVz0000080X2bIAE,France,thesarfaraz@gmail.com,Equities;Futures,Individual,,0035AETY,6/7/2026 1:20:12 PM
+313,001Vz00000kZzpJIAS,003Vz00000uvRCvIAM,mohamed,,,afraraille,a0wVz0000080Xc5IAE,France,afraraillemohamad@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/7/2026 1:32:37 PM
+314,001Vz00000kZ4W9IAK,003Vz00000uuhQFIAY,Xavier,,,Morte,a0wVz0000080QcDIAU,Spain,xavihclc@gmail.com,Futures,Individual,,,6/7/2026 4:37:49 PM
+315,001Vz00000kaKCEIA2,003Vz00000uvi2VIAQ,Marco,,,Garbuglia,a0wVz0000080dhVIAQ,Italy,garbuglia.marco@proton.me,Equities;Futures Options;Futures,Individual,,,6/7/2026 4:45:25 PM
+316,001Vz00000ka666IAA,003Vz00000uvYXrIAM,Juan Jose,,,Mejias Boleda,a0wVz0000080fD3IAI,Spain,mejias.juanjo@gmail.com,Futures,Individual,,FUTRAFZT,6/7/2026 5:57:08 PM
+317,001Vz00000kYPcgIAG,003Vz00000uu0t8IAA,Anthony,,,O'Neill,a0wVz0000080DiEIAU,Ireland,anthonymjoneill@googlemail.com,Equities;Futures,Individual,,,6/7/2026 6:50:28 PM
+318,001Vz00000kYPcgIAG,003Vz00000uu0t8IAA,Anthony,,,O'Neill,a0wVz0000080hDFIAY,Ireland,anthonymjoneill@googlemail.com,Equities;Futures,Individual,,,6/7/2026 7:12:56 PM
+319,001Vz00000kaaDlIAI,003Vz00000uw8OLIAY,joaquin,,,romera herreros,a0wVz0000080iAvIAI,Spain,joaquinromera81@gmail.com,Futures,Individual,,,6/7/2026 8:26:13 PM
+320,001Vz00000kacQsIAI,003Vz00000uwApzIAE,Jacobo Omar,,,Salvador,a0wVz0000080kuHIAQ,Sweden,jacosalvador@gmail.com,Futures,Individual,,,6/7/2026 9:14:36 PM
+321,001Vz00000kSpq2IAC,003Vz00000uojxnIAA,Francesco,,,Sufra,a0wVz000007zGa5IAE,Italy,francesco.sufra@gmail.com,Futures,Individual,,0035AETY,6/7/2026 9:17:58 PM
+322,001Vz00000kfoMXIAY,003Vz00000uxqdRIAQ,Viktoriia,,,Zahirna,a0wVz00000813k1IAA,Poland,vikta2310@gmail.com,Equities;Futures,Individual,,,6/8/2026 9:11:27 AM
+323,001Vz00000kgAy9IAE,003Vz00000uxq0kIAA,Lorenzo,,,Carbone,a0wVz00000817qrIAA,Italy,carboshenko@protonmail.com,Equities;Futures,Individual,,,6/8/2026 12:16:18 PM
+324,001Vz00000kgtqTIAQ,003Vz00000uyo3LIAQ,Ida,,,Snll,a0wVz0000081OwXIAU,Sweden,snall.ragnar@gmail.com,Equities;Futures Options;Futures,Individual,,,6/8/2026 2:48:33 PM
+325,001Vz00000khHUXIA2,003Vz00000uzAevIAE,jose ramon,,,leon del risco,a0wVz0000081MQ5IAM,Italy,erosaky@yahoo.com,Equities;Futures,Individual,,TSTVAFES,6/8/2026 4:11:01 PM
+326,001Vz00000khHUXIA2,003Vz00000uzAevIAE,jose ramon,,,leon del risco,a0wVz0000081a85IAA,Italy,erosaky@yahoo.com,Equities;Futures,Individual,,,6/8/2026 4:14:05 PM
+327,001Vz00000khHUXIA2,003Vz00000uzAevIAE,jose ramon,,,leon del risco,a0wVz0000081aPpIAI,Italy,erosaky@yahoo.com,Equities;Futures,Individual,,,6/8/2026 4:15:42 PM
+328,001Vz00000kZZdFIAW,003Vz00000uvB8CIAU,Diego,,,Vavassori,a0wVz0000080WmTIAU,Italy,vavassoridiegocalcio@gmail.com,Equities;Futures,Individual,,0035AETY,6/8/2026 5:04:41 PM
+329,001Vz00000kZZdFIAW,003Vz00000uvB8CIAU,Diego,,,Vavassori,a0wVz0000081gDVIAY,Italy,vavassoridiegocalcio@gmail.com,Equities;Futures,Individual,,,6/8/2026 5:07:08 PM
+330,001Vz00000khl4RIAQ,003Vz00000uzfE0IAI,Sjoerd,,,van Overbeek de Meijer,a0wVz0000081gi9IAA,Netherlands,svodm1999@hotmail.com,Equities;Futures,Individual,,0035AETY,6/8/2026 5:10:24 PM
+331,001Vz00000kmJalIAE,003Vz00000v4Oz1IAE,Abokor,,,Yussuf,a0wVz0000082da9IAA,Sweden,aboyus710@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,6/9/2026 6:09:17 AM
+332,001Vz00000km9o9IAA,003Vz00000v4dWbIAI,Stanislava,,,Radomirska,a0wVz0000082f2TIAQ,Bulgaria,sdzhoganska@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/9/2026 7:03:26 AM
+333,001Vz00000kmAfNIAU,003Vz00000v4MVpIAM,Alexander,,,Graf,a0wVz0000082fNRIAY,Germany,nohman.ag@googlemail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/9/2026 7:13:32 AM
+334,001Vz00000kmE9WIAU,003Vz00000v4bkwIAA,Dyonne,,,Zager,a0wVz0000082iefIAA,Netherlands,zager.dyonne@gmail.com,Equities;Futures Options;Futures,Individual,,,6/9/2026 9:46:35 AM
+335,001Vz00000kn8YDIAY,003Vz00000v55e9IAA,David Camilo,,,Jimenez Baltanas,a0wVz0000082lCjIAI,Spain,d.jimenezbaltanas@gmail.com,Equities;Futures Options;Futures,Individual,,,6/9/2026 11:42:54 AM
+336,001Vz00000knBkAIAU,003Vz00000v59jNIAQ,Jakub,,,Gogacz,a0wVz0000082mwnIAA,Poland,lamasu31brakens@gmail.com,Equities;Futures Options;Futures,Individual,,,6/9/2026 11:55:12 AM
+337,001Vz00000kngBiIAI,003Vz00000v5Z9BIAU,Francesco,,,Cannizzaro,a0wVz0000082sHRIAY,Netherlands,francesco.cannizzaro8@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/9/2026 1:23:50 PM
+338,001Vz00000knSiEIAU,003Vz00000v5GJSIA2,Raimondo,,,Valente,a0wVz0000082y3VIAQ,Italy,raimondo991@gmail.com,Futures,Individual,,,6/9/2026 1:47:24 PM
+339,001Vz00000k9qheIAA,003Vz00000uVODtIAO,Stefano,,,Bertolino,a0wVz000007v8fxIAA,Italy,stefano.bertolino11@gmail.com,Futures,Individual,,0083AENL,6/9/2026 4:06:09 PM
+340,001Vz00000koERxIAM,003Vz00000v610fIAA,Roberto,,,Orecchia,a0wVz00000838yvIAA,Italy,roberto.orecchia@gmail.com,Futures,Individual,,,6/9/2026 4:28:54 PM
+341,001Vz00000knMBQIA2,003Vz00000v6GhDIAU,Maria,,,Fernandez,a0wVz0000083AMPIA2,Spain,morenomar1811292@gmail.com,Futures,Individual,,,6/9/2026 4:44:40 PM
+342,001Vz00000kpR3jIAE,003Vz00000v7AmeIAE,Stefan,,,Marinov,a0wVz0000083TldIAE,Bulgaria,st_marinov_2000@yahoo.com,Equities,Individual,,5036AEYD,6/9/2026 6:25:58 PM
+343,001Vz00000kr5iDIAQ,003Vz00000v8nnVIAQ,Adi,,,Zjajo,a0wVz0000083hmzIAA,Sweden,adiktm85@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/9/2026 8:12:49 PM
+344,001Vz00000kpc7EIAQ,003Vz00000v7MJ9IAM,Paul,,,Larsson,a0wVz0000083jdVIAQ,Sweden,cyber_palle@hotmail.com,Equities;Futures,Individual,,,6/9/2026 8:19:44 PM
+345,001Vz00000ktPjFIAU,003Vz00000vBCJZIA4,ALEX,,,ORIVES ALBA,a0wVz0000084CSbIAM,Spain,orives.inv@gmail.com,Equities;Futures,Individual,,,6/10/2026 6:48:18 AM
+346,001Vz00000ktvKyIAI,003Vz00000vBV7kIAG,Adem,,,Ben rhouma,a0wVz0000084FBxIAM,France,abenrhouma@hotmail.com,Equities;Futures Options;Futures,Individual,,,6/10/2026 8:55:43 AM
+347,001Vz00000ku0KbIAI,003Vz00000vBYOvIAO,Ernesto,,,Martinez de Cabredo,a0wVz0000084F77IAE,Spain,ernestomtez@gmail.com,Equities;Futures Options;Futures,Individual,,,6/10/2026 9:08:00 AM
+348,001Vz00000ka666IAA,003Vz00000uvYXrIAM,Juan Jose,,,Mejias Boleda,a0wVz0000080fD3IAI,Spain,mejias.juanjo@gmail.com,Futures,Individual,,FUTRAFZT,6/10/2026 9:08:23 AM
+349,001Vz00000irUbJIAU,003Vz00000tUiITIA0,Iker,,,Gonzalez de Zarate,a0wVz000007i3FtIAI,Spain,fisiolizarra@hotmail.com,Futures,Individual,,,6/10/2026 10:49:28 AM
+350,001Vz00000kurqLIAQ,003Vz00000vCDFGIA4,Nikolett,,,Papp-Horvath,a0wVz0000084Ma1IAE,Hungary,nicole@thejuiceline.com,Equities,Individual,,,6/10/2026 12:56:45 PM
+351,001Vz00000kujciIAA,003Vz00000vCTDXIA4,Zsolt,,,Papp,a0wVz0000084PpdIAE,Hungary,pezse90@gmail.com,Equities,Individual,,,6/10/2026 1:22:00 PM
+352,001Vz00000jNGS0IAO,003Vz00000u0NIxIAM,Nicolas,,,Brun,a0wVz000007p0bRIAQ,Spain,bambambimbim97@gmail.com,Equities;Futures,Joint Tenants in Common,,0035AETY,6/10/2026 2:15:55 PM
+353,001Vz00000kvbpxIAA,003Vz00000vD66oIAC,Oussama,,,Lbardi,a0wVz0000084VJxIAM,Malta,lbardioussama777@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/10/2026 2:38:47 PM
+354,001Vz00000krfc2IAA,003Vz00000v9TgIIAU,Cesar,,,Egea Irles,a0wVz0000083sGzIAI,Spain,cesaregir78@gmail.com,Futures,Individual,,,6/10/2026 4:03:21 PM
+355,001Vz00000kxEKcIAM,003Vz00000vEtF7IAK,Javier,,,Lopez Estrada,a0wVz0000084qppIAA,Spain,agendajavierlopez@gmail.com,Equities;Futures Options;Futures,Individual,,PLAYAGIZ,6/10/2026 6:11:30 PM
+356,001Vz00000iEED5IAO,003Vz00000sr0NmIAI,Lynda,,,Hamrani,a0wVz0000085KfpIAE,France,i.d.d.privee@gmail.com,Equities;Futures,Individual,,,6/10/2026 10:56:30 PM
+357,001Vz00000ksoi6IAA,003Vz00000vAuZZIA0,christopher,,,bissessar,a0wVz0000085U45IAE,Curacao,26chris2012@gmail.com,Equities;Futures Options;Futures,Individual,,,6/11/2026 2:55:35 AM
+358,001Vz00000ksoi6IAA,003Vz00000vAuZZIA0,christopher,,,bissessar,a0wVz00000847sjIAA,Curacao,26chris2012@gmail.com,Equities;Futures Options;Futures,Individual,,,6/11/2026 3:01:19 AM
+359,001Vz00000ku0KbIAI,003Vz00000vBYOvIAO,Ernesto,,,Martinez de Cabredo,a0wVz0000084F77IAE,Spain,ernestomtez@gmail.com,Equities;Futures Options;Futures,Individual,,,6/11/2026 3:36:37 AM
+360,001Vz00000jZrcFIAS,003Vz00000uDex3IAC,Adriano,,,Cipriano,a0wVz000007rfSPIAY,Italy,adriano.cipriano03@gmail.com,Equities;Futures Options;Futures,Individual,,,6/11/2026 8:53:46 AM
+361,001Vz00000l1LybIAE,003Vz00000vIKqfIAG,Tom-Edgar,,,Krmela,a0wVz0000085blVIAQ,Germany,tom.steckby@googlemail.com,Equities,Individual,,TATBAGLP,6/11/2026 8:56:16 AM
+362,001Vz00000k9qheIAA,003Vz00000uVODtIAO,Stefano,,,Bertolino,a0wVz0000085dIfIAI,Italy,stefano.bertolino11@gmail.com,Equities,Individual,,,6/11/2026 9:59:19 AM
+363,001Vz00000ktnKCIAY,003Vz00000vBxOvIAK,Christian,,,Niemetz,a0wVz0000084IwDIAU,Germany,niemetz.christian@gmail.com,Equities;Futures,Individual,,,6/11/2026 11:29:33 AM
+364,001Vz00000l1mSXIAY,003Vz00000vIiBRIA0,Marius,,,Wuestefeld,a0wVz0000085fQvIAI,Germany,mar.1us@gmx.de,Equities;Futures,Individual,,,6/11/2026 11:38:26 AM
+365,001Vz00000kvdYPIAY,003Vz00000vD8IHIA0,Gustavo,,,Rota Rago,a0wVz0000084Wj3IAE,Netherlands,gustavo@padelmate.nl,Equities;Futures Options;Futures,Joint Tenants with Right of Survivorship,,ABCXAFWT,6/11/2026 2:29:54 PM
+366,001Vz00000l5mXCIAY,003Vz00000vMdWXIA0,Ignacio,,,Delgado Nevado,a0wVz0000086ijJIAQ,Spain,naxetedn@gmail.com,Equities;Futures,Individual,,,6/11/2026 9:10:39 PM
+367,001Vz00000l60v7IAA,003Vz00000vMpSrIAK,Diego,,,Crespo Ramirez,a0wVz0000086l2rIAA,Spain,dcresporamire@gmail.com,Equities;Futures,Individual,,,6/11/2026 9:28:43 PM
+368,001Vz00000l7MySIAU,003Vz00000vOImBIAW,Daniel,,,Horvath,a0wVz00000877UnIAI,Hungary,horvathdanibp@gmail.com,Equities;Futures,Individual,,,6/12/2026 7:41:37 AM
+369,001Vz00000l6qU3IAI,003Vz00000vNgfHIAS,Titas,,,Sukackas,a0wVz0000087E6TIAU,Lithuania,sukackas.titas@gmail.com,Equities;Futures Options;Futures,Individual,,,6/12/2026 12:07:40 PM
+370,001Vz00000l8T6bIAE,003Vz00000vPAxpIAG,Bruno,,,Trupinic,a0wVz0000087E85IAE,Croatia,trupinicb@gmail.com,Equities;Futures Options;Futures,Individual,,5036AEYD,6/12/2026 12:08:30 PM
+371,001Vz00000l8i5uIAA,003Vz00000vPLelIAG,Congyi,,,Wang,a0wVz0000087HYzIAM,Germany,1205755496@qq.com,Equities;Futures,Individual,,,6/12/2026 12:42:01 PM
+372,001Vz00000l1v1BIAQ,003Vz00000vIpUfIAK,RAMON,,,RODRIGUEZ PENA,a0wVz0000085iGjIAI,Spain,pichilan@gmail.com,Equities;Futures,Individual,,,6/12/2026 1:54:31 PM
+373,001Vz00000jXEQUIA4,003Vz00000uAXTtIAO,Marcus,,,Passon,a0wVz0000087Tv7IAE,Germany,dpasson@posteo.de,Equities;Futures,Individual,,,6/12/2026 3:12:54 PM
+374,001Vz00000l8dcEIAQ,003Vz00000vPHfyIAG,Mohamed,,,Sahir,a0wVz0000087bZJIAY,Italy,businessmohamed001@gmail.com,Equities;Futures Options;Futures,Individual,,,6/12/2026 3:41:23 PM
+375,001Vz00000l9wphIAA,003Vz00000vQePBIA0,Bruno,,,Fanelli,a0wVz0000087URPIA2,Italy,brunofanelli7@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/12/2026 3:51:59 PM
+376,001Vz00000l94MLIAY,003Vz00000vQ4SFIA0,Valentina,,,Vargas Hernandez,a0wVz0000087UftIAE,Spain,vargas1.1valentina@gmail.com,Equities;Futures Options;Futures,Individual,,,6/12/2026 3:57:17 PM
+377,001Vz00000lAGjZIAW,003Vz00000vQvQ2IAK,Matko,,,Candrlic,a0wVz0000087fLBIAY,Croatia,matko.candrlic@gmail.com,Equities;Futures Options;Futures,Individual,,,6/12/2026 4:40:52 PM
+378,001Vz00000l8wOqIAI,003Vz00000vPlB1IAK,Abdul Rahman,,,Orya,a0wVz0000087kZNIAY,Germany,abdulrahmanorya@gmail.com,Equities;Futures,Individual,,,6/12/2026 5:27:28 PM
+379,001Vz00000lAKIXIA4,003Vz00000vR0MTIA0,paolo,,,hautmann,a0wVz0000087gE1IAI,Italy,paolo.hautmann@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/12/2026 5:32:25 PM
+380,001Vz00000l1I33IAE,003Vz00000vIHsnIAG,Alexej,,,Aminger,a0wVz0000087lLlIAI,Austria,brenzlig.kraefte39@icloud.com,Futures,Individual,,,6/12/2026 5:41:30 PM
+381,001Vz00000kpoTJIAY,003Vz00000v7ZJZIA2,Valerio,,,Fichera,a0wVz0000083I74IAE,Poland,funnydotmoney@gmail.com,Equities;Futures Options,Individual,,,6/12/2026 9:09:43 PM
+382,001Vz00000ktwIbIAI,003Vz00000vBWbdIAG,TASCA,,,GIORDANO,a0wVz0000084EpNIAU,Italy,giordano.tasca67@gmail.com,Equities;Futures,Individual,,3071AEGY,6/13/2026 5:20:08 AM
+383,001Vz00000lDrwHIAS,003Vz00000vUShBIAW,ANTONIOS,,,FRAGKISKATOS,a0wVz0000088NHNIA2,Greece,afragiskatos@gmail.com,Equities,Individual,,0035AETY,6/13/2026 10:22:38 AM
+384,001Vz00000lDrwHIAS,003Vz00000vUShBIAW,ANTONIOS,,,FRAGKISKATOS,a0wVz0000088PMPIA2,Greece,afragiskatos@gmail.com,Equities;Futures,Individual,,0035AETY,6/13/2026 10:44:39 AM
+385,001Vz00000lE4NFIA0,003Vz00000vUbVyIAK,Stephen,,,Owens,a0wVz0000088PUTIA2,Spain,stevewales50@gmail.com,Equities;Futures,Individual,,0035AETY,6/13/2026 11:22:15 AM
+386,001Vz00000ktwIbIAI,003Vz00000vBWbdIAG,TASCA,,,GIORDANO,a0wVz0000088V21IAE,Italy,giordano.tasca67@gmail.com,Equities;Futures,Individual,,,6/13/2026 2:33:39 PM
+387,001Vz00000lFW9NIAW,003Vz00000vVoSlIAK,Benito,,,Teran Mora,a0wVz0000088hJJIAY,Spain,tmffactoryg@gmail.com,Equities;Futures Options;Futures,Individual,,TOGGAGIN,6/13/2026 8:31:28 PM
+388,001Vz00000kBIaDIAW,003Vz00000uW9KsIAK,Jonas,,,Vge,a0wVz000007vWrxIAE,Norway,jonas_vage@hotmail.com,Equities;Futures Options;Futures,Individual,,,6/13/2026 9:48:21 PM
+389,001Vz00000lFohNIAS,003Vz00000vWKIwIAO,Alessandro,,,Corneli,a0wVz0000088nQLIAY,Italy,alessandro.corneli@gmail.com,Equities;Futures,Individual,,,6/13/2026 11:19:26 PM
+390,001Vz00000lHIWwIAO,003Vz00000vXbb6IAC,Levente,,,Kicsid,a0wVz00000890k9IAA,Romania,lkicsid@gmail.com,Equities;Futures Options;Futures,Individual,,,6/14/2026 1:47:34 PM
+391,001Vz00000lHM4IIAW,003Vz00000vXj5ZIAS,Hugo Javier,,,Ruiz Daz,a0wVz00000891ujIAA,Spain,u4669468330@gmail.com,Equities;Futures,Entity Trust,,AIVTAGRY,6/14/2026 2:15:17 PM
+392,001Vz00000lHTvPIAW,003Vz00000vXZZIIA4,Conghao,,,Fu,a0wVz00000893GcIAI,Netherlands,aston.fu.nankai@gmail.com,Equities;Futures,Individual,,,6/14/2026 3:41:48 PM
+393,001Vz00000lHs7NIAS,003Vz00000vYGSvIAO,Marek,,,Murov,a0wVz0000089AErIAM,Estonia,marek.poom@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/14/2026 6:44:31 PM
+394,001Vz00000lHuAqIAK,003Vz00000vYIZbIAO,Jonas,,,Boge,a0wVz0000089EWzIAM,Denmark,jonasboge18@gmail.com,Equities;Futures,Individual,,3071AEGY,6/14/2026 8:50:45 PM
+395,001Vz00000lHwG0IAK,003Vz00000vYKBfIAO,Fabio Erminio,,,Spoladore,a0wVz0000089CN8IAM,Romania,fspolad@yahoo.it,Equities;Futures Options,Individual,,,6/14/2026 8:51:16 PM
+396,001Vz00000lIxkwIAC,003Vz00000vZjJCIA0,Sinia,,,Spevec,a0wVz0000089YibIAE,Croatia,sinisa.spevec@gmail.com,Equities;Futures,Individual,,HEROAGJC,6/15/2026 7:40:06 AM
+397,001Vz00000lJEdlIAG,003Vz00000va02JIAQ,Ali,,,Peiro,a0wVz0000089Z3ZIAU,Italy,mrpeirov@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/15/2026 8:04:36 AM
+398,001Vz00000lJ52cIAC,003Vz00000vZr6HIAS,Kasper,,,Nielsen,a0wVz0000089ZOXIA2,Denmark,kaspernielsen41@hotmail.com,Equities;Futures,Individual,,0035AETY,6/15/2026 8:30:33 AM
+399,001Vz00000lJNHBIA4,003Vz00000va0NRIAY,Lena,,,Krueger,a0wVz0000089ZMvIAM,Germany,lena.krueger17@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/15/2026 8:33:35 AM
+400,001Vz00000lL6liIAC,003Vz00000vbbXeIAI,Alfonso,,,Berlanga Vera,a0wVz0000089y6nIAA,Spain,alfonsoberlangavera@gmail.com,Futures,Individual,,,6/15/2026 3:12:58 PM
+401,001Vz00000lLKThIAO,003Vz00000vbqgLIAQ,Raluca,,,Tanase,a0wVz0000089zinIAA,Romania,capagearalu@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/15/2026 3:31:32 PM
+402,001Vz00000kvdYPIAY,003Vz00000vD8IHIA0,Gustavo,,,Rota Rago,a0wVz0000089Z5BIAU,Netherlands,grota@akbono.com,Equities;Futures Options;Futures,Joint Tenants with Right of Survivorship,,,6/15/2026 5:15:03 PM
+403,001Vz00000kvdYPIAY,003Vz00000vD8IHIA0,Gustavo,,,Rota Rago,a0wVz0000089Z5BIAU,Netherlands,grota@akbono.com,Equities;Futures Options;Futures,Joint Tenants with Right of Survivorship,,,6/15/2026 5:22:04 PM
+404,001Vz00000kBWy9IAG,003Vz00000uX2yrIAC,Albin,,,Braneback,a0wVz000008ADaVIAW,Sweden,signasignum@gmail.com,Equities;Futures,Individual,,,6/15/2026 5:44:53 PM
+405,001Vz00000lMWqzIAG,003Vz00000vcP1OIAU,Jie Jacques,,,Yang,a0wVz000008AGi1IAG,France,jacquesyang02@gmail.com,Equities;Futures,Individual,,0148AGGL,6/15/2026 6:00:45 PM
+406,001Vz00000lMngaIAC,003Vz00000vdCdEIAU,Natasa,,,Dejanovic,a0wVz000008AYLZIA4,Slovenia,natasa.dejanovic1010@gmail.com,Equities;Futures,Individual,,0035AETY,6/15/2026 7:29:02 PM
+407,001Vz00000lKHxhIAG,003Vz00000vanFtIAI,Jose,,,Landeira,a0wVz0000089hYzIAI,Spain,landeiraanton@gmail.com,Equities;Futures Options;Futures,Individual,,,6/15/2026 8:11:48 PM
+408,001Vz00000lOfAQIA0,003Vz00000vfTaWIAU,Jos Miguel,,,Cantos Iniesta,a0wVz000008AtmbIAC,Spain,cantosiniestajm@gmail.com,Equities;Futures,Individual,,,6/15/2026 11:41:16 PM
+409,001Vz00000lPiZ3IAK,003Vz00000vg4HhIAI,li,,,khoo,a0wVz000008B0o6IAC,Portugal,alikhoudy@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/16/2026 3:02:31 AM
+410,001Vz00000km9o9IAA,003Vz00000v4dWbIAI,Stanislava,,,Radomirska,a0wVz0000082f2TIAQ,Bulgaria,sdzhoganska@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/16/2026 5:56:46 AM
+411,001Vz00000kJZmAIAW,003Vz00000ufdLOIAY,Luigino,,,Scardigno,a0wVz000007xG4jIAE,Spain,luoctopus@gmail.com,Equities;Futures,Individual,,,6/16/2026 9:48:15 AM
+412,001Vz00000l8T6bIAE,003Vz00000vPAxpIAG,Bruno,,,Trupinic,a0wVz0000087PebIAE,Croatia,trupinicb@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/16/2026 1:51:16 PM
+413,001Vz00000lRboRIAS,003Vz00000vif6fIAA,Enrique,,,Iserte Pena,a0wVz000008BUW1IAO,Spain,eiserte2@gmail.com,Equities;Futures,Individual,,,6/16/2026 2:46:07 PM
+414,001Vz00000lSDNTIA4,003Vz00000vijyHIAQ,Pedro,,,Sousa,a0wVz000008BWWDIA4,Portugal,pedrofigueiredorochasousa@gmail.com,Equities,Individual,,TSEUAGSA,6/16/2026 2:59:42 PM
+415,001Vz00000lS3xfIAC,003Vz00000viZqsIAE,Jaroslav,,,Fiala,a0wVz000008BWhVIAW,Czech Republic,fialajarek@gmail.com,Equities;Futures,Individual,,,6/16/2026 3:25:28 PM
+416,001Vz00000lSnfRIAS,003Vz00000vidWIIAY,Alexis,,,Michael,a0wVz000008BdW5IAK,Cyprus,alexismixaell@gmail.com,Futures,Individual,,,6/16/2026 3:46:59 PM
+417,001Vz00000lSlhGIAS,003Vz00000vjB0UIAU,david,,,villegas,a0wVz000008BUe8IAG,Spain,raul_5_yadira@hotmail.com,Equities,Individual,,ABCXAFWT,6/16/2026 4:17:16 PM
+418,001Vz00000lTebkIAC,003Vz00000vjkE1IAI,Vito,,,Finamore,a0wVz000008BsQHIA0,Italy,finamore.vito@gmail.com,Futures,Individual,,,6/16/2026 6:04:27 PM
+419,001Vz00000lLKThIAO,003Vz00000vbqgLIAQ,Raluca,,,Tanase,a0wVz0000089zinIAA,Romania,capagearalu@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/16/2026 7:43:34 PM
+420,001Vz00000lLKThIAO,003Vz00000vbqgLIAQ,Raluca,,,Tanase,a0wVz000008C0neIAC,Romania,capagearalu@gmail.com,Equities;Futures Options;Futures,Individual,,,6/16/2026 8:03:27 PM
+421,001Vz00000lV93xIAC,003Vz00000vlRNJIA2,zeljko,,,kovac,a0wVz000008CAztIAG,Croatia,kovacc123@gmail.com,Equities;Futures Options;Futures,Individual,,,6/16/2026 8:17:12 PM
+422,001Vz00000jWT6gIAG,003Vz00000u9wiuIAA,Rogers,,,Lwere Ssebadduka,a0wVz000007qwyLIAQ,Netherlands,lwererogers11@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/16/2026 8:40:26 PM
+423,001Vz00000jWT6gIAG,003Vz00000u9wiuIAA,Rogers,,,Lwere Ssebadduka,a0wVz000008CEYrIAO,Netherlands,lwererogers11@outlook.com,Equities;Futures,Individual,,,6/16/2026 8:53:45 PM
+424,0015w00002mzAhfAAE,0035w00003m5aLPAAY,Vincenzo,,,Vassallo,a0wVz000008ABFJIA4,Italy,nozioniditrading@gmail.com,Futures,Individual,,,6/17/2026 8:07:16 AM
+425,001Vz00000lXPkeIAG,003Vz00000vnU12IAE,Simone,,,Bernardi,a0wVz000008CflxIAC,Italy,simone.g.bern@gmail.com,Futures,Individual,,,6/17/2026 9:57:58 AM
+426,001Vz00000lUZWkIAO,003Vz00000vkuj8IAA,Arun,,,Ampajalam,a0wVz000008C6JZIA0,Germany,arun.ampaj@gmail.com,Equities;Futures Options;Futures,Individual,,,6/17/2026 10:11:37 AM
+427,001Vz00000lY1WVIA0,003Vz00000vo3RhIAI,Mohammad Hassan,,,Meshkini,a0wVz000008CfikIAC,Italy,meshkini87@gmail.com,Equities;Futures Options;Futures,Individual,,,6/17/2026 11:20:13 AM
+428,001Vz00000jl6RRIAY,003Vz00000uOxoHIAS,Marco,,,Malaguti,a0wVz0000084NpTIAU,Italy,m.malaguti@protonmail.ch,Equities;Futures,Individual,,TSEUAGSA,6/17/2026 1:09:33 PM
+429,001Vz00000lYv7FIAS,003Vz00000voRvSIAU,Nicolas,,,Nedelcu,a0wVz000008Cp6zIAC,Germany,nicolas.nn@outlook.de,Equities;Futures Options;Futures,Individual,,,6/17/2026 1:28:24 PM
+430,001Vz00000lYxk9IAC,003Vz00000vosCTIAY,Silke,,,Hoekstra,a0wVz000008CnwQIAS,Netherlands,silkehoekstra@outlook.com,Equities,Individual,,3071AEGY,6/17/2026 1:43:40 PM
+431,001Vz00000lVkrZIAS,003Vz00000vm2d2IAA,Bartosz,,,Januszewski,a0wVz000008CMubIAG,Poland,bartek.januszewski@gmail.com,Futures,Individual,,,6/17/2026 2:22:50 PM
+432,001Vz00000lY1WVIA0,003Vz00000vo3RhIAI,Mohammad Hassan,,,Meshkini,a0wVz000008D4nZIAS,Italy,meshkini87@gmail.com,Equities;Futures,Individual,,,6/17/2026 3:45:03 PM
+433,001Vz00000lbwOXIAY,003Vz00000vrQBdIAM,Angelika,,,Loacker,a0wVz000008DVJ7IAO,Austria,aeneas.loacker@tourblu.at,Equities;Futures,Individual,,0035AETY,6/17/2026 7:36:48 PM
+434,001Vz00000lbwOXIAY,003Vz00000vrQBdIAM,Angelika,,,Loacker,a0wVz000008DW0fIAG,Austria,aeneas.loacker@tourblu.at,Equities;Futures,Individual,,,6/17/2026 7:42:27 PM
+435,001Vz00000lcBsFIAU,003Vz00000vrtvxIAA,Alexander,,,Lenssens,a0wVz000008Dd0XIAS,Belgium,lenssens.alexander@gmail.com,Equities;Futures,Individual,,TORIAGMB,6/17/2026 8:43:43 PM
+436,001Vz00000lc9dWIAQ,003Vz00000vrlb3IAA,Stefan,,,Schmidt,a0wVz000008DbI5IAK,Germany,shs69@web.de,Equities;Futures,Individual,,,6/18/2026 6:48:02 AM
+437,001Vz00000leivLIAQ,003Vz00000vuTwBIAU,Alexandre,,,de Angelis,a0wVz000008E8ynIAC,France,alexandre@de-angelis.fr,Equities;Futures Options;Futures,Individual,,,6/18/2026 8:37:23 AM
+438,001Vz00000lersAIAQ,003Vz00000vuuoHIAQ,Juan Jose,,,Solano,a0wVz000008EAnhIAG,Spain,juanjosesolanomoreno22052003@gmail.com,Equities;Futures Options;Futures,Individual,,5026AEJP,6/18/2026 12:01:13 PM
+439,001Vz00000kvdYPIAY,003Vz00000vD8IHIA0,Gustavo,,,Rota Rago,a0wVz000008EHcHIAW,Netherlands,grota@akbono.com,Equities;Futures Options;Futures,Joint Tenants in Common,,TSEUAGSA,6/18/2026 12:20:33 PM
+440,0015w00002emPTiAAM,0035w00003b0xnPAAQ,Arturo,,,Capelli,a0wVz000008EHSbIAO,Italy,capart04@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/18/2026 1:25:15 PM
+441,001Vz00000lgMIqIAM,003Vz00000vvp3PIAQ,Bedis,,,Nasufov,a0wVz000008EPbRIAW,Bulgaria,kaentenshi@gmail.com,Equities;Futures Options;Futures,Individual,,,6/18/2026 1:54:58 PM
+442,001Vz00000lgMIqIAM,003Vz00000vvp3PIAQ,Bedis,,,Nasufov,a0wVz000008EQNpIAO,Bulgaria,kaentenshi@gmail.com,Equities;Futures,Individual,,,6/18/2026 2:06:05 PM
+443,001Vz00000lgt3RIAQ,003Vz00000vwGN0IAM,javier,,,berian,a0wVz000008ERdGIAW,Spain,murcielago-cejillas.0q@icloud.com,Futures,Individual,,,6/18/2026 2:59:56 PM
+444,001Vz00000liYkTIAU,003Vz00000vxjOTIAY,Aaron,,,Majka,a0wVz000008EqtNIAS,Poland,aaronmajka47@gmail.com,Equities;Futures,Individual,,,6/18/2026 6:00:15 PM
+445,001Vz00000lersAIAQ,003Vz00000vuuoHIAQ,Juan Jose,,,Solano Moreno,a0wVz000008F8a9IAC,Spain,juanjosesolanomoreno22052003@gmail.com,Equities;Futures,Individual,,,6/18/2026 9:01:36 PM
+446,001Vz00000lgwKfIAI,003Vz00000vwPBiIAM,Laszlo,,,Mendli,a0wVz000008EYA5IAO,Hungary,mendlilaszlo@protonmail.com,Equities;Futures Options;Futures,Individual,,,6/18/2026 9:43:16 PM
+447,001Vz00000ljjduIAA,003Vz00000vylbBIAQ,Rodrigo,,,Badajoz,a0wVz000008FB9rIAG,Spain,rodrigotestbadajoz@tradestation.com,Equities;Futures,Individual,,,6/18/2026 10:19:27 PM
+448,001Vz00000lkrJBIAY,003Vz00000w0BJrIAM,Aleksander,,,Pracharczyk,a0wVz000008FMzhIAG,Poland,pracharczykaleksander@gmail.com,Equities;Futures,Individual,,,6/19/2026 12:50:38 AM
+449,001Vz00000llvFtIAI,003Vz00000w17PRIAY,julien,,,perrier,a0wVz000008FXOrIAO,Belgium,perrierjulien.1403@gmail.com,Equities;Futures,Individual,,,6/19/2026 6:51:25 AM
+450,001Vz00000llzRzIAI,003Vz00000w1As0IAE,Paul,,,Peters,a0wVz000008FYEUIA4,Germany,paul.wr@icloud.com,Equities;Futures,Individual,,TSTVAFES,6/19/2026 8:39:38 AM
+451,001Vz00000lguPJIAY,003Vz00000vwNUrIAM,Susanne,,,End,a0wVz000008EXPJIA4,Germany,endsusanne@gmx.de,Futures Options;Futures,Individual,,,6/19/2026 8:45:20 AM
+452,001Vz00000lmQ0LIAU,003Vz00000w1UCLIA2,Rolando,,,Carrillo Pallares,a0wVz000008FbvVIAS,Ireland,rolandocpallares@tuta.io,Equities,Individual,,,6/19/2026 10:13:55 AM
+453,001Vz00000lH9dOIAS,003Vz00000vXVAhIAO,Tiago,,,Ribeiro,a0wVz0000088zZZIAY,Luxembourg,tiagoribeiro2609@hotmail.com,Equities;Futures Options;Futures,Individual,,,6/19/2026 1:59:02 PM
+454,001Vz00000lo4TZIAY,003Vz00000w35BRIAY,Raimon,,,Paniagua Salvatella,a0wVz000008FzRZIA0,Spain,r.paniagua@coettc.cat,Equities;Futures,Individual,,,6/19/2026 4:01:30 PM
+455,001Vz00000loN6QIAU,003Vz00000w3C6UIAU,Thanh Minh,,,Khong,a0wVz000008G2Z7IAK,Germany,minhkhongthanh@gmail.com,Equities;Futures,Individual,,TPRKAGPE,6/19/2026 4:37:03 PM
+456,001Vz00000lgt3RIAQ,003Vz00000vwGN0IAM,javier,,,berian,a0wVz000008G8GLIA0,Spain,murcielago-cejillas.0q@icloud.com,Futures,Individual,,,6/19/2026 6:13:01 PM
+457,001Vz00000lpgdOIAQ,003Vz00000w4NpTIAU,Joao,,,Luis,a0wVz000008GPKPIA4,Portugal,7a13joao@gmail.com,Equities;Futures Options;Futures,Individual,,,6/19/2026 10:05:09 PM
+458,001Vz00000lrVAgIAM,003Vz00000w6Uy5IAE,Marcin,,,Strzyzewski,a0wVz000008Ga69IAC,Poland,mstrzyze@gmail.com,Equities,Individual,,,6/20/2026 7:29:30 AM
+459,001Vz00000loxeZIAQ,003Vz00000w3CHoIAM,Janusz,,,Gorski,a0wVz000008GHujIAG,Poland,janugor@gmail.com,Futures,Individual,,,6/20/2026 8:05:14 AM
+460,001Vz00000lrQFqIAM,003Vz00000w6U6rIAE,Donald,,,Koskei,a0wVz000008Ga1JIAS,Sweden,koskeidonald@gmail.com,Equities;Futures Options;Futures,Individual,,,6/20/2026 9:06:25 AM
+461,001Vz00000kZRqrIAG,003Vz00000uv10jIAA,KAMPOURAS,,,CHRYSOVALANTIS PANTELEIMON,a0wVz0000080RRpIAM,Greece,panteliskampouras05@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/20/2026 12:27:11 PM
+462,001Vz00000lsfkhIAA,003Vz00000w7Tn4IAE,Khadija,,,Benchine,a0wVz000008Gmk1IAC,Spain,khdija26@gmail.com,Equities,Individual,,ABCXAFWT,6/20/2026 4:05:25 PM
+463,001Vz00000ltcETIAY,003Vz00000w8V3fIAE,Tim,,,Cvetko,a0wVz000008GwEjIAK,Slovenia,cvetko.tim@gmail.com,Equities;Futures,Individual,,WAPIAFSG,6/20/2026 9:12:22 PM
+464,001Vz00000lv6EdIAI,003Vz00000wA2lVIAS,Roberto Mario,,,Mezzadri Materan,a0wVz000008HC9pIAG,Italy,robertomezzadri22@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/21/2026 9:34:30 AM
+465,001Vz00000lvCz3IAE,003Vz00000wA6txIAC,Robert,,,Branea,a0wVz000008HCg6IAG,Romania,robert.branea@outlook.com,Equities;Futures Options;Futures,Individual,,,6/21/2026 11:01:25 AM
+466,001Vz00000lvF2TIAU,003Vz00000wA8cPIAS,Jahel Simon,,,Bakala,a0wVz000008HDaXIAW,France,bakala951@yahoo.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/21/2026 11:02:26 AM
+467,001Vz00000lvF2TIAU,003Vz00000wA8cPIAS,Jahel Simon,,,Bakala,a0wVz000008HDkDIAW,France,bakala951@yahoo.com,Equities;Futures Options;Futures,Individual,,,6/21/2026 11:10:56 AM
+468,001Vz00000lvBuvIAE,003Vz00000wA5rRIAS,Juna,,,Han,a0wVz000008HD2fIAG,Germany,junahan1222@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/21/2026 11:41:33 AM
+469,001Vz00000lvKYUIA2,003Vz00000wAByWIAW,Purcarea,,,Alexandru,a0wVz000008HGrlIAG,Romania,alexandrubogdanpurcarea@gmail.com,Equities;Futures,Individual,,3071AEGY,6/21/2026 1:18:49 PM
+470,001Vz00000lvTjnIAE,003Vz00000wAWy5IAG,Jens-Eike,,,Albrecht,a0wVz000008HHz7IAG,Germany,jenseikealbrecht@gmail.com,Equities;Futures,Individual,,,6/21/2026 2:08:56 PM
+471,001Vz00000lvefBIAQ,003Vz00000wAYLZIA4,ADELFINA,,,GONZALEZ SANTANA,a0wVz000008HIC1IAO,Spain,iandariel08@gmail.com,Equities,Individual,,,6/21/2026 2:53:13 PM
+472,001Vz00000lvI8PIAU,003Vz00000wABYgIAO,Svilen,,,Haralambev,a0wVz000008HEI5IAO,Bulgaria,svilenharalambev@gmail.com,Equities;Futures,Individual,,,6/21/2026 4:29:55 PM
+473,001Vz00000lvuf9IAA,003Vz00000wAtRfIAK,Franco,,,Bellotti,a0wVz000008HMPJIA4,Italy,f.blot60@gmail.com,Equities;Futures,Individual,,,6/21/2026 5:05:36 PM
+474,001Vz00000lwIzBIAU,003Vz00000wBEXhIAO,Miroslav,,,Siegel,a0wVz000008HQr7IAG,Slovakia,siegelmiro@gmail.com,Equities;Futures Options;Futures,Individual,,ROLLAGQY,6/21/2026 7:34:56 PM
+475,001Vz00000lwO6vIAE,003Vz00000wBDYTIA4,Francesco,,,Rocchi,a0wVz000008HST7IAO,Italy,francescorocchifr@gmail.com,Equities;Futures,Individual,,,6/21/2026 8:14:15 PM
+476,001Vz00000lwT1rIAE,003Vz00000wBVWyIAO,Steven,,,Pitacco,a0wVz000008HW8XIAW,Italy,primesignals.trading@gmail.com,Equities;Futures,Individual,,,6/21/2026 10:54:02 PM
+477,001Vz00000lwa5SIAQ,003Vz00000wBh1rIAC,Martijn,,,Wijker,a0wVz000008HW8YIAW,Netherlands,martijn-wijker@hotmail.com,Equities;Futures,Individual,,0035AETY,6/21/2026 11:22:33 PM
+478,001Vz00000ly1CgIAI,003Vz00000wDJwHIAW,Sai Yan,,,Chan,a0wVz000008HldpIAC,Ireland,lefranc88@hotmail.com,Equities;Futures,Individual,,0035AETY,6/22/2026 9:50:54 AM
+479,001Vz00000ly1CgIAI,003Vz00000wDJwHIAW,Sai Yan,,,Chan,a0wVz000008HmQDIA0,Ireland,lefranc88@hotmail.com,Equities;Futures,Individual,,0035AETY,6/22/2026 9:56:35 AM
+480,001Vz00000ly7pxIAA,003Vz00000wDMULIA4,Ondrej,,,Zahradnik,a0wVz000008HmI9IAK,Czech Republic,ondra.zahr69@gmail.com,Futures Options;Futures,Individual,,,6/22/2026 10:13:44 AM
+481,001Vz00000ltAq6IAE,003Vz00000w84GOIAY,Bdai,,,Gbor,a0wVz000008GsflIAC,Hungary,osgxi1@proton.me,Equities;Futures,Individual,,3071AEGY,6/22/2026 10:42:58 AM
+482,001Vz00000lwcQ1IAI,003Vz00000wBauoIAC,Giovanni,,,Pastorino,a0wVz000008HVUDIA4,Italy,egerzx@gmail.com,Equities;Futures,Individual,,,6/22/2026 2:21:40 PM
+483,001Vz00000j23spIAA,003Vz00000tfuPyIAI,JAVIER,,,VERA,a0wVz000008I5cXIAS,Spain,javiverafrias@gmail.com,Futures,Individual,,TSEUAGSA,6/22/2026 2:53:27 PM
+484,001Vz00000lUZWkIAO,003Vz00000vkuj8IAA,Arun,,,Ampajalam,a0wVz000008C6JZIA0,Germany,arun.ampaj@gmail.com,Equities;Futures Options;Futures,Individual,,,6/22/2026 3:19:45 PM
+485,001Vz00000loN6QIAU,003Vz00000w3C6UIAU,Thanh Minh,,,Khong,a0wVz000008G63FIAS,Germany,minhkhongthanh@gmail.com,Equities;Futures,Individual,,TPRKAGPE,6/22/2026 4:35:10 PM
+486,001Vz00000kvdYPIAY,003Vz00000vD8IHIA0,Gustavo,,,Rota Rago,a0wVz000007fgX9IAI,Netherlands,gusrota66@hotmail.com,Equities;Futures Options;Futures,Individual,,ABCXAFWT,5/21/2026 5:27:56 PM
+487,001Vz00000m1mgUIAQ,003Vz00000wHNzhIAG,Ewald,,,Leippi,a0wVz000008IgfJIAS,Germany,ewleippi@gmail.com,Equities;Futures Options;Futures,Individual,,,6/22/2026 8:14:04 PM
+488,001Vz00000m1dbmIAA,003Vz00000wGyRvIAK,Denis,,,Keller,a0wVz000008IiNlIAK,Germany,contact@sintro.eu,Equities;Futures Options;Futures,Entity Corporation,,3071AEGY,6/22/2026 8:17:40 PM
+489,001Vz00000m40IkIAI,003Vz00000wJ511IAC,Daniel,,,Della Sala,a0wVz000008J7NlIAK,Germany,danieldellasala@hotmail.com,Equities,Individual,,ABCXAFWT,6/23/2026 3:13:21 AM
+490,001Vz00000m48dfIAA,003Vz00000wJOWCIA4,Mohammad Amin,,,Ghorbani,a0wVz000008JDBRIA4,Germany,amingho2555@gmail.com,Equities;Futures Options;Futures,Individual,,5010AENO,6/23/2026 6:55:11 AM
+491,001Vz00000m5JROIA2,003Vz00000wKhYsIAK,Martin,,,Rota,a0wVz000008JHVBIA4,Spain,elrotatv@gmail.com,Equities;Futures,Individual,,,6/23/2026 10:38:05 AM
+492,001Vz00000m52wpIAA,003Vz00000wKkTWIA0,Lorena,,,Fa Everatt,a0wVz000008JJn7IAG,Germany,lorena@sweetandoil.com,Equities,Individual,,3071AEGY,6/23/2026 11:33:18 AM
+493,001Vz00000m81mWIAQ,003Vz00000wNKJEIA4,Constantin,,,Dumitru,a0wVz000008JuwLIAS,Romania,ctn.89@yahoo.com,Equities;Futures,Individual,,0035AETY,6/23/2026 5:51:29 PM
+494,001Vz00000J6Ob2IAF,003Vz00000UNp2DIAT,umberto,,,medici,a0wVz0000089UgcIAE,Italy,umberto.medici@gmail.com,Equities;Futures,Individual,,0035AETY,6/23/2026 8:40:42 PM
+495,001Vz00000m8YtiIAE,003Vz00000wNs3BIAS,Rodrigo,,,Mora,a0wVz000008KCtFIAW,Germany,rodstesthessen@gmail.com,Equities;Futures Options;Futures,Individual,,,6/23/2026 8:45:06 PM
+496,001Vz00000mA0xbIAC,003Vz00000wPQE2IAO,Davide,,,Nocciolino,a0wVz000008KLOfIAO,Italy,nocc05244@gmail.com,Equities;Futures Options;Futures,Individual,,,6/23/2026 11:14:59 PM
+497,001Vz00000mACc9IAG,003Vz00000wPXiXIAW,Gregory,,,Gomez,a0wVz000008KKqnIAG,Curacao,gregorym.gomez@gmail.com,Equities,Individual,,,6/23/2026 11:26:30 PM
+498,001Vz00000mBNs6IAG,003Vz00000wQhxaIAC,Glen,,,Perrault,a0wVz000008Ka7ZIAS,France,perrault.glen@gmail.com,Equities;Futures,Individual,,3071AEGY,6/24/2026 6:40:09 AM
+499,001Vz00000kJjN7IAK,003Vz00000ufctuIAA,Jordi Xavier,,,Fajas Vazquez,a0wVz000008KqttIAC,Spain,jordifajas7@gmail.com,Equities,Individual,,,6/24/2026 1:24:22 PM
+500,001Vz00000l8i5uIAA,003Vz00000vPLelIAG,Congyi,,,Wang,a0wVz000008L8CTIA0,Germany,1205755496@qq.com,Equities;Futures,Individual,,TSEUAGSA,6/24/2026 4:13:11 PM
+501,001Vz00000mEVEnIAO,003Vz00000wSctmIAC,julen,,,Hernandez Casares,a0wVz000008L9EzIAK,Spain,julenhernandezz23@gmail.com,Equities;Futures,Individual,,3071AEGY,6/24/2026 4:32:30 PM
+502,001Vz00000lwT1rIAE,003Vz00000wBVWyIAO,Steven,,,Pitacco,a0wVz000008LEMjIAO,Italy,primesignals.trading@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/24/2026 5:37:25 PM
+503,001Vz00000mEnWgIAK,003Vz00000wTUB2IAO,Martin-Bjoern,,,Schneider,a0wVz000008LLjBIAW,Germany,martin.bjoern.schneider@gmail.com,Equities;Futures Options;Futures,Individual,,,6/24/2026 6:12:38 PM
+504,001Vz00000mEoCdIAK,003Vz00000wTUuCIAW,Yauheni,,,Novikau,a0wVz000008LP0PIAW,Cyprus,novikovevgenij@gmail.com,Equities;Futures,Individual,,5010AENO,6/24/2026 6:59:46 PM
+505,001Vz00000mIENUIA4,003Vz00000wWwM3IAK,Jason,,,Pemberton,a0wVz000008Lz0fIAC,Sweden,jason@xtream.se,Futures,Individual,,,6/25/2026 6:37:46 AM
+506,001Vz00000mIHmjIAG,003Vz00000wWy9JIAS,Daniel,,,Diaz Rey,a0wVz000008LzNFIA0,Ireland,laodflipstheswitch@proton.me,Equities;Futures,Individual,,,6/25/2026 6:47:10 AM
+507,001Vz00000mIH1xIAG,003Vz00000wWxWbIAK,Victor Javier,,,Ramiro Ulloa,a0wVz000008LwveIAC,Spain,vjramiro@gmail.com,Equities;Futures,Individual,,,6/25/2026 6:49:36 AM
+508,001Vz00000mIDclIAG,003Vz00000wWvJfIAK,Daniel,,,Schebesta,a0wVz000008M34HIAS,Germany,danielschebesta@gmx.de,Equities;Futures,Individual,,,6/25/2026 8:16:34 AM
+509,001Vz00000iQo6HIAS,003Vz00000t3fjhIAA,Sindy Janeth,,,Morales Gonzalez,a0wVz000008MF8fIAG,Italy,sindymorales1234@gmail.com,Equities;Futures,Individual,,,6/25/2026 12:55:50 PM
+510,001Vz00000kngBiIAI,003Vz00000v5Z9BIAU,Francesco,,,Cannizzaro,a0wVz0000082sHRIAY,Netherlands,francesco.cannizzaro8@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/25/2026 1:52:35 PM
+511,001Vz00000mJjsDIAS,003Vz00000wY5v7IAC,Alejandro,,,Bartual Chico,a0wVz000008MGj3IAG,Spain,alex.bartu@gmail.com,Equities;Futures,Individual,,TSTVAGLL,6/25/2026 2:34:11 PM
+512,0015w00002NKNbQAAX,0035w00003IcibYAAR,Serhiy,,,Medyanyk,a0wVz000008MQaLIAW,Portugal,s.medyanyk@gmail.com,Equities,Individual,,,6/25/2026 2:53:31 PM
+513,001Vz00000m7zKtIAI,003Vz00000wNI9KIAW,Uchenna,,,Azubuike,a0wVz000008JwuvIAC,Finland,brighturch@yahoo.com,Equities;Futures,Individual,,,6/25/2026 3:39:50 PM
+514,001Vz00000lwT1rIAE,003Vz00000wBVWyIAO,Steven,,,Pitacco,a0wVz000008LEMjIAO,Italy,primesignals.trading@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/25/2026 4:11:56 PM
+515,001Vz00000mKW3KIAW,003Vz00000wYpQ6IAK,Chenxu,,,Zhao,a0wVz000008MVTbIAO,Germany,chenxuzhao511400418@gmail.com,Equities;Futures,Individual,,TSEUAGSA,6/25/2026 4:27:50 PM
+516,001Vz00000mKBwZIAW,003Vz00000wYU5WIAW,Ana,,,Petrova,a0wVz000008MRrNIAW,Bulgaria,ceckogotiniq@gmail.com,Equities;Futures,Individual,,TSTVAFES,6/25/2026 5:00:50 PM
+517,001Vz00000mJjsDIAS,003Vz00000wY5v7IAC,Alejandro,,,Bartual Chico,a0wVz000008MWvtIAG,Spain,alex.bartu@gmail.com,Equities;Futures,Individual,,,6/25/2026 6:10:16 PM
+518,001Vz00000mMc30IAC,003Vz00000waNcoIAE,Pablo,,,Serrano Gutierrez,a0wVz000008N4SwIAK,Spain,pab7@hotmail.com,Equities;Futures,Individual,,,6/25/2026 9:05:05 PM
+519,001Vz00000kngBiIAI,003Vz00000v5Z9BIAU,Francesco,,,Cannizzaro,a0wVz000008MWflIAG,Netherlands,francesco.cannizzaro8@gmail.com,Equities;Futures,Individual,,TSEUAGSA,6/26/2026 6:10:09 AM
+520,001Vz00000mP88PIAS,003Vz00000wdG0HIAU,Manuel,,,Ballester Forner,a0wVz000008NTJFIA4,Spain,mballesterforner@gmail.com,Equities;Futures Options;Futures,Individual,,0148AGGL,6/26/2026 6:25:45 AM
+521,001Vz00000kXRLVIA4,003Vz00000ustQfIAI,Nicolo' Matteo,,,Zini,a0wVz000007zzVZIAY,Italy,nickmanofredda72@outlook.com,Futures,Individual,,,6/26/2026 7:34:55 AM
+522,001Vz00000mPt5hIAC,003Vz00000wds0jIAA,Oliver,,,Birlie,a0wVz000008NbGnIAK,Denmark,birlie17@gmail.com,Equities;Futures,Individual,,0035AETY,6/26/2026 11:55:11 AM
+523,001Vz00000mPt5hIAC,003Vz00000wds0jIAA,Oliver,,,Birlie,a0wVz000008Nbv7IAC,Denmark,birlie17@gmail.com,Equities;Futures,Individual,,,6/26/2026 12:06:13 PM
+524,001Vz00000mPnhqIAC,003Vz00000wdnCMIAY,Hannes,,,Bach,a0wVz000008NaivIAC,Austria,hannesbach@gmx.net,Equities;Futures,Individual,,,6/26/2026 12:55:24 PM
+525,001Vz00000mR4rvIAC,003Vz00000wf0CNIAY,Ruben Paulo,,,Medeiros Roia,a0wVz000008NgI7IAK,Portugal,roia.ruben@gmail.com,Equities;Futures,Individual,,TSEUAGSA,6/26/2026 3:27:05 PM
+526,001Vz00000mSffhIAC,003Vz00000wgXCfIAM,Toms,,,Santos Penalva,a0wVz000008OArFIAW,Spain,inversorprincipiante1@gmail.com,Equities;Futures,Individual,,,6/26/2026 6:32:13 PM
+527,001Vz00000mS3ljIAC,003Vz00000wg5rWIAQ,Hakan,,,Sakman,a0wVz000008O6SgIAK,Romania,hakansakman9@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/26/2026 6:49:39 PM
+528,001Vz00000mSw73IAC,003Vz00000wgoVFIAY,Mehdi,,,Assani,a0wVz000008OEhxIAG,France,mehdiassani360@gmail.com,Equities;Futures,Individual,,,6/26/2026 7:52:42 PM
+529,001Vz00000mVcTZIA0,003Vz00000wjTSgIAM,Stefan,,,Nestorov,a0wVz000008OiphIAC,Bulgaria,stefannestorov1988@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,6/27/2026 8:36:01 AM
+530,001Vz00000mVvmNIAS,003Vz00000wjqkpIAA,andi,,,Bobes,a0wVz000008OjfJIAS,Romania,andybobes@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,6/27/2026 9:28:55 AM
+531,001Vz00000mWMGHIA4,003Vz00000wk7mfIAA,Lin,,,Marinic,a0wVz000008OjnNIAS,Slovenia,lin.marinic.bovcon@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/27/2026 9:33:32 AM
+532,001Vz00000mWl51IAC,003Vz00000wkQ2wIAE,Inga,,,Varkalaite,a0wVz000008OkGQIA0,Lithuania,ingava2@gmail.com,Equities;Futures,Individual,,,6/27/2026 11:04:08 AM
+533,001Vz00000mPRnmIAG,003Vz00000wdX2jIAE,ALEXANDROS EVANGELLOS,,,KATSIGIANNIS,a0wVz000008NWPBIA4,Greece,alekosgianis@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/27/2026 11:46:52 AM
+534,0015w00002kE0SNAA0,0035w00003jBU9VAAW,Ciaran,,,Kennedy,a0wVz000007lGWjIAM,Ireland,ckennedy12and3@gmail.com,Equities;Futures,Individual,,,6/27/2026 12:04:33 PM
+535,001Vz00000lwBPqIAM,003Vz00000wB6gfIAC,Mohammad,,,Al Alwa,a0wVz000008HPgXIAW,Germany,md.a.alow@gmail.com,Equities;Futures,Individual,,0148AGGL,6/27/2026 2:32:05 PM
+536,001Vz00000kSt2HIAS,003Vz00000uoUqfIAE,Mike,,,Von Wittendorff,a0wVz000008PKdFIAW,Denmark,mike.m.w@outlook.dk,Equities;Futures Options;Futures,Individual,,,6/28/2026 7:22:21 AM
+537,001Vz00000maZRpIAM,003Vz00000woFC9IAM,RALPH,,,MEISTER,a0wVz000008PO49IAG,Spain,ralph.herbertovitsch@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/28/2026 12:07:10 PM
+538,001Vz00000madNNIAY,003Vz00000woJXVIA2,Sarunas,,,Petrauskas,a0wVz000008POc1IAG,Lithuania,spetrauskas@proton.me,Equities;Futures,Individual,,,6/28/2026 12:26:52 PM
+539,001Vz00000mamaMIAQ,003Vz00000woSEDIA2,Abraham,,,Alonso,a0wVz000008PQIrIAO,Spain,alonsodeltaad@gmail.com,Equities;Futures,Individual,,3071AEGY,6/28/2026 1:22:42 PM
+540,001Vz00000mauZVIAY,003Vz00000woXLxIAM,Luca yannick,,,Hodyjas,a0wVz000008PRBhIAO,Portugal,luca.hodyjas@outlook.pt,Equities;Futures Options;Futures,Individual,,,6/28/2026 2:15:09 PM
+541,001Vz00000masshIAA,003Vz00000woVglIAE,Ismail,,,Rayyan,a0wVz000008PVK9IAO,Spain,ismailrayan0@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,6/28/2026 4:10:23 PM
+542,001Vz00000masxYIAQ,003Vz00000woVs7IAE,Saliha,,,LAIDI,a0wVz000008PYEnIAO,France,saliha.laidi@hotmail.com,Equities;Futures,Individual,,0035AETY,6/28/2026 5:29:39 PM
+543,001Vz00000mbZXqIAM,003Vz00000wpG30IAE,Derya,,,Folad,a0wVz000008PhRlIAK,Germany,mika2012x@gmail.com,Equities;Futures,Individual,,3071AEGY,6/28/2026 9:39:44 PM
+544,001Vz00000mckj1IAA,003Vz00000wqk5xIAA,QIANG,,,NIU,a0wVz000008Q80XIAS,Cyprus,jackquanter@gmail.com,Equities;Futures Options;Futures,Individual,,WAPIAFSG,6/29/2026 8:24:04 AM
+545,001Vz00000mdLp4IAE,003Vz00000wrE53IAE,Salvatore,,,Pratico,a0wVz000008QAbpIAG,Italy,3sempreverde3@gmail.com,Equities;Futures Options;Futures,Individual,,,6/29/2026 9:32:38 AM
+546,001Vz00000mdmQvIAI,003Vz00000wrZPdIAM,Laurens,,,de Groote,a0wVz000008QFtFIAW,Netherlands,ldegroote@live.nl,Equities;Futures,Individual,,TSEUAGSA,6/29/2026 1:33:32 PM
+547,001Vz00000mejSbIAI,003Vz00000wsIrNIAU,Cesco,,,van Polanen Petel,a0wVz000008QQFBIA4,Netherlands,cesco.van.polanen@gmail.com,Futures,Individual,,,6/29/2026 2:00:56 PM
+548,001Vz00000mefnCIAQ,003Vz00000wsDi6IAE,Jakub,,,Korzecki,a0wVz000008QSDlIAO,Poland,jakub.korzecki@outlook.com,Equities;Futures Options;Futures,Individual,,,6/29/2026 2:13:17 PM
+549,001Vz00000mefnCIAQ,003Vz00000wsDi6IAE,Jakub,,,Korzecki,a0wVz000008QSfBIAW,Poland,jakub.korzecki@outlook.com,Equities,Individual,,0035AETY,6/29/2026 2:20:49 PM
+550,001Vz00000meyLGIAY,003Vz00000wsVAIIA2,Marc,,,Smeets,a0wVz000008QbddIAC,Germany,marcsmeets@yahoo.de,Equities;Futures Options;Futures,Individual,,TSEUAGSA,6/29/2026 3:55:05 PM
+551,001Vz00000mfXVpIAM,003Vz00000wt8mjIAA,Vincent,,,Cardoso Crespy,a0wVz000008QbqXIAS,France,vincent.cardoso@hotmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/29/2026 3:55:56 PM
+552,001Vz00000mfXVpIAM,003Vz00000wt8mjIAA,Vincent,,,Cardoso Crespy,a0wVz000008QbybIAC,France,vincent.cardoso@hotmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,6/29/2026 3:58:56 PM
+553,001Vz00000mK6fAIAS,003Vz00000wYpJmIAK,Roman,,,Katzenberger,a0wVz000008MVLWIA4,Austria,romankatzenberger@gmail.com,Equities;Futures Options;Futures,Individual,,LWMSAGPC,6/29/2026 4:18:47 PM
+554,001Vz00000meb5IIAQ,003Vz00000wsGCzIAM,Carlos,,,de la Torre,a0wVz000008QYcXIAW,Spain,cmdt367@gmail.com,Equities;Futures,Individual,,,6/29/2026 4:45:01 PM
+555,001Vz00000mfnCQIAY,003Vz00000wtO58IAE,Carlos,,,Moreno,a0wVz000008Qis1IAC,Spain,solrac941209@gmail.com,Equities,Individual,,TSTVAGLL,6/29/2026 4:46:12 PM
+556,001Vz00000mfir4IAA,003Vz00000wtJQTIA2,fabien,,,faure,a0wVz000008QkDtIAK,France,faure31300@gmail.com,Equities;Futures,Individual,,0122AFYF,6/29/2026 5:21:28 PM
+557,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000007wu2bIAA,Austria,m.schiermair@gmail.com,Equities,Individual,,,6/29/2026 6:57:25 PM
+558,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008QxFxIAK,Austria,m.schiermair@gmail.com,Equities,Individual,,,6/29/2026 6:59:23 PM
+559,001Vz00000mghOKIAY,003Vz00000wuB5rIAE,MICHELE,,,MARAFIOTI,a0wVz000008QzhZIAS,Italy,michelemarafioti@protonmail.com,Equities;Futures Options;Futures,Individual,,,6/29/2026 7:24:45 PM
+560,001Vz00000mgrnTIAQ,003Vz00000wu7gjIAA,Shing On,,,He,a0wVz000008R8zNIAS,Netherlands,shingonhe@gmail.com,Equities;Futures Options;Futures,Individual,,,6/29/2026 9:08:57 PM
+561,001Vz00000mipWGIAY,003Vz00000wwRpkIAE,Saad Al Nour,,,Abdulrahman,a0wVz000008ROrFIAW,Spain,sdalnwrabrahymb@gmail.com,Equities;Futures,Entity Trust,,3071AEGY,6/30/2026 12:58:18 AM
+562,001Vz00000mkxflIAA,003Vz00000wyS9hIAE,Reginald,,,Tipton,a0wVz000008RjKbIAK,Germany,reggietipton@icloud.com,Equities;Futures,Individual,,TSEUAGSA,6/30/2026 12:31:14 PM
+563,001Vz00000mmUEfIAM,003Vz00000wzX7JIAU,hafsteinn,,,mani,a0wVz000008S2n3IAC,Iceland,hmani2160@gmail.com,Equities;Futures Options;Futures,Individual,,,6/30/2026 2:59:16 PM
+564,001Vz00000mnGSzIAM,003Vz00000wzuIUIAY,Martin,,,Tenor,a0wVz000008SFVlIAO,Spain,mtenor24@gmail.com,Futures Options;Futures,Individual,,,6/30/2026 4:20:01 PM
+565,001Vz00000mfUjHIAU,003Vz00000wtVkvIAE,Klaus,,,Luther,a0wVz000008QheDIAS,Germany,klaus.luther@live.de,Equities;Futures Options;Futures,Individual,,3071AEGY,6/30/2026 5:48:25 PM
+566,001Vz00000moELtIAM,003Vz00000x1E8bIAE,Karina,,,Luther,a0wVz000008SS81IAG,Germany,geladen_meetings_7n@icloud.com,Equities;Futures Options;Futures,Individual,,,6/30/2026 6:12:19 PM
+567,001Vz00000moNp6IAE,003Vz00000x1Q6XIAU,Alessandro,,,Messi,a0wVz000008SUOLIA4,Italy,alessandromessi2000@icloud.com,Futures,Individual,,,6/30/2026 6:38:43 PM
+568,001Vz00000moaKnIAI,003Vz00000x1T7gIAE,JOZSEF,,,DAMOKOS,a0wVz000008SWWbIAO,Romania,jocoka849@gmail.com,Equities;Futures,Individual,,TSEUAGSA,6/30/2026 6:52:40 PM
+569,001Vz00000mejSbIAI,003Vz00000wsIrNIAU,Cesco,,,van Polanen Petel,a0wVz000008SeabIAC,Netherlands,cesco.van.polanen@gmail.com,Futures,Individual,,,6/30/2026 8:25:46 PM
+570,001Vz00000mpsSYIAY,003Vz00000x2mjJIAQ,Giannis,,,Ziogos,a0wVz000008SmLFIA0,Greece,kakoplevri@hotmail.com,Equities;Futures Options;Futures,Individual,,,6/30/2026 10:02:05 PM
+571,001Vz00000mr1KJIAY,003Vz00000x3glXIAQ,Kris,,,Denayer,a0wVz000008T3HFIA0,Belgium,kris.denayer82@outlook.com,Equities;Futures,Individual,,,7/1/2026 2:46:22 AM
+572,001Vz00000mrYb2IAE,003Vz00000x44r4IAA,Elodie,,,Hak,a0wVz000008T9EbIAK,France,elodie.chanthou@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/1/2026 6:23:21 AM
+573,001Vz00000mejSbIAI,003Vz00000wsIrNIAU,Cesco,,,van Polanen Petel,a0wVz000008T9HpIAK,Netherlands,cesco.van.polanen@gmail.com,Equities;Futures,Individual,,,7/1/2026 6:24:13 AM
+574,001Vz00000msJq2IAE,003Vz00000x4fLyIAI,Rytis,,,Kunigiskis,a0wVz000008TG3BIAW,Lithuania,rytiskun@gmail.com,Equities;Futures Options;Futures,Individual,,,7/1/2026 10:34:47 AM
+575,001Vz00000mtPerIAE,003Vz00000x5gflIAA,Mostafa,,,Rahmani,a0wVz000008TTQDIA4,Austria,mostafa.rahmani1994@outlook.com,Futures,Individual,,0035AETY,7/1/2026 1:39:14 PM
+576,001Vz00000mtPerIAE,003Vz00000x5gflIAA,Mostafa,,,Rahmani,a0wVz000008TSNhIAO,Austria,mostafa.rahmani1994@outlook.com,Equities;Futures Options;Futures,Entity Corporation,,0035AETY,7/1/2026 1:51:19 PM
+577,001Vz00000muCPYIA2,003Vz00000x6NlXIAU,Adalbjorg Osk,,,Sturlaugsdottir,a0wVz000008TlVBIA0,Iceland,adalbjorg.osk02@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/1/2026 5:07:32 PM
+578,001Vz00000l60v7IAA,003Vz00000vMpSrIAK,Diego,,,Crespo Ramirez,a0wVz000008U1BmIAK,Spain,dcresporamire@gmail.com,Futures,Individual,,,7/1/2026 7:57:33 PM
+579,001Vz00000mxCUcIAM,003Vz00000x8t8eIAA,Li,,,wenling,a0wVz000008UGltIAG,Italy,lwl1171217691@gmail.com,Equities;Futures,Individual,,,7/1/2026 10:35:23 PM
+580,001Vz00000mxCrEIAU,003Vz00000x9FhEIAU,Nikos,,,Tolias,a0wVz000008UIULIA4,Greece,toliasnik@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,7/1/2026 11:01:21 PM
+581,001Vz00000my3qeIAA,003Vz00000x9f8UIAQ,Angel,,,Breitinger,a0wVz000008UNQnIAO,Spain,angel.breitinger@gmail.com,Equities;Futures Options;Futures,Individual,,,7/2/2026 1:07:35 AM
+582,001Vz00000lXAf3IAG,003Vz00000vnLAXIA2,Keyver,,,Barreto,a0wVz000008Ca37IAC,Spain,kroanger@gmail.com,Equities,Individual,,,7/2/2026 3:47:58 AM
+583,001Vz00000mjoMpIAI,003Vz00000wxdDeIAI,Israel,,,Marin,a0wVz000008Rcz3IAC,Spain,indarte.daniel@gmail.com,Futures,Individual,,3071AEGY,7/2/2026 5:47:37 AM
+584,001Vz00000mzGQqIAM,003Vz00000xB4HgIAK,Giovanpaolo,,,Arioldi,a0wVz000008UZ3lIAG,Italy,ga@teamstrategy.it,Equities;Futures Options;Futures,Individual,,,7/2/2026 9:29:31 AM
+585,001Vz00000mzmVVIAY,003Vz00000xBU2PIAW,Wotan,,,von Klass,a0wVz000008UblVIAS,Germany,vonklass@gmail.com,Equities;Futures,Individual,,,7/2/2026 11:12:26 AM
+586,001Vz00000n0BTvIAM,003Vz00000xBl1lIAC,Thomas,,,Minkov,a0wVz000008UhkTIAS,Bulgaria,minkov1992@gmail.com,Futures,Individual,,,7/2/2026 1:14:24 PM
+587,001Vz00000n0OcSIAU,003Vz00000xBzFvIAK,Yamen,,,Musahher,a0wVz000008UnzZIAS,Norway,yamen.musahher99@gmail.com,Equities;Futures Options;Futures,Individual,,,7/2/2026 2:06:22 PM
+588,001Vz00000n0uVtIAI,003Vz00000xCU5HIAW,Jaron,,,van Golverdinge Schut,a0wVz000008UzizIAC,Netherlands,jwavangolverdingeschut@gmail.com,Equities;Futures,Individual,,0122AFCO,7/2/2026 4:10:09 PM
+589,001Vz00000mPdnJIAS,003Vz00000wddw9IAA,Aleksey,,,Tsynaev,a0wVz000008NXGPIA4,Austria,tsynaev@gmail.com,Equities;Futures Options;Futures,Individual,,,7/2/2026 4:42:15 PM
+590,001Vz00000n1dVqIAI,003Vz00000xDIoMIAW,Vincent,,,Beilvert,a0wVz000008V3t3IAC,France,gbeilvertmunoz@icloud.com,Equities;Futures,Individual,,TSTVAFES,7/2/2026 4:46:22 PM
+591,001Vz00000n2WE8IAM,003Vz00000xDsyIIAS,Noa,,,Picrode,a0wVz000008VA1hIAG,France,picrode.noa@outlook.fr,Equities;Futures Options;Futures,Individual,,0035AETY,7/2/2026 5:57:53 PM
+592,001Vz00000mIj7tIAC,003Vz00000wXJNRIA4,Guenter-Ferdinand,,,Czech,a0wVz000008M5VtIAK,Germany,1949guenter@gmail.com,Equities;Futures,Individual,,,7/2/2026 6:01:12 PM
+593,001Vz00000n2pOnIAI,003Vz00000xE8bdIAC,Marcello,,,Oliviero,a0wVz000008VBPBIA4,Italy,marcello.oliviero@gmail.com,Equities;Futures Options;Futures,Individual,,,7/2/2026 6:21:48 PM
+594,001Vz00000n3I2bIAE,003Vz00000xEaMcIAK,Giuliana,,,SANDOVAL DE LEON,a0wVz000008VF9TIAW,Spain,giulianasandovaldeleon@gmail.com,Equities,Individual,,3071AEGY,7/2/2026 9:14:00 PM
+595,001Vz00000n3pt0IAA,003Vz00000xEwewIAC,Ian,,,Knop,a0wVz000008VOxVIAW,Germany,finanzen@ianknop.de,Equities;Futures Options;Futures,Individual,,,7/2/2026 9:28:56 PM
+596,001Vz00000n3Sq3IAE,003Vz00000xEmqoIAC,Hreta,,,Hreta,a0wVz000008VPtZIAW,Germany,kotovagreta1@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,7/2/2026 9:52:53 PM
+597,001Vz00000n4EJbIAM,003Vz00000xEkKZIA0,Maciej,,,Bienkowski,a0wVz000008VWAHIA4,Poland,mackopolo1797@gmail.com,Equities;Futures,Individual,,,7/2/2026 11:00:23 PM
+598,001Vz00000msCzqIAE,003Vz00000x4y5FIAQ,Paolo,,,Selva Moretti,a0wVz000008TFjtIAG,Italy,selva.moretti@gmail.com,Futures,Individual,,,7/3/2026 10:58:50 AM
+599,001Vz00000mzGQqIAM,003Vz00000xB4HgIAK,Giovanpaolo,,,Arioldi,a0wVz000008VpzJIAS,Italy,ga@teamstrategy.it,Equities;Futures Options;Futures,Individual,,,7/3/2026 2:11:45 PM
+600,001Vz00000mzLK1IAM,003Vz00000xB7FVIA0,Cesar,,,Munoz Martinez,a0wVz000008UY65IAG,Spain,cesarmm@protonmail.com,Futures,Individual,,,7/3/2026 3:48:10 PM
+601,001Vz00000n8O2dIAE,003Vz00000xJeLKIA0,Floris,,,Venema,a0wVz000008W4FBIA0,Netherlands,floris.venema@icloud.com,Equities;Futures Options;Futures,Individual,,,7/3/2026 4:30:59 PM
+602,001Vz00000n8vT9IAI,003Vz00000xKfzaIAC,Yuzhen,,,Yuan,a0wVz000008W8fNIAS,Belgium,yyzkathy@outlook.com,Equities,Individual,,3071AEGY,7/3/2026 5:52:28 PM
+603,001Vz00000n9MLIIA2,003Vz00000xL6bXIAS,Dimitrii,,,Riabkov,a0wVz000008WE6TIAW,Belgium,bebrunshyk228@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/3/2026 7:43:46 PM
+604,001Vz00000n9MLIIA2,003Vz00000xL6bXIAS,Dimitrii,,,Riabkov,a0wVz000008WEuTIAW,Belgium,bebrunshyk228@gmail.com,Equities;Futures Options;Futures,Individual,,,7/3/2026 7:49:44 PM
+605,001Vz00000n9jD3IAI,003Vz00000xLGpQIAW,Federico,,,poletti,a0wVz000008WHqjIAG,Italy,federpoletti@gmail.com,Equities;Futures,Individual,,NERDAGMV,7/3/2026 8:27:08 PM
+606,001Vz00000nAxM9IAK,003Vz00000xMpd1IAC,Claudia,,,Dragusin,a0wVz000008WUCrIAO,Italy,marconi.claudia@yahoo.com,Equities;Futures,Individual,,3071AEGY,7/4/2026 5:15:13 AM
+607,001Vz00000me0yYIAQ,003Vz00000ws6qDIAQ,Zbigniew,,,Wloszczyk,a0wVz000008QNZ3IAO,Poland,zwloszczyk1207@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGLL,7/4/2026 9:05:19 AM
+608,001Vz00000mrnerIAA,003Vz00000x4GvTIAU,Dario,,,Battistella,a0wVz000008WX4HIAW,Italy,dario.battistella@gmail.com,Futures,Individual,,,7/4/2026 9:18:15 AM
+609,001Vz00000mohPXIAY,003Vz00000x1drmIAA,Michael,,,Holian,a0wVz000008SZSrIAO,Ireland,michaelholian87@gmail.com,Equities;Futures,Individual,,,7/4/2026 10:35:11 AM
+610,001Vz00000nC8X3IAK,003Vz00000xNsovIAC,Dimitri,,,Ciccarese,a0wVz000008WYA1IAO,Italy,ciccaresenaserty@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/4/2026 10:52:05 AM
+611,001Vz00000JwlmvIAB,003Vz00000VN7a6IAD,Iveri,,,Karkashadze,a0wVz000008We5lIAC,Slovakia,ivikoq01@gmail.com,Equities;Futures,Individual,,,7/4/2026 3:02:18 PM
+612,001Vz00000n4mLCIAY,003Vz00000xG9mvIAC,Jan Arpad,,,Janoska,a0wVz000008WfcvIAC,Slovakia,janarpadjanoska@gmail.com,Equities;Futures,Individual,,0148AGGL,7/4/2026 4:01:50 PM
+613,001Vz00000hxsy6IAA,003Vz00000saguYIAQ,Javier,,,Prats Quintana,a0wVz000007WEdJIAW,Spain,javier.prats.quintana@gmail.com,Equities;Futures Options;Futures,Individual,,,7/5/2026 3:23:12 PM
+614,001Vz00000nFHUCIA4,003Vz00000xQzHDIA0,Wiktor,,,Szymaski,a0wVz000008X5ifIAC,Poland,szymanski.wiktorino@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/5/2026 3:28:54 PM
+615,001Vz00000nFQm6IAG,003Vz00000xR8MBIA0,mattia,,,corigliano,a0wVz000008X9fpIAC,Italy,mattia.crg@gmail.com,Equities;Futures Options;Futures,Individual,,,7/5/2026 6:14:04 PM
+616,001Vz00000nFQm6IAG,003Vz00000xR8MBIA0,mattia,,,corigliano,a0wVz000008XDgDIAW,Italy,mattia.crg@gmail.com,Equities;Futures Options;Futures,Individual,,,7/5/2026 8:21:37 PM
+617,001Vz00000me0yYIAQ,003Vz00000ws6qDIAQ,Zbigniew,,,Wloszczyk,a0wVz000008XRb7IAG,Poland,zwloszczyk1207@gmail.com,Equities;Futures,Individual,,,7/6/2026 5:00:08 AM
+618,001Vz00000nFiMRIA0,003Vz00000xRQcSIAW,Marcos,,,Temporini,a0wVz000008X9SvIAK,Spain,temporinim@gmail.com,Equities,Individual,,,7/6/2026 9:25:11 AM
+619,001Vz00000nFwXKIA0,003Vz00000xRfbPIAS,Ababei,,,CONSTANTIN DANIEL,a0wVz000008XDBZIA4,Romania,ababeiconstantin@yahoo.com,Equities;Futures,Individual,,0035AETY,7/6/2026 10:55:45 AM
+620,001Vz00000n1gVdIAI,003Vz00000xD36DIAS,Wojciech,,,Pyzinski,a0wVz000008UxJ1IAK,Poland,simonpyza@gmail.com,Equities;Futures,Individual,,0124AEKA,7/6/2026 11:37:07 AM
+621,001Vz00000lLKThIAO,003Vz00000vbqgLIAQ,Aura Raluca,,,Tanase,a0wVz000008CewLIAS,Romania,capagearalu@gmail.com,Equities;Futures Options;Futures,Individual,,,7/6/2026 1:08:55 PM
+622,001Vz00000n9JgjIAE,003Vz00000xL5fRIAS,Jana,,,Maes,a0wVz000008WBRxIAO,Belgium,maesmilan026@gmail.com,Equities;Futures,Individual,,0035AETY,7/6/2026 1:31:17 PM
+623,001Vz00000n9JgjIAE,003Vz00000xL5fRIAS,Jana,,,Maes,a0wVz000008XhcfIAC,Belgium,maesmilan026@gmail.com,Equities;Futures,Individual,,,7/6/2026 1:33:36 PM
+624,001Vz00000nJ4TVIA0,003Vz00000xV009IAC,Juraj,,,Stankovic,a0wVz000008XbU2IAK,Croatia,juraj@ojhcorporatio.com,Equities;Futures Options;Futures,Individual,,,7/6/2026 2:17:30 PM
+625,001Vz00000nJ4tJIAS,003Vz00000xV0WPIA0,Gabrielius,,,Bondarenko,a0wVz000008XltBIAS,Lithuania,14https88@gmail.com,Equities;Futures,Individual,,,7/6/2026 2:18:18 PM
+626,001Vz00000nJ3cHIAS,003Vz00000xTz9OIAS,Dominik,,,Mair,a0wVz000008XlwPIAS,Italy,dominik.mair03@gmail.com,Futures,Individual,,,7/6/2026 2:22:26 PM
+627,001Vz00000nK5c1IAC,003Vz00000xVwovIAC,Sadam,,,Omar,a0wVz000008XwKBIA0,Austria,omarsadam821@gmail.com,Equities;Futures,Individual,,0035AETY,7/6/2026 4:09:00 PM
+628,001Vz00000nJ4v0IAC,003Vz00000xV0bIIAS,Omar Alejandro,,,Moreno Manzo,a0wVz000008Xz05IAC,Spain,omarmorenomm@gmail.com,Equities;Futures,Individual,,,7/6/2026 4:15:17 PM
+629,001Vz00000nJy7XIAS,003Vz00000xWKrFIAW,Ricardo,,,Loureiro,a0wVz000008Y6ZRIA0,Portugal,rickloureiro@gmail.com,Equities;Futures Options;Futures,Individual,,,7/6/2026 5:18:57 PM
+630,001Vz00000nKAgcIAG,003Vz00000xW1S3IAK,GIACOMO,,,ZORZATO,a0wVz000008YEwnIAG,Italy,giacomozorzato@gmail.com,Equities;Futures Options;Futures,Individual,,,7/6/2026 6:43:30 PM
+631,001Vz00000nL1eQIAS,003Vz00000xWnIKIA0,Daniel,,,Leiva,a0wVz000008YLrpIAG,Spain,dalepe07@gmail.com,Futures,Individual,,0035AETY,7/6/2026 7:01:38 PM
+632,001Vz00000nLLRqIAO,003Vz00000xX6eEIAS,Rokus,,,Hoekstra,a0wVz000008YNgjIAG,Netherlands,hoekstrarogier@gmail.com,Equities;Futures,Individual,,,7/6/2026 7:31:10 PM
+633,001Vz00000nHS8YIAW,003Vz00000xTZBhIAO,Yuritza,,,hidalgo gregorio,a0wVz000008XUifIAG,Spain,yuritzalba@hotmail.com,Equities,Individual,,,7/6/2026 9:15:33 PM
+634,001Vz00000n3I2bIAE,003Vz00000xEaMcIAK,Giuliana,,,SANDOVAL DE LEON,a0wVz000008YlKrIAK,Spain,giulianasandovaldeleon@gmail.com,Equities,Individual,,TSEUAGSA,7/7/2026 12:08:10 AM
+635,001Vz00000nNG7wIAG,003Vz00000xZ0klIAC,Alex,,,Torra,a0wVz000008YmSDIA0,Spain,alextorra@hotmail.com,Equities;Futures Options;Futures,Individual,,TSTVAFES,7/7/2026 12:29:25 AM
+636,001Vz00000n9JgjIAE,003Vz00000xL5fRIAS,Jana,,,Maes,a0wVz000008YmlZIAS,Belgium,maesmilan026@gmail.com,Equities;Futures,Individual,,,7/7/2026 12:49:44 AM
+637,001Vz00000nItY8IAK,003Vz00000xVc5SIAS,koutaiba,,,chaker,a0wVz000008Y6O9IAK,Spain,koutaybac@gmail.com,Equities;Futures,Individual,,,7/7/2026 6:44:15 AM
+638,001Vz00000mzLK1IAM,003Vz00000xB7FVIA0,Cesar,,,Munoz Martinez,a0wVz000008UY65IAG,Spain,cesarmm@protonmail.com,Futures,Individual,,,7/7/2026 7:03:11 AM
+639,001Vz00000nOYynIAG,003Vz00000xaThRIAU,Joao,,,Sousa,a0wVz000008YwGHIA0,Portugal,joaosousa2204@gmail.com,Equities;Futures,Individual,,,7/7/2026 7:20:15 AM
+640,001Vz00000nOcvyIAC,003Vz00000xaZGcIAM,Serhii,,,Oliinyk,a0wVz000008YxaXIAS,Cyprus,gudvin.mela@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,7/7/2026 9:53:23 AM
+641,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri,a0wVz000008JLVbIAO,Spain,munagorri.eduardo125@gmail.com,Futures Options;Futures,Individual,,TSEUAGSA,7/7/2026 10:01:16 AM
+642,001Vz00000nP977IAC,003Vz00000xaqZBIAY,Mick,,,van Wijk,a0wVz000008Z1KnIAK,Netherlands,mick.vanwijk@icloud.com,Equities;Futures Options;Futures,Individual,,MULTAGMD,7/7/2026 10:56:04 AM
+643,001Vz00000nItY8IAK,003Vz00000xVc5SIAS,koutaiba,,,chaker,a0wVz000008Z25ZIAS,Spain,koutaybac@gmail.com,Equities;Futures,Individual,,,7/7/2026 11:30:39 AM
+644,001Vz00000n9JgjIAE,003Vz00000xL5fRIAS,Jana,,,Maes,a0wVz000008Z8xNIAS,Belgium,maesmilan026@gmail.com,Equities;Futures,Individual,,,7/7/2026 12:55:01 PM
+645,001Vz00000nKAgcIAG,003Vz00000xW1S3IAK,GIACOMO,,,ZORZATO,a0wVz000008ZCT7IAO,Italy,giacomozorzato@gmail.com,Futures,Individual,,TSEUAGSA,7/7/2026 1:50:40 PM
+646,001Vz00000nHS8YIAW,003Vz00000xTZBhIAO,Yuritza,,,hidalgo gregorio,a0wVz000008Z8J3IAK,Spain,yuritzalba@hotmail.com,Equities;Futures Options;Futures,Individual,,,7/7/2026 2:33:42 PM
+647,001Vz00000nRQDWIA4,003Vz00000xcxrWIAQ,Benito,,,Mendez Fernandez,a0wVz000008ZX2vIAG,Spain,bemendez1610@gmail.com,Equities;Futures,Individual,,3071AEGY,7/7/2026 4:21:14 PM
+648,001Vz00000mYN3PIAW,003Vz00000wm9R3IAI,Alejandra Marie,,,Molina Perez,a0wVz000008ZhofIAC,Germany,alejandramariemolina@gmail.com,Equities,Individual,,,7/7/2026 5:39:42 PM
+649,001Vz00000nRqCqIAK,003Vz00000xdRMYIA2,mikael,,,selmros,a0wVz000008ZguDIAS,Sweden,mikaelthelin@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/7/2026 5:40:34 PM
+650,001Vz00000nSZ9tIAG,003Vz00000xe94DIAQ,adam,,,hayward,a0wVz000008ZqAPIA0,Sweden,adam1996hayward@gmail.com,Equities;Futures,Individual,,0035AETY,7/7/2026 6:56:30 PM
+651,001Vz00000nVsfpIAC,003Vz00000xhNnNIAU,Marko,,,Kalmar,a0wVz000008aNHeIAM,Hungary,kalmarmarko@gmail.com,Equities;Futures,Entity Trust,,0035AETY,7/8/2026 4:39:16 AM
+652,001Vz00000nVsfpIAC,003Vz00000xhNnNIAU,Marko,,,Kalmar,a0wVz000008aNpVIAU,Hungary,kalmarmarko@gmail.com,Equities;Futures,Entity Trust,,,7/8/2026 4:58:17 AM
+653,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aN7xIAE,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 5:06:18 AM
+654,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aN7xIAE,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 5:13:20 AM
+655,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aN7xIAE,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 5:20:19 AM
+656,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aN7xIAE,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 5:27:19 AM
+657,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aN7xIAE,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 5:34:19 AM
+658,001Vz00000nWDYzIAO,003Vz00000xhYoAIAU,MARKO,,,SIMIN,a0wVz000008aRLFIA2,Denmark,simin-m@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 9:29:19 AM
+659,001Vz00000nWDYzIAO,003Vz00000xhYoAIAU,MARKO,,,SIMIN,a0wVz000008aRLFIA2,Denmark,simin-m@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 9:36:20 AM
+660,001Vz00000nWDYzIAO,003Vz00000xhYoAIAU,MARKO,,,SIMIN,a0wVz000008aRLFIA2,Denmark,simin-m@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 9:43:18 AM
+661,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aPRVIA2,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 9:46:39 AM
+662,001Vz00000nWDYzIAO,003Vz00000xhYoAIAU,MARKO,,,SIMIN,a0wVz000008aRLFIA2,Denmark,simin-m@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 9:50:18 AM
+663,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aPRVIA2,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 9:53:40 AM
+664,001Vz00000nWDYzIAO,003Vz00000xhYoAIAU,MARKO,,,SIMIN,a0wVz000008aRLFIA2,Denmark,simin-m@hotmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 9:57:19 AM
+665,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aPRVIA2,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 10:00:40 AM
+666,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aPRVIA2,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 10:07:42 AM
+667,001Vz00000m615pIAA,003Vz00000wLLpdIAG,Eduardo Miguel,,,Munagorri Gonzalez-Camino,a0wVz000008aPRVIA2,Spain,munagorri.eduardo125@gmail.com,Equities;Futures,Individual,,,7/8/2026 10:14:40 AM
+668,001Vz00000nWOfiIAG,003Vz00000xhnUvIAI,Pencho,,,Ivanov,a0wVz000008aSpBIAU,Bulgaria,pencho22@gmail.com,Equities,Individual,,,7/8/2026 10:22:21 AM
+669,001Vz00000nWOfiIAG,003Vz00000xhnUvIAI,Pencho,,,Ivanov,a0wVz000008aSpBIAU,Bulgaria,pencho22@gmail.com,Equities,Individual,,,7/8/2026 10:29:22 AM
+670,001Vz00000nWN6wIAG,003Vz00000xhmDtIAI,ARTEM,,,ARAKELYAN,a0wVz000008aSkLIAU,France,hugo.w.8203@gmail.com,Equities;Futures,Individual,,0035AETY,7/8/2026 10:29:21 AM
+671,001Vz00000nWN6wIAG,003Vz00000xhmDtIAI,ARTEM,,,ARAKELYAN,a0wVz000008aSkLIAU,France,hugo.w.8203@gmail.com,Equities;Futures,Individual,,0035AETY,7/8/2026 10:36:20 AM
+672,001Vz00000nWOfiIAG,003Vz00000xhnUvIAI,Pencho,,,Ivanov,a0wVz000008aSpBIAU,Bulgaria,pencho22@gmail.com,Equities,Individual,,,7/8/2026 10:36:23 AM
+673,001Vz00000nWN6wIAG,003Vz00000xhmDtIAI,ARTEM,,,ARAKELYAN,a0wVz000008aSkLIAU,France,hugo.w.8203@gmail.com,Equities;Futures,Individual,,0035AETY,7/8/2026 10:43:19 AM
+674,001Vz00000nWOfiIAG,003Vz00000xhnUvIAI,Pencho,,,Ivanov,a0wVz000008aSpBIAU,Bulgaria,pencho22@gmail.com,Equities,Individual,,,7/8/2026 10:43:23 AM
+675,001Vz00000nWN6wIAG,003Vz00000xhmDtIAI,ARTEM,,,ARAKELYAN,a0wVz000008aSkLIAU,France,hugo.w.8203@gmail.com,Equities;Futures,Individual,,0035AETY,7/8/2026 10:50:20 AM
+676,001Vz00000nWN6wIAG,003Vz00000xhmDtIAI,ARTEM,,,ARAKELYAN,a0wVz000008aSkLIAU,France,hugo.w.8203@gmail.com,Equities;Futures,Individual,,0035AETY,7/8/2026 10:57:19 AM
+677,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008UR7qIAG,Austria,m.schiermair@gmail.com,Equities,Individual,,,7/8/2026 1:03:07 PM
+678,001Vz00000nWf74IAC,003Vz00000xhwegIAA,Rene,,,Puhk,a0wVz000008aXP3IAM,Estonia,rene.puhk@gmail.com,Equities;Futures,Individual,,,7/8/2026 1:06:19 PM
+679,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008UR7qIAG,Austria,m.schiermair@gmail.com,Equities,Individual,,,7/8/2026 1:10:08 PM
+680,001Vz00000nWf74IAC,003Vz00000xhwegIAA,Rene,,,Puhk,a0wVz000008aXP3IAM,Estonia,rene.puhk@gmail.com,Equities;Futures,Individual,,,7/8/2026 1:13:19 PM
+681,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008UR7qIAG,Austria,m.schiermair@gmail.com,Equities,Individual,,,7/8/2026 1:17:07 PM
+682,001Vz00000nWf74IAC,003Vz00000xhwegIAA,Rene,,,Puhk,a0wVz000008aXP3IAM,Estonia,rene.puhk@gmail.com,Equities;Futures,Individual,,,7/8/2026 1:20:19 PM
+683,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008UR7qIAG,Austria,m.schiermair@gmail.com,Equities,Individual,,,7/8/2026 1:24:07 PM
+684,001Vz00000nWf74IAC,003Vz00000xhwegIAA,Rene,,,Puhk,a0wVz000008aXP3IAM,Estonia,rene.puhk@gmail.com,Equities;Futures,Individual,,,7/8/2026 1:27:18 PM
+685,001Vz00000jX36uIAC,003Vz00000uAQ10IAG,Markus,,,Schiermair,a0wVz000008UR7qIAG,Austria,m.schiermair@gmail.com,Equities,Individual,,,7/8/2026 1:31:07 PM
+686,001Vz00000nWf74IAC,003Vz00000xhwegIAA,Rene,,,Puhk,a0wVz000008aXP3IAM,Estonia,rene.puhk@gmail.com,Equities;Futures,Individual,,,7/8/2026 1:34:30 PM
+687,001Vz00000nXn0wIAC,003Vz00000xkE61IAE,Corina Ioana,,,Manole,a0wVz000008ahJZIAY,Romania,naregan571@dysonc.com,Futures,Individual,,TSEUAGSA,7/8/2026 3:28:20 PM
+688,001Vz00000JgQL7IAN,003Vz00000V44mOIAR,Alessandro,,,De Nadai,a0wVz000008L54vIAC,Italy,aledenadaii@gmail.com,Equities,Individual,,,7/8/2026 3:32:02 PM
+689,001Vz00000nXn0wIAC,003Vz00000xkE61IAE,Corina Ioana,,,Manole,a0wVz000008ahJZIAY,Romania,naregan571@dysonc.com,Futures,Individual,,TSEUAGSA,7/8/2026 3:35:19 PM
+690,001Vz00000nXn0wIAC,003Vz00000xkE61IAE,Corina Ioana,,,Manole,a0wVz000008ahJZIAY,Romania,naregan571@dysonc.com,Futures,Individual,,TSEUAGSA,7/8/2026 3:42:19 PM
+691,001Vz00000nXn0wIAC,003Vz00000xkE61IAE,Corina Ioana,,,Manole,a0wVz000008ahJZIAY,Romania,naregan571@dysonc.com,Futures,Individual,,TSEUAGSA,7/8/2026 3:49:19 PM
+692,001Vz00000nXn0wIAC,003Vz00000xkE61IAE,Corina Ioana,,,Manole,a0wVz000008ahJZIAY,Romania,naregan571@dysonc.com,Futures,Individual,,TSEUAGSA,7/8/2026 3:56:18 PM
+693,001Vz00000nXqq4IAC,003Vz00000xkDQMIA2,Erfan,,,Bayani,a0wVz000008arAsIAI,Netherlands,erfanbayani9@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 4:20:18 PM
+694,001Vz00000nXqq4IAC,003Vz00000xkDQMIA2,Erfan,,,Bayani,a0wVz000008arAsIAI,Netherlands,erfanbayani9@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 4:27:18 PM
+695,001Vz00000nXqq4IAC,003Vz00000xkDQMIA2,Erfan,,,Bayani,a0wVz000008arAsIAI,Netherlands,erfanbayani9@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 4:34:19 PM
+696,001Vz00000nXqq4IAC,003Vz00000xkDQMIA2,Erfan,,,Bayani,a0wVz000008arAsIAI,Netherlands,erfanbayani9@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 4:41:19 PM
+697,001Vz00000nXqq4IAC,003Vz00000xkDQMIA2,Erfan,,,Bayani,a0wVz000008arAsIAI,Netherlands,erfanbayani9@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/8/2026 4:48:18 PM
+698,001Vz00000nXEpaIAG,003Vz00000xk4cxIAA,Alessandra,,,Ambu,a0wVz000008aoZZIAY,Italy,a.ambu@tiscali.it,Futures,Individual,,,7/8/2026 4:58:19 PM
+699,001Vz00000nXEpaIAG,003Vz00000xk4cxIAA,Alessandra,,,Ambu,a0wVz000008aoZZIAY,Italy,a.ambu@tiscali.it,Futures,Individual,,,7/8/2026 5:05:20 PM
+700,001Vz00000nXEpaIAG,003Vz00000xk4cxIAA,Alessandra,,,Ambu,a0wVz000008aoZZIAY,Italy,a.ambu@tiscali.it,Futures,Individual,,,7/8/2026 5:12:20 PM
+701,001Vz00000nXEpaIAG,003Vz00000xk4cxIAA,Alessandra,,,Ambu,a0wVz000008aoZZIAY,Italy,a.ambu@tiscali.it,Futures,Individual,,,7/8/2026 5:19:22 PM
+702,001Vz00000nXEpaIAG,003Vz00000xk4cxIAA,Alessandra,,,Ambu,a0wVz000008aoZZIAY,Italy,a.ambu@tiscali.it,Futures,Individual,,,7/8/2026 5:26:19 PM
+703,001Vz00000F0MHfIAN,003Vz00000NhbWxIAJ,Jane Onyinye,,,Ighedosa,a0wVz000008SnfVIAS,Austria,jannyonline09@yahoo.com,Equities;Futures Options;Futures,Individual,,,7/8/2026 7:05:19 PM
+704,001Vz00000F0MHfIAN,003Vz00000NhbWxIAJ,Jane Onyinye,,,Ighedosa,a0wVz000008SnfVIAS,Austria,jannyonline09@yahoo.com,Equities;Futures Options;Futures,Individual,,,7/8/2026 7:12:32 PM
+705,001Vz00000nbMesIAE,003Vz00000xo43GIAQ,Esteban,,,MUNOZ,a0wVz000008bY4XIAU,Spain,esteban_munoz94@hotmail.com,Equities;Futures Options;Futures,Individual,,,7/8/2026 9:10:53 PM
+706,001Vz00000naawpIAA,003Vz00000xnIi2IAE,Andrei,,,Dumitrescu,a0wVz000008bYm5IAE,Romania,power.zen227@passinbox.com,Futures,Individual,,TSEUAGSA,7/8/2026 9:30:22 PM
+707,001Vz00000nbtnhIAA,003Vz00000xoccnIAA,Magnus,,,Hansen,a0wVz000008bcphIAA,Norway,bergsmyrmagnus@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,7/8/2026 10:18:24 PM
+708,001Vz00000nbqRiIAI,003Vz00000xoVDHIA2,Antonio,,,Sladojevic,a0wVz000008bdyfIAA,Croatia,antonio.sladojevic@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/9/2026 7:50:58 AM
+709,001Vz00000nWPQUIA4,003Vz00000xhm5rIAA,RICARDO,,,CAMARENA,a0wVz000008aSnaIAE,Spain,vivercommodities@gmail.com,Equities;Futures,Individual,,,7/9/2026 8:10:56 AM
+710,001Vz00000nda4GIAQ,003Vz00000xrKWVIA2,Carmen,,,Nicols,a0wVz000008byLZIAY,Spain,carmenncls@gmail.com,Equities,Individual,,,7/9/2026 9:45:04 AM
+711,001Vz00000neKVFIA2,003Vz00000xs6zJIAQ,Mattia,,,Notolini,a0wVz000008c3gDIAQ,Italy,mattia.notolini@gmail.com,Equities;Futures,Individual,,,7/9/2026 12:01:55 PM
+712,001Vz00000nefQ2IAI,003Vz00000xsg0HIAQ,Kalil Gibran,,,Yssa Pimentel,a0wVz000008cAJWIA2,Spain,yssakgb@gmail.com,Equities;Futures Options;Futures,Individual,,,7/9/2026 1:24:23 PM
+713,001Vz00000nfBpjIAE,003Vz00000xsrWqIAI,Maya,,,Chaudhuri,a0wVz000008cJt3IAE,Germany,mayachaud@outlook.de,Equities;Futures Options;Futures,Individual,,,7/9/2026 2:57:43 PM
+714,001Vz00000nfFuyIAE,003Vz00000xtncPIAQ,Aaron,,,Sampedro Velazquez,a0wVz000008cQOHIA2,Spain,luxurybrandyt@gmail.com,Futures,Individual,,,7/9/2026 3:49:03 PM
+715,001Vz00000nfFuyIAE,003Vz00000xtncPIAQ,Aaron,,,Sampedro Velazquez,a0wVz000008cRFVIA2,Spain,luxurybrandyt@gmail.com,Futures Options;Futures,Individual,,,7/9/2026 3:55:04 PM
+716,001Vz00000ngR9IIAU,003Vz00000xtkEnIAI,Ababei,,,Constantin Daniel,a0wVz000008cWYYIA2,Romania,ababeiconstantindaniel@gmail.com,Equities;Futures Options;Futures,Individual,,3071AEGY,7/9/2026 5:16:46 PM
+717,001Vz00000nOeT9IAK,003Vz00000xaWX2IAM,Ahmad,,,Abdulkarim,a0wVz000008Yyl7IAC,Sweden,josefabdulkarim7@gmail.com,Equities;Futures,Individual,,TSTVAFES,7/9/2026 7:33:43 PM
+718,001Vz00000nhXJ4IAM,003Vz00000xvDmZIAU,TOMMASO,,,ROSSI,a0wVz000008crTJIAY,Italy,tommaso.rossi57@gmail.com,Equities;Futures,Individual,,3071AEGY,7/9/2026 7:54:55 PM
+719,001Vz00000nhXJ4IAM,003Vz00000xvDmZIAU,TOMMASO,,,ROSSI,a0wVz000008cd0YIAQ,Italy,tommaso.rossi57@gmail.com,Equities;Futures,Individual,,3071AEGY,7/9/2026 8:12:59 PM
+720,001Vz00000nihQ3IAI,003Vz00000xwUyDIAU,Yohanan Stayanand,,,Gajadhur,a0wVz000008cz2fIAA,Belgium,yohanan.gajadhur@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/9/2026 9:23:28 PM
+721,001Vz00000njMRaIAM,003Vz00000xx5T7IAI,Pedro,,,Caeiro,a0wVz000008d5cjIAA,Portugal,caeiropedro@gmail.com,Equities;Futures,Individual,,,7/9/2026 10:47:01 PM
+722,001Vz00000njkIdIAI,003Vz00000xxRF9IAM,Lakehal,,,Mohammed,a0wVz000008dE3JIAU,France,m1hd9.33@gmail.com,Equities;Futures,Individual,,,7/10/2026 2:01:59 AM
+723,001Vz00000nkDHNIA2,003Vz00000xxxtJIAQ,Ichelon,,,Simmons,a0wVz000008dGhqIAE,Curacao,ichelon2@gmail.com,Equities;Futures,Individual,,0035AETY,7/10/2026 3:51:07 AM
+724,001Vz00000nkKKTIA2,003Vz00000xy45CIAQ,Rowell,,,Goeloe,a0wVz000008dIZxIAM,Curacao,rowellgoeloe21@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/10/2026 4:47:28 AM
+725,0015w00002NJwIUAA1,0035w00003IcBELAA3,Ousman,,,Sidi,a0wVz000008bzazIAA,France,studentfre@gmail.com,Equities;Futures Options;Futures,Individual,,,7/10/2026 9:48:14 AM
+726,0015w00002NJwIUAA1,0035w00003IcBELAA3,Ousman,,,Sidi,a0wVz000008dRzpIAE,France,studentfre@gmail.com,Equities;Futures,Individual,,0035AETY,7/10/2026 10:04:23 AM
+727,001Vz00000nm4hqIAA,003Vz00000xzGNeIAM,Thomas,,,EL MAGROUB,a0wVz000008dXCQIA2,France,thomas.elmagroub.pro@gmail.com,Futures Options;Futures,Individual,,,7/10/2026 1:09:10 PM
+728,001Vz00000nlWeZIAU,003Vz00000xywK7IAI,Manuel,,,Barros,a0wVz000008dfBZIAY,Portugal,manuelbarrosnpg@gmail.com,Equities;Futures,Individual,,3071AEGY,7/10/2026 1:48:38 PM
+729,001Vz00000nnCwfIAE,003Vz00000y0MQzIAM,Andy,,,Van Gompel,a0wVz000008dqJtIAI,Belgium,andyvangompel12@gmail.com,Equities;Futures Options;Futures,Individual,,,7/10/2026 3:35:11 PM
+730,001Vz00000nntdSIAQ,003Vz00000y13u9IAA,MI CHO,,,CHO LAY,a0wVz000008dza5IAA,Germany,micholay2016@gmail.com,Equities;Futures Options;Futures,Individual,,,7/10/2026 5:27:50 PM
+731,001Vz00000nrlSnIAI,003Vz00000y4RThIAM,Tiago,,,Freitas,a0wVz000008eVYLIA2,Portugal,tiago.freiras10@gmail.com,Equities;Futures,Individual,,3071AEGY,7/11/2026 5:55:54 AM
+732,001Vz00000nrlSnIAI,003Vz00000y4RThIAM,Tiago,,,Freitas,a0wVz000008eVbZIAU,Portugal,tiago.freiras10@gmail.com,Equities;Futures,Individual,,3071AEGY,7/11/2026 5:59:44 AM
+733,001Vz00000nrqttIAA,003Vz00000y4W6nIAE,Karolna,,,Kudlov,a0wVz000008eVq5IAE,Czech Republic,karolinakudlacova666@gmail.com,Equities;Futures Options;Futures,Individual,,TSTVAGSF,7/11/2026 6:11:39 AM
+734,001Vz00000nrhYsIAI,003Vz00000y4NgEIAU,Jaime,,,Pesquera,a0wVz000008eYKvIAM,Spain,jaime.pesquera1@gmail.com,Equities;Futures Options;Futures,Individual,,0124ADRT,7/11/2026 9:15:57 AM
+735,001Vz00000nsYOfIAM,003Vz00000y512XIAQ,Stefan,,,Ungureanu,a0wVz000008eZdZIAU,Romania,stefan.ungureanu97@outlook.com,Equities;Futures,Individual,,TORIAGMB,7/11/2026 11:07:27 AM
+736,001Vz00000nsdhjIAA,003Vz00000y50GAIAY,Alfredo,,,Cavanha,a0wVz000008ebHBIAY,Spain,fredyywtfwtf@gmail.com,Equities;Futures,Individual,,3071AEGY,7/11/2026 12:21:56 PM
+737,001Vz00000nt6N7IAI,003Vz00000y5ZNZIA2,Muhammad mohsan,,,Khalil,a0wVz000008efsfIAA,Spain,romeoch912@gmail.com,Equities;Futures,Individual,,,7/11/2026 2:55:43 PM
+738,001Vz00000nt6N7IAI,003Vz00000y5ZNZIA2,Muhammad mohsan,,,Khalil,a0wVz000008eh6TIAQ,Spain,romeoch912@gmail.com,Equities;Futures,Individual,,,7/11/2026 2:59:47 PM
+739,001Vz00000ntNz5IAE,003Vz00000y5vkgIAA,Oleksandr,,,Mostovenko,a0wVz000008eme1IAA,Denmark,olekssander@gmail.com,Equities;Futures Options;Futures,Individual,,TSEUAGSA,7/11/2026 5:00:42 PM
+740,001Vz00000ntNr0IAE,003Vz00000y5uYWIAY,Sara,,,Bradacova,a0wVz000008en0bIAA,Slovakia,sarabradacovaa@gmail.com,Equities;Futures,Individual,,TORIAGMB,7/11/2026 5:06:32 PM
+741,001Vz00000ntI08IAE,003Vz00000y5m6MIAQ,waleed,,,shahzad,a0wVz000008enF7IAI,Netherlands,waleedshahzad2002@gmail.com,Equities;Futures Options;Futures,Individual,,,7/11/2026 5:55:55 PM
+742,001Vz00000ntfCvIAI,003Vz00000y6AThIAM,Giovanni,,,Madeo,a0wVz000008esY9IAI,Italy,gmadeotrade@gmail.com,Futures,Individual,,,7/11/2026 8:33:09 PM
+743,001Vz00000nu24hIAA,003Vz00000y6aeFIAQ,enzo,,,veglia,a0wVz000008evPZIAY,Spain,mveglia44@gmail.com,Equities;Futures Options;Futures,Individual,,,7/11/2026 11:19:37 PM
+744,001Vz00000ntI08IAE,003Vz00000y5m6MIAQ,waleed,,,shahzad,a0wVz000008f5ITIAY,Netherlands,waleedshahzad2002@gmail.com,Equities;Futures Options;Futures,Individual,,0035AETY,7/12/2026 8:03:10 AM
+745,001Vz00000nCtR9IAK,003Vz00000xOhGPIA0,Joao,,,Tomas,a0wVz000008WlGwIAK,Portugal,jpedrotomas.87@gmail.com,Equities;Futures,Individual,,0035AETY,7/12/2026 11:32:53 AM
+746,001Vz00000nv3ugIAA,003Vz00000y7doVIAQ,Boyan,,,Kiovtorov,a0wVz000008fA3dIAE,Bulgaria,kyovtorov@gmail.com,Equities;Futures Options;Futures,Individual,,,7/12/2026 1:10:00 PM
+747,001Vz00000nwJ7kIAE,003Vz00000y8fWUIAY,Mark,,,Matanes,a0wVz000008fHDBIA2,Ireland,mark.matanes@gmail.com,Equities;Futures Options;Futures,Individual,,,7/12/2026 5:11:07 PM

@@ -1,0 +1,8 @@
+Dataextension name: Test Send SV
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ContactID            | Text(50)        | true     | true     |                 |
+| LastName             | Text(50)        | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| Email                | Text(50)        | false    | false    |                 |

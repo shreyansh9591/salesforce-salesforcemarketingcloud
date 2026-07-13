@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "d3e6afef-1ef9-494e-8e0e-9782d8ad1ae6",
+  "name": "Equities Crypto Futures Futures Plus Welcome Log",
+  "key": "5ca3dbc3-983c-466e-8959-3ec4daa5c8eb",
+  "description": "",
+  "queryText": "SELECT *\nFROM [Equities Crypto Futures Futures Plus Welcome - Entry]",
+  "targetName": "Equities Crypto Futures Futures Plus Welcome - Log v2",
+  "targetKey": "CCFD3A58-BE56-406F-97E3-10C98EAD57C1",
+  "targetId": "ff0b73a7-cd25-eb11-a2f4-48df370ef735",
+  "targetDescription": "Combination of Account_Salesforce and FinServ__FinancialAccount__c_Salesforce_1 Synchronized Data Extensions",
+  "createdDate": "2020-11-06T08:37:35.957",
+  "modifiedDate": "2020-11-13T10:34:59.753",
+  "targetUpdateTypeId": 2,
+  "targetUpdateTypeName": "Append",
+  "categoryId": 16337,
+  "isFrozen": false
+}

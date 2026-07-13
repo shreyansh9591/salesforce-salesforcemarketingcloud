@@ -1,0 +1,3 @@
+_CustomObjectKey,CampaignMember:Id,CampaignMember:Common:Id,CampaignMember:Common:Email,CampaignMember:Common:HasOptedOutOfEmail,CampaignMember:Contact:FinServ__CountryOfResidence__c,CampaignMember:Lead:Country,MemberRecordType
+1,00vVz0000098gjGIAQ,00QVz00000SHkSxMAL,testformstsrt@gna.con,False,,United States,Lead
+2,00vVz00000CYS2zIAH,00QVz00000ZKU10MAH,zeimaravecinotorre@gmail.com,False,,United States,Lead

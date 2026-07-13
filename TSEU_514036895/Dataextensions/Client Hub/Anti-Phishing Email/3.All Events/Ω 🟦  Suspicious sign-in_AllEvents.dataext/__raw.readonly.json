@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9BEAE3B4-15C7-493A-9AB8-497A3268FF59"
+  ],
+  "Name": [
+    "Suspicious sign-in_AllEvents"
+  ]
+}

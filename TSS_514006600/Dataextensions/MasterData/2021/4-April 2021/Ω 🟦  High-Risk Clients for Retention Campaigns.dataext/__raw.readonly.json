@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "277A05D3-4ACD-4FE6-A4AE-524E3AA3DAE7"
+  ],
+  "Name": [
+    "High-Risk Clients for Retention Campaigns"
+  ]
+}

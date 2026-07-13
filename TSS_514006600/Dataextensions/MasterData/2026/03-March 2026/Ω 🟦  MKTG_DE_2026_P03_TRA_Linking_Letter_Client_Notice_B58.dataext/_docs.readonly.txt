@@ -1,0 +1,6 @@
+Dataextension name: MKTG_DE_2026_P03_TRA_Linking_Letter_Client_Notice_B58
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| Date                 | Text(50)        | true     | false    | 2/27/2026       |

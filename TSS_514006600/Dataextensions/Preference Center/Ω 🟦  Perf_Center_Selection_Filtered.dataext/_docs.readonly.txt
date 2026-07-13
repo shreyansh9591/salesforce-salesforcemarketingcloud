@@ -1,0 +1,12 @@
+Dataextension name: Perf_Center_Selection_Filtered
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| subscriber_key       | Text(254)       | true     | true     |                 |
+| pref_unsubscribe     | Boolean         | false    | false    | false           |
+| IdeasAndEducation    | Boolean         | false    | false    | true            |
+| OffersAndAnnouncements | Boolean         | false    | false    | true            |
+| NewsAndAffiliates    | Boolean         | false    | false    | true            |
+| Events               | Boolean         | false    | false    | true            |
+| MarketInsights       | Boolean         | false    | false    | true            |
+| Newsletter           | Boolean         | false    | false    | true            |

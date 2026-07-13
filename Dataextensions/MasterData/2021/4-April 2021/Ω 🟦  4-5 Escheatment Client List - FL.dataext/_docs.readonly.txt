@@ -1,5 +1,0 @@
-Dataextension name: 4-5 Escheatment Client List - FL
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Email Address        | EmailAddress    | true     | true     |                 |

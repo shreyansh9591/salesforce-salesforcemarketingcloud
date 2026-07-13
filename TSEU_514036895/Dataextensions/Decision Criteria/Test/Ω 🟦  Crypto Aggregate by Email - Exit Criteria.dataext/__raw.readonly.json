@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "51C6E5F3-5559-40F8-86B9-B750B956B670"
+  ],
+  "Name": [
+    "Crypto Aggregate by Email - Exit Criteria"
+  ]
+}

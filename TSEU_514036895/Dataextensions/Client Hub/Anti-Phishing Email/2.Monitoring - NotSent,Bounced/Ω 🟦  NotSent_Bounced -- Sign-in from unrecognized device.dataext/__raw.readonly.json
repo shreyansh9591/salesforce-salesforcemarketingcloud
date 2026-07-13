@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8217BD75-2F20-4B78-9730-01F725C16CAD"
+  ],
+  "Name": [
+    "NotSent_Bounced -- Sign-in from unrecognized device"
+  ]
+}

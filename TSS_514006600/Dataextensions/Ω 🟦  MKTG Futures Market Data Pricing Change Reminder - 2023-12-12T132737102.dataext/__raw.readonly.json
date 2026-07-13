@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FF19C3FC-AC79-4990-9CCD-15E9BEDA5964"
+  ],
+  "Name": [
+    "MKTG Futures Market Data Pricing Change Reminder - 2023-12-12T132737102"
+  ]
+}

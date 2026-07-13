@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3E92D404-8CE1-4BB1-A733-267EB7B6E0E9"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P05_PRO_Financial_AI_Institutional_Announcement"
+  ]
+}

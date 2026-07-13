@@ -1,0 +1,8 @@
+Dataextension name: Email Update to Subscribers table
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | true     |                 |
+| AllSubscribers_Email | EmailAddress    | false    | false    |                 |
+| Contact_Email        | EmailAddress    | false    | false    |                 |
+| SubscriberStatus     | Text(50)        | false    | false    |                 |

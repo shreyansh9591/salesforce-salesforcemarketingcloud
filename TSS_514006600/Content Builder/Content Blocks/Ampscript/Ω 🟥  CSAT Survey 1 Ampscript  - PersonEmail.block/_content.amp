@@ -1,0 +1,4 @@
+%%[ Var @PersonContactID, @InvitationID, @PersonEmail 
+set @PersonContactID = FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactID 
+Set @InvitationID = Lookup("SurveyLog","InviteID", "Sent", "False", "ContactID", @PersonContactID) 
+set @PersonEmail = FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail ]%%

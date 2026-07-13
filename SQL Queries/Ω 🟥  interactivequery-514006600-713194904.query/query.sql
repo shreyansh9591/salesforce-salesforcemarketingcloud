@@ -1,2 +1,0 @@
-SELECT rtrim(left(coalesce(CAST(PersonEmail as char(255)),'<null>'), 255)) as PersonEmail, rtrim(left(coalesce(CAST(PersonContactId as char(255)),'<null>'), 255)) as PersonContactId, rtrim(left(coalesce(CAST(Account_Fund_Date__c as char(255)),'<null>'), 255)) as Account_Fund_Date__c from MasterAccountData_Final
-WHERE Account_Fund_Date__c = getdate()

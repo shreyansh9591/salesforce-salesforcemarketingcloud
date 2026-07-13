@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2B81B185-45F4-41E7-973C-9BE4FF9CF84A"
+  ],
+  "Name": [
+    "MKTG New Client Onboarding Journey TEST V2 shrey - 2025-10-28T064043482"
+  ]
+}

@@ -1,0 +1,6 @@
+Dataextension name: TSEU_ANF_MiFID_Disqualified
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | true     |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |

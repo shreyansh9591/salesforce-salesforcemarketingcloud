@@ -1,9 +1,0 @@
-%%[
-    /* Set base URL */
-    SET @baseURL = "https://tipranks.com/lp/tradestation?token="
-    /* Retrieve dynamic parameters from the subscriber's data */
-    SET @TipranksCode = AttributeValue("TipranksCode") /* Assuming "TipranksCode" is a field in your data */
-    /* Concatenate URL parameters to the base URL */
-    SET @dynamicURL = Concat(@baseURL, @TipranksCode)
-]%%
-<a href="%%=RedirectTo(@dynamicURL)=%%">View Your Profile</a>

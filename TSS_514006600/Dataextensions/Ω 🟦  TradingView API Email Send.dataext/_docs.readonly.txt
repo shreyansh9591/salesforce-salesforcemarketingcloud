@@ -1,0 +1,11 @@
+Dataextension name: TradingView API Email Send
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(100)       | false    | false    |                 |
+| SF-Email             | EmailAddress    | false    | false    |                 |
+| SF-FirstName         | Text(50)        | false    | false    |                 |
+| AccountID            | Text(100)       | false    | false    |                 |
+| App_Type             | Text(50)        | false    | false    |                 |
+| Country              | Text(50)        | false    | false    |                 |
+| Location             | Text(50)        | false    | false    |                 |

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "5b4bf325-e5ec-454b-8ba2-21a8f8c89ee1",
+  "name": "Last Application Submitted by Email",
+  "key": "a255f8e9-0422-4324-bc41-73597b6dbc4a",
+  "description": "",
+  "queryText": "SELECT  c.id as ContactID, \n        c.Email as ContactEmail,\n        outerap.Submitted_On__c,\n        outerap.CreatedDate,\n        outerap.Annual_Income__c,\n        outerap.Country_Of_Residence__c,\n        outerap.Liquid_Net_Worth__c,\n        outerap.Lead_Source__c,\n        outerap.Net_Worth__c,\n        outerap.Promo_Code__c,\n        outerap.OtherSource__c,\n        outerap.Years_Trading_Futures__c,\n        outerap.Years_Trading_Options__c,\n        outerap.Years_Trading_Stocks__c,\n        outerap.Asset_Class__c\nFROM  ENT.[Contact_Salesforce_4] c\n    JOIN ENT.[Account_Salesforce_4] a ON c.[AccountId] = a.[id]\n    JOIN ENT.[FinServ__FinancialAccount__c_Salesforce_1] fs ON a.[id] = fs.[FinServ__PrimaryOwner__c]\n    JOIN ENT.[Application__c_Salesforce] outerap ON outerap.[Account__c] = a.[id]\n    JOIN  (SELECT ic.Email, MAX(ap.Submitted_On__c) as submitteddate\n        FROM    ENT.[Contact_Salesforce_4] ic\n                JOIN ENT.[Account_Salesforce_4] ia ON ic.[AccountId] = ia.[id]\n                JOIN ENT.[Application__c_Salesforce] ap ON ap.[Account__c] = ia.[id]\n        group by ic.Email)  i \n            ON i.Email = c.[Email] AND i.submitteddate = outerap.Submitted_On__c\nWHERE ISNULL(c.email, '') <> ''\n",
+  "targetName": "Last Application Submitted by Email - Exit Criteria",
+  "targetKey": "A1FCB802-8B15-46F9-A7B4-B2AD77EC0680",
+  "targetId": "5307eab3-d37d-eb11-a2f9-48df370ef774",
+  "targetDescription": "Groups by Email address to find last application submitted data",
+  "createdDate": "2021-03-05T10:58:42.493",
+  "modifiedDate": "2021-03-08T08:53:46.457",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 33595,
+  "isFrozen": false
+}

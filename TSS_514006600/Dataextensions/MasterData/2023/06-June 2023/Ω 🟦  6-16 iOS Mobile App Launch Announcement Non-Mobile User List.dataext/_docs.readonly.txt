@@ -1,0 +1,8 @@
+Dataextension name: 6-16 iOS Mobile App Launch Announcement Non-Mobile User List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| PersonContactID      | Text(50)        | true     | true     |                 |
+| FirstName            | Text(50)        | true     | false    |                 |
+| LastName             | Text(50)        | true     | false    |                 |

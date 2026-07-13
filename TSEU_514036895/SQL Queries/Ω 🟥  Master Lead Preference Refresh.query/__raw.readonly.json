@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "3470dc92-a789-4760-9cc6-03d2453b10f5",
+  "name": "Master Lead Preference Refresh",
+  "key": "779c376b-84d6-4749-97af-52c782d76541",
+  "description": "",
+  "queryText": "SELECT\nFirstName, \nLastName, \nMasterRecordId,\nOwnerId,\nEmail, \nEmailBouncedDate, \nEmailBouncedReason, \nRecordTypeId, \nName,\nBusiness_Line_TS_International__c, \nBusiness_Line_TS_Securities__c, \nBusiness_Line_YCT__c, \nCity, \nCompany,\nConvertedAccountId,\nConvertedContactId, \nConvertedDate, \nConvertedOpportunityId,\nCountry, \nCreatedBy__c,\nCreatedById, \nCreatedDate, \nDescription,\nDoNotCall,\nFinServ__ConversionDateTime__c, \nFinServ__CreatedByMe__c, \nFinServ__CreatedFromLead__c, \nFinServ__Employer__c,\nFinServ__ExpressedInterest__c, \nFinServ__Household__c, \nFinServ__ReferredByContact__c,\nFinServ__ReferredByUser__c, \nFinServ__RelatedAccount__c, \nHasOptedOutOfEmail,\nId,\nId as LeadID,\nIndividualId, \nIsConverted,\nIsDeleted,\nLastActivityDate,\nLastModifiedBy__c,\nLastModifiedById, \nLastTransferDate, \nLeadSource, \nNumberOfEmployees, \nPostalCode,\nRating, \nSalutation, \nState,\nStatus, \nTitle, \nWebsite,\nPersonContactId, \nPC_IdeasAndEducation,\nPC_OffersAndAnnouncements, \nPC_NewsAndAffiliates, \nPC_Events,\nPC_MarketInsights,\nPC_Newsletter,\nPC_OptionsNewsAndResources,\nzoom_app__IsCreatedByZoomApp__c as zoom_app__IsCreatedByZoomApp__c\n\nFROM [Master_Lead_DE_Staging]",
+  "targetName": "Master_Lead_DE_TSEU",
+  "targetKey": "BE592F9D-4CE0-42E6-B2FC-D1C9F55F2A16",
+  "targetId": "4ad70a47-1cc6-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "Contains Opt-ins from Leads synchronized DE - both leads non-converted and converted",
+  "createdDate": "2026-04-14T09:47:49.52",
+  "modifiedDate": "2026-04-17T14:22:25.12",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

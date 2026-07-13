@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "76CD4B86-A96C-40F7-A247-C7CFD4E38D6E"
+  ],
+  "Name": [
+    "Sent - DocumentRequest_PrimaryContact"
+  ]
+}

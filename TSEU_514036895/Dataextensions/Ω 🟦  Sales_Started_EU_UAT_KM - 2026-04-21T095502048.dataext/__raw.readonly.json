@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "08964E55-BE17-48C7-ABFA-A0BA8AEFB59F"
+  ],
+  "Name": [
+    "Sales_Started_EU_UAT_KM - 2026-04-21T095502048"
+  ]
+}

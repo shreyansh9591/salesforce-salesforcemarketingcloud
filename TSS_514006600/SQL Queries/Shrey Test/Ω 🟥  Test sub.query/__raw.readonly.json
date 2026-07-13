@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "21319901-1ba2-49f7-8889-cb89270cabe7",
+  "name": "Test sub",
+  "key": "21319901-1BA2-49F7-8889-CB89270CABE7",
+  "description": "",
+  "queryText": "/*select SubscriberKey, EmailAddress, Status ,DateUnsubscribed , B.ID as AccountId\n\nfrom ent._Subscribers A\n\nRight Join Ent.[Account_Salesforce_4] B\nON A.SubscriberKey = B.PersoncontactId\n\nwhere A.SubscriberKey is null */\n\nselect A.PersoncontactId as AccountId,\nA.PersonHasOptedOutOfEmail as PersonHasOptedOutOfEmail,\nA.PersonEmail as EmailAddress\n\nfrom Ent.[Account_Salesforce_4] A\n\nLeft Join ent._Subscribers B\nON A.PersoncontactId = B.SubscriberKey\n\nwhere B.SubscriberKey is null and A.PersoncontactId <> ''",
+  "targetName": "Test sub",
+  "targetKey": "ABC4BE32-3E78-4DFE-B340-9837AAD02CAF",
+  "targetId": "c90f1fb8-b4c0-ee11-ba51-d4f5ef3de469",
+  "targetDescription": "Query activity AllSubscribers",
+  "createdDate": "2024-02-01T10:27:55.877",
+  "modifiedDate": "2024-02-01T16:57:02.45",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 80168,
+  "isFrozen": false
+}

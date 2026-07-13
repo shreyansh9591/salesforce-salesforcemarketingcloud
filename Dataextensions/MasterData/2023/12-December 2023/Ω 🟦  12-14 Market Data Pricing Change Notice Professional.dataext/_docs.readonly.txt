@@ -1,5 +1,0 @@
-Dataextension name: 12-14 Market Data Pricing Change Notice Professional
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

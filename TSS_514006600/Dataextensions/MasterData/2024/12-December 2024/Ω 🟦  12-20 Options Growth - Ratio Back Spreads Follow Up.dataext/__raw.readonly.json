@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "AC6E452E-1071-49B4-BCFE-DC227CF52AC4"
+  ],
+  "Name": [
+    "12-20 Options Growth - Ratio Back Spreads Follow Up"
+  ]
+}

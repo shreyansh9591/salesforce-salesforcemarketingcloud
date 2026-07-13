@@ -1,0 +1,50 @@
+Dataextension name: TSEU TESTING Cross-Sell Futures APPROVED Account  Copy - 2026-04-22T054828127
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Application__r:Account__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Application__c | Text(50)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Name | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Application_Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Application_type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Country_of_Citizenship__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Customer_email__c | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Date_of_birth__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Net_Worth__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Net_Worth_currency__c | Decimal(18,2)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:OtherSource__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Promo_Code__c | Text(100)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Submitted_On__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Futures__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Options__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Years_Trading_Stocks__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Fund_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__OpenDate__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Name | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Description | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Name | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:AccountNumber | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Type | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__Age__pc | Decimal(18,1)   | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__CountryOfResidence__pc | Text(50)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Domestic_or_International__pc | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Relationship_Manager__pc | Text(18)        | false    | false    |                 |

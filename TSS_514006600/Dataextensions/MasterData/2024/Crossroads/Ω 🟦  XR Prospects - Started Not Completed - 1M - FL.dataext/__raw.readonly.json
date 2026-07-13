@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E5DB540F-CCB1-4EE3-917C-825015F70B91"
+  ],
+  "Name": [
+    "XR Prospects - Started Not Completed - 1M - FL"
+  ]
+}

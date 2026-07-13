@@ -1,0 +1,72 @@
+{
+  "id": 292411,
+  "customerKey": "38306425-44a1-490b-ac14-3559bb55c2a7",
+  "objectID": "2035cc6a-2835-4dca-9bdc-99b668c26a88",
+  "assetType": {
+    "id": 196,
+    "name": "textblock",
+    "displayName": "Text Block"
+  },
+  "fileProperties": {
+    "fileName": "TipRanks Ultimate Disclosure"
+  },
+  "name": "TipRanks Ultimate Disclosure",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-29T08:14:06.783-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-29T08:14:06.783-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292411/thumbnail"
+  },
+  "category": {
+    "id": 208610,
+    "name": "5-Disclosures",
+    "parentId": 208608
+  },
+  "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n \n  <tr>\n   <td class=\"padding-10px-50px-10px-50px text-container\" style=\"font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;background-color: #E6E7EA;\">\n    <div class=\"links-0089FF\">\n     <div style=\"font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;\">\n      <p style=\"margin: 0 0;\">\n       *Offer applies to new TradeStation Securities, Inc. (“TradeStation”) accounts funded along with the purchase of a qualified TipRanks product where the account remains open and in good standing. To qualify, the TradeStation customer must open the TradeStation account with the appropriate offer code and deposit funds into the account. To qualify for additional consecutive 90-day periods, users must connect to TradeStation via TipRanks’ platform and maintain a minimum aggregate balance at TradeStation of $5,000.00 or place at least 10 trades each 90-day period. TradeStation may extend the promotion for up to three additional consecutive 90-day periods or longer, in its discretion. TradeStation Technologies’ subscription purchases are not eligible for this promotion. TradeStation is not affiliated with TipRanks. See important information below about TipRanks’ relationship with TradeStation. TradeStation is under no obligation to open or continue to maintain any account for any customer. Additional restrictions may apply.  This promotion cannot be combined with any other offers. TradeStation reserves the right to terminate this offer or change the terms and conditions at any time.<br><br>\nTipRanks is not affiliated or associated with, or a partner of, or an agent, representative, delegate, associated person or introducing broker for, TradeStation or its affiliates. The products and services offered by TipRanks are not sponsored, endorsed, sold or promoted by any TradeStation company, and any views or opinions expressed by TipRanks do not necessarily represent the views and opinions of TradeStation. TradeStation makes no representation regarding any products or services offered by TipRanks.\n</p></div></div></td></tr></table></td></tr></table>",
+  "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"background-color: transparent; min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td style=\"padding: 0px; \" class=\"stylingblock-content-wrapper camarker-inner\"><div class=\"default-design\" style=\"height:150px; overflow:hidden;\"><p class=\"textblock\" style=\"margin:0; padding:0; overflow:hidden; display:block;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vestibulum nunc feugiat porta consectetur. Sed vehicula vel ante suscipit sagittis. Ut metus metus, feugiat ut laoreet blandit, viverra non mi. Phasellus convallis, mauris ac vehicula posuere, ligula magna mattis ipsum, in sollicitudin nibh lacus eget sapien. Mauris ultricies laoreet ex, a viverra leo ornare eu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Mauris commodo scelerisque arcu, id semper sem pharetra vel. Sed ut erat auctor lectus pretium blandit gravida vitae enim. Nullam eget ex et enim molestie porttitor. Duis vitae est fringilla, placerat nisi condimentum, tristique purus. Fusce lobortis mauris quis iaculis ultrices. In tempor ligula ac ex tempor rutrum. Pellentesque quis convallis mi.<br><br>Duis mattis, ex a hendrerit ullamcorper, eros massa consectetur elit, vel lobortis justo arcu ac mi magna, blandit sit amet eros id, dapibus cursus justo. Suspendisse mauris odio, aliquet ut ligula in, porta mollis risus. Ut ultrices lectus dolor, sed euismod nulla ultrices ac. Phasellus laoreet ultricies facilisis. Fusce imperdiet maximus ipsum vitae rutrum. Maecenas faucibus vestibulum lorem sit amet varius. Vivamus et ultricies ligula. Mauris semper scelerisque ante id fermentum. Curabitur non odio pellentesque, consectetur odio eu, commodo risus. Mauris egestas elit vel ipsum sagittis fermentum. Cras varius quam ac enim eleifend, eu porttitor odio finibus. Aenean quis finibus dolor. Nunc bibendum aliquam auctor.</p></div></td></tr></table>",
+  "meta": {
+    "wrapperStyles": {
+      "mobile": {
+        "visible": true,
+        "columnOrder": "ltr"
+      },
+      "styling": {
+        "background-color": "transparent",
+        "margin": "0px",
+        "padding": "0px"
+      }
+    },
+    "sharingProperties": {
+      "sharingType": "view",
+      "sharedWith": [
+        0
+      ]
+    }
+  },
+  "availableViews": [],
+  "slots": {},
+  "modelVersion": 2
+}

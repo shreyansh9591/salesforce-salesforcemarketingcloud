@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E0063865-13B3-4B48-8164-755DBF7BBAED"
+  ],
+  "Name": [
+    "ustodian Accounts Compliance Email Send - 2020-10-28T095435776"
+  ]
+}

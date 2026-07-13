@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DBB561C2-A78D-4E44-9911-98FDFCE25060"
+  ],
+  "Name": [
+    "Crypto Lead Journey - Bitcoin 2022 - 2022-02-16T154310085"
+  ]
+}

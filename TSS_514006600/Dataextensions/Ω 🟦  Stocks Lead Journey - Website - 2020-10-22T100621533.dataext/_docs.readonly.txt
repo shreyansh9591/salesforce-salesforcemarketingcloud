@@ -1,0 +1,15 @@
+Dataextension name: Stocks Lead Journey - Website - 2020-10-22T100621533
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Lead:Email           | EmailAddress    | false    | false    |                 |
+| Lead:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| Lead:Id              | Text(18)        | true     | false    |                 |
+| Lead:CreatedBy__c    | Text(255)       | false    | false    |                 |
+| Lead:CreatedDate     | Date            | false    | false    |                 |
+| Lead:FirstName       | Text(40)        | false    | false    |                 |
+| Lead:LastName        | Text(80)        | false    | false    |                 |
+| Lead:Country         | Text(80)        | false    | false    |                 |
+| Lead:State           | Text(80)        | false    | false    |                 |
+| Lead:Website         | Text(255)       | false    | false    |                 |
+| Lead:IndividualId    | Text(18)        | false    | false    |                 |

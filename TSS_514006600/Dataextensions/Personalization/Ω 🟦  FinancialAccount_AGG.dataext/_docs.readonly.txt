@@ -1,0 +1,18 @@
+Dataextension name: FinancialAccount_AGG
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Approved_AccountTypes | Text(4000)      | false    | false    |                 |
+| accountid            | Text(50)        | true     | true     |                 |
+| Options_Level__c     | Number          | false    | false    |                 |
+| last_trade_date_futures | Date            | false    | false    |                 |
+| Funded_AccountTypes  | Text(4000)      | false    | false    |                 |
+| last_trade_date_options | Date            | false    | false    |                 |
+| last_trade_date_equities | Date            | false    | false    |                 |
+| Number_Trades        | Number          | false    | false    |                 |
+| Commission_Profiles__c | Text(1000)      | false    | false    |                 |
+| Pro_Status__c        | Number          | false    | false    |                 |
+| Average_Monthly_Trades | Number          | false    | false    |                 |
+| total_equity         | Decimal(18,2)   | false    | false    |                 |
+| total_cash           | Decimal(18,2)   | false    | false    |                 |
+| total_revenue        | Decimal(18,2)   | false    | false    |                 |

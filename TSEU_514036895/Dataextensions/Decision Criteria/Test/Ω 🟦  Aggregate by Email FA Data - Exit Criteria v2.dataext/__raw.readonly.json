@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "717FA715-3B2B-46D4-A5CC-F83CEA2739C1"
+  ],
+  "Name": [
+    "Aggregate by Email FA Data - Exit Criteria v2"
+  ]
+}

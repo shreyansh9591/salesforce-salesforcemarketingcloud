@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2CEB881C-82C2-4105-9A3E-EBDA799B564F"
+  ],
+  "Name": [
+    "TSEU_AOP_ApprovedNotFunded_GoLive_Delta"
+  ]
+}

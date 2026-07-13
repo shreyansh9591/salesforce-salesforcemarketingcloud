@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B800FCB3-E211-4D8F-846C-006E1644A3DD"
+  ],
+  "Name": [
+    "11-27 Webinar List - Clients with Balance - ONE"
+  ]
+}

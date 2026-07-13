@@ -1,0 +1,384 @@
+<custom name="opencounter" type="tracking"/>
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<title>Document Request</title>
+<!--[if !mso]><!-- --><meta http-equiv="X-UA-Compatible" content="IE=edge"><!--<![endif]-->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style type="text/css">
+#outlook a {
+ padding: 0;
+}
+body, .body {
+ margin: 0;
+ padding: 0;
+ -webkit-text-size-adjust: 100%;
+ -ms-text-size-adjust: 100%;
+}
+table {
+ border-spacing: 0;
+}
+img {
+ border: 0;
+ height: auto;
+ line-height: 100%;
+ outline: none;
+ text-decoration: none;
+ -ms-interpolation-mode: bicubic;
+}
+p {
+ display: block;
+ margin: 13px 0;
+}
+</style>
+<!--[if mso]>                    <xml>                      <o:OfficeDocumentSettings>                          <o:AllowPNG/>                          <o:PixelsPerInch>96</o:PixelsPerInch>                      </o:OfficeDocumentSettings>                    </xml>                        <style type="text/css">             table { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }             .mj-outlook-group-fix { width:100% !important; }             .mso-button-dark-mode a {background: transparent !important;}           </style>                  <![endif]--><!--[if !mso]><!-->
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i" rel="stylesheet" type="text/css">
+<style type="text/css">
+@import url(https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i);
+</style>
+<!--<![endif]-->
+<style type="text/css">
+@media only screen and (min-width:820px) {
+.mj-column-per-100 {
+ width: 100% !important;
+ max-width: 100%;
+}
+}
+</style>
+<style type="text/css">
+.links-0089FF a {
+ color: #0089FF;
+ text-decoration: none;
+}
+#body #main [x-apple-data-detectors-type] {
+ color: inherit !important;
+ -webkit-text-decoration-color: inherit !important;
+ text-decoration: inherit !important;
+ font-weight: inherit !important;
+}
+u ~ div .img-container img + div {
+ display: none
+}
+.links-363D58 a {
+ color: #363D58;
+ text-decoration: none;
+}
+@media only screen and (min-width:820px) {
+.padding-10px-50px-10px-50px {
+ padding: 10px 50px 10px 50px !important
+}
+.padding-50px-0px-40px-0px {
+ padding: 50px 0px 40px 0px !important
+}
+.max-width-320px {
+ max-width: 320px !important
+}
+.padding-0px-0px-25px-0px {
+ padding: 0px 0px 25px 0px !important
+}
+.padding-25px-50px-50px-50px {
+ padding: 25px 50px 50px 50px !important
+}
+.font-size-22px {
+ font-size: 22px !important
+}
+.padding-0px-0px-15px-0px {
+ padding: 0px 0px 15px 0px !important
+}
+.font-size-16px {
+ font-size: 16px !important
+}
+.padding-50px-50px-10px-50px {
+ padding: 50px 50px 10px 50px !important
+}
+}
+</style>
+<style type="text/css">
+p {
+ margin: 0 0;
+}
+ul {
+ display: block;
+}
+sup, sub {
+ line-height: 0;
+}
+body a {
+ text-decoration: none;
+ color: #0089FF;
+}
+.image-highlight {
+ transition: 0.3s;
+}
+.image-highlight:hover {
+ filter: brightness(1.2);
+}
+.button-highlight {
+ transition: 0.3s;
+}
+.button-highlight:hover {
+ filter: brightness(1.5);
+}
+@media only screen and (min-width: 820px) {
+.hide-on-mobile {
+ display: block !important;
+}
+.hide-on-desktop {
+ display: none !important;
+}
+}
+.hide-on-desktop {
+ display: block;
+}
+.hide-on-mobile {
+ display: none;
+}
+</style>
+<!--[if mso]>             <style>                 .hide-on-mobile {display:block !important}             </style>         <![endif]--><!--[if mso]>                 <style>                              .mso-font-size-22px { font-size: 22px !important; } .mso-font-size-16px { font-size: 16px !important; }                 </style>             <![endif]-->
+<style>
+[class~="x_body"] {
+ width: 99.9%
+}
+</style>
+</head>
+<body style="word-spacing:normal;background-color:#FFFFFF;" class="body" id="body">
+<!--[if !mso 9]><!-->
+<div id="emailPreHeader" style="display: none;">If you did not initiate this change,&#65279; please reach out to support&#65279;.</div>
+<!--<![endif]-->
+<div id="main">
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;" class="section">
+    <tr>
+      <td align="center" style="mso-padding-left-alt:0;">
+        <div role="header">
+          <div style="background:#FFFFFF;background-color:#FFFFFF;margin:0px auto;max-width:800px;">
+            <div style="line-height:0;font-size:0;">
+              <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                <tr>
+                  <td style="font-size:0px;padding:25px 0px 20px 0px;text-align:center;vertical-align:top;" class="block-grid padding-50px-0px-40px-0px">
+                    <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                        <tr>
+                          <td class="img-container" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-left-alt:0;mso-padding-right-alt:0;text-align:center;"><div style="margin:0 auto;max-width:60%;" class="max-width-320px"><a href="https://www.tradestation.com/" target="_blank" style="text-decoration: none; color: #0089FF;"><img alt="TradeStation Logo" height="auto" src="https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/0e225e5f-d83d-4557-9914-129db75e302a.png" style="border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="320"></a></div></td>
+                        </tr>
+                      </table>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+</div>
+</td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;" class="section">
+    <tr>
+      <td align="center">
+        <div style="Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:0px 0px 15px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 25px 0px;" class="block-grid padding-0px-0px-25px-0px">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td class="img-container" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;mso-padding-alt:0px 0px 0px 0px;text-align:center;"><div style="margin:0 auto;"><img alt height="auto" src="https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg" style="border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="800"></div></td>
+                    </tr>
+                  </table>
+                </div>
+            </td>
+            </tr>
+          </table>
+        </div>
+</td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width: 800px" class="section">
+    <tr>
+      <td align="center">
+        <div style="Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:15px 25px 25px 25px;text-align:center;vertical-align:top;mso-padding-alt:25px 50px 50px 50px;" class="block-grid padding-25px-50px-50px-50px">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td class="padding-0px-0px-15px-0px text-container" style="font-size:0px;padding:0px 0px 10px 0px;word-break:break-word;mso-padding-alt:0px 0px 15px 0px;text-align:center;"><div class="links-363D58">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:18px;font-weight:bold;letter-spacing:none;line-height:1.20;text-align:center;mso-line-height-alt:1.625em;color:#363D58;" class="mso-font-size-22px font-size-22px">
+                            <p style="margin: 0 0;">Document Request</p>
+                          </div>
+                        </div></td>
+                    </tr>
+                    <tr>
+                      <td class="text-container" style="font-size:0px;padding:10px 0px 10px 0px;word-break:break-word;mso-padding-alt:10px 0px 10px 0px;text-align:left;"><div class="links-0089FF">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:14px;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;" class="mso-font-size-16px font-size-16px">
+                            <p style="margin: 0 0;">Dear %%PrimaryFirstname%%,</p>
+                            <p style="margin: 0 0;">&nbsp;</p>
+                            <p style="margin: 0 0;">To process your recent account request, please provide the remaining required documents:</p>
+                            <p style="margin: 0 0;">&nbsp;</p>
+         <p style="margin: 0 0;display:none;"><strong>%%JointFirstName%% %%JointLastName%%</strong></p>
+     
+     <Strong> %%JointFirstName%%&nbsp%%JointLastName%%</Strong>
+       <p style="margin: 0 0;">&nbsp;</p>
+       <ul style="padding-left: 20px;"> <!-- Added padding-left for indentation -->                      
+          %%[
+    /* Retrieve the value from the Data Extension */
+    SET @ItemList = AttributeValue("JointDocuments")
+
+    /* Split the items by comma */
+    SET @ItemArray = BuildRowSetFromString(@ItemList, "%")
+
+    /* Check if the list is not empty */
+    IF RowCount(@ItemArray) > 0 THEN
+
+        /* Loop through each item in the array */
+        FOR @i = 1 TO RowCount(@ItemArray) DO
+            /* Get the individual item */
+            SET @Item = Trim(Field(Row(@ItemArray, @i), 1))
+
+            /* Output each item as a bullet point */
+            ]%%
+                            
+          <b>•</b> %%=v(@Item)=%%<br>
+            %%[
+        NEXT @i
+    ELSE
+        /* If no items are available, output a fallback message */
+        ]%%
+        <b>•</b> No items available.
+    %%[ 
+    ENDIF
+    
+]%%    </ul> 
+ <p style="margin: 0 0;">&nbsp;</p>                            
+
+             <p style="margin: 0 0;">To proceed, please <a href="https://my.tradestation.com/">log in to HUB</a></p>
+            <p style="margin: 0 0;">A banner at the top of the page will guide you into the document submission process.&nbsp; &nbsp;</p>
+<p style="margin: 0 0;">&nbsp;</p>
+         <p style="margin: 0 0;">For additional assistance, contact our <a title="contact us" href="https://www.tradestation.eu/contact-us/" target="_blank" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;">Client Experience team</a>.</p>
+                          </div>
+                        </div></td>
+                    </tr>
+                  </table>
+                </div>
+                </td>
+            </tr>
+          </table>
+        </div>
+</td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width: 800px" class="section">
+    <tr>
+      <td align="center">
+        <div style="Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;" class="block-grid">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td class="img-container" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:center;"><div style="margin:0 auto;"><img alt height="auto" src="https://client-data.knak.io/production/email_assets/64e79b9bca90c/0vMqkTBzxWL4YwytpQjlMQ6dZJEV0AzS0tvMswzT.jpg" style="border:none;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="800"></div></td>
+                    </tr>
+                  </table>
+                </div>
+                </td>
+            </tr>
+          </table>
+        </div>
+        </td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;max-width: 800px" class="section">
+    <tr>
+      <td align="center">
+        <div style="background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#E6E7EA;width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:25px 25px 10px 25px;text-align:center;vertical-align:top;mso-padding-alt:50px 50px 10px 50px;" class="block-grid padding-50px-50px-10px-50px">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td class="text-container" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;text-align:left;"><div class="links-0089FF">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:11px;font-weight:700;letter-spacing:none;line-height:1.2;text-align:left;mso-line-height-alt:0.813em;color:#363D58;">
+                            <p style="margin: 0 0;">IMPORTANT INFORMATION&nbsp;</p>
+                          </div>
+                        </div></td>
+                    </tr>
+                  </table>
+                </div>
+                </td>
+            </tr>
+          </table>
+        </div>
+        </td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;max-width: 800px" class="section">
+    <tr>
+      <td align="center">
+        <div style="background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#E6E7EA;width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:0px 0px 0px 0px;text-align:center;vertical-align:top;mso-padding-alt:0px 0px 0px 0px;" class="block-grid">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td class="padding-10px-50px-10px-50px text-container" style="font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;"><div class="links-0089FF">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;">
+                            <p style="margin: 0 0;">For US and non-European residents, securities and futures trading is offered to self-directed customers by TradeStation Securities, Inc., a United States broker-dealer registered with the Securities and Exchange Commission and a futures commission merchant licensed with the Commodity Futures Trading Commission. TradeStation Securities is a member of the Financial Industry Regulatory Authority, the National Futures Association, and a number of exchanges. For European residents, securities, options, and futures trading is offered by TradeStation Europe B.V., which is registered with the Dutch Chamber of Commerce (no. 89426657) and regulated by the Dutch Authority for the Financial Markets in the Netherlands.&nbsp;<br>
+                              &nbsp;<br>
+                              TradeStation Securities, Inc., TradeStation Europe B.V., TradeStation International Ltd, and TradeStation Technologies, Inc. are wholly owned subsidiaries of TradeStation Group, Inc., operating, and providing products and services, under the TradeStation brand and trademark. When applying for, or purchasing, accounts, subscriptions, products, and services, it is important that you know which company you will be dealing with. Visit  <a href="http://www.tradestation.com/DisclosureTSCompanies" target="_blank" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;">www.TradeStation.com/DisclosureTSCompanies</a> for further important information explaining what this means.&nbsp;</p>
+                          </div>
+                        </div></td>
+                    </tr>
+                           <tr>
+                      <td class="padding-10px-50px-10px-50px text-container" style="font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;"><div class="links-0089FF">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;">
+                                                        <p style="margin: 0 0;">@ TradeStation. All rights reserved.&nbsp;</p>
+                            <p style="margin: 0 0;">&nbsp;</p>
+                            <p style="margin: 0 0;">We respect your right to privacy <a title="click here" href="https://www.tradestation.com/important-information/privacy-notice/" target="_blank" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;">click here</a> to view our Privacy Notice.</p>
+                          </div>
+                        </div></td>
+                    </tr>
+                                  <tr>
+                      <td class="padding-10px-50px-10px-50px text-container" style="font-size:0px;padding:10px 25px 10px 25px;word-break:break-word;mso-padding-alt:10px 50px 10px 50px;text-align:left;"><div class="links-0089FF">
+                          <div style="font-family:Montserrat, Helvetica, sans-serif;font-size:11px;letter-spacing:none;line-height:1.30;text-align:left;mso-line-height-alt:0.875em;color:#363D58;">
+                            <table cellpadding="2" cellspacing="0" width="600" ID="Table5" Border=0><tr><td><font face="verdana" size="1" color="#444444">This email was sent by: <b>%%Member_Busname%%</b><br>%%Member_Addr%% %%Member_City%%, %%Member_State%%, %%Member_PostalCode%%, %%Member_Country%%<br><br></font></td></tr></table>
+                            
+                          </div>
+                        </div></td>
+                    </tr>
+                  </table>
+                </div>
+                </td>
+            </tr>
+          </table>
+        </div>
+       </td>
+    </tr>
+  </table>
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;max-width: 800px" class="section">
+    <tr>
+      <td align="center">
+        <div style="background:#E6E7EA;background-color:#E6E7EA;Margin:0px auto;max-width:800px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#E6E7EA;width:100%;">
+            <tr>
+              <td style="font-size:0px;padding:0px;text-align:center;vertical-align:top;" class="block-grid">
+                <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0px;vertical-align:top;" width="100%">
+                    <tr>
+                      <td style="font-size:0px;padding:0 0 0 0;word-break:break-word;"><div style="line-height:40px;height:40px;mso-line-height-alt:40px;">&nbsp;</div></td>
+                    </tr>
+                  </table>
+                </div>
+               </td>
+            </tr>
+          </table>
+        </div>
+        </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>

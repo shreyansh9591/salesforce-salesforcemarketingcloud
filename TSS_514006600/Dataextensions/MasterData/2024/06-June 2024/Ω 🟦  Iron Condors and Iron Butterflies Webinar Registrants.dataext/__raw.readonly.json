@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "61678752-D263-4FC7-B137-68F3248A8075"
+  ],
+  "Name": [
+    "Iron Condors and Iron Butterflies Webinar Registrants"
+  ]
+}

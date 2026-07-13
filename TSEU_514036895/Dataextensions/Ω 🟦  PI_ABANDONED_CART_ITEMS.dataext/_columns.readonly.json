@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "sku",
+    "FieldType": "Text",
+    "ObjectID": "ca8e546d-ef6f-48a5-ab60-e67e587512e7",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "cart_id",
+    "FieldType": "Text",
+    "ObjectID": "134f4b38-5018-4556-b7a0-85c7a6a78030",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "price",
+    "FieldType": "Decimal",
+    "ObjectID": "b7de9079-4e71-45fb-bd05-6a72773d9be5",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "quantity",
+    "FieldType": "Number",
+    "ObjectID": "c88afa15-b801-4e93-b6b7-fe8492efadf5",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

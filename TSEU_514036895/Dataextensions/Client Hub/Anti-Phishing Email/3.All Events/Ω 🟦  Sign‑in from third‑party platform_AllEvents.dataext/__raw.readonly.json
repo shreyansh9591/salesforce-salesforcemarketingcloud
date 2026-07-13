@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "031DE257-3717-42FE-B1A4-C8A4B1C7F6CF"
+  ],
+  "Name": [
+    "Sign‑in from third‑party platform_AllEvents"
+  ]
+}

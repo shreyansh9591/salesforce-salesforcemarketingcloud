@@ -1,0 +1,12 @@
+Dataextension name: New Journey - October 6 2020 1025 AM - 2020-10-06T084232604
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Account__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Name | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Application_Status__c | Text(255)       | false    | false    |                 |

@@ -1,7 +1,0 @@
-Dataextension name: 2-08 Crypto Maintenance Client Notice List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |
-| FirstName            | Text(50)        | true     | false    |                 |
-| LastName             | Text(50)        | true     | false    |                 |

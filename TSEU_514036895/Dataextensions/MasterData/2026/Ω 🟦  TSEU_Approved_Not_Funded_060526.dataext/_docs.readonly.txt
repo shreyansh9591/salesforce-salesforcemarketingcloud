@@ -1,0 +1,5 @@
+Dataextension name: TSEU_Approved_Not_Funded_060526
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

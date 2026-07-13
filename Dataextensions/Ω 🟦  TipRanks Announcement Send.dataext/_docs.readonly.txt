@@ -1,6 +1,0 @@
-Dataextension name: TipRanks Announcement Send
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| ContactKey           | Text(100)       | false    | false    |                 |
-| Email                | EmailAddress    | false    | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "069B24C3-55BE-4B08-9F62-BBB90CDA31B0"
+  ],
+  "Name": [
+    "Approved Not Funded Prospects in Florida"
+  ]
+}

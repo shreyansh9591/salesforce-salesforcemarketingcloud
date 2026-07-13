@@ -1,5 +1,0 @@
-Dataextension name: ClickIPO Mobile App Sunset Client List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

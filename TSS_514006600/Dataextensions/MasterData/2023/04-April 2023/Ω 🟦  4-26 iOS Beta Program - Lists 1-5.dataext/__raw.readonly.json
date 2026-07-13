@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BCABBD4F-D905-482D-8842-69DF59888CDF"
+  ],
+  "Name": [
+    "4-26 iOS Beta Program - Lists 1-5"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "091811AB-3EC5-4FA0-A7EB-39067C66DA21"
+  ],
+  "Name": [
+    "FormStack Reactivation Campaign - 2022-03-26T105751540"
+  ]
+}

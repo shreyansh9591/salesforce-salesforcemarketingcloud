@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C1BE27A9-9B58-4E70-90C5-2FBF53D58805"
+  ],
+  "Name": [
+    "Clients Whose Last Trade Date Was 45 Days Ago"
+  ]
+}

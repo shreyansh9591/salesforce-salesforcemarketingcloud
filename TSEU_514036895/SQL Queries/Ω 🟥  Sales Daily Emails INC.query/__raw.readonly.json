@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c6e0ccd4-dda9-467f-b144-77e1ff7f3edf",
+  "name": "Sales Daily Emails INC",
+  "key": "ca1007b8-13d8-4131-8ea5-fbe82812804a",
+  "description": "SQL Query to pull phone calls",
+  "queryText": "SELECT t.ID as TaskID,\ncase when t.whoid IS null then c.id else t.whoid END AS ContactID,\ncase when t.whoid IS null then c.id else t.whoid END AS whoid,\nSubject,\nActivityDate,\nt.OwnerID,\nStatus,\ncase when t.whoid IS null then c.Firstname else cw.Firstname END AS FirstName\nFROM ENT.[Task_Salesforce_3] t\n\n    LEFT JOIN ENT.[Account_Salesforce_7] c2 ON c2.[ID] = t.[whatid]\n    LEFT JOIN ENT.[Contact_Salesforce_7] c ON c.[ID] = c2.FinServ__PrimaryContact__c\n    LEFT JOIN ENT.[Contact_Salesforce_7] cw ON cw.[ID] = t.whoid\nWHERE  Status='Open'\n\n\nand \n  ( c2.Business_Line_TS_Europe__c  = 'True'\n    OR c.Business_Line_TS_Europe__c   = 'True' \n    OR cw.Business_Line_TS_Europe__c  = 'True')\nand\n\n(Subject like 'INCTEST1%'\nOR Subject like 'INCTEST2%' \nOR Subject like 'INCTESTF%'\nOR Subject like 'INCA%'\nOR Subject like 'INCB%'\nOR Subject like 'INCC%')\nAND ActivityDate BETWEEN DATEADD(day,-7, convert(date, getdate())) AND convert(date, getdate())\nAND ( t.whoid is not null OR c.id is not null)",
+  "targetName": "Sales Daily Emails INC",
+  "targetKey": "9A915AD5-C502-497F-A392-902A1EA772F9",
+  "targetId": "2cd147f7-e4fd-f011-a605-48df37d1ddfb",
+  "targetDescription": "Sales Daily Emails INC",
+  "createdDate": "2026-03-26T06:36:57.77",
+  "modifiedDate": "2026-04-21T08:52:15.557",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

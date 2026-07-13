@@ -1,5 +1,0 @@
-Dataextension name: 10-06 Monthly Futures Account Statement List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

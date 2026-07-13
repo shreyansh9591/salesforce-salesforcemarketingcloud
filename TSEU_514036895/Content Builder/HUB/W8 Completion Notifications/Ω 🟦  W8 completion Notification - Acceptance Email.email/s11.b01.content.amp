@@ -1,0 +1,19 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+	
+		<tr>
+			<td class="text-container" style="font-size:0px;padding:10px 0px 10px 0px;word-break:break-word;mso-padding-alt:10px 0px 10px 0px;text-align:left;">
+				<div class="links-0089FF">
+					<div class="mso-font-size-16px font-size-16px" style="font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;">
+						<p style="margin: 0 0 0px 0;">
+							Thank you for submitting the W8 form for your account at TradeStation Securities. We have reviewed the documentation and updated your account accordingly. Based on your documentation, we have set your account information as follows:<br>
+							&nbsp;</p><p style="margin: 0 0 0px 0;">
+							Treaty country: %%=v(@TreatyCountry)=%%</p><p style="margin: 0 0 0px 0;">
+							Dividend withholding rate:<br>
+							&nbsp;</p><p style="margin: 0 0 0px 0;">
+							Log in to HUB at <a href="https://my.tradestation.com/" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;" target="_blank">https://my.tradestation.com</a> to view your account information, including the NRA tax withholding rate on dividends.<br>
+							&nbsp;</p><p style="margin: 0 0 0px 0;">
+							The W8 form remains valid for three full calendar years or until there is a change in circumstances. You can renew or update your documentation through <a href="http://onlinecertification.tradestation.com/" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;" target="_blank">TradeStation&rsquo;s W8 EasyCertify.</a><br>
+							&nbsp;</p><p style="margin: 0 0 0px 0;">
+							Scheduled expiration date:&nbsp;<br>
+							&nbsp;</p><p style="margin: 0 0 0px 0;">
+							If you have any questions, please don&rsquo;t hesitate to contact our <a href="https://www.tradestation.com/contact-us/" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;" target="_blank">Client Experience team</a>.</p></div></div></td></tr></table></td></tr></table>

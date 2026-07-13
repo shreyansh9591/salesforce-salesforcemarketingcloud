@@ -1,0 +1,5 @@
+Dataextension name: MKTG_DE_2026_P03_TRA_Unclaimed_Funds_or_Property-AZ_CA_OR
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

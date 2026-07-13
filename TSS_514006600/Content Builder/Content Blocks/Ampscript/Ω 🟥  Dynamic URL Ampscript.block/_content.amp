@@ -1,0 +1,9 @@
+%%[
+    /* Set base URL */
+    SET @baseURL = "https://www.tradingview.com/pricing/?order_pro_plan_id=pro_premium&order_billing_cycle=3m&order_coupon="
+    /* Retrieve dynamic parameters from the subscriber's data */
+    SET @CodeAssigned = AttributeValue("CodeAssigned") /* Assuming "CodeAssigned" is a field in your data */
+    /* Concatenate URL parameters to the base URL */
+    SET @dynamicURL = Concat(@baseURL, "CodeAssigned=", @CodeAssigned)
+]%%
+<a href="%%=RedirectTo(@dynamicURL)=%%">View Your Profile</a></td></tr></table></td></tr></table>

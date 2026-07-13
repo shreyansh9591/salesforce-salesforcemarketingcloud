@@ -1,0 +1,222 @@
+[
+  {
+    "Name": "AccountId",
+    "FieldType": "Text",
+    "ObjectID": "c09b5e76-a523-4ac8-a867-af604d51e6c1",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Application__c",
+    "FieldType": "Text",
+    "ObjectID": "278c2847-d5a2-4d95-ab4c-84268e505196",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "CampaignId",
+    "FieldType": "Text",
+    "ObjectID": "65ff3d87-6448-4ca2-8221-47ec35455e6b",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "ContactId",
+    "FieldType": "Text",
+    "ObjectID": "1db0709d-35c9-414b-b7c8-86d3b3335963",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "CreatedBy__c",
+    "FieldType": "Text",
+    "ObjectID": "35e0f20e-ead4-49f2-bfca-35ccd74ec87a",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "CreatedById",
+    "FieldType": "Text",
+    "ObjectID": "6ef2235f-1ab0-4cae-9caf-e6598d5f5b42",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "FinServ__FinancialAccount__c",
+    "FieldType": "Text",
+    "ObjectID": "6272507f-4a8d-4d06-9924-ac88753a66b4",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "FinServ__ReferredByContact__c",
+    "FieldType": "Text",
+    "ObjectID": "33a3c267-c28d-440a-bb17-1676accf6e7c",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "FinServ__ReferredByUser__c",
+    "FieldType": "Text",
+    "ObjectID": "b002ba47-ef56-4d37-9111-a73240755855",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Id",
+    "FieldType": "Text",
+    "ObjectID": "7363bbee-8ced-483e-b3ff-95db13a1950c",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Joint_Account_Owner__c",
+    "FieldType": "Text",
+    "ObjectID": "bef3ea13-7a75-4209-826c-ae99699c6049",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "LastModifiedById",
+    "FieldType": "Text",
+    "ObjectID": "61918ddb-126e-4fef-88b3-870ad554eb6e",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "Name",
+    "FieldType": "Text",
+    "ObjectID": "13daee4a-b3bd-4ad2-83a1-ec55164529de",
+    "MaxLength": "120",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 13
+  },
+  {
+    "Name": "OwnerId",
+    "FieldType": "Text",
+    "ObjectID": "0cabe99f-6199-450c-b0ae-418ec383bb4e",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "Pricebook2Id",
+    "FieldType": "Text",
+    "ObjectID": "b0c80397-ca37-4c8d-94a8-519bdd11bc1b",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "RecordTypeId",
+    "FieldType": "Text",
+    "ObjectID": "8db69a24-a8b4-40dc-a805-582284f6f062",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "Relationship_Manager__c",
+    "FieldType": "Text",
+    "ObjectID": "c2ea92c6-ea93-436f-b012-d3ab6b672e34",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "Sales_Rep_from_Web__c",
+    "FieldType": "Text",
+    "ObjectID": "97dd35b7-f20a-4121-8139-f38f593f7b33",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  },
+  {
+    "Name": "Sales_Rep_Web__c",
+    "FieldType": "Text",
+    "ObjectID": "450adb90-7e65-41ba-8c6f-364945fc0d2c",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "SyncedQuoteId",
+    "FieldType": "Text",
+    "ObjectID": "7c179923-2d88-4fb8-88c7-fd083d5eab06",
+    "MaxLength": "18",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  }
+]

@@ -1,5 +1,0 @@
-Dataextension name: 11-22 Day Trade Rate Pilot Program
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

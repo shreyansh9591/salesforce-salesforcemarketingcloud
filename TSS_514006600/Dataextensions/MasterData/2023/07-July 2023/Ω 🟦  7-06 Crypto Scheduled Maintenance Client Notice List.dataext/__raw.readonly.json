@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9763FFDD-92CE-4251-B7E0-E4B062EE0D1F"
+  ],
+  "Name": [
+    "7-06 Crypto Scheduled Maintenance Client Notice List"
+  ]
+}

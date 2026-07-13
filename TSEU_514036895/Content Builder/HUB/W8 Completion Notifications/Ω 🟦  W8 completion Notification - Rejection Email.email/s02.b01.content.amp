@@ -1,0 +1,20 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+ 
+  <tr>
+   <td class="text-container" style="font-size:0px;padding:10px 0px 10px 0px;word-break:break-word;mso-padding-alt:10px 0px 10px 0px;text-align:left;">
+    <div class="links-0089FF">
+     <div class="mso-font-size-16px font-size-16px" style="font-family:Montserrat, Helvetica, sans-serif;font-size:14px;font-weight:normal;letter-spacing:none;line-height:1.50;text-align:left;mso-line-height-alt:1.5em;color:#363D58;">
+      <p style="margin: 0 0 0px 0;">
+       Thank you for submitting the W8 form for your account at TradeStation Securities.&nbsp;Upon review, we identified the following issue(s):</p><p style="margin: 0 0 0px 0;">
+      </p><p style="margin: 0 0;">
+      </p><ul style="padding-left: 20px;">
+       <!-- Added padding-left for indentation -->
+        %%[ /* Retrieve the value from the Data Extension */ SET @ItemList = AttributeValue("RejectionReason") /* Split the items by comma */ SET @ItemArray = BuildRowSetFromString(@ItemList, "%%") /* Check if the list is not empty */ IF RowCount(@ItemArray) > 0 THEN /* Loop through each item in the array */ FOR @i = 1 TO RowCount(@ItemArray) DO /* Get the individual item */ SET @Item = Trim(Field(Row(@ItemArray, @i), 1)) /* Output each item as a bullet point */ ]%% <b>•</b> <b>%%=v(@Item)=%%</b><br>
+        %%[ NEXT @i ELSE /* If no items are available, output a fallback message */ ]%% <b>•</b> <b>No items available.</b> %%[ ENDIF ]%%</ul><p>
+      </p><p style="margin: 0 0 0px 0;">
+      </p><p style="margin: 0 0 0px 0;">
+       <span style="font-weight: 400;"><span style="font-weight: bold;">Please complete new documentation with updated information</span> through&nbsp;<a href="http://onlinecertification.tradestation.com/" rel="noopener" style="color: rgb(0, 137, 255); text-decoration: none;" target="_blank">TradeStation&rsquo;s W8 EasyCertify.</a></span></p><p style="margin: 0 0 0px 0;">
+      </p><p style="margin: 0 0 0px 0;">
+       Please do not email W8 forms, as we only accept electronic submissions for security and compliance purposes.&nbsp;</p><p style="margin: 0 0 0px 0;">
+      </p><p style="margin: 0 0 0px 0;">
+       If you have any questions regarding the certification process, please <a href="mailto:W8CERT@tradestation.com" style="color: rgb(0, 137, 255); text-decoration: none;">contact </a>our W-8 Certification Group.</p></div></div></td></tr></table></td></tr></table>

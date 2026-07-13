@@ -1,0 +1,8 @@
+Dataextension name: Rebeca Contact Record DE
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| PersonContactID      | Text(50)        | true     | false    |                 |
+| EmailAddress         | EmailAddress    | false    | false    |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |

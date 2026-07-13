@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "DBEEE6DB-6E03-4605-8EC0-5BB92F53B030"
+  ],
+  "Name": [
+    "XR Clients - Funded Never Traded - 500K - Other"
+  ]
+}

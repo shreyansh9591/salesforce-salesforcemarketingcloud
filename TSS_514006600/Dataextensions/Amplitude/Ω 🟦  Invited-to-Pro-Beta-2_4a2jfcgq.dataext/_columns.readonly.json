@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "Contact Key",
+    "FieldType": "Text",
+    "ObjectID": "e92f408a-0ae3-4062-80d8-3753acc71b1d",
+    "MaxLength": "100",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Invited-to-Pro-Beta-2",
+    "FieldType": "Boolean",
+    "ObjectID": "314af6be-99cd-4dae-90c0-c2cd5709b7d6",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "true",
+    "Ordinal": 1
+  }
+]

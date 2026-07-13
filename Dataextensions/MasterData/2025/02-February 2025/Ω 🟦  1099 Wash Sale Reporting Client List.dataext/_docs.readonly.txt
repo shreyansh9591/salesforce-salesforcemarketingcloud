@@ -1,5 +1,0 @@
-Dataextension name: 1099 Wash Sale Reporting Client List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

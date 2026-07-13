@@ -1,0 +1,24 @@
+Dataextension name: Opportunity_Salesforce_Local
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| AccountId            | Text(18)        | false    | false    |                 |
+| Application__c       | Text(18)        | false    | false    |                 |
+| CampaignId           | Text(18)        | false    | false    |                 |
+| ContactId            | Text(18)        | false    | false    |                 |
+| CreatedBy__c         | Text(18)        | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByContact__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(18)        | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| Joint_Account_Owner__c | Text(18)        | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| Name                 | Text(120)       | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| Pricebook2Id         | Text(18)        | false    | false    |                 |
+| RecordTypeId         | Text(18)        | false    | false    |                 |
+| Relationship_Manager__c | Text(18)        | false    | false    |                 |
+| Sales_Rep_from_Web__c | Text(100)       | false    | false    |                 |
+| Sales_Rep_Web__c     | Text(18)        | false    | false    |                 |
+| SyncedQuoteId        | Text(18)        | false    | false    |                 |

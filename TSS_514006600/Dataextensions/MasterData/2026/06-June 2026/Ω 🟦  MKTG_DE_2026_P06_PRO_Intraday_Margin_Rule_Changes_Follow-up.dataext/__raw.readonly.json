@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "52BB59D8-B83A-46EF-9633-D4E9FD9B47FB"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P06_PRO_Intraday_Margin_Rule_Changes_Follow-up"
+  ]
+}

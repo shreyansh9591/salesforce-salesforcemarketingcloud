@@ -1,0 +1,5 @@
+Dataextension name: TSEU_AOP_ApprovedNotFunded_GoLive_Delta
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(50)        | true     | true     |                 |

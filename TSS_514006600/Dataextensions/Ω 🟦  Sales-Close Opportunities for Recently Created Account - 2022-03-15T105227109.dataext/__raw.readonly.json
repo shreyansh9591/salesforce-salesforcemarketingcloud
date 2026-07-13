@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "D1EEC222-427C-47C8-98CB-3160066BB900"
+  ],
+  "Name": [
+    "Sales-Close Opportunities for Recently Created Account - 2022-03-15T105227109"
+  ]
+}

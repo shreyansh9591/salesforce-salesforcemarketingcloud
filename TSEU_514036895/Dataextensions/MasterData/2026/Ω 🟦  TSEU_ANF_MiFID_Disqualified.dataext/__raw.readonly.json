@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4C5E9F22-497A-4752-8B4A-2ABA0EFD1170"
+  ],
+  "Name": [
+    "TSEU_ANF_MiFID_Disqualified"
+  ]
+}

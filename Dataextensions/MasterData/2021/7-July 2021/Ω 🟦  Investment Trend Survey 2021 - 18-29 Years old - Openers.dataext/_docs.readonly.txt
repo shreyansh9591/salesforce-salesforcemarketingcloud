@@ -1,6 +1,0 @@
-Dataextension name: Investment Trend Survey 2021 - 18-29 Years old - Openers
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| Email Address        | EmailAddress    | true     | false    |                 |

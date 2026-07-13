@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0E3D442B-E482-4CFC-99F6-D20BFED9D960"
+  ],
+  "Name": [
+    "NotSent_Bounced -- W8 completion - Acceptance Email"
+  ]
+}

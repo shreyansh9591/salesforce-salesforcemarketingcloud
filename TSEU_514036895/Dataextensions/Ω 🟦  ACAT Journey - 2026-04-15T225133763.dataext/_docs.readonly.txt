@@ -1,0 +1,12 @@
+Dataextension name: ACAT Journey - 2026-04-15T225133763
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CampaignMember:Id    | Text(18)        | true     | false    |                 |
+| CampaignMember:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:FirstName | Text(40)        | false    | false    |                 |
+| CampaignMember:Name  | Text(255)       | false    | false    |                 |
+| CampaignMember:Common:Id | Text(18)        | true     | false    |                 |
+| CampaignMember:Common:Email | EmailAddress    | false    | false    |                 |
+| CampaignMember:Common:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| MemberRecordType     | Text(20)        | true     | false    |                 |

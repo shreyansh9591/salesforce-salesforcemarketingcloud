@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "3065F9D9-9484-48D4-8A83-BC3D160647EE"
+  ],
+  "Name": [
+    "NotSent_Bounced -- Primary and Joint Contact"
+  ]
+}

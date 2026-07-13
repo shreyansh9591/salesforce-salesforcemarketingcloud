@@ -1,8 +1,0 @@
-Dataextension name: test JP
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| FDCN                 | Text(50)        | true     | false    |                 |
-| Email                | Text(50)        | true     | false    |                 |
-| Name                 | Text(50)        | true     | false    |                 |
-| PersoncontactID      | Text(50)        | true     | false    |                 |

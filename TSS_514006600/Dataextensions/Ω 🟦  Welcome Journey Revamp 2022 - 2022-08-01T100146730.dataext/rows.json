@@ -1,0 +1,19 @@
+[
+  {
+    "_CustomObjectKey": "1",
+    "FinServ__FinancialAccount__c:Id": "a085w000010UeOUAA0",
+    "FinServ__FinancialAccount__c:Account_Fund_Date__c": "8/2/2022 12:00:00 AM",
+    "FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c": "210CGP98",
+    "FinServ__FinancialAccount__c:Application__c": "a0w5w00000C2IObAAN",
+    "FinServ__FinancialAccount__c:Asset_Class__c": "Futures",
+    "FinServ__FinancialAccount__c:FinServ__RecordTypeName__c": "Investment Account",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id": "0015w00002kDaXSAA0",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId": "0035w00003jAx4UAAS",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FinServ__CountryOfResidence__pc": "US",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonMailingCountry": "US",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:BillingCountry": "",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName": "Erick",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName": "Rogers",
+    "FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail": "er3325728@gmail.com"
+  }
+]

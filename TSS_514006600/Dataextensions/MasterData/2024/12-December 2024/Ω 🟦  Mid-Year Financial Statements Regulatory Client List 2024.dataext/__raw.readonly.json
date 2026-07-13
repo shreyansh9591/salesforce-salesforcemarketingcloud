@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C39F9D1F-596C-403B-956E-6935574D0BEE"
+  ],
+  "Name": [
+    "Mid-Year Financial Statements Regulatory Client List 2024"
+  ]
+}

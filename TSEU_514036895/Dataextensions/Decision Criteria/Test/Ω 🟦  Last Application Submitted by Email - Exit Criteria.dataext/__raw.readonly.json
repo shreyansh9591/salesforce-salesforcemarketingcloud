@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "CCBDC7EC-B938-403F-B09E-C0E783F8B995"
+  ],
+  "Name": [
+    "Last Application Submitted by Email - Exit Criteria"
+  ]
+}

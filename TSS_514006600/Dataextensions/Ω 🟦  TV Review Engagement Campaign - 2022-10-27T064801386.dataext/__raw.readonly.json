@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "65CDEF91-B7B7-47C7-AA37-5B0A094A0CC4"
+  ],
+  "Name": [
+    "TV Review Engagement Campaign - 2022-10-27T064801386"
+  ]
+}

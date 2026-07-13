@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "f311d589-7ac6-48d2-a996-0caa182920b2",
+  "name": "Master Client Preference Update",
+  "key": "2c556c6d-ba4a-4e87-a9ab-f9a90ef128c5",
+  "description": "",
+  "queryText": "SELECT \n M.FirstName\n, M.LastName\n, M.MasterRecordId\n, M.OwnerId\n, M.ParentId\n, M.PersonEmail\n, M.PersonIndividualId\n, M.RecordTypeId\n, M.Name\n, M.Type\n, M.Customer_ID__pc\n, M.Domestic_or_International__pc\n, M.FinServ__IndividualId__pc\n, M.FinServ__IndividualType__pc\n, M.Industry__pc\n, M.LastModifiedBy__pc\n, M.No_More_Business__pc\n, M.Region__pc\n, M.Relationship_Manager__c\n, M.Relationship_Manager__pc\n, M.Securities_and_International_Opt_Out__pc\n, M.TS_Customer_Segment__pc\n, M.TS_Customer_Type__pc\n, M.TS_Sec_Business_Line__pc\n, M.VIP_Level__pc\n, M.YCT_Courses__pc\n, M.YCT_Customer_Segment__pc\n, M.YCT_Opt_Out__pc\n, M.Account_Closed_Date__c\n, M.Account_Fund_Date__c\n, M.Account_Type__c\n, M.Application__c\n, M.Application_Approval_Date__c\n, M.Asset_Class__c\n, M.Asset_Class_Type__c\n, M.Brokerage_Account__c\n, M.Created_By__c\n, M.CreatedBy__c\n, M.Crypto_Account_Enabled__c\n, M.EQ__c\n, M.FinServ__AssetRebalance__c\n, M.FinServ__Household__c\n, M.FinServ__JointOwner__c\n, M.FinServ__PrimaryOwner__c\n, M.Last_Modified_By__c\n, M.Linking_Rep_ID__c\n, M.FinServ__Name\n, M.Opportunity__c\n, M.FinServ__Id\n, M.Option_Trades__c\n, M.Options_Enabled__c\n, M.Options_Level__c\n, M.Owner_Email__c\n, M.FinServ__OwnerId\n, M.FinServ__CreatedByID\n, M.FinServ__CreatedDate\n, M.FinServ__RecordTypeId\n, M.FinServ__LastModifiedById\n, M.PersonContactId\n, M.Region_Id__pc\n, M.Account_ID\n, M.FinServ__Status__c\n, M.Run_Rate_Status__c\n, M.PersonHasOptedOutOfEmail\n, M.PersonMailingCountry\n, M.Is_MiFID__C\n, M.AllowCrypto__C\n, M.CountryRestrictions__c\n, M.RegionRestriction__c\n, M.Balance\n, S.IdeasAndEducation as PC_IdeasAndEducation\n, S.OffersAndAnnouncements as PC_OffersAndAnnouncements\n, S.NewsAndAffiliates as PC_NewsAndAffiliates\n, S.Events as PC_Events\n, S.MarketInsights as PC_MarketInsights\n, S.Newsletter as PC_Newsletter\n, S.OptionsNewsAndResources as PC_OptionsNewsAndResources\n, M.Fully_Paid_Lending__c\n, M.PersonMailingState\n, M.Last_Equities_Trade_Date\n, M.Last_Futures_Trade_Date\n, M.Last_Futures_Options_Trade_Date\n, M.Last_Equities_Options_Trade_Date\n, M.Last_Trade_Date\n, M.Options_Approved__c\n, M.Options_Enabled_Client\n, M.Email_Validation_Status__c\n, M.Email_Validation_Date__c\n, M.Division__c\n, M.Business_Line_TS_Securities__c\n, M.Business_Line_TS_Europe__c\n\n\nFROM Master_Client_DE M\nLEFT JOIN pref_center_selections S\non M.PersonContactId = S.subscriber_key\n\n",
+  "targetName": "Master_Client_DE_Staging",
+  "targetKey": "F994D9CF-40E5-41E1-9F21-F82A8B25AE27",
+  "targetId": "eaa0cc7b-ded5-eb11-a2ff-1402ec8528c1",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2021-06-25T12:03:42.24",
+  "modifiedDate": "2026-06-12T15:32:23.707",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

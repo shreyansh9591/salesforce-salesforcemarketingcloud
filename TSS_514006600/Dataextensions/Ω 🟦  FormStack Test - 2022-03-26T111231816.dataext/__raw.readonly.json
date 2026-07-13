@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "C63B0A04-F3CF-4A96-8650-D893B3E501AA"
+  ],
+  "Name": [
+    "FormStack Test - 2022-03-26T111231816"
+  ]
+}

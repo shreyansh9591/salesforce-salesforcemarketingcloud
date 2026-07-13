@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "39874E6F-4DFB-4168-99B1-18AED9AC2AD3"
+  ],
+  "Name": [
+    "NotSent_Bounced -- Password Notification"
+  ]
+}

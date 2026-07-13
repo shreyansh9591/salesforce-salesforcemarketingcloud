@@ -1,0 +1,145 @@
+[
+  {
+    "Name": "Task:Id",
+    "FieldType": "Text",
+    "ObjectID": "7194386a-012b-4990-a259-b484bfdb4e36",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Task:Status",
+    "FieldType": "Text",
+    "ObjectID": "68cf9aa8-2b2f-4a44-80e0-db6fa4e7b523",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Task:Description",
+    "FieldType": "Text",
+    "ObjectID": "66b575cc-5e96-4a65-8490-cb70fcdc3528",
+    "MaxLength": "4000",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Task:ActivityDate",
+    "FieldType": "Date",
+    "ObjectID": "04c7e5f1-767e-4a4c-9d7e-062927ad8df7",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Task:What:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "de3500bf-3477-49bd-9fd8-ef749187fa6a",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Task:What:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "40c62796-afad-46ab-a7f3-f37737a7f589",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Task:Contact__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "d4cdc0b0-5a2a-4ffa-b123-2f2de32b61df",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Task:Contact__r:MailingCountry",
+    "FieldType": "Text",
+    "ObjectID": "bd79c135-f652-4886-b2de-637d4a218012",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Task:Contact__r:FinServ__CountryOfResidence__c",
+    "FieldType": "Text",
+    "ObjectID": "388fc641-7217-4db6-941a-82bcd327a422",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "Task:Contact__r:Domestic_or_International__c",
+    "FieldType": "Text",
+    "ObjectID": "4a0b58a7-a78d-4bc9-bd80-ae6cdac88a30",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "Task:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "1dc998f7-1fb0-4cb5-9b45-8ca552c25fef",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "Task:Account:BillingCountry",
+    "FieldType": "Text",
+    "ObjectID": "01ad282a-2c00-4d9b-b7d0-bd367116ba48",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "Task:Account:PersonMailingCountry",
+    "FieldType": "Text",
+    "ObjectID": "d1fff818-c3bb-40db-995c-b03d66ca4a08",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  }
+]

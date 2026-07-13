@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "user_id",
+    "FieldType": "Text",
+    "ObjectID": "02226e05-567a-4be6-a181-f76e9c000fe5",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "cart_id",
+    "FieldType": "Text",
+    "ObjectID": "70deb5c5-5a01-4943-b7d4-d1c7835b3e7b",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "email_address",
+    "FieldType": "Text",
+    "ObjectID": "4109edad-7ff3-49ed-83e4-b058f164e1d0",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "contact_key",
+    "FieldType": "Text",
+    "ObjectID": "6c0dbdb3-f005-4438-bfc0-e99bfd71d65d",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "currency_type",
+    "FieldType": "Text",
+    "ObjectID": "662ec237-05ee-4b2b-9b39-5f3f506481d1",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "no_items_cart",
+    "FieldType": "Number",
+    "ObjectID": "2258b7b2-e4bf-4410-8e19-c82f0fbc459b",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "cart_value",
+    "FieldType": "Decimal",
+    "ObjectID": "1dbd627f-57ec-44ad-a4c1-e715d6897f87",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "timestamp",
+    "FieldType": "Date",
+    "ObjectID": "00344a92-d482-4d7a-8052-967db46dac50",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "getdate()",
+    "Ordinal": 8
+  }
+]

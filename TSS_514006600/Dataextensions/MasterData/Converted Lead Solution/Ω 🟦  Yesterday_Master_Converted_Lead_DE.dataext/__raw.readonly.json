@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "197B878D-8DA8-477E-8EAC-7B08ED45F391"
+  ],
+  "Name": [
+    "Yesterday_Master_Converted_Lead_DE"
+  ]
+}

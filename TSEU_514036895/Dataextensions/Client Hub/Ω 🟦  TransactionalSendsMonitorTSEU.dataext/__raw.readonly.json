@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "66A2153C-E865-4D89-93C8-DA8ADF1FA353"
+  ],
+  "Name": [
+    "TransactionalSendsMonitorTSEU"
+  ]
+}

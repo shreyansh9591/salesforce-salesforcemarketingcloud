@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "377EBA3A-D63E-43EE-8AAB-CD0D50DD15F1"
+  ],
+  "Name": [
+    "Sales Approved Not Funded V1 - 2026-04-10T133709434"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "636e8fda-2225-4685-aadb-431ca12c01ba",
+  "name": "ContactID_AccountID_LeadID from TS Europe BU",
+  "key": "636E8FDA-2225-4685-AADB-431CA12C01BA",
+  "description": "",
+  "queryText": "SELECT id,CreatedDate\nFROM ENT.[Account_Salesforce_7]  \n\nUNION\n\nSELECT id,CreatedDate\nFROM ENT.[Contact_Salesforce_7] \n\nUNION\n\nSELECT id,CreatedDate\nFROM ENT.[Lead_Salesforce_5] ",
+  "targetName": "ContactID_AccountID_LeadID In TS Europe BU",
+  "targetKey": "7B5D97D4-44D5-4A46-9196-1D73331BB826",
+  "targetId": "2c5fd9da-4fdf-f011-a5ac-d4f5ef66b11f",
+  "targetDescription": "",
+  "createdDate": "2025-12-22T10:21:57.637",
+  "modifiedDate": "2026-01-28T09:21:46.41",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 195374,
+  "isFrozen": false
+}

@@ -1,5 +1,0 @@
-Dataextension name: 5-01 W8 Recertification Client Reminder List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "attribute:customerId",
+    "FieldType": "Number",
+    "ObjectID": "3e53b639-1684-4d4c-8e7c-1936a62b8b95",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "attribute:fdcnID",
+    "FieldType": "Number",
+    "ObjectID": "3636a7ff-94e6-4fa0-8082-4be289e6d3a3",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "attribute:TS_Usernm",
+    "FieldType": "Text",
+    "ObjectID": "3e460d3e-031b-43b0-b512-e82c86920533",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "attribute:accountState",
+    "FieldType": "Text",
+    "ObjectID": "e92d3f7b-d008-42cf-9226-a05cf32cf993",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  }
+]

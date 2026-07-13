@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "84465D70-7406-45AA-BD63-8393A12CF3EA"
+  ],
+  "Name": [
+    "11-03 Non-Pro to Pro Status Client List"
+  ]
+}

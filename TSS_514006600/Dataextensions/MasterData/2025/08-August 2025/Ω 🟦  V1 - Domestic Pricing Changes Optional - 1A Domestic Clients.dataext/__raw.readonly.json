@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "127A1B43-10A7-4629-9A8B-5D3F6A301436"
+  ],
+  "Name": [
+    "V1 - Domestic Pricing Changes Optional - 1A Domestic Clients"
+  ]
+}

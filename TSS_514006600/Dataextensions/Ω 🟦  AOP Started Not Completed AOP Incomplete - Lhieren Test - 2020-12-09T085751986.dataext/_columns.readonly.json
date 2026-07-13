@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "Application__c:Account__r:Id",
+    "FieldType": "Text",
+    "ObjectID": "866d66b8-e9b1-4f75-bb96-561d4545b3cd",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Application__c:Account__r:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "a802bfd0-12f7-43b2-af11-a0fde9f0a0ae",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Application__c:Id",
+    "FieldType": "Text",
+    "ObjectID": "25cfc746-5d74-43f7-8362-5d4dffbdbae4",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Application__c:Account__c",
+    "FieldType": "Text",
+    "ObjectID": "5ac83e22-ff88-420c-91be-0568fc0315a3",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Application__c:Account_Type__c",
+    "FieldType": "Text",
+    "ObjectID": "c8342b72-7185-447a-8a39-7d7212418f42",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Application__c:Lead_Source__c",
+    "FieldType": "Text",
+    "ObjectID": "3e105e32-7189-4ddc-abe8-11b3aa41ebfe",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Application__c:OtherSource__c",
+    "FieldType": "Text",
+    "ObjectID": "373c4d8d-338f-4ea2-9450-343027e49534",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Application__c:Promo_Code__c",
+    "FieldType": "Text",
+    "ObjectID": "777277bb-9ee8-4736-8105-2b981385611e",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Application__c:Submitted_On__c",
+    "FieldType": "Date",
+    "ObjectID": "805a8911-ea44-4a7e-b849-298078e2b647",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

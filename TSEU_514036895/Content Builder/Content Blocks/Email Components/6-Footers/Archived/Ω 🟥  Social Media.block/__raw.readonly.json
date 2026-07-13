@@ -1,0 +1,60 @@
+{
+  "id": 292677,
+  "customerKey": "3c4886f7-d534-4f11-83f3-ae4bc7ba596b",
+  "objectID": "9ccdbbf0-a364-44c4-8afc-fa28c8128f4e",
+  "assetType": {
+    "id": 197,
+    "name": "htmlblock",
+    "displayName": "HTML Block"
+  },
+  "fileProperties": {
+    "fileName": "NEW Social Media"
+  },
+  "name": "Social Media",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-30T08:07:26.923-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-30T08:07:26.923-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292677/thumbnail"
+  },
+  "category": {
+    "id": 208816,
+    "name": "Archived",
+    "parentId": 208800
+  },
+  "content": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%; \" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\">\n\n\n\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n  <title>TradeStation</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\">\n  <link href=\"https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap\" rel=\"stylesheet\">\n\n  <style type=\"text/css\">\n  *{box-sizing: border-box !important;}\n  a{text-decoration: none;}\n  a:visited{color: inherit!important;}\n  span.text-color-inherit a{color: inherit!important;}\n  img {display: block;}\n  div {padding: 0!important; margin: 0!important;}\n  div p {padding: 0!important; margin: 0!important;}\n\n  *[class=\"hideAll\"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}\n  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}\n\n  @media (max-width: 799px) {\n    .wrapper{width: 100%!important; max-width: 100%!important;min-width: 100%!important;}\n\n    img#spacer-image{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}\n\n    .table-cont{width: 88%!important;}\n\n    .logo-header{width: 220px!important;height: auto!important;}\n\n    .header-margin-top{height: 35px!important;}\n\n    .header-margin-bottom{height: 25px!important;}\n\n    #outlookContainer{width: 100%;}\n\n  }\n\n  @media (max-width: 640px){\n    .hide_on_mobile2{display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}\n\n    .show_on_mobile2{display: block!important; width: 100%!important; height: auto!important; min-width: 100%!important; max-width: none!important; max-height: none!important; overflow: auto!important; visibility: visible!important; float: none!important;}\n\n    .show_on_mobile2 img{width: 100%!important; height: auto!important; display: block!important;}\n\n    .hide_on_mobile2 img{width: 0!important; height: 0!important; display: none!important;}\n\n    .main-title{font-size: 22px!important; mso-line-height-rule: exactly; line-height: 29px!important;}\n\n    .main-description{font-size: 17px!important; mso-line-height-rule: exactly; line-height: 23px!important;}\n\n    .mainSection-top-spacer{height: 40px!important;}\n\n    .button-table-cont{width: 100%!important;}\n\n    .button-cont {width: 100%!important; font-size: 17px!important;}\n\n    .button-generic {display: block!important; width: 100%!important; font-size: 17px!important; letter-spacing: 0!important;}\n\n    .icon-block { width: 100%!important;}\n\n    .icon-block .icon-block-col { width: 100%; display: block; float: none; border: 0 !important; background-color: transparent !important;}\n\n    .img-mobile {margin: 0 auto 20px !important;}\n\n    .footer-top-spacer{height: 30px!important;}\n\n    .footer-bottom-spacer{height: 40px!important;}\n\n    .bullet span {line-height: 1 !important;}\n  }\n\n  @media (max-width: 460px){\n\n    .main-title{font-size: 20px!important; mso-line-height-rule: exactly; line-height: 27px!important;}\n\n    .mainSection-top-spacer {height: 35px!important;}\n\n  }\n</style>\n\n<!--Repara Bug en Outlook 2013-->\n<!--[if gte mso 9]><xml>\n<o:OfficeDocumentSettings>\n<o:AllowPNG/>\n<o:PixelsPerInch>96</o:PixelsPerInch>\n</o:OfficeDocumentSettings>\n</xml><![endif]-->\n\n<!--[if gte mso 9]>\n    <style type=\"text/css\">\n      .bullet {vertical-align: middle;}\n    </style>\n<![endif]-->\n\n\n\n\n\n  <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"width: 100%;\">\n    <tr>\n      <td align=\"center\">\n        <table class=\"wrapper\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;\">\n          <tr id=\"spacer\">\n            <td>\n              <img id=\"spacer-image\" alt=\"\" src=\"images/template_A_spacer.png\" width=\"800\" height=\"1\" style=\"display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;\" border=\"none\">\n            </td>\n          </tr>\n        </table>\n      </td>\n    </tr>\n    <tr>\n      <td align=\"center\">\n\n        <!--[if gte mso 9]>\n        <table border=\"0\" cellpadding=\"0\" width=\"800\" id=\"outlookContainer\">\n        <tr>\n        <td align=\"center\" valign=\"top\">\n        <![endif]-->\n\n        <table class=\"wrapper\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" bgcolor=\"#ffffff\" style=\"background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;\">\n\n          <!-- SOCIAL MEDIA BLOCK: BEGIN -->\n          <tr class=\"social\">\n            <td>\n              <table class=\"table-cont\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" style=\"border-collapse: collapse; width: 85%; margin: 0 auto;\">\n                <tr>\n                  <td class=\"footer-top-spacer\" height=\"50\" width=\"100%\" style=\"mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 50px; width: 100%;\">&nbsp;</td>\n                </tr>\n                <tr>\n                  <td>\n                    <table width=\"260\" align=\"center\" style=\"border-collapse: collapse; width: 260px; margin: 0 auto;\">\n                      <tr>\n                        <td width=\"55\">\n                          <a href=\"https://www.facebook.com/TradeStation/\" target=\"_blank\">\n                            <img src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/0aab6c6e-66f9-4289-89de-90d284d1858e.png\" alt=\"Facebook\" width=\"40\" height=\"40\" border=\"none\" style=\"width: 40px; height: auto!important; display: block;\">\n                          </a>\n                        </td>\n                        <td width=\"55\">\n                          <a href=\"https://www.instagram.com/tradestation/\" target=\"_blank\">\n                            <img src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/3bcd6cb6-d6fa-4085-bfc5-9ba79413a94a.png\" alt=\"Instagram\" width=\"40\" height=\"40\" border=\"none\" style=\"width: 40px; height: auto!important; display: block;\">\n                          </a>\n                        </td>\n                        <td width=\"55\">\n                          <a href=\"https://twitter.com/tradestation\" target=\"_blank\">\n                            <img src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/0f02d735-c4b6-473a-b8ec-b8db8cd3b184.png\" alt=\"Twitter\" width=\"40\" height=\"40\" border=\"none\" style=\"width: 40px; height: auto!important; display: block;\">\n                          </a>\n                        </td>\n                        <td width=\"55\">\n                          <a href=\"https://www.linkedin.com/company/tradestation\" target=\"_blank\">\n                            <img src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/ead34339-244b-48f7-96b1-29ad15d03a36.png\" alt=\"LinkedIn\" width=\"40\" height=\"40\" border=\"none\" style=\"width: 40px; height: auto!important; display: block;\">\n                          </a>\n                        </td>\n                        <td width=\"40\">\n                          <a href=\"https://www.youtube.com/tradestation\" target=\"_blank\">\n                            <img src=\"https://image.e.tradestation.eu/lib/fe2611717164077b7d1d75/m/1/ba65c27d-2966-4587-ab28-dd8255d0b031.png\" alt=\"Youtube\" width=\"40\" height=\"40\" border=\"none\" style=\"width: 40px; height: auto!important; display: block;\">\n                          </a>\n                        </td>\n                      </tr>\n                    </table>\n                  </td>\n                </tr>\n                <tr>\n                  <td class=\"footer-bottom-spacer\" height=\"60\" width=\"100%\" style=\"mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; height: 60px; width: 100%;\">&nbsp;</td>\n                </tr>\n              </table>\n            </td>\n          </tr>\n          <!-- SOCIAL MEDIA BLOCK: END -->\n\n        </table>\n\n        <!--[if gte mso 9]>\n      </td>\n    </tr>\n  </table>\n  <![endif]-->\n\n</td>\n</tr>\n</table>\n\n\n\n</td></tr></table>",
+  "design": "",
+  "meta": {
+    "wrapperStyles": {
+      "mobile": {
+        "visible": true
+      },
+      "styling": {}
+    }
+  },
+  "availableViews": [],
+  "modelVersion": 2
+}

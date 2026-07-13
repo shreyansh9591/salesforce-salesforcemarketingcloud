@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "816BD924-E1A2-42E4-B719-53BAA0F4517F"
+  ],
+  "Name": [
+    "Market Insights - Entry AudienceStep1"
+  ]
+}

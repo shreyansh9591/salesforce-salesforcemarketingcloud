@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "6C146E4A-3036-4795-952F-6EE161D1DDDF"
+  ],
+  "Name": [
+    "Master Class Hotel Promo Follow-Up Details List"
+  ]
+}

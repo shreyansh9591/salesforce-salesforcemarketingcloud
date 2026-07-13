@@ -1,0 +1,51 @@
+{
+  "id": 292649,
+  "customerKey": "474521a0-4bc5-4826-82a3-60844a45f7a3",
+  "objectID": "6d33be42-0f14-47b4-931d-70a969d43f87",
+  "assetType": {
+    "id": 220,
+    "name": "codesnippetblock",
+    "displayName": "Code Snippet Block"
+  },
+  "fileProperties": {
+    "fileName": "Dynamic URL Ampscript"
+  },
+  "name": "Dynamic URL Ampscript",
+  "owner": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "createdDate": "2026-01-30T08:07:10.927-06:00",
+  "createdBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "modifiedDate": "2026-01-30T08:07:10.927-06:00",
+  "modifiedBy": {
+    "id": 713617367,
+    "email": "spatel@tradestation.com",
+    "name": "Shrey Patel",
+    "userId": "713617367"
+  },
+  "enterpriseId": 514005266,
+  "memberId": 514036895,
+  "status": {
+    "id": 1,
+    "name": "Draft"
+  },
+  "thumbnail": {
+    "thumbnailUrl": "/v1/assets/292649/thumbnail"
+  },
+  "category": {
+    "id": 208609,
+    "name": "Ampscript",
+    "parentId": 208607
+  },
+  "content": "%%[\n    /* Set base URL */\n    SET @baseURL = \"https://www.tradingview.com/pricing/?order_pro_plan_id=pro_premium&order_billing_cycle=3m&order_coupon=\"\n    /* Retrieve dynamic parameters from the subscriber's data */\n    SET @CodeAssigned = AttributeValue(\"CodeAssigned\") /* Assuming \"CodeAssigned\" is a field in your data */\n    /* Concatenate URL parameters to the base URL */\n    SET @dynamicURL = Concat(@baseURL, \"CodeAssigned=\", @CodeAssigned)\n]%%\n<a href=\"%%=RedirectTo(@dynamicURL)=%%\">View Your Profile</a></td></tr></table></td></tr></table>",
+  "availableViews": [],
+  "modelVersion": 2
+}

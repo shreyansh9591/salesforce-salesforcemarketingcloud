@@ -1,0 +1,19 @@
+Dataextension name: Sales_Started_EU_UAT_KM - 2026-04-21T095502048
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Contact__c | Text(255)       | false    | false    |                 |
+| Application__c:Country_of_Citizenship__c | Text(255)       | false    | false    |                 |
+| Application__c:Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| Application__c:Division__c | Text(255)       | false    | false    |                 |
+| Application__c:Liquid_Net_Worth__c | Text(255)       | false    | false    |                 |
+| Application__c:OtherSource__c | Text(200)       | false    | false    |                 |
+| Application__c:Sales_Representative__c | Text(255)       | false    | false    |                 |
+| Application__c:Submitted_On__c | Date            | false    | false    |                 |
+| Application__c:Owner:Contact:AccountId | Text(18)        | false    | false    |                 |
+| Application__c:Owner:Contact:Business_Line_TS_Europe__c | Boolean         | false    | false    | False           |
+| Application__c:Owner:Contact:Id | Text(18)        | false    | false    |                 |
+| Application__c:Owner:Contact:Email | EmailAddress    | false    | false    |                 |

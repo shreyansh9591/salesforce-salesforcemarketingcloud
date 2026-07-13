@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "9746828e-dfad-4587-a358-39b3bf8787ac",
+  "name": "Concierge Welcome Email",
+  "key": "9746828E-DFAD-4587-A358-39B3BF8787AC",
+  "description": "Test",
+  "queryText": "SELECT t.ID as TaskID,\ncase when t.whoid IS null then c.id else t.whoid END AS ContactID,\ncase when t.whoid IS null then c.id else t.whoid END AS whoid,\nSubject,\nActivityDate,\nt.OwnerID,\nStatus,\ncase when t.whoid IS null then c.Firstname else cw.Firstname END AS FirstName\nFROM ENT.[Task_Salesforce_1] t\n    LEFT JOIN ENT.[Account_Salesforce_4] c2 ON c2.[ID] = t.[whatid]\n    LEFT JOIN ENT.[Contact_Salesforce_4] c ON c.[ID] = c2.FinServ__PrimaryContact__c\n    LEFT JOIN ENT.[Contact_Salesforce_4] cw ON cw.[ID] = t.whoid\nWHERE  Status='Open'\nand (Subject like 'Welcome%'\nOR Subject like 'welcome%'\nOR Subject like 'Pre%'\nOR Subject like 'pre%'\nOR Subject like 'Post%'\nOR Subject like 'post%'\nOR Subject like 'Miss%'\nOR Subject like 'miss%')\nAND ActivityDate BETWEEN DATEADD(day,-7, convert(date, getdate())) AND convert(date, getdate())\nAND ( t.whoid is not null OR c.id is not null)",
+  "targetName": "Concierge Welcome Email 00",
+  "targetKey": "D9A1B204-5321-4DC4-AC53-6EF025DC7BCC",
+  "targetId": "bdd9dad8-4102-ef11-ba52-d4f5ef3de351",
+  "targetDescription": "",
+  "createdDate": "2024-04-24T07:55:24.06",
+  "modifiedDate": "2024-05-08T09:27:24.14",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

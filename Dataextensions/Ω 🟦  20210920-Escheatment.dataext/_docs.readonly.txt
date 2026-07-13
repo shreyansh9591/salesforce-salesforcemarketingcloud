@@ -1,7 +1,0 @@
-Dataextension name: 20210920-Escheatment
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| SalesForce ID        | Text(50)        | true     | true     |                 |
-| Accountid            | Text(50)        | false    | false    |                 |
-| CustomerID           | Text(50)        | false    | false    |                 |

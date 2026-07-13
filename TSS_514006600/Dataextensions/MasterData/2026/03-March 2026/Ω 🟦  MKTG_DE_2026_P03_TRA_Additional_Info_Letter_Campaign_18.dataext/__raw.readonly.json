@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "05E06E67-3ED0-48E9-AD76-6D0BF627177B"
+  ],
+  "Name": [
+    "MKTG_DE_2026_P03_TRA_Additional_Info_Letter_Campaign_18"
+  ]
+}

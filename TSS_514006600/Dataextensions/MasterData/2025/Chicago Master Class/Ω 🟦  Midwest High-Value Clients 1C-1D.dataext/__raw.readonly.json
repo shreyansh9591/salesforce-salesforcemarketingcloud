@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "658F4F6C-E69E-4EF2-BF75-BE836281936E"
+  ],
+  "Name": [
+    "Midwest High-Value Clients 1C-1D"
+  ]
+}

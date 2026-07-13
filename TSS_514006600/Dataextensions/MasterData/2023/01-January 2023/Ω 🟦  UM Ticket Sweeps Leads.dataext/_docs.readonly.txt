@@ -1,0 +1,5 @@
+Dataextension name: UM Ticket Sweeps Leads
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

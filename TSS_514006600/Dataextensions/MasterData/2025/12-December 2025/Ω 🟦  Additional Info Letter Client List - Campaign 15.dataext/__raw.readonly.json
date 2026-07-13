@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4A2FBDF2-8BC8-4DD5-B937-01CA49DB4DEF"
+  ],
+  "Name": [
+    "Additional Info Letter Client List - Campaign 15"
+  ]
+}

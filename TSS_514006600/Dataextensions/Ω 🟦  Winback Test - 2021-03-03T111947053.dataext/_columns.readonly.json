@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "Opportunity:Account:Id",
+    "FieldType": "Text",
+    "ObjectID": "6b225bc9-444e-4049-9913-8eaab2648ace",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Opportunity:Account:PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "b0b75e45-c07b-4eb2-b136-443b36358dd2",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Opportunity:Account:FirstName",
+    "FieldType": "Text",
+    "ObjectID": "0b830e0a-bc28-4d49-a52e-6af5cdf13adf",
+    "MaxLength": "40",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Opportunity:Account:LastName",
+    "FieldType": "Text",
+    "ObjectID": "4c02381a-907e-49a1-ba73-c6779c6063fe",
+    "MaxLength": "80",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Opportunity:Account:Relationship_Manager__c",
+    "FieldType": "Text",
+    "ObjectID": "d39a462e-baa1-4ff8-bad8-9e49245e9922",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "Opportunity:Account:Relationship_Manager__pc",
+    "FieldType": "Text",
+    "ObjectID": "5a8f8e0d-96bb-41d6-99b1-7dfd454d6f79",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "Opportunity:Account:Domestic_or_International__pc",
+    "FieldType": "Text",
+    "ObjectID": "4901fb08-a97c-44ad-bfc7-d454b2ecac6d",
+    "MaxLength": "255",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "Opportunity:Id",
+    "FieldType": "Text",
+    "ObjectID": "479982c2-dba1-45b2-b493-9a027940af6d",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "Opportunity:OwnerId",
+    "FieldType": "Text",
+    "ObjectID": "39857653-3e37-4ade-9fe2-dfd6afcbc6dc",
+    "MaxLength": "18",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  }
+]

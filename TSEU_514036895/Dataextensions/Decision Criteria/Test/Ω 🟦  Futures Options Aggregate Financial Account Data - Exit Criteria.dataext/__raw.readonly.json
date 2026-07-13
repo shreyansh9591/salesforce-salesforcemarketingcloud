@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "8A97CD50-7EF6-45DE-BD02-A60D3FA8FA10"
+  ],
+  "Name": [
+    "Futures Options Aggregate Financial Account Data - Exit Criteria"
+  ]
+}

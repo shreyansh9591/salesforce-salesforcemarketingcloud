@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "FDDEA7D5-F1D7-4450-AD99-8728B4C9D70F"
+  ],
+  "Name": [
+    "Strategic Options Architecture Webinar Registrants"
+  ]
+}

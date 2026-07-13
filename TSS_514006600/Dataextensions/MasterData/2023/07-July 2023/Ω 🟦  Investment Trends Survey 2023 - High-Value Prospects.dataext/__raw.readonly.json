@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "4A99FECC-B547-4E8A-9A61-7F6E8369C4DC"
+  ],
+  "Name": [
+    "Investment Trends Survey 2023 - High-Value Prospects"
+  ]
+}

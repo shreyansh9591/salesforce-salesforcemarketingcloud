@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "AccountID",
+    "FieldType": "Text",
+    "ObjectID": "14657122-2166-4886-aef6-ebaef8566520",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "Email",
+    "FieldType": "EmailAddress",
+    "ObjectID": "4301b93c-fcb9-42e5-9253-a37eb70bb486",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "ContactID",
+    "FieldType": "Text",
+    "ObjectID": "12dc32bc-4c41-48b3-92dc-35ebdaa80c8f",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "UpdatefromJB",
+    "FieldType": "Text",
+    "ObjectID": "a37c1d3c-5b7d-44d1-8beb-a9d1e0f1f9d9",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  }
+]

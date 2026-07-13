@@ -1,0 +1,8 @@
+Dataextension name: Steven Test
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Name                 | Text(50)        | true     | false    |                 |
+| Email                | EmailAddress    | true     | false    |                 |
+| Contact Key          | Text(50)        | true     | false    |                 |
+| Account              | Text(50)        | true     | false    |                 |

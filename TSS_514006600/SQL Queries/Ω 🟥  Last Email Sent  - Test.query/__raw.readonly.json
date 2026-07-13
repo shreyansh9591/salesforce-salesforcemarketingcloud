@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "aaf57e0e-3748-4db2-84da-b48c2cbc1290",
+  "name": "Last Email Sent  - Test",
+  "key": "d3c34b0d-46a7-435e-89e9-ff23f21ee9a7",
+  "description": "",
+  "queryText": "Select B.Subscriberkey as Subscriberkey,\nA.PersonEmail as EmailAddress,\nA.Name as Name,\nA.FinServ__CustomerID__c As CustomerID,\nS.EventDate as EventDate,\nS.JobId as JobID,\nj.EmailSubject as EmailSubject\n\nFrom [UnsubViaAutomation] B \nLeft join ent.Account_Salesforce_4 A ON A.PersonContactId = B.Subscriberkey\nLeft join ent._sent S ON B.Subscriberkey = S.Subscriberkey\ninner join _job j on j.jobid = s.jobid",
+  "targetName": "Last Email Sent - Test",
+  "targetKey": "6B8C7FF2-0D5A-4350-8696-979DC25C1457",
+  "targetId": "163c2c64-8e7c-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-12-15T09:43:36.1",
+  "modifiedDate": "2022-12-16T09:20:56.013",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

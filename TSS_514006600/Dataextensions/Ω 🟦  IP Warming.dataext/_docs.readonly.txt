@@ -1,0 +1,36 @@
+Dataextension name: IP Warming
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| _ContactKey          | Text(254)       | true     | false    |                 |
+| AccountId            | Text(18)        | false    | false    |                 |
+| CreatedById          | Text(18)        | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| FinServ__ReferredByContact__c | Text(18)        | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(18)        | false    | false    |                 |
+| HasOptedOutOfEmail   | Boolean         | false    | false    |                 |
+| Id                   | Text(18)        | true     | true     |                 |
+| IndividualId         | Text(18)        | false    | false    |                 |
+| LastModifiedById     | Text(18)        | false    | false    |                 |
+| MasterRecordId       | Text(18)        | false    | false    |                 |
+| OwnerId              | Text(18)        | false    | false    |                 |
+| RecordTypeId         | Text(18)        | false    | false    |                 |
+| ReportsToId          | Text(18)        | false    | false    |                 |
+| FinServ__BillingAddress__c | Text(1300)      | false    | false    |                 |
+| FirstName            | Text(40)        | false    | false    |                 |
+| IsPersonAccount      | Boolean         | false    | false    |                 |
+| LastName             | Text(80)        | false    | false    |                 |
+| FinServ__MailingAddress__c | Text(1300)      | false    | false    |                 |
+| MailingCity          | Text(40)        | false    | false    |                 |
+| MailingCountry       | Text(80)        | false    | false    |                 |
+| MailingState         | Text(80)        | false    | false    |                 |
+| MailingStreet        | Text(255)       | false    | false    |                 |
+| MailingPostalCode    | Text(20)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| DoNotCall            | Boolean         | false    | false    |                 |
+| Name                 | Text(121)       | false    | false    |                 |
+| Securities_and_International_Opt_Out__c | Boolean         | false    | false    |                 |
+| YCT_Opt_Out__c       | Boolean         | false    | false    |                 |
+| Business_Line_TS_International__c | Boolean         | false    | false    |                 |
+| Business_Line_TS_Securities__c | Boolean         | false    | false    |                 |
+| Business_Line_YCT__c | Boolean         | false    | false    |                 |

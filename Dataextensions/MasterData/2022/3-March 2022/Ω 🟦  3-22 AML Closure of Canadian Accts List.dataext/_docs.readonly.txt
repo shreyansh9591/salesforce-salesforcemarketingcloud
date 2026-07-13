@@ -1,8 +1,0 @@
-Dataextension name: 3-22 AML Closure of Canadian Accts List
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactId      | Text(50)        | true     | true     |                 |
-| EmailAddress         | Text(50)        | true     | false    |                 |
-| FirstName            | Text(50)        | true     | false    |                 |
-| LastName             | Text(50)        | true     | false    |                 |

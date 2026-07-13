@@ -1,0 +1,30 @@
+Dataextension name: Snider Test - 2023-08-02T141751052
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FinServ__FinancialAccount__c:Id | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__FinancialAccountNumber__c | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application_Approval_Date__c | Date            | false    | false    |                 |
+| FinServ__FinancialAccount__c:Asset_Class__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__Status__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Sales_Rep__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonContactId | Text(18)        | true     | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Description | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Name | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:AccountNumber | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:Type | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:PersonEmail | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:FirstName | Text(40)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:FinServ__PrimaryOwner__r:LastName | Text(80)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Account__c | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Id | Text(18)        | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Account_Type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Application_type__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Contact__c | Text(255)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Customer_email__c | EmailAddress    | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Lead_Source__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:OtherSource__c | Text(200)       | false    | false    |                 |
+| FinServ__FinancialAccount__c:Application__r:Promo_Code__c | Text(100)       | false    | false    |                 |

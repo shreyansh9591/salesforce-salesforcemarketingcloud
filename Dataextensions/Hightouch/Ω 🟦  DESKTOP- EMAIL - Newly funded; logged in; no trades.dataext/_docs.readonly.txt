@@ -1,9 +1,0 @@
-Dataextension name: DESKTOP- EMAIL - Newly funded; logged in; no trades
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactId      | Text(1000)      | true     | true     |                 |
-| PersonEmail          | EmailAddress    | false    | false    |                 |
-| FirstName            | Text(1000)      | false    | false    |                 |
-| FirstLoginDate       | Date            | false    | false    |                 |
-| FirstTradeDate       | Date            | false    | false    |                 |

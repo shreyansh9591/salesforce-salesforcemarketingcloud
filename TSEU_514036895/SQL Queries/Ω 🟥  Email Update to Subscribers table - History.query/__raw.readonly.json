@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "9f1acfb8-31ff-4912-a23c-e508060d9588",
+  "name": "Email Update to Subscribers table - History",
+  "key": "9F1ACFB8-31FF-4912-A23C-E508060D9588",
+  "description": "",
+  "queryText": "Select SubscriberKey, AllSubscribers_Email, Contact_Email, SubscriberStatus\n\nFrom [Email Update to Subscribers table] A",
+  "targetName": "Email Update to Subscribers table - History",
+  "targetKey": "4DD023EC-4D3B-4D92-9A63-72719EBF97FD",
+  "targetId": "e8e335b4-785b-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-05-29T10:14:15.443",
+  "modifiedDate": "2026-05-29T10:14:15.443",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 195374,
+  "isFrozen": false
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "Name": "EventDate",
+    "FieldType": "Date",
+    "ObjectID": "685dbead-d8d9-4bf8-8d6d-dda4f5741b06",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "TriggeredSendExternalKey",
+    "FieldType": "Text",
+    "ObjectID": "3feed783-cfc1-472e-9924-91091a465ff2",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "8efaf3a9-d647-4500-9823-23fe19c243ec",
+    "MaxLength": "254",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "EventType",
+    "FieldType": "Text",
+    "ObjectID": "8bdcc569-b017-4696-bff8-53b6f495d00e",
+    "MaxLength": "50",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "ClientID",
+    "FieldType": "Number",
+    "ObjectID": "e07b86e2-e366-4bda-acc5-41023f3bbab9",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 8
+  },
+  {
+    "Name": "SendID",
+    "FieldType": "Number",
+    "ObjectID": "6f770f06-c28c-48db-a98f-fcfefe7cd87d",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 9
+  },
+  {
+    "Name": "SubscriberID",
+    "FieldType": "Number",
+    "ObjectID": "965f0299-0039-41a5-b958-3e749bda5460",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "SubscriberKey",
+    "FieldType": "Text",
+    "ObjectID": "6df9dc1b-e2a7-47cf-a5ce-94b029a3c4ee",
+    "MaxLength": "250",
+    "Scale": "",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  }
+]

@@ -1,0 +1,18 @@
+Dataextension name: Sales-Application Completed Confirmation - 2023-10-12T131434894
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Account__r:Id | Text(18)        | false    | false    |                 |
+| Application__c:Account__r:PersonContactId | Text(18)        | true     | false    |                 |
+| Application__c:Account__r:FirstName | Text(40)        | false    | false    |                 |
+| Application__c:Account__r:Type | Text(255)       | false    | false    |                 |
+| Application__c:Account__r:Asset_Classes_for_Accounts__pc | Text(4000)      | false    | false    |                 |
+| Application__c:Account__r:LastName | Text(80)        | false    | false    |                 |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:Country_Of_Residence__c | Text(255)       | false    | false    |                 |
+| Application__c:Customer_email__c | EmailAddress    | false    | false    |                 |
+| Application__c:Asset_Class__c | Text(4000)      | false    | false    |                 |
+| Application__c:Account_Type__c | Text(255)       | false    | false    |                 |
+| Application__c:Application_type__c | Text(255)       | false    | false    |                 |
+| Application__c:Promo_Code__c | Text(100)       | false    | false    |                 |
+| Application__c:Submitted_On__c | Date            | false    | false    |                 |

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "E6AFD193-FEE3-43BE-8DED-EE9C21CBD3CC"
+  ],
+  "Name": [
+    "Win Back v2 - 2021-06-17T124013750"
+  ]
+}

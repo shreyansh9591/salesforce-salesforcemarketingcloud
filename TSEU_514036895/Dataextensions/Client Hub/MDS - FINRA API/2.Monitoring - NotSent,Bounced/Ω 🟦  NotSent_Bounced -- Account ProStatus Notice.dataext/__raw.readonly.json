@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "63414C25-724E-46EB-9830-3809FCF62324"
+  ],
+  "Name": [
+    "NotSent_Bounced -- Account ProStatus Notice"
+  ]
+}

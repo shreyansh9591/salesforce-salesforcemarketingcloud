@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "09E82E73-DC6D-44C2-8BCA-3AEE742E950F"
+  ],
+  "Name": [
+    "Domestic Retail Prospects no PK"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "9D199618-F49D-498A-BFED-BE91C37D2107"
+  ],
+  "Name": [
+    "Test-Exit Fund Date Today - 2020-12-01T095532401"
+  ]
+}

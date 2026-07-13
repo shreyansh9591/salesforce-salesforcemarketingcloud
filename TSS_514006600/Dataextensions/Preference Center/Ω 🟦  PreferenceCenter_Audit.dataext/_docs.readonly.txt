@@ -1,0 +1,9 @@
+Dataextension name: PreferenceCenter_Audit
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| CallID               | Text(40)        | false    | false    |                 |
+| DateLogged           | Date            | false    | false    | GetDate()       |
+| SubscriberKey        | Text(100)       | false    | false    |                 |
+| Message              | Text(500)       | false    | false    |                 |
+| Details              | Text(4000)      | false    | false    |                 |

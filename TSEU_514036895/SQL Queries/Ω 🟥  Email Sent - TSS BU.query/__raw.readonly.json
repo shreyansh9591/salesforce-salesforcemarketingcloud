@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "72040a8a-5d9f-4125-b02f-0125481a03e1",
+  "name": "Email Sent - TSS BU",
+  "key": "9935FF72-45BC-4DDD-8799-E308D6D8E4C6",
+  "description": "",
+  "queryText": "Select \nA.EventDate, \nA.TriggeredSendExternalKey, \nA.EmailAddress, \nA.EventType, \nA.ClientID, \nA.SendID, \nA.SubscriberID, \nA.SubscriberKey\n\nFROM [Email Sent -Test Shrey] A\nJoin ENT.[Account_Salesforce_7] B\nON  A.SubscriberKey = B.PersonContactId\nwhere ClientID = '514006600' /*TSS BU */\nAnd B.Division__c = 'TSS'\n",
+  "targetName": "Email Sent - TSS BU",
+  "targetKey": "DBDB53E9-077C-4E80-A91C-B19C3B815D16",
+  "targetId": "a45c29ce-434e-f111-a5f7-d4f5ef66b0a5",
+  "targetDescription": "",
+  "createdDate": "2026-05-12T14:47:44.467",
+  "modifiedDate": "2026-05-15T06:43:24.763",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 195374,
+  "isFrozen": false
+}

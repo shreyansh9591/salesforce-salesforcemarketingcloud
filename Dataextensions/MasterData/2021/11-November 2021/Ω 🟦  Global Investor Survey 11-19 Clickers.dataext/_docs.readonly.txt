@@ -1,6 +1,0 @@
-Dataextension name: Global Investor Survey 11-19 Clickers
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| PersonContactID      | Text(50)        | true     | true     |                 |
-| EmailAddress         | EmailAddress    | true     | false    |                 |

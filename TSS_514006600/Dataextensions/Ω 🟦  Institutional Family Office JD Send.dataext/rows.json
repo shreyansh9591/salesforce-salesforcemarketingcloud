@@ -1,0 +1,832 @@
+[
+  {
+    "_CustomObjectKey": "21",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4511242",
+    "Email": "tscuch1@gmail.com",
+    "Location": "Leesburg VA",
+    "PhoneNumber": "",
+    "Company": "Thomas Advisors",
+    "Address": "18229 Cypress Point Terrace"
+  },
+  {
+    "_CustomObjectKey": "22",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4510477",
+    "Email": "emassoud@teknorapex.com",
+    "Location": "Naperville Illinois",
+    "PhoneNumber": "",
+    "Company": "Teknorapex",
+    "Address": "416 birchwood dr"
+  },
+  {
+    "_CustomObjectKey": "23",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4511001",
+    "Email": "owned13@gmail.com",
+    "Location": "Irvine CA",
+    "PhoneNumber": "",
+    "Company": "First Foundation Inc.",
+    "Address": "18101 Von Karman Ave. Suite 150"
+  },
+  {
+    "_CustomObjectKey": "24",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4510854",
+    "Email": "loughraj14@bonaventure.edu",
+    "Location": "Morristown NJ",
+    "PhoneNumber": "",
+    "Company": "Simon Quick Advisors LLC",
+    "Address": "360 Mount Kemble Ave"
+  },
+  {
+    "_CustomObjectKey": "25",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4510621",
+    "Email": "info@kwm.us.com",
+    "Location": "Las Vegas",
+    "PhoneNumber": "",
+    "Company": "Kingsbridge WM",
+    "Address": "1140 N. Town Center Drive Suite 340"
+  },
+  {
+    "_CustomObjectKey": "26",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4510265",
+    "Email": "alex.ranere@gmail.com",
+    "Location": "Boston",
+    "PhoneNumber": "",
+    "Company": "LiveLife Capital Partners",
+    "Address": "144 turnpike Rd"
+  },
+  {
+    "_CustomObjectKey": "27",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4511176",
+    "Email": "skaseta@alumni.harvard.edu",
+    "Location": "NY",
+    "PhoneNumber": "",
+    "Company": "HRS Management",
+    "Address": "600 madison ave ste 26 "
+  },
+  {
+    "_CustomObjectKey": "28",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4510732",
+    "Email": "jkarsch@beachpointcapital.com",
+    "Location": "NY",
+    "PhoneNumber": "",
+    "Company": "Beach Point Capital Management",
+    "Address": "767 5th ave 46th floor"
+  },
+  {
+    "_CustomObjectKey": "29",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4511192",
+    "Email": "stephanie.bruckner@archilo.net",
+    "Location": "NY",
+    "PhoneNumber": "",
+    "Company": "Archilo",
+    "Address": "445 Park Ave 6th floor"
+  },
+  {
+    "_CustomObjectKey": "30",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4511668",
+    "Email": "mbiegel@bdowealth.com",
+    "Location": "Chicago",
+    "PhoneNumber": "4109975294",
+    "Company": "BDO Wealth",
+    "Address": "330 North Wabash Avenue"
+  },
+  {
+    "_CustomObjectKey": "31",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545481",
+    "Email": "corey@cherrycreekfarnilyoffices.com",
+    "Location": "Denver CO",
+    "PhoneNumber": "9999999999",
+    "Company": "Cherry Creek Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "32",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546052",
+    "Email": "malpert@aacrealty.com",
+    "Location": "Chicago IL",
+    "PhoneNumber": "2122134444",
+    "Company": "AFO GROUP (Alpert Family Office)",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "33",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546574",
+    "Email": "sgarber@corpemails.com",
+    "Location": "Chicago IL",
+    "PhoneNumber": "6462140276",
+    "Company": "AFO GROUP (Alpert Family Office)",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "34",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546456",
+    "Email": "rensor@argos-partners.com",
+    "Location": "St. Louis MO",
+    "PhoneNumber": "3148989900",
+    "Company": "Argos Family Office LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "35",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546493",
+    "Email": "rochelle.lacina@theasterclub.com",
+    "Location": "Westport Conncticut",
+    "PhoneNumber": "8455371507",
+    "Company": "Aster Family Advisors",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "36",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546129",
+    "Email": "michael.von.felten@gmail.com",
+    "Location": "Chicago IL",
+    "PhoneNumber": "41438886420",
+    "Company": "BGL Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "37",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546715",
+    "Email": "tralph@biltmorecap.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "8883914563",
+    "Company": "Biltmore Capital Advisors (Family Office)",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "38",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546725",
+    "Email": "tvernon@biltmorecap.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "8883914563",
+    "Company": "Biltmore Capital Advisors (Family Office)",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "39",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545450",
+    "Email": "chris@biltmorefamilyoffice.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "7042485230",
+    "Company": "Biltmore Family Office LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "40",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546417",
+    "Email": "rael@biltmorefamilyoffice.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "7042485230",
+    "Company": "Biltmore Family Office LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "41",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545199",
+    "Email": "abaldacchino@bostonmfo.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "35621341857",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "42",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545219",
+    "Email": "afray@bostonmfo.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "44211",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "43",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545221",
+    "Email": "aganado@bostonmfo.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "35622260001",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "44",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545258",
+    "Email": "amcnee@bostonmfo.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "44811",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "45",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546241",
+    "Email": "noemail@noemail.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "44211",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "46",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546460",
+    "Email": "rforrest@bostonmfo.com",
+    "Location": "Boston MA",
+    "PhoneNumber": "44211",
+    "Company": "Boston Multi Family Office Limited",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "47",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545356",
+    "Email": "bill.meckert@gmail.com",
+    "Location": "Richmond VA",
+    "PhoneNumber": "5616553791",
+    "Company": "Brown Holdings Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "48",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545566",
+    "Email": "dlalchah@cdlcpa.com",
+    "Location": "West Palm Beach Florida",
+    "PhoneNumber": "5618329292",
+    "Company": "CDL Family Office Services",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "49",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546190",
+    "Email": "mvanderwall@cdlcpa.com",
+    "Location": "West Palm Beach Florida",
+    "PhoneNumber": "5618329292",
+    "Company": "CDL Family Office Services",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "50",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546464",
+    "Email": "rhondag@cdlcpa.com",
+    "Location": "West Palm Beach Florida",
+    "PhoneNumber": "5618329292",
+    "Company": "CDL Family Office Services",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "51",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545480",
+    "Email": "corey@cherrycreekfamilyoffices.com",
+    "Location": "Denver. CO",
+    "PhoneNumber": "3038629550",
+    "Company": "Cherry Creek Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "52",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545870",
+    "Email": "jeff@cherrycreekfamilyoffices.com",
+    "Location": "Denver. CO",
+    "PhoneNumber": "9147301002",
+    "Company": "Cherry Creek Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "53",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546688",
+    "Email": "tim.ulibarri@gmail.com",
+    "Location": "Denver. CO",
+    "PhoneNumber": "3035652400",
+    "Company": "Cherry Creek Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "54",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546689",
+    "Email": "tim@cherrycreekfamilyoffices.com",
+    "Location": "Denver. CO",
+    "PhoneNumber": "3038629550",
+    "Company": "Cherry Creek Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "55",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545641",
+    "Email": "eric.ridenour@colonyfamilyoffices.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "7042857300",
+    "Company": "Colony Family Offices",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "56",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546547",
+    "Email": "sarah.brock@colonyfamilyoffices.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "7042857300",
+    "Company": "Colony Family Offices",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "57",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546703",
+    "Email": "tom.byrd@colonyfamilyoffices.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "7042857300",
+    "Company": "Colony Family Officesn",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "58",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546530",
+    "Email": "s.barrett@cwafamilyoffice.com",
+    "Location": "San Diego. CA",
+    "PhoneNumber": "7604762772",
+    "Company": "Cornerstone Family Office LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "59",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545954",
+    "Email": "jridgely@dbltp.com",
+    "Location": "Boca Raton FL",
+    "PhoneNumber": "5613671040",
+    "Company": "Daszkal Bolton Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "60",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546362",
+    "Email": "paul.denninger@icloud.com",
+    "Location": "Kansas",
+    "PhoneNumber": "2129918106",
+    "Company": "Doman Group Family Office & Fiduciary",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "61",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546087",
+    "Email": "matha.fling@drakelibby.com",
+    "Location": "Santa Monica CA",
+    "PhoneNumber": "3104570400",
+    "Company": "Drake Libby Family Office Advisors LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "62",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545726",
+    "Email": "guillermo.salazar@exaudionline.com",
+    "Location": "Cypress TX",
+    "PhoneNumber": "3462252222",
+    "Company": "Exaudi Family Business Consulting",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "63",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545364",
+    "Email": "bobmcgannon@aol.com",
+    "Location": "Kansas",
+    "PhoneNumber": "9134881150",
+    "Company": "Family Office CFO Services LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "64",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545515",
+    "Email": "daphny@familyoffices.com",
+    "Location": "Florida",
+    "PhoneNumber": "3055039077",
+    "Company": "Family Office Club",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "65",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546556",
+    "Email": "scott@familyofficeresearch.com",
+    "Location": "Maryland",
+    "PhoneNumber": "3016756993",
+    "Company": "Family Office Research LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "66",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545428",
+    "Email": "cecilevbarro@barro-law.com",
+    "Location": "Pheonix AZ",
+    "PhoneNumber": "41223101834",
+    "Company": "Family Office Sophia Heritage SA/ Familysop",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "67",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545952",
+    "Email": "jr@fwadvisors.com",
+    "Location": "Scottsdale AZ",
+    "PhoneNumber": "8014473434",
+    "Company": "Family Wealth Advisors",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "68",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545677",
+    "Email": "fws@bgl.com",
+    "Location": "Cleveland OH",
+    "PhoneNumber": "35242426933",
+    "Company": "Family Wealth Solutions",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "69",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545678",
+    "Email": "fws@bnpparibas.com",
+    "Location": "New York",
+    "PhoneNumber": "35242426933",
+    "Company": "Family Wealth Solutions",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "70",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545629",
+    "Email": "elizete.souza@gmail.com",
+    "Location": "US",
+    "PhoneNumber": "3058314999",
+    "Company": "Fortune Group Multi-Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "71",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546018",
+    "Email": "leannagaskins@gaskins.org",
+    "Location": "San Francisco CA",
+    "PhoneNumber": "44211",
+    "Company": "Gaskins Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "72",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546492",
+    "Email": "robertgaskins@gaskins.org",
+    "Location": "San Francisco CA",
+    "PhoneNumber": "3105797625",
+    "Company": "Gaskins Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "73",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545223",
+    "Email": "agayhart@socius.com",
+    "Location": "Fort Lauderdale FL",
+    "PhoneNumber": "7246022912",
+    "Company": "Socius Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "74",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546488",
+    "Email": "robert.konrad@gmail.com",
+    "Location": "Fort Lauderdale FL",
+    "PhoneNumber": "5614040484",
+    "Company": "Socius Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "75",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546701",
+    "Email": "tnunes@sociusfamilyoffice.com",
+    "Location": "Fort Lauderdale FL",
+    "PhoneNumber": "7246022912",
+    "Company": "Socius Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "76",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545924",
+    "Email": "johanna.loyola@spcapital.cl",
+    "Location": "NEW YORK New York",
+    "PhoneNumber": "5624816031",
+    "Company": "SP Capital Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "77",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546356",
+    "Email": "patricio.parra@spcapital.cl",
+    "Location": "NEW YORK New York",
+    "PhoneNumber": "5624816032",
+    "Company": "SP Capital Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "78",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545416",
+    "Email": "carlos@spfo.com",
+    "Location": "NEW YORK New York",
+    "PhoneNumber": "6467558932",
+    "Company": "SP Family Office LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "79",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545582",
+    "Email": "dparker@srscapital.us",
+    "Location": "Provo UT",
+    "PhoneNumber": "8012259990",
+    "Company": "SRS Family Office Partners LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "80",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546692",
+    "Email": "tim@stewardfo.com",
+    "Location": "Escondido CA",
+    "PhoneNumber": "8582631647",
+    "Company": "Steward Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "81",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545556",
+    "Email": "diane@stonewoodcapital.co.za",
+    "Location": "Pittsburgh Pennsylvania",
+    "PhoneNumber": "27118832897",
+    "Company": "Stonewood Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "82",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546564",
+    "Email": "sean@stonewood.gg",
+    "Location": "Pittsburgh Pennsylvania",
+    "PhoneNumber": "44111",
+    "Company": "Stonewood Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "83",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546198",
+    "Email": "nancyneill@strategicmfo.com",
+    "Location": "Charlotte NC",
+    "PhoneNumber": "9802368527",
+    "Company": "Strategic Planning for Family Wealth LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "84",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545266",
+    "Email": "amy@streamlinefamilyoffice.com",
+    "Location": "Dover Massachusetts",
+    "PhoneNumber": "5087852399",
+    "Company": "Streamline Family Office Inc.",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "85",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545984",
+    "Email": "katie@streamlinefamilyoffice.com",
+    "Location": "Dover Massachusetts",
+    "PhoneNumber": "5087852399",
+    "Company": "Streamline Family Office Inc.",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "86",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545344",
+    "Email": "berlinkahn@gmail.com",
+    "Location": "USA",
+    "PhoneNumber": "9999999999",
+    "Company": "The Berlin-Kahn-Mackay Family Trust",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "87",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545233",
+    "Email": "albertl@cayre.com",
+    "Location": "NY",
+    "PhoneNumber": "2127897000",
+    "Company": "The Cayre Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "88",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545895",
+    "Email": "jill.johnsqn@centralbancorp.com",
+    "Location": "Colorado Springs CO",
+    "PhoneNumber": "9999999999",
+    "Company": "The Corundum Group The Fried Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "89",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545434",
+    "Email": "chad@hagancapital.com",
+    "Location": "Roswell GA",
+    "PhoneNumber": "7709934000",
+    "Company": "The Hagan Capital Group Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "90",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545797",
+    "Email": "ingemar_hulthage@yahoo.com",
+    "Location": "Woodland Hills CA",
+    "PhoneNumber": "3104567830",
+    "Company": "The Hulthage Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "91",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545291",
+    "Email": "arne.volkers@tnyfo.com",
+    "Location": "NY",
+    "PhoneNumber": "6467344056",
+    "Company": "The New York Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "92",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546760",
+    "Email": "worthingtongroup@live.com",
+    "Location": "Columbus OH",
+    "PhoneNumber": "4074936142",
+    "Company": "The Original Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "93",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545657",
+    "Email": "flavious.smith@smithfamilyoffice.com",
+    "Location": "Fort Worth TX",
+    "PhoneNumber": "8174878378",
+    "Company": "The Smith Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "94",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545763",
+    "Email": "hulsey.smith@smithfamilyoffice.com",
+    "Location": "Fort Worth TX",
+    "PhoneNumber": "8176824636",
+    "Company": "The Smith Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "95",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546427",
+    "Email": "ralbahary@thresholdgroup.com",
+    "Location": "NY",
+    "PhoneNumber": "2674432220",
+    "Company": "Threshold Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "96",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546695",
+    "Email": "timgeddes88@gmail.com",
+    "Location": "USA",
+    "PhoneNumber": "9043070008",
+    "Company": "Tim Geddes Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "97",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545945",
+    "Email": "joseph.kellogg@wefamlyoffices.com",
+    "Location": "NY",
+    "PhoneNumber": "3058252225",
+    "Company": "WE Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "98",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546114",
+    "Email": "mel.lagomasino@wefamilyoffices.com",
+    "Location": "NY",
+    "PhoneNumber": "3058252225",
+    "Company": "WE Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "99",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546130",
+    "Email": "michael.zeuner@wefamilyoffices.com",
+    "Location": "NY",
+    "PhoneNumber": "2122185100",
+    "Company": "WE Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "100",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546546",
+    "Email": "santiago.ulloa@wefamilyoffices.com",
+    "Location": "NY",
+    "PhoneNumber": "305825225",
+    "Company": "WE Family Offices LLC",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "101",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4546389",
+    "Email": "peter@foadvisor.com",
+    "Location": "Mamaroneck NY",
+    "PhoneNumber": "9146984123",
+    "Company": "Weinstein & Formanek CPAs & Family Office Office:",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "102",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545816",
+    "Email": "jack@westcott.com",
+    "Location": "Dallas TX",
+    "PhoneNumber": "2068382626",
+    "Company": "Westcott Family Office",
+    "Address": ""
+  },
+  {
+    "_CustomObjectKey": "103",
+    "ClientType": "Client Type: Family Office",
+    "CID": "4545791",
+    "Email": "inbound@woodsfamilyoffice.com",
+    "Location": "Houston TX",
+    "PhoneNumber": "9999999999",
+    "Company": "Woods Family Office",
+    "Address": ""
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "ID",
+    "FieldType": "Number",
+    "ObjectID": "65ed17bd-5da0-f011-a5ac-d4f5ef66b11f",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "Category",
+    "FieldType": "Text",
+    "ObjectID": "66ed17bd-5da0-f011-a5ac-d4f5ef66b11f",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "Name",
+    "FieldType": "Text",
+    "ObjectID": "67ed17bd-5da0-f011-a5ac-d4f5ef66b11f",
+    "MaxLength": "200",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "Value",
+    "FieldType": "Text",
+    "ObjectID": "68ed17bd-5da0-f011-a5ac-d4f5ef66b11f",
+    "MaxLength": "500",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  }
+]

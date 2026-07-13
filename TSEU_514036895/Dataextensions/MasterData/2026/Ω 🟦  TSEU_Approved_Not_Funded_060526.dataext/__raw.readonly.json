@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "627F5F07-AE9C-4B8D-91CF-FC20BF675B72"
+  ],
+  "Name": [
+    "TSEU_Approved_Not_Funded_060526"
+  ]
+}

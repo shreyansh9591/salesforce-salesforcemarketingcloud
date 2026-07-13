@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "51EB3F50-8D48-4B84-BA27-9A8796F15D58"
+  ],
+  "Name": [
+    "Futures Plus Welcome DE - Entry"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "BCCBCD12-FE6A-46F5-B2F7-51B6D1A0606D"
+  ],
+  "Name": [
+    "11-22 Day Trade Rate Pilot Program"
+  ]
+}

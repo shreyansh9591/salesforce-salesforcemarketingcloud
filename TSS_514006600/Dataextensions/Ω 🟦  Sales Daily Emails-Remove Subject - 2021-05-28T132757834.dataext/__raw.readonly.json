@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "83895764-5E85-48CF-9E07-327C7EEF673A"
+  ],
+  "Name": [
+    "Sales Daily Emails-Remove Subject - 2021-05-28T132757834"
+  ]
+}

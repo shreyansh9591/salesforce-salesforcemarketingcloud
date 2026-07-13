@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "eaf96180-5048-49b4-bc8c-d267e464c2a9",
+  "name": "Distinct ID",
+  "key": "c10e8ea1-5202-4dee-ab0d-7b50ddb257e9",
+  "description": "",
+  "queryText": "Select Distinct ContactID\n\nFROM Master_IP_Warming",
+  "targetName": "Distinct ID",
+  "targetKey": "7AF48FA0-40C5-48E9-8D72-EEC4CFFCF903",
+  "targetId": "1932f3e0-f1d7-ea11-a2f0-48df370ef735",
+  "targetDescription": "",
+  "createdDate": "2020-08-06T08:37:16.853",
+  "modifiedDate": "2020-08-06T08:37:16.853",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 16337,
+  "isFrozen": false
+}

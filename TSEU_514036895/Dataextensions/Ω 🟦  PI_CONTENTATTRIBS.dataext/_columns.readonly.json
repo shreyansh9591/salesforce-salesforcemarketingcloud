@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "content_id",
+    "FieldType": "Text",
+    "ObjectID": "b9f9b69e-83d4-4a68-bc32-0bb538522ca1",
+    "MaxLength": "256",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "AttribName",
+    "FieldType": "Text",
+    "ObjectID": "7c4ef42c-342a-467f-8566-cd30301c76c0",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "AttribValue",
+    "FieldType": "Text",
+    "ObjectID": "1401cb3c-0533-4b9b-84a3-96f8c560d4ef",
+    "MaxLength": "1000",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "updated_at",
+    "FieldType": "Date",
+    "ObjectID": "0a641702-64c0-448a-b107-c4d86a9c9929",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 4
+  },
+  {
+    "Name": "attributeValueIndex",
+    "FieldType": "Number",
+    "ObjectID": "ca8170b0-9c43-497a-87de-97f7250cae62",
+    "MaxLength": "",
+    "Scale": "",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 5
+  }
+]

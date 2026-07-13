@@ -1,8 +1,0 @@
-Dataextension name: Test_Employees_logged_into_web_2
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| person_contact_id    | Text(1000)      | true     | true     |                 |
-| contact_id           | Text(1000)      | false    | false    |                 |
-| email                | EmailAddress    | false    | false    |                 |
-| first_name           | Text(1000)      | false    | false    |                 |

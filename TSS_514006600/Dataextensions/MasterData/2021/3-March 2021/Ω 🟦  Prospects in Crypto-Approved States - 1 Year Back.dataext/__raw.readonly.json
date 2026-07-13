@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "B209BF44-82C0-4E92-8692-E0CEBA16C708"
+  ],
+  "Name": [
+    "Prospects in Crypto-Approved States - 1 Year Back"
+  ]
+}

@@ -1,0 +1,13 @@
+Dataextension name: Crypto Aggregate Financial Account Data - Exit Criteria
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| ContactEmail         | EmailAddress    | false    | false    |                 |
+| MAX_Account_Fund_Date__c | Date            | false    | false    |                 |
+| ContactID            | Text(100)       | true     | true     |                 |
+| MAX_FinServ__ApplicationDate__c | Date            | false    | false    |                 |
+| MAX_FinServ__OpenDate__c | Date            | false    | false    |                 |
+| MAX_FinServ__LastTransactionDate__c | Date            | false    | false    |                 |
+| MIN_First_Trade_Date__c | Date            | false    | false    |                 |
+| MIN_Linking_RepID_Type__c | Text(255)       | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |

@@ -1,0 +1,7 @@
+Dataextension name: Linking Letter Client Reminder - Batch 45 List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |
+| FirstName            | Text(50)        | false    | false    |                 |
+| LastName             | Text(50)        | false    | false    |                 |

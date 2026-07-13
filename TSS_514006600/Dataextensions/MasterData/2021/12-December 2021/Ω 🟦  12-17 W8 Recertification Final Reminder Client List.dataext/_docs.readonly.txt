@@ -1,0 +1,5 @@
+Dataextension name: 12-17 W8 Recertification Final Reminder Client List
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| EmailAddress         | EmailAddress    | true     | true     |                 |

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "fe48c29d-c4ff-429e-9d41-32a5def55870",
+  "name": "Populate Preference Center Selection",
+  "key": "9fdabf07-ed42-4a83-923a-54a4ae886372",
+  "description": "",
+  "queryText": "SELECT\nPersonContactId AS subscriber_key\n\nFROM [Master_Client_DE_TSEU]\n\nUNION \n\nSELECT\nPersonContactId AS subscriber_key\n\nFROM [Master_Prospect_DE_TSEU]\n\nUNION \n\nSELECT\nID AS subscriber_key\n\nFROM [Master_Lead_DE_TSEU]\n",
+  "targetName": "pref_center_selections",
+  "targetKey": "FB69D417-4836-4167-92C4-66D50B4124A6",
+  "targetId": "2b6f1447-1938-f111-a605-48df37d1ddfb",
+  "targetDescription": "This is the DE that holds subscribers selections for the preference center",
+  "createdDate": "2026-04-14T09:47:49.15",
+  "modifiedDate": "2026-04-14T09:50:30.55",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 217015,
+  "isFrozen": false
+}

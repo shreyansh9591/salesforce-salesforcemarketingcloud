@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "A411A1FF-3DCF-4D54-8519-A2FE27342435"
+  ],
+  "Name": [
+    "Linking Letter Client Notice - Batch 49 List"
+  ]
+}

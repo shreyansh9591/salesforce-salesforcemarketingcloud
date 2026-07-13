@@ -1,0 +1,65 @@
+<script runat="server" language="JavaScript">
+  Platform.Load("Core", "1");
+
+  var jsonpost = Platform.Request.GetPostData();
+  var json = Platform.Function.ParseJSON(jsonpost)[0];
+
+  Platform.Variable.SetValue("@status", json.eventCategoryType);
+
+  try {
+    if (json.eventCategoryType != "" && json.composite && json.info) {
+
+      // ── Generate GUID as unique row identifier ────────────────────────
+      var eventGuid = Platform.Function.GUID();
+      // ─────────────────────────────────────────────────────────────────
+
+      var rows = Platform.Function.InsertData(
+        "TransactionalSendsMonitorTSEU",
+        [
+          "EventGuid",
+          "EventCategoryType",
+          "TimestampUTC",
+          "CompositeId",
+          "DefinitionKey",
+          "EmailAddress",
+          "SubscriberKey",
+          "MessageKey",
+          "Reason",
+          "StatusCode",
+          "StatusMessage",
+          "DefinitionId",
+          "JobID",
+          "BatchID",
+          "ListID",
+          "SubscriberID",
+          "EmailID"
+        ],
+        [
+          eventGuid,
+          json.eventCategoryType,
+          json.timestampUTC,
+          json.compositeId,
+          json.definitionKey,
+          json.info.to,
+          json.info.subscriberKey,
+          json.info.messageKey,
+          json.info.reason,
+          json.info.statusCode,
+          json.info.statusMessage,
+          json.definitionId,
+          json.composite.jobId,
+          json.composite.batchId,
+          json.composite.listId,
+          json.composite.subscriberId,
+          json.composite.emailId
+        ]
+      );
+
+      Platform.Variable.SetValue("@status", rows);
+    }
+  } catch(e) {
+    Platform.Variable.SetValue("@status", Stringify(e));
+  }
+
+</script>
+{"status":"%%=v(@status)=%%"}

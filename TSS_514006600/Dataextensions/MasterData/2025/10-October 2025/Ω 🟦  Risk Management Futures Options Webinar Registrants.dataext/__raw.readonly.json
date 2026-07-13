@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "0C9A56B0-5B23-4F8E-8EDD-9E336D58C095"
+  ],
+  "Name": [
+    "Risk Management Futures Options Webinar Registrants"
+  ]
+}

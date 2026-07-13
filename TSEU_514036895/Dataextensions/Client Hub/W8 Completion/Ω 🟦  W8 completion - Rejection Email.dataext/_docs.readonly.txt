@@ -1,0 +1,12 @@
+Dataextension name: W8 completion - Rejection Email
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| SubscriberKey        | Text(254)       | true     | false    |                 |
+| EmailAddress         | EmailAddress    | true     | false    |                 |
+| CID                  | Text(50)        | false    | false    |                 |
+| CustomerName         | Text(100)       | false    | false    |                 |
+| RejectionReason      | Text(2000)      | false    | false    |                 |
+| CcEmail              | EmailAddress    | false    | false    |                 |
+| enum                 | Text(50)        | false    | false    |                 |
+| LoggedDate           | Date            | true     | false    | GetDate()       |

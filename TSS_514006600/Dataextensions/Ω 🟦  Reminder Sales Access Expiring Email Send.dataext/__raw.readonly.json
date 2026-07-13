@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "61781719-D1B1-4776-A8D6-2394A7F7CAC5"
+  ],
+  "Name": [
+    "Reminder Sales Access Expiring Email Send"
+  ]
+}

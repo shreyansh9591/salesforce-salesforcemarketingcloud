@@ -1,5 +1,0 @@
-Dataextension name: TradingView_Cryptov2
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| Contact ID           | Text(50)        | true     | true     |                 |

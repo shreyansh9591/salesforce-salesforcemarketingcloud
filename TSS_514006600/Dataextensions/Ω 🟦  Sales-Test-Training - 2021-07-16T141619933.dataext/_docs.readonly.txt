@@ -1,0 +1,7 @@
+Dataextension name: Sales-Test-Training - 2021-07-16T141619933
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| Application__c:Id    | Text(18)        | true     | false    |                 |
+| Application__c:CreatedBy:Email | EmailAddress    | false    | false    |                 |
+| Application__c:CreatedBy:Id | Text(18)        | true     | false    |                 |

@@ -1,0 +1,12 @@
+Dataextension name: Task - Exit CriteriaTest
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| TaskID               | Text(18)        | true     | true     |                 |
+| ContactID            | Text(18)        | true     | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| Task:Who:Contact:HasOptedOutOfEmail | Boolean         | false    | false    |                 |
+| Subject              | Text(200)       | false    | false    |                 |
+| DueDate              | Date            | false    | false    |                 |
+| Status               | Text(50)        | false    | false    |                 |
+| ActivityDate         | Date            | false    | false    |                 |

@@ -1,0 +1,509 @@
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">
+
+
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>TradeStation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;display=swap" rel="stylesheet">
+
+  <style type="text/css">
+
+  * {box-sizing: border-box !important;}
+  a {text-decoration: none;}
+  a:visited {color: inherit!important;}
+  span.text-color-inherit a {color: inherit!important;}
+  img {display: block;}
+  div {padding: 0!important; margin: 0!important;}
+  div p {padding: 0!important; margin: 0!important;}
+
+  *[class="hideAll"] {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+  .hideAll {display:none!important;max-height:0px!important;max-width:0px!important;width:0px!important;height:0px!important;font-size:0px!important;overflow-y:hidden!important;overflow-x:hidden!important;visibility:hidden!important;mso-hide:all}
+
+  .bgGradientColor {
+    background: #0089CF;
+    background: -moz-linear-gradient(-45deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 50%, rgba(102, 45, 145, 1) 100%);
+    background: -webkit-linear-gradient(-45deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 50%, rgba(102, 45, 145, 1) 100%);
+    background: linear-gradient(135deg, rgba(96, 195, 173, 1) 0%, rgba(0, 137, 207, 1) 50%, rgba(102, 45, 145, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#662D91', endColorstr='#60C3AD', GradientType=1);
+  }
+
+  @media (max-width: 799px) {
+
+    .wrapper {width: 100%!important; max-width: 100%!important;min-width: 100%!important;}
+
+    img#spacer-image {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .table-cont {width: 88% !important;}
+
+    #outlookContainer {width: 100%;}
+
+    .main-title {font-size: 48px!important; mso-line-height-rule: exactly; line-height: 53px!important;}
+
+    .secondary-title {font-size: 21px!important; mso-line-height-rule: exactly; line-height: 27px!important;}
+
+    .main-subtitle {font-size: 25px!important; mso-line-height-rule: exactly; line-height: 31px!important;}
+
+    .main-description {font-size: 15px!important; mso-line-height-rule: exactly; line-height: 21px!important;}
+
+    .secondary-description {font-size: 16px!important; mso-line-height-rule: exactly; line-height: 22px!important;}
+
+  }
+
+  @media (max-width: 640px){
+    .hide_on_mobile {display: none!important; overflow-x:hidden!important; overflow-y:hidden!important; width: 0px!important; height: 0px!important; min-width: 0px!important; max-width: 0px!important; min-height: 0px!important; max-height: 0px!important;  visibility:hidden!important; font-size:0px!important;}
+
+    .main-title {font-size: 40px!important; mso-line-height-rule: exactly; line-height: 45px!important;}
+
+    .main-subtitle {font-size: 22px!important; mso-line-height-rule: exactly; line-height: 28px!important;}
+
+    .button-table-cont {height: 55px!important;}
+
+    .button-cont {height: 55px!important; font-size: 18px!important;}
+
+    .button-generic {font-size: 18px!important; height: 55px!important; line-height: 56px!important;}
+
+    .whiteBlock .button-table-cont {height: 45px!important;}
+
+    .whiteBlock .button-cont {height: 45px!important; font-size: 14px!important;}
+
+    .whiteBlock .button-generic {font-size: 14px!important; height: 45px!important; line-height:46px!important;}
+
+    .textList-items {width: 100%!important; display: block!important; float: left!important;}
+
+    .textList-description {font-size: 16px!important; mso-line-height-rule: exactly; line-height: 21px!important;}
+
+    .textList-inner-spacer{height: 35px!important;}
+
+    .textList-bottom-spacer{height: 40px!important;}
+
+  }
+
+  @media (max-width: 460px) {
+
+    .main-title {font-size: 32px!important; mso-line-height-rule: exactly; line-height: 37px!important;}
+
+    .secondary-title {font-size: 18px!important; mso-line-height-rule: exactly; line-height: 23px!important;}
+
+    .main-description {font-size: 14px!important; mso-line-height-rule: exactly; line-height: 20px!important;}
+
+    .button-table-cont {height: 45px!important; width: 100%!important;}
+
+    .button-cont {height: 45px!important; font-size: 14px!important; width: 100%!important;}
+
+    .button-generic {font-size: 14px!important; height: 45px!important; line-height: 46px!important; width: 100%!important;}
+
+    .whiteBlock .button-table-cont {height: 45px!important;}
+
+    .whiteBlock .button-cont {height: 45px!important; font-size: 14px!important;}
+
+    .whiteBlock .button-generic {font-size: 14px!important; height: 45px!important; line-height:46px!important;}
+
+  }
+</style>
+
+<!--[if mso]>
+  <style type="text/css">
+    body, table, td, a, p, div, span, center {font-family: Arial, Helvetica, sans-serif !important;}
+  </style>
+<![endif]-->
+
+<!--Repara Bug en Outlook 2013-->
+<!--[if gte mso 9]><xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+
+
+
+
+  <table border="0" role="presentation" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;">
+    <tr>
+      <td align="center">
+        <table class="wrapper" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+          <tr id="spacer">
+            <td>
+              <img id="spacer-image" alt="" src="images/Crypto_IRA_Email_02_spacer.png" width="800" height="1" style="display: block; max-height: 1px; min-height: 1px; min-width: 800px; width: 800px; border: none !important; outline: none !important;" border="none">
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+
+        <!--[if gte mso 9]>
+        <table border="0" cellpadding="0" width="800" id="outlookContainer">
+        <tr>
+        <td align="center" valign="top">
+        <![endif]-->
+
+        <table class="wrapper" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;border-collapse: collapse; width:800px; margin: 0 auto; max-width: 800px; min-width: 800px;">
+
+          <!-- MAIN BANNER: BEGIN -->
+          <tr>
+            <td class="bgGradientColor" bgcolor="#0089CF" style="background-color: #0089CF;">
+              <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse; width: 100%; margin: 0 auto;">
+
+                <tr>
+                  <td width="100%" height="60" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 60px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                      <tr>
+                        <td align="center" class="main-title" style="color: #ffffff; font-size: 50px; mso-line-height-rule: exactly; line-height: 56px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 900; letter-spacing: -0.2px;">
+                          <div style="padding: 0!important; margin:0!important; text-align: center;">
+                            <p style="padding: 0!important; margin:0!important; text-align: center;">
+                              <a href="https://www.tradestation.com/accounts/retirement/crypto-ira/" target="_blank" style="text-decoration:none !important; color: #FFFFFF;"><span style="text-decoration: none;">
+                                The Time is Now!
+                              </span></a>
+                            </p>
+                          </div>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">&nbsp;</td>
+                      </tr>
+
+                      <tr>
+                        <td align="center" class="main-subtitle" style="color: #ffffff; font-size: 30px; mso-line-height-rule: exactly; line-height: 36px; font-family: 'Montserrat','Segoe UI',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300;">
+                          <div style="padding: 0!important; margin:0!important; text-align: center;">
+                            <p style="padding: 0!important; margin:0!important; text-align: center;">
+                              <a href="https://www.tradestation.com/accounts/retirement/crypto-ira/" target="_blank" style="text-decoration:none !important; color: #FFFFFF;"><span style="text-decoration: none;">
+                                Tap Into the Crypto Market With Your IRA
+                              </span></a>
+                            </p>
+                          </div>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td width="100%" height="20" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 20px;">&nbsp;</td>
+                      </tr>
+
+                      <!-- CTA WHITE: BEGIN -->
+                      <tr>
+                        <td align="center">
+                          <!--[if mso]>
+                          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.tradestation.com/accounts/retirement/crypto-ira/" style="height:60px; v-text-anchor:middle; width:280px;" arcsize="50%" stroke="f" fillcolor="#ffffff">
+                              <w:anchorlock/>
+                              <center style="color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; text-align:center; letter-spacing: 0.1px; font-weight: 700;">
+                                  Open an Account
+                              </center>
+                          </v:roundrect>
+                          <![endif]-->
+                          <!--[if !mso]><!-->
+                          <table class="button-table-cont" height="60" width="280" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 280px; height: 60px; margin: 0 auto;">
+                            <tr>
+                                <td class="button-cont" bgcolor="#ffffff" style="background-color: #ffffff; color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; letter-spacing: 0.1px; font-weight: 700; width: 280px; height: 60px; border-radius: 30px; text-align: center;" height="60" width="280">
+                                  <a class="button-generic" href="https://www.tradestation.com/accounts/retirement/crypto-ira/" title="Open an Account" target="_blank" style="text-decoration:none !important; color: #0089cf; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 21px; text-align:center; width: 280px; height: 60px; mso-line-height-rule: exactly; line-height: 61px; letter-spacing: 0.1px; display:block; font-weight: 700;">Open an Account</a>
+                                </td>
+                              </tr>
+                            
+                          </table>
+                          <!--<![endif]-->
+                        </td>
+                      </tr>
+                      <!-- CTA WHITE: END -->
+
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="100%" height="10" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 10px;">&nbsp;</td>
+                </tr>
+
+                <!-- IMAGE ROW -->
+                <tr>
+                  <td align="center">
+                    <a href="https://www.tradestation.com/accounts/retirement/crypto-ira/" target="_blank">
+                       <img style="width: 100%; height: auto!important; display: block;" src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/fd43e58d-94af-44b5-9077-58a83a157177.png" alt="The Time is Now!" width="100%" height="auto" border="none">
+                    </a>
+                  </td>
+                </tr>
+                <!-- IMAGE ROW -->
+
+                <!-- LINE: BEGIN -->
+                <tr>
+                  <td align="center" valign="top">
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="88%" style="border-collapse: collapse; width: 88%; margin: 0 auto;">
+                      <tr>
+                        <td width="100%" height="30" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 30px;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td width="100%" height="1" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 1px; border-top: 2px solid #ffffff;">&nbsp;</td>
+                      </tr>
+                      <tr>
+                        <td width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- LINE: END -->
+
+                <!-- TITLE + SUBTITLE ROW -->
+                <tr>
+                  <td align="center" valign="top">
+                    <table class="table-cont" role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                      <tr>
+                        <td class="secondary-title" align="center" valign="top" style="color: #ffffff; font-size: 24px; mso-line-height-rule: exactly; line-height: 32px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: left; font-weight: 300;">
+                          <div style="padding: 0!important; margin:0!important; text-align: center;">
+                            <p style="padding: 0!important; margin:0!important; text-align: center;">
+                              <span style="font-weight: 900;">Ready to get your retirement goals on track?</span>
+                            </p>
+                          </div>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td width="100%" height="5" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 5px;">&nbsp;</td>
+                      </tr>
+
+                      <tr>
+                        <td class="secondary-description" width="100%" align="center" style="color: #ffffff; font-size: 22px; mso-line-height-rule: exactly; line-height: 28px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+                          <div style="padding: 0!important; margin:0!important; text-align: center;">
+                            <p style="padding: 0!important; margin:0!important; text-align: center;">
+                              We can help. With a TradeStation IRA*, you can now:
+                            </p>
+                          </div>
+                        </td>
+                      </tr>
+
+                    </table>
+                  </td>
+                </tr>
+                <!-- TITLE + SUBTITLE ROW -->
+
+                <tr>
+                  <td width="100%" height="50" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 50px;">&nbsp;</td>
+                </tr>
+
+                <!-- BENEFITS ROW 01-->
+                <tr class="textList">
+                  <td valign="top">
+                    <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                      <tr>
+                        <td class="textList-items" align="center" style="width: 50%;" width="50%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="85%" style="border-collapse: collapse; width: 85%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/86eb41d7-51e8-4151-a0f1-49e2aa68fcc3.png" alt="1" width="51" height="51" border="none" style="width: 51px; height: 51px; display: block; margin: 0 auto;">
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td align="center" valign="top" class="textList-description" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Hold crypto, stocks, and options all in one IRA
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td class="textList-inner-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="textList-items" align="center" style="width: 50%;" width="50%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="85%" style="border-collapse: collapse; width: 85%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/b9d29e79-c7a2-48cc-a511-c0eae146b38b.png" alt="2" width="51" height="51" border="none" style="width: 51px; height: 51px; display: block; margin: 0 auto;">
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td align="center" valign="top" class="textList-description" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Explore Bitcoin, Ethereum, Litecoin, Bitcoin Cash, and USDC
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td class="textList-inner-spacer" width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- BENEFITS ROW 01-->
+
+                <!-- BENEFITS ROW 02 -->
+                <tr class="textList">
+                  <td valign="top">
+                    <table class="table-cont" align="center" border="0" cellpadding="0" cellspacing="0" width="720" style="border-collapse: collapse; width: 720px; margin: 0 auto;">
+                      <tr>
+                        <td class="textList-items" align="center" style="width: 50%;" width="50%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="85%" style="border-collapse: collapse; width: 85%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/c27250cd-b8d8-4e3e-8959-db7d09d21cf0.png" alt="3" width="51" height="51" border="none" style="width: 51px; height: 51px; display: block; margin: 0 auto;">
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td align="center" valign="top" class="textList-description" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Trade crypto with zero crypto custody fees or other hidden fees
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td class="textList-inner-spacer" width="100%" height="1" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 1px;">&nbsp;</td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td class="textList-items" align="center" style="width: 50%;" width="50%" valign="top">
+                          <table align="center" border="0" cellpadding="0" cellspacing="0" width="85%" style="border-collapse: collapse; width: 85%; margin: 0 auto;">
+                            <tr>
+                              <td align="center" valign="top" class="textList-img" style="text-align: center;">
+                                <img src="https://image.e.tradestation.com/lib/fe3911717164047b731470/m/2/cdab9c62-2137-444a-aade-45a444d965e1.png" alt="4" width="51" height="51" border="none" style="width: 51px; height: 51px; display: block; margin: 0 auto;">
+                              </td>
+                            </tr>
+
+                            <tr>
+                              <td width="100%" height="15" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 15px;">&nbsp;</td>
+                            </tr>
+
+                            <tr>
+                              <td align="center" valign="top" class="textList-description" style="color: #ffffff; font-size: 18px; mso-line-height-rule: exactly; line-height: 24px; font-family: 'Montserrat', Arial, Helvetica, sans-serif; text-align: center; font-weight: 300; letter-spacing: 0.1px;">
+                                <div style="padding: 0!important; margin:0!important; text-align: center;">
+                                  <p style="padding: 0!important; margin:0!important;">
+                                    Enjoy the advantages of IRAs for crypto holdings
+                                  </p>
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td class="textList-bottom-spacer" colspan="2" width="100%" height="45" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 45px;">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- BENEFITS ROW 02 -->
+
+                <tr>
+                  <td width="100%" height="35" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 35px;">&nbsp;</td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- MAIN BANNER: END -->
+
+          <!-- TEXT + BUTTON BLOCK: BEGIN -->
+          <tr class="whiteBlock">
+            <td bgcolor="#ffffff" style="background-color: #ffffff;">
+              <table class="table-cont" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" width="86%" style="border-collapse: collapse; width: 86%; margin: 0 auto;">
+
+                <tr>
+                  <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                </tr>
+
+                <tr>
+                  <td align="center" valign="top">
+                    <table align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" width="80%" style="border-collapse: collapse; width: 80%; margin: 0 auto;">
+                      <tr>
+                        <td class="main-description" width="100%" align="center" style="color: #58595b; font-size: 16px; mso-line-height-rule: exactly; line-height: 26px; font-family: 'Montserrat',Arial,Helvetica,sans-serif; text-align: center; font-weight: 400;">
+                          <div style="padding: 0!important; margin:0!important; text-align: center;">
+                            <p style="padding: 0!important; margin:0!important; text-align: center;">
+                              <span style="font-weight: 700;">Don't wait! Start managing your retirement savings today.</span>
+                            </p>
+                          </div>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td width="100%" height="25" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 25px;">&nbsp;</td>
+                      </tr>
+
+                      <!-- CTA BLUE: BEGIN -->
+                      <tr>
+                        <td align="center">
+                          <!--[if mso]>
+                          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.tradestation.com/accounts/retirement/crypto-ira/" style="height:40px; v-text-anchor:middle; width:180px;" arcsize="50%" stroke="f" fillcolor="#0088cf">
+                              <w:anchorlock/>
+                              <center style="color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 14px; text-align:center; letter-spacing: 0.1px; font-weight: 700;">
+                                  Open an IRA
+                              </center>
+                          </v:roundrect>
+                          <![endif]-->
+                          <!--[if !mso]><!-->
+                          <table class="button-table-cont" height="40" width="180" align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 180px; height: 40px; margin: 0 auto;">
+                            <tr>
+                                <td class="button-cont" bgcolor="#0088cf" style="background-color: #0088cf; color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 14px; letter-spacing: 0.1px; font-weight: 700; width: 180px; height: 40px; border-radius: 30px; text-align: center;" height="40" width="180">
+                                  <a class="button-generic" href="https://www.tradestation.com/accounts/retirement/crypto-ira/" title="Open an IRA" target="_blank" style="text-decoration:none !important; color: #ffffff; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 14px; text-align:center; width: 180px; height: 40px; mso-line-height-rule: exactly; line-height: 41px; letter-spacing: 0.1px; display:block; font-weight: 700;">Open an IRA</a>
+                                </td>
+                              </tr>
+                            
+                          </table>
+                          <!--<![endif]-->
+                        </td>
+                      </tr>
+                      <!-- CTA BLUE: END -->
+
+                      <tr>
+                        <td width="100%" height="40" style="mso-line-height-rule: exactly; line-height: 1px; font-size: 1px; width: 100%; height: 40px;">&nbsp;</td>
+                      </tr>
+
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+          <!-- TEXT + BUTTON BLOCK: END -->
+
+        </table>
+
+        <!--[if gte mso 9]>
+      </td>
+    </tr>
+  </table>
+  <![endif]-->
+
+</td>
+</tr>
+</table>
+
+
+
+
+</td></tr></table>

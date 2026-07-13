@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "F0FFAB27-99D7-47DF-A3DE-C8E6E46F5AE6"
+  ],
+  "Name": [
+    "Sent - W8 completion - Rejection Email"
+  ]
+}

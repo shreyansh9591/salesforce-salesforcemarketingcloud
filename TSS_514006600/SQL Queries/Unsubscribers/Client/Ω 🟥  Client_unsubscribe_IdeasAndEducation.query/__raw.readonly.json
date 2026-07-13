@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "c398362e-dd52-41cd-a243-d8b755470d34",
+  "name": "Client_unsubscribe_IdeasAndEducation",
+  "key": "fdc23a36-8717-4037-ba6d-f31138777e57",
+  "description": "",
+  "queryText": "Select Distinct PersonContactId, FirstName, LastName, OwnerId, ParentId, PersonEmail, Name , Account_ID\n\nFRom Master_Client_DE\n\nWhere PC_IdeasAndEducation = 'False'",
+  "targetName": "Client_unsubscribe_IdeasAndEducation",
+  "targetKey": "72BAF1DB-00FB-41B3-AD09-5A4E6C27064C",
+  "targetId": "c5c0c582-d777-ec11-ba26-d4f5ef3de351",
+  "targetDescription": "Includes Non Funded Brokerage Customers - no opt outs",
+  "createdDate": "2022-01-17T15:27:31.773",
+  "modifiedDate": "2022-01-17T17:16:13.587",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 50571,
+  "isFrozen": false
+}

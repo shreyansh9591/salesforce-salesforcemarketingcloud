@@ -1,0 +1,21 @@
+Dataextension name: Opportunity Feed-Test - 2022-03-16T145946111
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FeedItem:Id          | Text(18)        | true     | false    |                 |
+| FeedItem:Body        | Text(4000)      | false    | false    |                 |
+| FeedItem:ParentId    | Text(18)        | false    | false    |                 |
+| FeedItem:Type        | Text(40)        | false    | false    |                 |
+| FeedItem:Parent:Contact:Id | Text(18)        | true     | false    |                 |
+| FeedItem:Parent:Contact:Email | EmailAddress    | false    | false    |                 |
+| FeedItem:Parent:Contact:HasOptedOutOfEmail | Boolean         | false    | false    | False           |
+| FeedItem:Parent:Opportunity:Id | Text(18)        | false    | false    |                 |
+| FeedItem:Parent:Opportunity:Name | Text(120)       | false    | false    |                 |
+| FeedItem:Parent:Opportunity:OwnerId | Text(18)        | false    | false    |                 |
+| FeedItem:Parent:Opportunity:Description | Text(4000)      | false    | false    |                 |
+| FeedItem:Parent:Opportunity:Created_On__c | Date            | false    | false    |                 |
+| FeedItem:Parent:Opportunity:AccountId | Text(18)        | false    | false    |                 |
+| FeedItem:Parent:Account:FirstName | Text(40)        | false    | false    |                 |
+| FeedItem:Parent:Account:Id | Text(18)        | false    | false    |                 |
+| FeedItem:Parent:Account:LastName | Text(80)        | false    | false    |                 |
+| FeedItem:Parent:Account:PersonEmail | EmailAddress    | false    | false    |                 |

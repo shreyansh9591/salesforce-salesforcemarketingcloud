@@ -1,0 +1,66 @@
+Dataextension name: Master_Lead_DE_TSEU
+
+| Name                 | Type            | Not NULL | PK       | Default Value   |
+| -------------------- | --------------- | -------- | -------- | --------------- |
+| FirstName            | Text(80)        | false    | false    |                 |
+| LastName             | Text(80)        | false    | false    |                 |
+| MasterRecordId       | Text(50)        | false    | false    |                 |
+| OwnerId              | Text(50)        | false    | false    |                 |
+| Email                | EmailAddress    | false    | false    |                 |
+| EmailBouncedDate     | Date            | false    | false    |                 |
+| EmailBouncedReason   | Text(255)       | false    | false    |                 |
+| RecordTypeId         | Text(50)        | false    | false    |                 |
+| Name                 | Text(200)       | false    | false    |                 |
+| Business_Line_TS_International__c | Boolean         | false    | false    |                 |
+| Business_Line_TS_Securities__c | Boolean         | false    | false    |                 |
+| Business_Line_YCT__c | Boolean         | false    | false    |                 |
+| City                 | Text(50)        | false    | false    |                 |
+| Company              | Text(255)       | false    | false    |                 |
+| ConvertedAccountId   | Text(50)        | false    | false    |                 |
+| ConvertedContactId   | Text(50)        | false    | false    |                 |
+| ConvertedDate        | Date            | false    | false    |                 |
+| ConvertedOpportunityId | Text(50)        | false    | false    |                 |
+| Country              | Text(80)        | false    | false    |                 |
+| CreatedBy__c         | Text(255)       | false    | false    |                 |
+| CreatedById          | Text(50)        | false    | false    |                 |
+| CreatedDate          | Date            | false    | false    |                 |
+| Description          | Text(4000)      | false    | false    |                 |
+| DoNotCall            | Boolean         | false    | false    |                 |
+| FinServ__ConversionDateTime__c | Date            | false    | false    |                 |
+| FinServ__CreatedByMe__c | Boolean         | false    | false    |                 |
+| FinServ__CreatedFromLead__c | Boolean         | false    | false    |                 |
+| FinServ__Employer__c | Text(255)       | false    | false    |                 |
+| FinServ__ExpressedInterest__c | Text(255)       | false    | false    |                 |
+| FinServ__Household__c | Text(50)        | false    | false    |                 |
+| FinServ__ReferredByContact__c | Text(50)        | false    | false    |                 |
+| FinServ__ReferredByUser__c | Text(50)        | false    | false    |                 |
+| FinServ__RelatedAccount__c | Text(50)        | false    | false    |                 |
+| HasOptedOutOfEmail   | Boolean         | false    | false    | false           |
+| Id                   | Text(50)        | false    | false    |                 |
+| IndividualId         | Boolean         | false    | false    |                 |
+| IsConverted          | Boolean         | false    | false    |                 |
+| IsDeleted            | Text(50)        | false    | false    |                 |
+| LastActivityDate     | Date            | false    | false    |                 |
+| LastModifiedBy__c    | Text(255)       | false    | false    |                 |
+| LastModifiedById     | Text(50)        | false    | false    |                 |
+| LastTransferDate     | Date            | false    | false    |                 |
+| LeadSource           | Text(255)       | false    | false    |                 |
+| NumberOfEmployees    | Text(50)        | false    | false    |                 |
+| PostalCode           | Text(50)        | false    | false    |                 |
+| Rating               | Text(255)       | false    | false    |                 |
+| Salutation           | Text(50)        | false    | false    |                 |
+| State                | Text(80)        | false    | false    |                 |
+| Status               | Text(255)       | false    | false    |                 |
+| Title                | Text(128)       | false    | false    |                 |
+| Website              | Text(255)       | false    | false    |                 |
+| PersonContactId      | Text(50)        | true     | false    |                 |
+| PC_IdeasAndEducation | Boolean         | false    | false    |                 |
+| PC_OffersAndAnnouncements | Boolean         | false    | false    |                 |
+| PC_NewsAndAffiliates | Boolean         | false    | false    |                 |
+| PC_Events            | Boolean         | false    | false    |                 |
+| PC_MarketInsights    | Boolean         | false    | false    |                 |
+| PC_Newsletter        | Boolean         | false    | false    |                 |
+| LeadID               | Text(50)        | true     | true     |                 |
+| Phone                | Phone           | false    | false    |                 |
+| zoom_app__IsCreatedByZoomApp__c | Boolean         | true     | false    | false           |
+| PC_OptionsNewsAndResources | Boolean         | false    | false    |                 |

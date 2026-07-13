@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "0fe9bb54-2aa4-4e20-810b-098d23af5e02",
+  "name": "AllSubscribers",
+  "key": "625ccdca-bf7b-4dc3-af67-a43a01eb6dd2",
+  "description": "",
+  "queryText": "select SubscriberKey, EmailAddress, Status ,DateUnsubscribed , B.ID as AccountId\n\nfrom ent._Subscribers A\n\nLeft Join Ent.[Account_Salesforce_4] B\nON A.SubscriberKey = B.PersoncontactId\n",
+  "targetName": "AllSubscribers",
+  "targetKey": "DA8BD919-E3A9-41DF-8D64-AF52E11C5797",
+  "targetId": "3e4448d9-0870-ed11-ba3e-d4f5ef3de46c",
+  "targetDescription": "",
+  "createdDate": "2022-11-29T11:13:48.01",
+  "modifiedDate": "2024-01-31T11:05:42.087",
+  "targetUpdateTypeId": 0,
+  "targetUpdateTypeName": "Overwrite",
+  "categoryId": 98796,
+  "isFrozen": false
+}

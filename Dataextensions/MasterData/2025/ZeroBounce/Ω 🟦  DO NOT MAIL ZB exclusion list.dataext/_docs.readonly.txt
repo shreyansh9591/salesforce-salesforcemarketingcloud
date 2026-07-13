@@ -1,5 +1,0 @@
-Dataextension name: DO NOT MAIL ZB exclusion list
-
-| Name                 | Type            | Not NULL | PK       | Default Value   |
-| -------------------- | --------------- | -------- | -------- | --------------- |
-| EmailAddress         | EmailAddress    | true     | true     |                 |

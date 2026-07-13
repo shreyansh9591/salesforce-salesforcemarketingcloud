@@ -1,0 +1,200 @@
+[
+  {
+    "Name": "EmailAddress",
+    "FieldType": "EmailAddress",
+    "ObjectID": "7949d9db-e0c7-4215-bcb8-745b58d3dd61",
+    "MaxLength": "254",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 0
+  },
+  {
+    "Name": "PersonContactId",
+    "FieldType": "Text",
+    "ObjectID": "f450d4be-b59b-4840-a00e-a8c251b6278a",
+    "MaxLength": "50",
+    "Scale": "0",
+    "IsRequired": "true",
+    "IsPrimaryKey": "true",
+    "DefaultValue": "",
+    "Ordinal": 1
+  },
+  {
+    "Name": "crm_contact_id",
+    "FieldType": "Text",
+    "ObjectID": "579c5b3d-d615-4d9c-ba9f-1ed20583a4f2",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 2
+  },
+  {
+    "Name": "top_pct_ranking",
+    "FieldType": "Number",
+    "ObjectID": "7acf4881-d7dd-4413-9512-17a7ba672b1a",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 3
+  },
+  {
+    "Name": "win_rate",
+    "FieldType": "Number",
+    "ObjectID": "4484022c-0e2a-4cbc-bf60-d38f31c3bef2",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 5
+  },
+  {
+    "Name": "longest_win_streak",
+    "FieldType": "Number",
+    "ObjectID": "09db327e-5218-429b-ab5a-d667386348d6",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 6
+  },
+  {
+    "Name": "longest_trading_streak",
+    "FieldType": "Number",
+    "ObjectID": "194a03ab-00de-4d3f-8e72-9a5667fa327e",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 7
+  },
+  {
+    "Name": "top_3_symbols",
+    "FieldType": "Text",
+    "ObjectID": "b99bd42d-62e1-4de5-9044-e798031b5011",
+    "MaxLength": "100",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 10
+  },
+  {
+    "Name": "total_trades",
+    "FieldType": "Number",
+    "ObjectID": "83facb25-2bde-4175-bac8-6f37dab9cde4",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 11
+  },
+  {
+    "Name": "mobile_trades",
+    "FieldType": "Number",
+    "ObjectID": "e2d5ae8f-1ab0-4545-b002-cb243e382e8f",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 12
+  },
+  {
+    "Name": "favorite_trading_time",
+    "FieldType": "Number",
+    "ObjectID": "c00a9701-a94e-423b-9db5-0c82ed28c10f",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 14
+  },
+  {
+    "Name": "record_trade_day",
+    "FieldType": "Date",
+    "ObjectID": "06b07761-5841-49a9-8a9d-19e1842147bc",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 15
+  },
+  {
+    "Name": "days_in_market",
+    "FieldType": "Number",
+    "ObjectID": "c413dffa-adfd-4410-a0e5-bf712c9b3270",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 16
+  },
+  {
+    "Name": "time_logged_in",
+    "FieldType": "Number",
+    "ObjectID": "0859108c-51e2-41a6-aed9-751448b85f05",
+    "MaxLength": "",
+    "Scale": "0",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 17
+  },
+  {
+    "Name": "total_pl",
+    "FieldType": "Decimal",
+    "ObjectID": "6dd3fdab-b876-456b-a170-e3f49ca4676e",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 18
+  },
+  {
+    "Name": "highest_day_profit",
+    "FieldType": "Decimal",
+    "ObjectID": "3231c9cb-f51c-4426-8fab-bcc4ae43f71f",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 19
+  },
+  {
+    "Name": "avg_trade_size",
+    "FieldType": "Decimal",
+    "ObjectID": "574f0286-68d5-4790-b8c6-ee2229cc1293",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 20
+  },
+  {
+    "Name": "largest_single_trade",
+    "FieldType": "Decimal",
+    "ObjectID": "93abf6dd-4ca4-4113-a29d-2ec64d474d16",
+    "MaxLength": "18",
+    "Scale": "2",
+    "IsRequired": "false",
+    "IsPrimaryKey": "false",
+    "DefaultValue": "",
+    "Ordinal": 21
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "queryDefinitionId": "431909e0-ae9c-46dc-9c5b-08d84214a908",
+  "name": "Approved Pricing AGGs",
+  "key": "431909E0-AE9C-46DC-9C5B-08D84214A908",
+  "description": "Aggregate commision profiles",
+  "queryText": "SELECT a.[FinServ__PrimaryOwner__c] as accountid,\nCommission_Profiles__c = STUFF(\n  (\n    SELECT DISTINCT ',' + b.Commission_Profile__c\n    FROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] b\n    WHERE a.[FinServ__PrimaryOwner__c] = b.[FinServ__PrimaryOwner__c]\n    AND (FinServ__Status__c = 'Approved' \n    OR FinServ__Status__c like 'Entered%'\n    OR FinServ__Status__c = 'Completed')\n    FOR XML PATH('')\n  ), 1, 1, '')\nFROM ENT.[FinServ__FinancialAccount__c_Salesforce_1] a\nWHERE FinServ__Status__c = 'Approved' \n    OR FinServ__Status__c like 'Entered%'\n    OR FinServ__Status__c = 'Completed'\nGROUP BY [FinServ__PrimaryOwner__c] ",
+  "targetName": "FinancialAccount_AGG",
+  "targetKey": "8C0569A3-D16E-48F9-ADA1-7480EA10DA06",
+  "targetId": "c4f787f9-03db-ed11-ba3f-d4f5ef3de469",
+  "targetDescription": "Financial Account aggregates for personalization",
+  "createdDate": "2023-04-14T15:48:47.383",
+  "modifiedDate": "2023-08-10T20:30:30.677",
+  "targetUpdateTypeId": 1,
+  "targetUpdateTypeName": "Update",
+  "categoryId": 16337,
+  "isFrozen": false
+}

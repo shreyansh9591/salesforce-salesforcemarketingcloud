@@ -1,0 +1,25 @@
+{
+  "$": {
+    "xsi:type": "DataExtension"
+  },
+  "PartnerKey": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "ObjectID": [
+    {
+      "$": {
+        "xsi:nil": "true"
+      }
+    }
+  ],
+  "CustomerKey": [
+    "2EA233C6-2B59-42FD-987C-8B3F9899D2FD"
+  ],
+  "Name": [
+    "AL DE TEST - 2022-03-02T141621481"
+  ]
+}
